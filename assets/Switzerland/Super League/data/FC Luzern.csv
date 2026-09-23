@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Switzerland,Super League,FC Luzern,30,Karlo Letica,Goalkeeper,11/02/1997 (29),€1.50m,1997,1500.0,66,46,60,67
+Switzerland,Super League,FC Luzern,1,Simon Simoni,Goalkeeper,14/07/2004 (22),€400k,2004,400.0,56,46,39,64
+Switzerland,Super League,FC Luzern,25,Tim Hottiger,Goalkeeper,24/03/2005 (21),€100k,2005,100.0,47,33,35,30
+Switzerland,Super League,FC Luzern,63,Raphael Radtke,Goalkeeper,04/03/2002 (24),-,2002,61.0,45,36,45,50
+Switzerland,Super League,FC Luzern,33,Jérôme Bieler,Goalkeeper,21/07/2007 (19),-,2007,124.0,47,29,42,52
+Switzerland,Super League,FC Luzern,46,Bung Meng Freimann,Centre-Back,09/12/2005 (20),€2.50m,2005,2500.0,68,58,57,67
+Switzerland,Super League,FC Luzern,21,Loïc Lüthi,Centre-Back,30/09/2003 (22),€600k,2003,600.0,59,43,47,71
+Switzerland,Super League,FC Luzern,5,Stefan Knezevic,Centre-Back,30/10/1996 (29),€400k,1996,400.0,57,56,46,52
+Switzerland,Super League,FC Luzern,77,Erblin Sadikaj,Centre-Back,13/03/2008 (18),€100k,2008,100.0,46,24,36,49
+Switzerland,Super League,FC Luzern,22,Rúben Dantas Fernandes,Left-Back,19/05/2003 (23),€1.00m,2003,1000.0,62,69,46,65
+Switzerland,Super League,FC Luzern,14,Andrejs Ciganiks,Left-Back,12/04/1997 (29),€300k,1997,300.0,55,55,44,47
+Switzerland,Super League,FC Luzern,13,Bung Hua Freimann,Right-Back,11/07/2004 (22),€1.00m,2004,1000.0,62,57,55,56
+Switzerland,Super League,FC Luzern,20,Pius Dorn,Right-Back,24/09/1996 (29),€700k,1996,700.0,61,58,45,51
+Switzerland,Super League,FC Luzern,6,Leonardo Bertone,Defensive Midfield,14/03/1994 (32),€400k,1994,400.0,57,44,56,65
+Switzerland,Super League,FC Luzern,34,Demir Xhemalija,Defensive Midfield,07/06/2006 (20),€200k,2006,200.0,51,27,52,44
+Switzerland,Super League,FC Luzern,24,Tyron Owusu,Central Midfield,08/06/2003 (23),€1.50m,2003,1500.0,65,59,79,60
+Switzerland,Super League,FC Luzern,80,Mio Zimmermann,Central Midfield,08/08/2007 (19),€1.20m,2007,1200.0,62,50,71,58
+Switzerland,Super League,FC Luzern,29,Levin Winkler,Central Midfield,13/08/2003 (23),€500k,2003,500.0,58,45,62,42
+Switzerland,Super League,FC Luzern,11,Matteo Di Giusto,Attacking Midfield,18/08/2000 (26),€4.00m,2000,4000.0,72,61,72,60
+Switzerland,Super League,FC Luzern,10,Lucas Silva,Attacking Midfield,25/11/2006 (19),€2.50m,2006,2500.0,67,52,68,40
+Switzerland,Super League,FC Luzern,18,Faveurdi Bongeli,Left Winger,21/03/2007 (19),€200k,2007,200.0,50,51,50,51
+Switzerland,Super League,FC Luzern,16,Oscar Kabwit,Right Winger,05/05/2005 (21),€3.00m,2005,3000.0,69,72,70,53
+Switzerland,Super League,FC Luzern,7,Aurelio Oehlers,Right Winger,05/02/2004 (22),€500k,2004,500.0,57,64,53,44
+Switzerland,Super League,FC Luzern,19,Daniel Mikolajewski,Centre-Forward,24/01/2006 (20),€3.00m,2006,3000.0,68,51,62,66
+Switzerland,Super League,FC Luzern,27,Lars Villiger,Centre-Forward,29/04/2003 (23),€1.00m,2003,1000.0,62,53,52,52
+Switzerland,Super League,FC Luzern,9,Adrian Grbic,Centre-Forward,04/08/1996 (30),€600k,1996,600.0,60,54,53,61
+Switzerland,Super League,FC Luzern,15,Nando Toggenburger,Centre-Forward,17/03/2004 (22),€600k,2004,600.0,59,46,48,65
+Switzerland,Super League,FC Luzern,17,Sandro Wyss,Centre-Forward,03/05/2008 (18),€500k,2008,500.0,56,48,52,59
+Switzerland,Super League,FC Luzern,71,Sascha Meyer,Centre-Forward,21/04/2006 (20),€500k,2006,500.0,57,49,50,57

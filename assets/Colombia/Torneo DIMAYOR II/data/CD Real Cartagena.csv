@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,22,Guillermo Gómez,Goalkeeper,28/06/1996 (30),€200k,1996,200.0,53,38,38,42
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,1,Aldo Montes,Goalkeeper,19/04/2000 (26),€100k,2000,100.0,48,33,55,36
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,22,Reinaldo Fontalvo,Goalkeeper,08/01/1999 (27),€50k,1999,50.0,44,35,27,47
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,25,Marcel Vergara,Defender,11/02/2006 (20),-,2006,99.0,47,46,38,49
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,23,Ronaldo Lora,Centre-Back,12/07/1997 (29),€300k,1997,300.0,55,46,41,47
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,24,Guillermo Tegüé,Centre-Back,06/02/2000 (26),€250k,2000,250.0,54,36,52,51
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Marlon Balanta,Centre-Back,21/04/2006 (20),€200k,2006,200.0,51,40,51,46
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,5,Jheison Solarte,Centre-Back,03/03/2001 (25),€150k,2001,150.0,50,37,36,42
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,3,Humberto García,Centre-Back,30/04/2004 (22),€50k,2004,50.0,43,36,39,45
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Carlos de las Salas,Left-Back,26/04/1998 (28),€100k,1998,100.0,48,54,42,40
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,15,Cristian Florez,Left-Back,30/12/1994 (31),€100k,1994,100.0,49,50,45,45
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,35,Jairo Fuentes,Left-Back,20/10/2000 (25),€25k,2000,25.0,40,44,39,39
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,26,Cristian Graciano,Right-Back,13/05/2003 (23),€200k,2003,200.0,52,51,37,43
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Carlos Paternina,Right-Back,10/01/2004 (22),€100k,2004,100.0,47,47,39,47
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,19,Joiner Moreno,Right-Back,02/08/2000 (26),€50k,2000,50.0,44,40,39,37
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,14,Didier Pino,Defensive Midfield,19/08/1995 (31),€300k,1995,300.0,55,38,50,45
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Jaen Pineda,Central Midfield,17/09/1997 (29),€450k,1997,450.0,58,43,55,42
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Edison López,Central Midfield,20/10/1999 (26),€450k,1999,450.0,58,45,66,53
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,8,Luis Guevara,Central Midfield,11/03/2001 (25),€250k,2001,250.0,54,54,51,50
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,21,Juan David Rodríguez,Central Midfield,24/09/1992 (33),€150k,1992,150.0,51,49,43,43
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Nelson García,Central Midfield,15/02/2001 (25),€25k,2001,25.0,40,35,43,36
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Jarlan Barrera,Attacking Midfield,16/09/1995 (31),€550k,1995,550.0,59,41,69,44
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,6,Andrés Escobar,Left Winger,20/03/1997 (29),€200k,1997,200.0,53,56,54,40
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,9,Diego Castillo,Left Winger,30/09/1999 (26),€200k,1999,200.0,52,60,56,42
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,11,Luis Yanes,Left Winger,13/11/2006 (19),€100k,2006,100.0,47,43,44,39
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,18,Jairo Ditta,Left Winger,31/12/2003 (22),€100k,2003,100.0,48,57,47,47
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Juan Pablo Gallego,Left Winger,13/12/2000 (25),-,2000,124.0,49,59,48,43
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Luis Tafur,Left Winger,18/11/2006 (19),-,2006,62.0,44,55,50,41
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,97,Álvaro Meléndez,Right Winger,28/01/1997 (29),€200k,1997,200.0,53,45,50,37
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,7,Janeth Aleman,Right Winger,24/05/2002 (24),€150k,2002,150.0,50,45,48,38
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,9,Mauro Manotas,Centre-Forward,15/07/1995 (31),€400k,1995,400.0,57,51,41,56
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,-,Héctor Manuel Long,Striker,24/03/2006 (20),€50k,2006,50.0,42,27,33,38
+Colombia,Torneo DIMAYOR II,CD Real Cartagena,10,Fredy Montero,Centre-Forward,26/07/1987 (39),€50k,1987,50.0,45,42,41,46

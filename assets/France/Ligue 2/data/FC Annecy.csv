@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 2,FC Annecy,1,Florian Escales,Goalkeeper,03/02/1996 (30),€500k,1996,500.0,59,37,49,48
+France,Ligue 2,FC Annecy,16,Thomas Callens,Goalkeeper,06/09/1998 (28),€150k,1998,150.0,51,31,47,42
+France,Ligue 2,FC Annecy,30,Matéo Gonzalez,Goalkeeper,17/09/2005 (21),-,2005,104.0,47,21,43,45
+France,Ligue 2,FC Annecy,27,Julien Kouadio,Centre-Back,22/09/1999 (27),€1.00m,1999,1000.0,63,47,55,54
+France,Ligue 2,FC Annecy,41,Thibault Delphis,Centre-Back,05/10/2002 (23),€700k,2002,700.0,60,45,46,65
+France,Ligue 2,FC Annecy,23,Mattéo Veillon,Centre-Back,01/03/2002 (24),€500k,2002,500.0,58,56,50,51
+France,Ligue 2,FC Annecy,6,François Lajugie,Centre-Back,31/01/1996 (30),€400k,1996,400.0,57,46,53,59
+France,Ligue 2,FC Annecy,26,Jonathan Do Marcolino,Centre-Back,10/05/2006 (20),€300k,2006,300.0,53,40,47,53
+France,Ligue 2,FC Annecy,34,Esteban Riou,Centre-Back,29/09/2006 (19),-,2006,110.0,47,34,33,45
+France,Ligue 2,FC Annecy,4,Sacha Lima,Centre-Back,11/08/2004 (22),-,2004,59.0,44,27,41,46
+France,Ligue 2,FC Annecy,32,David Oduro,Left-Back,12/06/2006 (20),€200k,2006,200.0,51,54,39,49
+France,Ligue 2,FC Annecy,21,Esteban Marre,Right-Back,10/01/2004 (22),-,2004,55.0,44,40,35,38
+France,Ligue 2,FC Annecy,15,Pascal Mozie,Defensive Midfield,06/05/2008 (18),€600k,2008,600.0,57,50,53,58
+France,Ligue 2,FC Annecy,5,Ahmed Kashi,Defensive Midfield,18/11/1988 (37),€100k,1988,100.0,49,44,42,32
+France,Ligue 2,FC Annecy,14,Mohamed Koné,Central Midfield,03/07/2007 (19),€600k,2007,600.0,57,48,57,49
+France,Ligue 2,FC Annecy,25,Paul Venot,Central Midfield,07/10/2001 (24),€600k,2001,600.0,59,58,49,57
+France,Ligue 2,FC Annecy,8,Alexis Casadei,Central Midfield,23/12/2004 (21),€400k,2004,400.0,56,42,61,43
+France,Ligue 2,FC Annecy,22,Clément Billemaz,Left Midfield,22/09/1998 (28),€1.00m,1998,1000.0,63,55,65,49
+France,Ligue 2,FC Annecy,19,Kilyan Jusseron-Veniere,Attacking Midfield,18/08/2006 (20),€200k,2006,200.0,51,46,46,43
+France,Ligue 2,FC Annecy,11,Souleymane Fofana,Attacking Midfield,03/05/2006 (20),-,2006,82.0,45,38,47,39
+France,Ligue 2,FC Annecy,12,Kadan Young,Left Winger,19/01/2006 (20),€500k,2006,500.0,57,57,44,47
+France,Ligue 2,FC Annecy,7,Alan Mondesir,Left Winger,22/10/2003 (22),-,2003,56.0,44,34,34,31
+France,Ligue 2,FC Annecy,28,Antoine Larose,Right Winger,28/01/1993 (33),€250k,1993,250.0,54,61,55,38
+France,Ligue 2,FC Annecy,80,Moïse Sahi Dion,Centre-Forward,20/12/2001 (24),€800k,2001,800.0,61,43,61,58
+France,Ligue 2,FC Annecy,9,Thibault Rambaud,Centre-Forward,19/04/1997 (29),€500k,1997,500.0,59,50,44,63
+France,Ligue 2,FC Annecy,17,Zépiqueno Redmond,Centre-Forward,22/06/2006 (20),€500k,2006,500.0,57,44,43,55
+France,Ligue 2,FC Annecy,20,Adam Yahi,Centre-Forward,16/10/2004 (21),-,2004,60.0,44,35,36,36

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,Bundesliga,WSG Tirol,1,Salko Hamzic,Goalkeeper,17/09/2006 (20),€400k,2006,400.0,55,40,48,44
+Austria,Bundesliga,WSG Tirol,13,Alexander Eckmayr,Goalkeeper,06/07/1999 (27),€150k,1999,150.0,51,27,40,50
+Austria,Bundesliga,WSG Tirol,34,Felix Libiseller,Goalkeeper,27/02/2007 (19),-,2007,116.0,47,34,37,48
+Austria,Bundesliga,WSG Tirol,35,Julian Margreiter,Goalkeeper,05/11/2009 (16),-,2009,93.0,45,35,31,44
+Austria,Bundesliga,WSG Tirol,23,Marco Boras,Centre-Back,28/09/2001 (24),€800k,2001,800.0,61,49,49,57
+Austria,Bundesliga,WSG Tirol,14,David Kubatta,Centre-Back,29/10/2003 (22),€400k,2003,400.0,56,47,47,50
+Austria,Bundesliga,WSG Tirol,3,David Gugganig,Centre-Back,10/02/1997 (29),€300k,1997,300.0,55,34,41,48
+Austria,Bundesliga,WSG Tirol,28,Moritz Oswald,Left-Back,05/01/2002 (24),€350k,2002,350.0,56,46,34,57
+Austria,Bundesliga,WSG Tirol,32,Raphael Gschösser,Left-Back,20/04/2006 (20),€150k,2006,150.0,49,51,46,44
+Austria,Bundesliga,WSG Tirol,31,Michael Neuner,Left-Back,12/10/2006 (19),-,2006,120.0,48,46,38,34
+Austria,Bundesliga,WSG Tirol,27,David Jaunegg,Right-Back,28/02/2003 (23),€200k,2003,200.0,52,46,47,35
+Austria,Bundesliga,WSG Tirol,5,Drew Murray,Right-Back,27/10/2005 (20),€150k,2005,150.0,49,52,42,44
+Austria,Bundesliga,WSG Tirol,6,Marc Striednig,Defensive Midfield,27/02/2006 (20),€200k,2006,200.0,51,35,42,58
+Austria,Bundesliga,WSG Tirol,43,Nemanja Celic,Defensive Midfield,26/04/1999 (27),€200k,1999,200.0,52,44,41,45
+Austria,Bundesliga,WSG Tirol,30,Matthäus Taferner,Central Midfield,30/01/2001 (25),€800k,2001,800.0,61,63,65,64
+Austria,Bundesliga,WSG Tirol,11,Murat Satin,Central Midfield,30/08/1996 (30),€300k,1996,300.0,55,43,51,47
+Austria,Bundesliga,WSG Tirol,22,David Falkner,Central Midfield,10/06/2007 (19),€75k,2007,75.0,44,50,58,48
+Austria,Bundesliga,WSG Tirol,7,Quincy Butler,Right Midfield,01/09/2001 (25),€400k,2001,400.0,57,60,49,47
+Austria,Bundesliga,WSG Tirol,18,Husein Balic,Right Midfield,15/02/1996 (30),€100k,1996,100.0,48,36,42,30
+Austria,Bundesliga,WSG Tirol,36,Thomas Goiginger,Attacking Midfield,15/03/1993 (33),€250k,1993,250.0,54,49,54,46
+Austria,Bundesliga,WSG Tirol,15,Mazou Bambara,Attacking Midfield,29/07/2005 (21),€100k,2005,100.0,47,35,47,40
+Austria,Bundesliga,WSG Tirol,17,Michael Olakigbe,Left Winger,25/04/2004 (22),€500k,2004,500.0,57,63,56,51
+Austria,Bundesliga,WSG Tirol,10,Thomas Sabitzer,Left Winger,12/10/2000 (25),€300k,2000,300.0,55,57,54,42
+Austria,Bundesliga,WSG Tirol,37,Moritz Wels,Right Winger,25/09/2004 (21),€800k,2004,800.0,61,58,64,51
+Austria,Bundesliga,WSG Tirol,8,Nikolai Baden Frederiksen,Centre-Forward,18/05/2000 (26),€1.00m,2000,1000.0,63,45,53,62
+Austria,Bundesliga,WSG Tirol,16,Lukas Hinterseer,Centre-Forward,28/03/1991 (35),€100k,1991,100.0,49,37,59,53

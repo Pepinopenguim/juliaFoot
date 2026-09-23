@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,CA San Miguel,-,Daniel Sappa,Goalkeeper,09/02/1995 (31),€175k,1995,175.0,52,48,38,35
+Argentina,Primera Nacional,CA San Miguel,-,Matías Escobar,Goalkeeper,14/02/2003 (23),-,2003,132.0,49,27,39,56
+Argentina,Primera Nacional,CA San Miguel,-,Andrés Sosa,Goalkeeper,01/04/2005 (21),-,2005,56.0,44,37,39,47
+Argentina,Primera Nacional,CA San Miguel,-,Mateo Ledesma Reynoso,Goalkeeper,12/11/2003 (22),-,2003,117.0,49,40,42,47
+Argentina,Primera Nacional,CA San Miguel,-,Franco Aguirre,Defender,10/02/2002 (24),€50k,2002,50.0,44,37,32,37
+Argentina,Primera Nacional,CA San Miguel,-,Santiago Albornós,Defender,14/05/2004 (22),-,2004,106.0,48,50,44,40
+Argentina,Primera Nacional,CA San Miguel,-,Facundo Cardozo,Centre-Back,06/04/1995 (31),€225k,1995,225.0,54,44,45,46
+Argentina,Primera Nacional,CA San Miguel,-,Kevin Ceceri,Centre-Back,02/02/1996 (30),€200k,1996,200.0,53,41,38,44
+Argentina,Primera Nacional,CA San Miguel,-,Dixon Rentería,Centre-Back,24/09/1995 (30),€50k,1995,50.0,44,33,29,47
+Argentina,Primera Nacional,CA San Miguel,-,Alexis Cruz,Left-Back,11/10/1999 (26),€75k,1999,75.0,46,41,43,37
+Argentina,Primera Nacional,CA San Miguel,-,Damián Adín,Right-Back,09/03/1997 (29),€100k,1997,100.0,48,59,46,47
+Argentina,Primera Nacional,CA San Miguel,-,Lucio Pérez,Right-Back,02/07/1997 (29),€50k,1997,50.0,44,46,43,44
+Argentina,Primera Nacional,CA San Miguel,-,Fabrizio Almeida,Defensive Midfield,15/10/2001 (24),€250k,2001,250.0,54,38,55,40
+Argentina,Primera Nacional,CA San Miguel,-,Leandro Desábato,Defensive Midfield,30/03/1990 (36),€10k,1990,10.0,36,23,26,36
+Argentina,Primera Nacional,CA San Miguel,-,Thomas Carosio,Midfielder,14/11/2003 (22),-,2003,113.0,49,47,47,45
+Argentina,Primera Nacional,CA San Miguel,-,Elian De La Cruz,Midfielder,01/01/2005 (21),-,2005,78.0,46,35,50,43
+Argentina,Primera Nacional,CA San Miguel,-,Mateo Serra,Central Midfield,08/05/2004 (22),€50k,2004,50.0,43,29,45,38
+Argentina,Primera Nacional,CA San Miguel,-,Iván Ramírez,Central Midfield,23/02/1990 (36),€25k,1990,25.0,41,34,41,36
+Argentina,Primera Nacional,CA San Miguel,-,Jorge Ferrero,Right Midfield,28/02/1992 (34),€25k,1992,25.0,41,30,38,20
+Argentina,Primera Nacional,CA San Miguel,-,Tomás Díaz,Left Winger,24/04/1997 (29),€75k,1997,75.0,47,49,44,36
+Argentina,Primera Nacional,CA San Miguel,-,Lucas Brochero,Right Winger,23/01/1999 (27),€150k,1999,150.0,51,47,47,44
+Argentina,Primera Nacional,CA San Miguel,-,Daniel Juárez,Right Winger,30/07/2001 (25),€125k,2001,125.0,49,47,49,37
+Argentina,Primera Nacional,CA San Miguel,-,Máximo Osés,Right Winger,15/08/2005 (21),€100k,2005,100.0,47,41,51,43
+Argentina,Primera Nacional,CA San Miguel,-,Bruno Nasta,Centre-Forward,19/01/1993 (33),€275k,1993,275.0,55,43,50,49
+Argentina,Primera Nacional,CA San Miguel,-,Lucas Delgado,Centre-Forward,24/03/1995 (31),€75k,1995,75.0,47,39,33,53
+Argentina,Primera Nacional,CA San Miguel,-,Gustavo Fernández,Centre-Forward,04/08/1990 (36),€25k,1990,25.0,41,34,38,43
+Argentina,Primera Nacional,CA San Miguel,-,Tomás Jérez,Centre-Forward,18/12/2003 (22),€10k,2003,10.0,35,25,44,37

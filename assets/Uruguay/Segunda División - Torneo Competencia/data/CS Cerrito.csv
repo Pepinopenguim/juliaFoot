@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,12,Francisco Casanova,Goalkeeper,04/03/1997 (29),€225k,1997,225.0,53,41,43,52
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,36,Esteban Giraldo,Goalkeeper,03/06/1992 (34),€50k,1992,50.0,45,36,33,48
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,1,Luis Barbat,Goalkeeper,12/07/2001 (25),€25k,2001,25.0,40,22,26,21
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,26,Franko Ramos,Goalkeeper,02/03/2008 (18),-,2008,74.0,44,31,38,43
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,4,Emanuel Dall'Aglio,Centre-Back,12/02/2005 (21),€300k,2005,300.0,54,38,43,57
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,2,Roberto Hernández,Centre-Back,20/03/1994 (32),€100k,1994,100.0,49,33,41,53
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,14,Ezequiel Silveira,Centre-Back,22/07/2000 (26),€25k,2000,25.0,40,31,36,52
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,23,Matías Soto,Centre-Back,23/04/1991 (35),€25k,1991,25.0,41,32,41,36
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,3,Jonathan Ferrari,Centre-Back,08/05/1987 (39),€10k,1987,10.0,36,26,26,30
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,32,Cristian González,Left-Back,02/01/1999 (27),€225k,1999,225.0,53,57,44,43
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,6,Santiago Pereira,Left-Back,25/04/2002 (24),€175k,2002,175.0,51,57,51,40
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,30,Mateo Vista,Right-Back,14/01/2001 (25),€175k,2001,175.0,51,53,46,48
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,13,Santiago Ruiz,Right-Back,20/04/1998 (28),€100k,1998,100.0,48,49,47,35
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,17,Tiago Simoni,Right-Back,30/04/2004 (22),€25k,2004,25.0,39,42,27,43
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,-,Santiago Viera,Defensive Midfield,04/06/1998 (28),€200k,1998,200.0,53,48,49,50
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,8,Rodrigo Viera,Defensive Midfield,30/11/1996 (29),€200k,1996,200.0,53,39,48,48
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,5,Andrés Schetino,Defensive Midfield,26/05/1994 (32),€150k,1994,150.0,51,42,48,54
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,-,Franco Casuriaga,Defensive Midfield,10/04/2005 (21),€75k,2005,75.0,45,36,39,44
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,-,Facundo Barreto,Defensive Midfield,26/06/2001 (25),€75k,2001,75.0,46,44,44,41
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,21,Mateo Ayres,Central Midfield,30/03/2002 (24),€250k,2002,250.0,54,44,67,47
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,18,Agustín Da Rocha,Central Midfield,25/01/2002 (24),€225k,2002,225.0,53,49,53,44
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,27,Rodrigo Viega,Central Midfield,07/08/1991 (35),€50k,1991,50.0,45,43,42,37
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,15,Washington Silva,Central Midfield,23/02/2002 (24),€25k,2002,25.0,40,24,38,35
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,10,Jonathan Isasmendi,Attacking Midfield,06/09/2002 (24),€275k,2002,275.0,54,46,56,39
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,20,Ignacio Lemmo,Attacking Midfield,13/01/1990 (36),€50k,1990,50.0,45,46,47,33
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,11,Owen Falconis,Left Winger,25/02/2000 (26),€75k,2000,75.0,46,43,48,36
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,7,Ignacio Yepez,Right Winger,20/10/1998 (27),€350k,1998,350.0,56,61,58,46
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,-,Axel Pérez,Right Winger,18/02/2002 (24),€200k,2002,200.0,52,50,52,50
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,9,Luciano Batista,Centre-Forward,10/05/2001 (25),€150k,2001,150.0,50,45,38,50
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,29,Luis Machado,Centre-Forward,22/12/1991 (34),€50k,1991,50.0,45,36,56,44
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,19,Diego Rolán,Centre-Forward,24/03/1993 (33),€25k,1993,25.0,41,32,35,31
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,38,Simón Meza,Centre-Forward,15/03/2005 (21),€25k,2005,25.0,39,33,29,47
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,47,Anthony Segovia,Centre-Forward,07/04/2007 (19),€25k,2007,25.0,38,36,36,41
+Uruguay,Segunda División - Torneo Competencia,CS Cerrito,90,Joaquín Avilés,Centre-Forward,09/02/2001 (25),€25k,2001,25.0,40,40,32,43

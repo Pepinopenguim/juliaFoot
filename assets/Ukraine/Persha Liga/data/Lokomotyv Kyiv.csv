@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ukraine,Persha Liga,Lokomotyv Kyiv,1,Roman Lyopka,Goalkeeper,26/01/1997 (29),€150k,1997,150.0,51,39,40,52
+Ukraine,Persha Liga,Lokomotyv Kyiv,12,Arsen Belimenko,Goalkeeper,27/10/2000 (25),€50k,2000,50.0,44,31,30,43
+Ukraine,Persha Liga,Lokomotyv Kyiv,71,Maksym Karpenko,Goalkeeper,07/04/2008 (18),-,2008,118.0,47,39,36,48
+Ukraine,Persha Liga,Lokomotyv Kyiv,3,Roman Savchenko,Centre-Back,17/02/2004 (22),€100k,2004,100.0,47,30,44,49
+Ukraine,Persha Liga,Lokomotyv Kyiv,18,Denys Garkavenko,Centre-Back,11/03/2004 (22),€25k,2004,25.0,39,39,24,37
+Ukraine,Persha Liga,Lokomotyv Kyiv,44,Tymur Titarenko,Centre-Back,24/11/2000 (25),€25k,2000,25.0,40,23,20,34
+Ukraine,Persha Liga,Lokomotyv Kyiv,16,Ilya Zasovitskyi,Centre-Back,15/07/2006 (20),-,2006,104.0,47,43,37,46
+Ukraine,Persha Liga,Lokomotyv Kyiv,5,Mykola Syrash,Right-Back,07/02/1999 (27),€50k,1999,50.0,44,56,41,37
+Ukraine,Persha Liga,Lokomotyv Kyiv,32,Daniil Romanenko,Right-Back,13/04/2004 (22),€25k,2004,25.0,39,43,29,35
+Ukraine,Persha Liga,Lokomotyv Kyiv,99,Yevgeniy Yarmak,Right-Back,19/10/1999 (26),€25k,1999,25.0,40,37,37,30
+Ukraine,Persha Liga,Lokomotyv Kyiv,19,Ruslan Tkachenko,Right-Back,16/08/2006 (20),€10k,2006,10.0,34,41,20,20
+Ukraine,Persha Liga,Lokomotyv Kyiv,90,Petro Savchuk,Defensive Midfield,17/07/2001 (25),€50k,2001,50.0,44,32,37,54
+Ukraine,Persha Liga,Lokomotyv Kyiv,6,Artem Sabalayev,Defensive Midfield,29/08/2005 (21),€25k,2005,25.0,39,32,37,39
+Ukraine,Persha Liga,Lokomotyv Kyiv,77,Oleksandr Savchuk,Central Midfield,17/07/2001 (25),€75k,2001,75.0,46,35,53,34
+Ukraine,Persha Liga,Lokomotyv Kyiv,9,Bogdan Manuylov,Central Midfield,16/02/2005 (21),-,2005,114.0,48,39,46,42
+Ukraine,Persha Liga,Lokomotyv Kyiv,11,Oleksiy Sakhnenko,Right Midfield,08/07/2004 (22),€50k,2004,50.0,43,39,52,45
+Ukraine,Persha Liga,Lokomotyv Kyiv,27,Volodymyr Tymenko,Right Midfield,10/06/1997 (29),€25k,1997,25.0,40,43,50,25
+Ukraine,Persha Liga,Lokomotyv Kyiv,17,Andriy Golovatenko,Left Midfield,12/09/1997 (29),€50k,1997,50.0,44,46,46,41
+Ukraine,Persha Liga,Lokomotyv Kyiv,34,Denys Nagnoynyi,Attacking Midfield,03/02/2002 (24),€350k,2002,350.0,56,51,56,37
+Ukraine,Persha Liga,Lokomotyv Kyiv,33,Sergiy Myakushko,Left Winger,15/04/1993 (33),€50k,1993,50.0,45,52,40,23
+Ukraine,Persha Liga,Lokomotyv Kyiv,10,Danylo Golub,Left Winger,03/07/2003 (23),€25k,2003,25.0,40,50,35,40
+Ukraine,Persha Liga,Lokomotyv Kyiv,8,Kyrylo Frolov,Left Winger,02/09/2008 (18),-,2008,63.0,43,48,42,39
+Ukraine,Persha Liga,Lokomotyv Kyiv,23,Daniil Belytskyi,Left Winger,07/06/2007 (19),-,2007,52.0,42,30,48,39
+Ukraine,Persha Liga,Lokomotyv Kyiv,47,Ignat Pushkutsa,Right Winger,19/12/2006 (19),€50k,2006,50.0,42,37,42,29
+Ukraine,Persha Liga,Lokomotyv Kyiv,14,Faruk Ikenna Saheed,Right Winger,23/11/2006 (19),-,2006,81.0,45,45,47,38
+Ukraine,Persha Liga,Lokomotyv Kyiv,7,Bogdan Mordas,Centre-Forward,18/01/2002 (24),€50k,2002,50.0,44,38,41,46

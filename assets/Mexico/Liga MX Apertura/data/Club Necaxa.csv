@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Apertura,Club Necaxa,1,Christopher Andrade,Goalkeeper,02/07/2001 (25),€150k,2001,150.0,50,37,48,47
+Mexico,Liga MX Apertura,Club Necaxa,12,Luis Jiménez,Goalkeeper,27/08/2004 (22),€100k,2004,100.0,47,33,45,36
+Mexico,Liga MX Apertura,Club Necaxa,5,Naves,Centre-Back,08/05/2002 (24),€4.00m,2002,4000.0,72,71,57,74
+Mexico,Liga MX Apertura,Club Necaxa,3,Agustín Oliveros,Centre-Back,17/08/1998 (28),€3.50m,1998,3500.0,71,58,48,76
+Mexico,Liga MX Apertura,Club Necaxa,4,Alexis Peña,Centre-Back,13/01/1996 (30),€2.50m,1996,2500.0,69,52,58,79
+Mexico,Liga MX Apertura,Club Necaxa,33,Raúl Martínez,Centre-Back,05/03/2003 (23),€1.00m,2003,1000.0,62,50,43,68
+Mexico,Liga MX Apertura,Club Necaxa,20,Francisco Méndez,Centre-Back,04/05/2005 (21),€500k,2005,500.0,57,46,44,48
+Mexico,Liga MX Apertura,Club Necaxa,15,Diego Ochoa,Centre-Back,20/04/2005 (21),€75k,2005,75.0,45,29,39,57
+Mexico,Liga MX Apertura,Club Necaxa,88,Carlos Vargas,Left-Back,14/02/1999 (27),€350k,1999,350.0,56,59,50,42
+Mexico,Liga MX Apertura,Club Necaxa,2,Emilio Martínez,Right-Back,02/02/2003 (23),€1.20m,2003,1200.0,64,57,53,55
+Mexico,Liga MX Apertura,Club Necaxa,16,Pedro Pedraza,Defensive Midfield,30/04/2000 (26),€2.50m,2000,2500.0,69,51,56,67
+Mexico,Liga MX Apertura,Club Necaxa,6,Danny Leyva,Defensive Midfield,05/05/2003 (23),€1.50m,2003,1500.0,65,45,58,63
+Mexico,Liga MX Apertura,Club Necaxa,8,Lorenzo Faravelli,Central Midfield,29/03/1993 (33),€1.20m,1993,1200.0,65,52,69,50
+Mexico,Liga MX Apertura,Club Necaxa,7,Kevin Rosero,Right Midfield,03/12/1998 (27),€1.00m,1998,1000.0,63,50,60,50
+Mexico,Liga MX Apertura,Club Necaxa,14,Mauro Zaleta,Left Midfield,02/04/2002 (24),€1.00m,2002,1000.0,62,46,61,54
+Mexico,Liga MX Apertura,Club Necaxa,10,Javier Ruiz,Attacking Midfield,24/09/2004 (21),€3.50m,2004,3500.0,70,55,72,58
+Mexico,Liga MX Apertura,Club Necaxa,11,Juan Torres,Attacking Midfield,22/06/2004 (22),€1.50m,2004,1500.0,65,56,62,57
+Mexico,Liga MX Apertura,Club Necaxa,21,Matías Espíndola,Attacking Midfield,26/11/2003 (22),€1.00m,2003,1000.0,62,52,55,48
+Mexico,Liga MX Apertura,Club Necaxa,188,Israel Tello,Attacking Midfield,18/01/2006 (20),€1.00m,2006,1000.0,61,51,56,54
+Mexico,Liga MX Apertura,Club Necaxa,17,Rogelio Cortéz,Attacking Midfield,07/07/2004 (22),€600k,2004,600.0,59,51,64,41
+Mexico,Liga MX Apertura,Club Necaxa,13,Owen González,Right Winger,20/07/2003 (23),€1.00m,2003,1000.0,62,71,60,45
+Mexico,Liga MX Apertura,Club Necaxa,99,Emilio Rodríguez,Right Winger,21/04/2003 (23),€1.00m,2003,1000.0,62,67,59,46
+Mexico,Liga MX Apertura,Club Necaxa,9,Julián Carranza,Centre-Forward,22/05/2000 (26),€4.50m,2000,4500.0,73,70,55,76
+Mexico,Liga MX Apertura,Club Necaxa,27,Misael Pedroza,Centre-Forward,14/03/2003 (23),€700k,2003,700.0,60,53,52,56
+Mexico,Liga MX Apertura,Club Necaxa,90,Juan Valencia,Centre-Forward,09/04/2004 (22),€300k,2004,300.0,54,55,48,57

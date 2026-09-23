@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 1 Apertura,Club Atlético Grau,1,Patricio Álvarez,Goalkeeper,24/01/1994 (32),€325k,1994,325.0,56,38,36,59
+Peru,Liga 1 Apertura,Club Atlético Grau,12,Aarom Fuentes,Goalkeeper,12/06/2002 (24),€50k,2002,50.0,44,36,34,46
+Peru,Liga 1 Apertura,Club Atlético Grau,33,Aamet Calderón,Goalkeeper,01/07/1998 (28),€50k,1998,50.0,44,27,28,39
+Peru,Liga 1 Apertura,Club Atlético Grau,23,Breyner Vilela,Goalkeeper,15/07/2008 (18),-,2008,106.0,46,27,42,45
+Peru,Liga 1 Apertura,Club Atlético Grau,3,Ignacio Tapia,Centre-Back,22/02/1999 (27),€300k,1999,300.0,55,48,34,54
+Peru,Liga 1 Apertura,Club Atlético Grau,27,Rodrigo Tapia,Centre-Back,28/09/1994 (31),€300k,1994,300.0,56,39,37,64
+Peru,Liga 1 Apertura,Club Atlético Grau,16,José Ataupillco,Centre-Back,04/04/2001 (25),€150k,2001,150.0,50,28,34,64
+Peru,Liga 1 Apertura,Club Atlético Grau,2,Lucas Acevedo,Centre-Back,08/11/1991 (34),€50k,1991,50.0,45,39,42,45
+Peru,Liga 1 Apertura,Club Atlético Grau,6,Elsar Rodas,Left-Back,28/02/1994 (32),€250k,1994,250.0,54,61,48,58
+Peru,Liga 1 Apertura,Club Atlético Grau,25,Gabriel Alfaro,Left-Back,13/06/2003 (23),€250k,2003,250.0,53,51,46,55
+Peru,Liga 1 Apertura,Club Atlético Grau,26,Arnold Flores,Left-Back,29/06/2004 (22),€25k,2004,25.0,39,33,38,33
+Peru,Liga 1 Apertura,Club Atlético Grau,8,Christian Vásquez,Right-Back,15/10/1999 (26),€275k,1999,275.0,54,58,40,45
+Peru,Liga 1 Apertura,Club Atlético Grau,4,Diego Rodríguez,Right-Back,22/06/2002 (24),€100k,2002,100.0,48,48,49,35
+Peru,Liga 1 Apertura,Club Atlético Grau,5,Rafael Guarderas,Defensive Midfield,12/09/1993 (33),€225k,1993,225.0,54,51,49,53
+Peru,Liga 1 Apertura,Club Atlético Grau,13,Freddy Oncoy,Central Midfield,29/09/2000 (25),€350k,2000,350.0,56,50,60,47
+Peru,Liga 1 Apertura,Club Atlético Grau,66,Adrián de la Cruz,Central Midfield,17/09/2003 (23),€225k,2003,225.0,53,45,50,40
+Peru,Liga 1 Apertura,Club Atlético Grau,21,Eslyn Correa,Central Midfield,29/06/2005 (21),€50k,2005,50.0,43,44,38,49
+Peru,Liga 1 Apertura,Club Atlético Grau,20,Aldair Vásquez,Attacking Midfield,23/02/2003 (23),€400k,2003,400.0,56,61,60,38
+Peru,Liga 1 Apertura,Club Atlético Grau,15,Pablo Lavandeira,Attacking Midfield,11/05/1990 (36),€100k,1990,100.0,49,34,42,46
+Peru,Liga 1 Apertura,Club Atlético Grau,7,Diego Barreto,Attacking Midfield,31/05/1993 (33),€50k,1993,50.0,45,43,45,26
+Peru,Liga 1 Apertura,Club Atlético Grau,96,Luis Benites,Left Winger,09/07/1996 (30),€350k,1996,350.0,56,57,50,37
+Peru,Liga 1 Apertura,Club Atlético Grau,11,Nicolás Delgadillo,Left Winger,02/10/1997 (28),€200k,1997,200.0,53,57,48,40
+Peru,Liga 1 Apertura,Club Atlético Grau,10,Paulo de la Cruz,Right Winger,22/10/1999 (26),€400k,1999,400.0,57,49,67,52
+Peru,Liga 1 Apertura,Club Atlético Grau,77,Mauro Da Luz,Right Winger,05/09/1994 (32),€275k,1994,275.0,55,56,58,52
+Peru,Liga 1 Apertura,Club Atlético Grau,17,Henri Espinoza,Right Winger,30/01/2007 (19),€25k,2007,25.0,38,27,39,21
+Peru,Liga 1 Apertura,Club Atlético Grau,9,Raúl Ruidíaz,Centre-Forward,25/07/1990 (36),€200k,1990,200.0,53,40,58,58
+Peru,Liga 1 Apertura,Club Atlético Grau,99,Adrián Fernández,Centre-Forward,04/08/1992 (34),€175k,1992,175.0,52,34,45,50
+Peru,Liga 1 Apertura,Club Atlético Grau,24,Yamir Ruidíaz,Centre-Forward,29/12/2001 (24),€75k,2001,75.0,46,33,45,41

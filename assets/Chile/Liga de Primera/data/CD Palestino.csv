@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,CD Palestino,25,Sebastián Pérez,Goalkeeper,02/12/1990 (35),€225k,1990,225.0,54,33,53,50
+Chile,Liga de Primera,CD Palestino,1,Sebastián Salas,Goalkeeper,26/04/2001 (25),€100k,2001,100.0,48,33,40,51
+Chile,Liga de Primera,CD Palestino,4,Antonio Ceza,Centre-Back,23/11/2002 (23),€500k,2002,500.0,58,43,46,58
+Chile,Liga de Primera,CD Palestino,3,Enzo Roco,Centre-Back,16/08/1992 (34),€300k,1992,300.0,56,40,42,58
+Chile,Liga de Primera,CD Palestino,16,José Bizama,Centre-Back,25/06/1994 (32),€200k,1994,200.0,53,40,44,58
+Chile,Liga de Primera,CD Palestino,6,Fernando Meza,Centre-Back,21/03/1990 (36),€50k,1990,50.0,45,41,31,37
+Chile,Liga de Primera,CD Palestino,28,Dilan Zúñiga,Left-Back,26/07/1996 (30),€700k,1996,700.0,61,63,55,54
+Chile,Liga de Primera,CD Palestino,23,Jason León,Left-Back,11/05/2000 (26),€600k,2000,600.0,59,46,52,51
+Chile,Liga de Primera,CD Palestino,29,Ian Garguez,Right-Back,03/02/2005 (21),€1.20m,2005,1200.0,63,61,60,57
+Chile,Liga de Primera,CD Palestino,2,Vicente Espinoza,Right-Back,14/11/2003 (22),€400k,2003,400.0,56,51,54,42
+Chile,Liga de Primera,CD Palestino,22,Simón Pinto,Right-Back,25/06/2005 (21),-,2005,104.0,47,43,37,40
+Chile,Liga de Primera,CD Palestino,5,Dylan Glaby,Defensive Midfield,07/04/1996 (30),€450k,1996,450.0,58,43,50,63
+Chile,Liga de Primera,CD Palestino,15,Francisco Montes,Defensive Midfield,09/05/2004 (22),€350k,2004,350.0,55,55,52,46
+Chile,Liga de Primera,CD Palestino,10,Ariel Martínez,Central Midfield,10/01/1994 (32),€250k,1994,250.0,54,36,53,51
+Chile,Liga de Primera,CD Palestino,8,Nicolás Meza,Central Midfield,12/04/2002 (24),€200k,2002,200.0,52,38,59,46
+Chile,Liga de Primera,CD Palestino,18,Sebastián Gallegos,Central Midfield,18/01/1992 (34),€150k,1992,150.0,51,47,48,41
+Chile,Liga de Primera,CD Palestino,14,Joe Abrigo,Attacking Midfield,22/03/1995 (31),€650k,1995,650.0,60,49,59,55
+Chile,Liga de Primera,CD Palestino,17,Marcelo Eggel,Attacking Midfield,17/01/1999 (27),€500k,1999,500.0,58,45,60,55
+Chile,Liga de Primera,CD Palestino,27,César Munder,Left Winger,07/01/2000 (26),€800k,2000,800.0,61,66,57,35
+Chile,Liga de Primera,CD Palestino,21,Martín Araya,Left Winger,27/09/2005 (20),€300k,2005,300.0,54,43,52,43
+Chile,Liga de Primera,CD Palestino,11,Jonathan Benítez,Left Winger,04/09/1991 (35),€225k,1991,225.0,54,57,61,50
+Chile,Liga de Primera,CD Palestino,24,Dilan Salgado,Left Winger,12/07/2003 (23),€200k,2003,200.0,52,50,47,41
+Chile,Liga de Primera,CD Palestino,30,Ian Alegría,Left Winger,03/05/2008 (18),€50k,2008,50.0,42,48,35,36
+Chile,Liga de Primera,CD Palestino,7,Bryan Carrasco,Right Winger,31/01/1991 (35),€150k,1991,150.0,51,49,48,41
+Chile,Liga de Primera,CD Palestino,19,Nelson Da Silva,Centre-Forward,25/08/1996 (30),€600k,1996,600.0,60,46,52,55
+Chile,Liga de Primera,CD Palestino,20,Gonzalo Tapia,Centre-Forward,24/02/1996 (30),€400k,1996,400.0,57,47,37,53
+Chile,Liga de Primera,CD Palestino,9,Ronnie Fernández,Centre-Forward,30/01/1991 (35),€200k,1991,200.0,53,50,51,47

@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Tweede Divisie,HHC Hardenberg,1,Jorick Maats,Goalkeeper,25/12/1999 (26),-,1999,57.0,45,31,34,43
+Netherlands,Tweede Divisie,HHC Hardenberg,25,Yme Meier,Goalkeeper,22/10/2002 (23),-,2002,81.0,47,30,37,37
+Netherlands,Tweede Divisie,HHC Hardenberg,26,Thijs Terhalle,Goalkeeper,30/03/2002 (24),-,2002,57.0,45,29,44,49
+Netherlands,Tweede Divisie,HHC Hardenberg,3,Serginho Fatima,Centre-Back,28/06/1995 (31),-,1995,111.0,49,39,27,48
+Netherlands,Tweede Divisie,HHC Hardenberg,4,Matthew Steenvoorden,Centre-Back,09/01/1993 (33),-,1993,130.0,50,44,40,50
+Netherlands,Tweede Divisie,HHC Hardenberg,5,Jesse Vermaning,Centre-Back,22/06/2002 (24),-,2002,129.0,49,30,37,44
+Netherlands,Tweede Divisie,HHC Hardenberg,8,Thom Olde Weghuis,Centre-Back,01/01/2002 (24),-,2002,73.0,46,31,41,52
+Netherlands,Tweede Divisie,HHC Hardenberg,17,Merijn Mink,Centre-Back,02/12/2005 (20),-,2005,94.0,47,24,31,39
+Netherlands,Tweede Divisie,HHC Hardenberg,24,Luka Prljić,Centre-Back,06/09/2000 (26),-,2000,60.0,45,42,38,33
+Netherlands,Tweede Divisie,HHC Hardenberg,18,Hank Bosch,Left-Back,(-),-,False,61.0,46,52,41,40
+Netherlands,Tweede Divisie,HHC Hardenberg,2,Tapmahoe Sopacua,Right-Back,04/05/2000 (26),-,2000,78.0,47,38,50,43
+Netherlands,Tweede Divisie,HHC Hardenberg,20,Danny Bouws,Right-Back,27/03/1994 (32),-,1994,128.0,50,49,44,38
+Netherlands,Tweede Divisie,HHC Hardenberg,15,Adne Slot,Defensive Midfield,22/06/2004 (22),-,2004,126.0,49,42,51,54
+Netherlands,Tweede Divisie,HHC Hardenberg,21,Ivan Eggengoor,Central Midfield,10/05/2004 (22),-,2004,66.0,45,43,36,37
+Netherlands,Tweede Divisie,HHC Hardenberg,23,Thomas Reinders,Left Midfield,12/06/1998 (28),-,1998,107.0,49,44,43,43
+Netherlands,Tweede Divisie,HHC Hardenberg,7,Melle Witteveen,Attacking Midfield,24/06/2003 (23),€100k,2003,100.0,48,38,49,41
+Netherlands,Tweede Divisie,HHC Hardenberg,19,Ben Scholte,Attacking Midfield,10/08/2001 (25),-,2001,78.0,46,32,51,38
+Netherlands,Tweede Divisie,HHC Hardenberg,14,Stefan Deuling,Attacking Midfield,31/07/2000 (26),-,2000,67.0,46,41,34,34
+Netherlands,Tweede Divisie,HHC Hardenberg,22,Noah ten Brinke,Attacking Midfield,17/11/1999 (26),-,1999,95.0,48,43,61,41
+Netherlands,Tweede Divisie,HHC Hardenberg,16,Vince van den Anker,Left Winger,28/01/2002 (24),-,2002,93.0,47,48,38,21
+Netherlands,Tweede Divisie,HHC Hardenberg,28,Maarten Pouwels,Centre-Forward,28/08/1998 (28),-,1998,100.0,48,30,49,50
+Netherlands,Tweede Divisie,HHC Hardenberg,9,Giovanni Zwikstra,Centre-Forward,06/03/2001 (25),-,2001,100.0,48,39,35,49

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Ettan Norra,IF Karlstad Fotboll,1,Mathias Karlsson,Goalkeeper,01/09/1995 (31),-,1995,54.0,45,30,39,39
+Sweden,Ettan Norra,IF Karlstad Fotboll,13,Daniel Henareh,Goalkeeper,18/05/2004 (22),-,2004,92.0,47,33,41,46
+Sweden,Ettan Norra,IF Karlstad Fotboll,27,Toomas Kocys,Goalkeeper,22/07/2005 (21),-,2005,109.0,48,37,42,41
+Sweden,Ettan Norra,IF Karlstad Fotboll,15,Oscar Larsson,Defender,15/08/2008 (18),-,2008,99.0,46,35,32,47
+Sweden,Ettan Norra,IF Karlstad Fotboll,17,Nuha Jatta,Centre-Back,22/01/2003 (23),-,2003,82.0,47,38,36,44
+Sweden,Ettan Norra,IF Karlstad Fotboll,21,Konrad Gustafsson,Centre-Back,26/11/1997 (28),-,1997,80.0,47,26,38,45
+Sweden,Ettan Norra,IF Karlstad Fotboll,23,Lukas Rhöse,Centre-Back,07/08/2000 (26),-,2000,104.0,48,33,34,57
+Sweden,Ettan Norra,IF Karlstad Fotboll,2,Stevan Beko,Centre-Back,04/12/2003 (22),-,2003,123.0,49,38,36,53
+Sweden,Ettan Norra,IF Karlstad Fotboll,14,Isaac Yawe Höök,Centre-Back,03/04/2007 (19),-,2007,105.0,46,25,36,41
+Sweden,Ettan Norra,IF Karlstad Fotboll,19,Elliot Nilsson King,Centre-Back,11/07/2001 (25),-,2001,64.0,45,31,41,43
+Sweden,Ettan Norra,IF Karlstad Fotboll,10,Oskar Alvers,Left-Back,28/01/1997 (29),-,1997,131.0,50,49,59,45
+Sweden,Ettan Norra,IF Karlstad Fotboll,18,Banabas Tagoe,Left-Back,24/06/2004 (22),-,2004,58.0,44,38,41,27
+Sweden,Ettan Norra,IF Karlstad Fotboll,25,Isak Broström,Midfielder,23/11/2007 (18),-,2007,106.0,46,40,44,30
+Sweden,Ettan Norra,IF Karlstad Fotboll,6,Suleman Zurmati,Central Midfield,01/06/2000 (26),€175k,2000,175.0,52,45,54,42
+Sweden,Ettan Norra,IF Karlstad Fotboll,7,Henrik Bellman,Central Midfield,24/03/1999 (27),-,1999,74.0,46,34,47,44
+Sweden,Ettan Norra,IF Karlstad Fotboll,9,Jesper Carström,Right Midfield,18/05/2002 (24),-,2002,74.0,46,49,44,29
+Sweden,Ettan Norra,IF Karlstad Fotboll,28,Armin Djerlek,Attacking Midfield,15/07/2000 (26),-,2000,99.0,48,48,44,37
+Sweden,Ettan Norra,IF Karlstad Fotboll,15,Lorenzo Maasland,Left Winger,25/02/2005 (21),-,2005,129.0,49,48,57,44
+Sweden,Ettan Norra,IF Karlstad Fotboll,16,Modou Fall,Left Winger,04/07/2005 (21),-,2005,62.0,44,27,37,32
+Sweden,Ettan Norra,IF Karlstad Fotboll,8,Adam Bark,Centre-Forward,15/02/2000 (26),-,2000,53.0,44,47,40,45
+Sweden,Ettan Norra,IF Karlstad Fotboll,11,Johan Bengtsson,Centre-Forward,01/01/2004 (22),-,2004,77.0,46,34,44,41
+Sweden,Ettan Norra,IF Karlstad Fotboll,22,Kim Käck Ofordu,Centre-Forward,29/09/2000 (25),-,2000,53.0,44,42,42,57
+Sweden,Ettan Norra,IF Karlstad Fotboll,12,William Miguel,Centre-Forward,23/10/2000 (25),-,2000,99.0,48,32,49,43
+Sweden,Ettan Norra,IF Karlstad Fotboll,20,Nils Andersson Gärds,Centre-Forward,25/07/2005 (21),-,2005,109.0,48,40,38,48
+Sweden,Ettan Norra,IF Karlstad Fotboll,24,Nfansu Dibba,Centre-Forward,10/09/2007 (19),-,2007,125.0,47,35,42,44

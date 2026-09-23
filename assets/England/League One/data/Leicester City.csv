@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Leicester City,1,Jakub Stolarczyk,Goalkeeper,19/12/2000 (25),€1.80m,2000,1800.0,67,31,45,66
+England,League One,Leicester City,21,Franco Ravizzoli,Goalkeeper,09/07/1997 (29),€225k,1997,225.0,53,43,37,57
+England,League One,Leicester City,29,Alex McCarthy,Goalkeeper,03/12/1989 (36),€200k,1989,200.0,53,34,38,48
+England,League One,Leicester City,-,David Cornell,Goalkeeper,28/03/1991 (35),€50k,1991,50.0,45,20,39,49
+England,League One,Leicester City,3,Wout Faes,Centre-Back,03/04/1998 (28),€10.00m,1998,10000.0,79,63,63,95
+England,League One,Leicester City,5,Caleb Okoli,Centre-Back,13/07/2001 (25),€9.00m,2001,9000.0,78,60,61,68
+England,League One,Leicester City,15,Harry Souttar,Centre-Back,22/10/1998 (27),€3.50m,1998,3500.0,71,62,45,60
+England,League One,Leicester City,4,Ben Nelson,Centre-Back,18/03/2004 (22),€1.50m,2004,1500.0,65,47,58,63
+England,League One,Leicester City,16,Warren O'Hora,Centre-Back,19/04/1999 (27),€550k,1999,550.0,59,39,44,64
+England,League One,Leicester City,24,Ilari Kangasniemi,Centre-Back,22/04/2007 (19),€250k,2007,250.0,52,40,36,52
+England,League One,Leicester City,33,Luke Thomas,Left-Back,10/06/2001 (25),€5.00m,2001,5000.0,73,71,65,67
+England,League One,Leicester City,18,Christian McFarlane,Left-Back,25/01/2007 (19),€1.50m,2007,1500.0,63,59,48,48
+England,League One,Leicester City,26,Woyo Coulibaly,Right-Back,26/05/1999 (27),€2.00m,1999,2000.0,67,60,51,71
+England,League One,Leicester City,32,Olabade Aluko,Right-Back,30/11/2006 (19),€300k,2006,300.0,53,56,55,38
+England,League One,Leicester City,2,Jayden Joseph,Right-Back,29/04/2006 (20),€100k,2006,100.0,47,58,45,33
+England,League One,Leicester City,6,John Lundstram,Defensive Midfield,18/02/1994 (32),€1.30m,1994,1300.0,65,60,74,63
+England,League One,Leicester City,36,Sammy Braybrooke,Defensive Midfield,12/03/2004 (22),€400k,2004,400.0,56,44,48,57
+England,League One,Leicester City,25,Louis Page,Central Midfield,10/07/2008 (18),€4.00m,2008,4000.0,69,51,70,58
+England,League One,Leicester City,20,Harry Howell,Attacking Midfield,20/04/2008 (18),€8.00m,2008,8000.0,74,68,78,61
+England,League One,Leicester City,11,Liam Cullen,Attacking Midfield,23/04/1999 (27),€3.20m,1999,3200.0,71,57,70,65
+England,League One,Leicester City,8,Conor Chaplin,Attacking Midfield,16/02/1997 (29),€2.20m,1997,2200.0,68,60,65,52
+England,League One,Leicester City,14,Bobby De Cordova-Reid,Attacking Midfield,02/02/1993 (33),€700k,1993,700.0,61,52,77,47
+England,League One,Leicester City,27,Kamari Doyle,Attacking Midfield,01/08/2005 (21),€500k,2005,500.0,57,54,56,49
+England,League One,Leicester City,37,Will Alves,Attacking Midfield,04/05/2005 (21),€400k,2005,400.0,56,48,55,28
+England,League One,Leicester City,23,Tommy Watson,Left Winger,08/04/2006 (20),€7.00m,2006,7000.0,74,74,81,57
+England,League One,Leicester City,7,Wes Burns,Right Winger,23/11/1994 (31),€1.50m,1994,1500.0,66,67,63,53
+England,League One,Leicester City,17,Emil Riis,Centre-Forward,24/06/1998 (28),€6.00m,1998,6000.0,75,56,67,69
+England,League One,Leicester City,9,Admir Bristric,Centre-Forward,28/04/2003 (23),€600k,2003,600.0,59,45,61,55

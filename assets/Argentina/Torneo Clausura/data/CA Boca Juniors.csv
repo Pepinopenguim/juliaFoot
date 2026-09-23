@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Clausura,CA Boca Juniors,1,Álvaro Montero,Goalkeeper,29/03/1995 (31),€2.50m,1995,2500.0,69,42,51,67
+Argentina,Torneo Clausura,CA Boca Juniors,12,Leandro Brey,Goalkeeper,21/09/2002 (24),€1.50m,2002,1500.0,65,39,42,66
+Argentina,Torneo Clausura,CA Boca Juniors,-,Agustín Marchesín,Goalkeeper,16/03/1988 (38),€500k,1988,500.0,59,41,57,65
+Argentina,Torneo Clausura,CA Boca Juniors,30,Javier García,Goalkeeper,29/01/1987 (39),€25k,1987,25.0,41,36,37,33
+Argentina,Torneo Clausura,CA Boca Juniors,2,Lautaro Di Lollo,Centre-Back,10/03/2004 (22),€7.00m,2004,7000.0,75,49,52,83
+Argentina,Torneo Clausura,CA Boca Juniors,32,Ayrton Costa,Centre-Back,12/07/1999 (27),€5.00m,1999,5000.0,74,58,64,81
+Argentina,Torneo Clausura,CA Boca Juniors,42,Facundo Herrera,Centre-Back,11/07/2006 (20),€5.00m,2006,5000.0,72,55,65,66
+Argentina,Torneo Clausura,CA Boca Juniors,26,Marco Pellegrino,Centre-Back,18/07/2002 (24),€3.50m,2002,3500.0,71,58,39,71
+Argentina,Torneo Clausura,CA Boca Juniors,46,Matías Satas,Centre-Back,28/02/2008 (18),€1.00m,2008,1000.0,60,46,57,58
+Argentina,Torneo Clausura,CA Boca Juniors,4,Nicolás Figal,Centre-Back,03/04/1994 (32),€250k,1994,250.0,54,44,43,54
+Argentina,Torneo Clausura,CA Boca Juniors,3,Lautaro Blanco,Left-Back,19/02/1999 (27),€4.00m,1999,4000.0,72,70,65,58
+Argentina,Torneo Clausura,CA Boca Juniors,27,Malcom Braida,Left-Back,17/05/1997 (29),€2.50m,1997,2500.0,69,66,66,66
+Argentina,Torneo Clausura,CA Boca Juniors,17,Leandro Lozano,Right-Back,19/12/1998 (27),€4.00m,1998,4000.0,72,69,67,58
+Argentina,Torneo Clausura,CA Boca Juniors,24,Dylan Gorosito,Right-Back,03/02/2006 (20),€3.50m,2006,3500.0,69,78,61,61
+Argentina,Torneo Clausura,CA Boca Juniors,18,Milton Delgado,Defensive Midfield,16/06/2005 (21),€10.00m,2005,10000.0,77,59,64,73
+Argentina,Torneo Clausura,CA Boca Juniors,25,Santiago Ascacíbar,Defensive Midfield,25/02/1997 (29),€5.50m,1997,5500.0,75,60,69,80
+Argentina,Torneo Clausura,CA Boca Juniors,5,Leandro Paredes,Defensive Midfield,29/06/1994 (32),€5.00m,1994,5000.0,74,54,65,77
+Argentina,Torneo Clausura,CA Boca Juniors,8,Tomás Belmonte,Defensive Midfield,27/05/1998 (28),€3.00m,1998,3000.0,70,62,72,63
+Argentina,Torneo Clausura,CA Boca Juniors,23,Camilo Rey Domenech,Defensive Midfield,10/03/2006 (20),€1.20m,2006,1200.0,62,63,61,60
+Argentina,Torneo Clausura,CA Boca Juniors,6,Rodrigo Battaglia,Defensive Midfield,12/07/1991 (35),€500k,1991,500.0,59,50,54,58
+Argentina,Torneo Clausura,CA Boca Juniors,15,Williams Alarcón,Central Midfield,29/11/2000 (25),€2.80m,2000,2800.0,70,69,66,61
+Argentina,Torneo Clausura,CA Boca Juniors,-,Juan Ramírez,Central Midfield,25/05/1993 (33),€150k,1993,150.0,51,47,53,50
+Argentina,Torneo Clausura,CA Boca Juniors,10,Tomás Aranda,Attacking Midfield,09/05/2007 (19),€12.00m,2007,12000.0,77,67,77,57
+Argentina,Torneo Clausura,CA Boca Juniors,7,Carlos Palacios,Attacking Midfield,20/07/2000 (26),€3.00m,2000,3000.0,70,48,79,62
+Argentina,Torneo Clausura,CA Boca Juniors,22,Sebastián Villa,Left Winger,19/05/1996 (30),€6.00m,1996,6000.0,75,76,82,52
+Argentina,Torneo Clausura,CA Boca Juniors,20,Alan Velasco,Left Winger,27/07/2002 (24),€2.80m,2002,2800.0,69,68,64,50
+Argentina,Torneo Clausura,CA Boca Juniors,19,Leonel Flores,Right Winger,06/02/2007 (19),€8.00m,2007,8000.0,75,69,64,47
+Argentina,Torneo Clausura,CA Boca Juniors,11,Ángel Romero,Right Winger,04/07/1992 (34),€300k,1992,300.0,56,59,51,42
+Argentina,Torneo Clausura,CA Boca Juniors,16,Miguel Merentiel,Centre-Forward,24/02/1996 (30),€4.50m,1996,4500.0,73,64,67,75
+Argentina,Torneo Clausura,CA Boca Juniors,28,Adam Bareiro,Centre-Forward,26/07/1996 (30),€3.50m,1996,3500.0,72,60,63,68
+Argentina,Torneo Clausura,CA Boca Juniors,9,Milton Giménez,Centre-Forward,12/08/1996 (30),€2.00m,1996,2000.0,68,52,72,66
+Argentina,Torneo Clausura,CA Boca Juniors,13,Enner Valencia,Centre-Forward,04/11/1989 (36),€1.00m,1989,1000.0,64,64,59,62

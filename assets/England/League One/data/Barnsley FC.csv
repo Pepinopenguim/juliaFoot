@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Barnsley FC,1,Cieran Slicker,Goalkeeper,15/09/2002 (24),€350k,2002,350.0,56,27,56,56
+England,League One,Barnsley FC,51,Kieren Flavell,Goalkeeper,21/09/2003 (23),€75k,2003,75.0,46,33,41,44
+England,League One,Barnsley FC,25,Rogan Ravenhill,Goalkeeper,25/10/2005 (20),-,2005,58.0,44,26,31,38
+England,League One,Barnsley FC,6,Connor O'Riordan,Centre-Back,19/10/2003 (22),€600k,2003,600.0,59,42,51,65
+England,League One,Barnsley FC,4,Sam Gale,Centre-Back,01/10/2004 (21),€350k,2004,350.0,55,42,45,55
+England,League One,Barnsley FC,5,Jack Shepherd,Centre-Back,24/06/2001 (25),€300k,2001,300.0,55,47,50,51
+England,League One,Barnsley FC,12,Jubril Okedina,Centre-Back,26/10/2000 (25),€125k,2000,125.0,49,30,41,58
+England,League One,Barnsley FC,15,Isaac Smith,Centre-Back,26/07/2005 (21),-,2005,118.0,48,34,45,40
+England,League One,Barnsley FC,3,Ziyad Larkeche,Left-Back,19/09/2002 (24),€700k,2002,700.0,60,66,55,37
+England,League One,Barnsley FC,27,Georgie Gent,Left-Back,23/09/2003 (22),€350k,2003,350.0,56,57,56,49
+England,League One,Barnsley FC,2,Arley Kay,Right-Back,15/02/2008 (18),-,2008,90.0,45,33,41,27
+England,League One,Barnsley FC,48,Luca Connell,Defensive Midfield,20/04/2001 (25),€800k,2001,800.0,61,50,56,50
+England,League One,Barnsley FC,22,Patrick Kelly,Defensive Midfield,02/10/2004 (21),€350k,2004,350.0,55,39,58,44
+England,League One,Barnsley FC,30,Jonathan Bland,Defensive Midfield,24/10/2005 (20),€150k,2005,150.0,49,40,53,55
+England,League One,Barnsley FC,8,Cameron McGeehan,Central Midfield,06/04/1995 (31),€250k,1995,250.0,54,43,48,44
+England,League One,Barnsley FC,45,Vimal Yoganathan,Central Midfield,13/01/2006 (20),€175k,2006,175.0,50,44,48,42
+England,League One,Barnsley FC,11,Tyrese Noslin,Right Midfield,11/09/2002 (24),€750k,2002,750.0,61,53,49,52
+England,League One,Barnsley FC,13,Clayton Taylor,Left Winger,01/03/2004 (22),€650k,2004,650.0,59,64,63,47
+England,League One,Barnsley FC,19,Reyes Cleary,Left Winger,13/04/2004 (22),€250k,2004,250.0,53,53,49,35
+England,League One,Barnsley FC,18,Fábio Jaló,Right Winger,18/11/2005 (20),€150k,2005,150.0,49,51,51,36
+England,League One,Barnsley FC,10,Ben Hamed Touré,Centre-Forward,21/08/2003 (23),€600k,2003,600.0,59,49,49,51
+England,League One,Barnsley FC,9,Makenzie Kirk,Centre-Forward,06/02/2004 (22),€400k,2004,400.0,56,53,47,56
+England,League One,Barnsley FC,17,Amani Richards,Centre-Forward,16/11/2004 (21),€50k,2004,50.0,43,41,41,39
+England,League One,Barnsley FC,36,Luke Alker,Centre-Forward,12/12/2006 (19),-,2006,89.0,46,45,37,41
+England,League One,Barnsley FC,39,Leo Farrell,Centre-Forward,30/12/2005 (20),-,2005,128.0,49,37,38,45

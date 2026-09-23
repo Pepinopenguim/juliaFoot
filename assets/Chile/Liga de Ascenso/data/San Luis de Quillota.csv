@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Ascenso,San Luis de Quillota,12,Fernando Abarzúa,Goalkeeper,09/02/2003 (23),€25k,2003,25.0,40,19,44,37
+Chile,Liga de Ascenso,San Luis de Quillota,1,Nicolás Peranic,Goalkeeper,02/06/1985 (41),€10k,1985,10.0,36,30,26,34
+Chile,Liga de Ascenso,San Luis de Quillota,23,Tomás Charpentier,Goalkeeper,22/05/2006 (20),-,2006,83.0,45,20,35,43
+Chile,Liga de Ascenso,San Luis de Quillota,28,Mateo Guerra,Centre-Back,06/07/2004 (22),€300k,2004,300.0,54,45,30,58
+Chile,Liga de Ascenso,San Luis de Quillota,3,Ignacio Meza,Centre-Back,07/02/1996 (30),€275k,1996,275.0,55,44,45,54
+Chile,Liga de Ascenso,San Luis de Quillota,6,Luis Muñoz,Centre-Back,08/11/2003 (22),€200k,2003,200.0,52,45,41,53
+Chile,Liga de Ascenso,San Luis de Quillota,32,Alonso Villegas,Centre-Back,24/05/2006 (20),€25k,2006,25.0,39,34,31,40
+Chile,Liga de Ascenso,San Luis de Quillota,16,Diego Zamorano,Centre-Back,29/06/2006 (20),-,2006,110.0,47,33,38,52
+Chile,Liga de Ascenso,San Luis de Quillota,30,Lucciano Moreno,Centre-Back,05/06/2003 (23),-,2003,61.0,45,37,25,38
+Chile,Liga de Ascenso,San Luis de Quillota,4,Vicente Durán,Left-Back,04/10/1999 (26),€250k,1999,250.0,54,51,43,45
+Chile,Liga de Ascenso,San Luis de Quillota,13,Nicolás Muñoz Alister,Right-Back,22/07/1998 (28),€250k,1998,250.0,54,54,52,42
+Chile,Liga de Ascenso,San Luis de Quillota,18,Guillermo Avello,Right-Back,18/07/1996 (30),€150k,1996,150.0,51,45,39,42
+Chile,Liga de Ascenso,San Luis de Quillota,22,Gonzalo Bustos,Defensive Midfield,25/06/2000 (26),€225k,2000,225.0,53,38,49,55
+Chile,Liga de Ascenso,San Luis de Quillota,5,Joel Torres,Central Midfield,20/10/1999 (26),€275k,1999,275.0,54,47,54,50
+Chile,Liga de Ascenso,San Luis de Quillota,15,Franco Cortés,Central Midfield,07/08/2000 (26),€250k,2000,250.0,54,52,51,48
+Chile,Liga de Ascenso,San Luis de Quillota,34,Danilo Catalán,Central Midfield,19/11/1997 (28),€200k,1997,200.0,53,37,47,45
+Chile,Liga de Ascenso,San Luis de Quillota,14,Daniel Monardes,Central Midfield,11/03/2000 (26),€10k,2000,10.0,35,28,33,34
+Chile,Liga de Ascenso,San Luis de Quillota,20,Carlos Hormazábal,Central Midfield,13/06/2001 (25),-,2001,84.0,47,43,56,30
+Chile,Liga de Ascenso,San Luis de Quillota,17,Facundo Juárez,Attacking Midfield,08/11/1993 (32),€200k,1993,200.0,53,40,57,51
+Chile,Liga de Ascenso,San Luis de Quillota,33,Fabián González,Attacking Midfield,19/09/2002 (24),€125k,2002,125.0,49,34,58,36
+Chile,Liga de Ascenso,San Luis de Quillota,27,Gamal Plaza,Attacking Midfield,10/10/2007 (18),€100k,2007,100.0,46,39,56,30
+Chile,Liga de Ascenso,San Luis de Quillota,8,Gael Acosta,Left Winger,26/03/1992 (34),€125k,1992,125.0,50,55,45,33
+Chile,Liga de Ascenso,San Luis de Quillota,31,Yerald Pinilla,Left Winger,24/07/2004 (22),€100k,2004,100.0,47,35,38,32
+Chile,Liga de Ascenso,San Luis de Quillota,11,Martín Carreño,Right Winger,28/12/2004 (21),€200k,2004,200.0,52,53,60,46
+Chile,Liga de Ascenso,San Luis de Quillota,21,Fabián Pastenes,Right Winger,10/01/2006 (20),€200k,2006,200.0,51,56,47,33
+Chile,Liga de Ascenso,San Luis de Quillota,7,Sergio Vergara,Right Winger,25/04/1994 (32),€125k,1994,125.0,50,56,45,35
+Chile,Liga de Ascenso,San Luis de Quillota,10,Sebastián Parada,Centre-Forward,15/09/2000 (26),€450k,2000,450.0,58,48,45,62
+Chile,Liga de Ascenso,San Luis de Quillota,19,Diego González,Centre-Forward,21/02/1997 (29),€275k,1997,275.0,55,45,49,58
+Chile,Liga de Ascenso,San Luis de Quillota,9,Luis Madrigal,Centre-Forward,10/02/1993 (33),€100k,1993,100.0,49,38,41,41

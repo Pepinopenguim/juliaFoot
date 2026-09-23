@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Premier League,Brighton & Hove Albion,1,Bart Verbruggen,Goalkeeper,18/08/2002 (24),€40.00m,2002,40000.0,88,57,76,86
+England,Premier League,Brighton & Hove Albion,23,Jason Steele,Goalkeeper,18/08/1990 (36),€500k,1990,500.0,59,38,44,58
+England,Premier League,Brighton & Hove Albion,38,Tom McGill,Goalkeeper,25/03/2000 (26),€500k,2000,500.0,58,40,43,62
+England,Premier League,Brighton & Hove Albion,44,Luka Vuskovic,Centre-Back,24/02/2007 (19),€60.00m,2007,60000.0,89,73,73,99
+England,Premier League,Brighton & Hove Albion,4,Pascal Struijk,Centre-Back,11/08/1999 (27),€22.00m,1999,22000.0,84,63,71,86
+England,Premier League,Brighton & Hove Albion,21,Olivier Boscagli,Centre-Back,18/11/1997 (28),€15.00m,1997,15000.0,82,65,61,83
+England,Premier League,Brighton & Hove Albion,5,Lewis Dunk,Centre-Back,21/11/1991 (34),€3.50m,1991,3500.0,72,57,63,69
+England,Premier League,Brighton & Hove Albion,30,Michael Svoboda,Centre-Back,15/10/1998 (27),€3.50m,1998,3500.0,71,58,51,80
+England,Premier League,Brighton & Hove Albion,24,Ferdi Kadıoğlu,Left-Back,07/10/1999 (26),€35.00m,1999,35000.0,87,82,74,79
+England,Premier League,Brighton & Hove Albion,29,Maxim De Cuyper,Left-Back,22/12/2000 (25),€22.00m,2000,22000.0,84,80,77,73
+England,Premier League,Brighton & Hove Albion,3,Jaouen Hadjam,Left-Back,26/03/2003 (23),€7.00m,2003,7000.0,76,69,77,68
+England,Premier League,Brighton & Hove Albion,27,Mats Wieffer,Right-Back,16/11/1999 (26),€25.00m,1999,25000.0,85,83,77,81
+England,Premier League,Brighton & Hove Albion,20,Costinha,Right-Back,26/03/2000 (26),€7.00m,2000,7000.0,76,76,65,60
+England,Premier League,Brighton & Hove Albion,8,Jack Hinshelwood,Defensive Midfield,11/04/2005 (21),€28.00m,2005,28000.0,84,84,71,85
+England,Premier League,Brighton & Hove Albion,14,Chema Andrés,Defensive Midfield,25/04/2005 (21),€20.00m,2005,20000.0,82,70,73,82
+England,Premier League,Brighton & Hove Albion,26,Yasin Ayari,Central Midfield,06/10/2003 (22),€40.00m,2003,40000.0,88,88,88,73
+England,Premier League,Brighton & Hove Albion,25,Diego Gómez,Central Midfield,27/03/2003 (23),€25.00m,2003,25000.0,84,77,78,66
+England,Premier League,Brighton & Hove Albion,33,Matt O'Riley,Central Midfield,21/11/2000 (25),€18.00m,2000,18000.0,82,75,81,76
+England,Premier League,Brighton & Hove Albion,35,Malick Yalcouyé,Central Midfield,18/11/2005 (20),€12.00m,2005,12000.0,78,69,71,68
+England,Premier League,Brighton & Hove Albion,13,Pascal Groß,Central Midfield,15/06/1991 (35),€2.50m,1991,2500.0,70,57,64,61
+England,Premier League,Brighton & Hove Albion,7,Kaoru Mitoma,Left Winger,20/05/1997 (29),€22.00m,1997,22000.0,84,96,80,60
+England,Premier League,Brighton & Hove Albion,15,Ibrahim Osman,Left Winger,29/11/2004 (21),€7.00m,2004,7000.0,75,68,68,64
+England,Premier League,Brighton & Hove Albion,11,Yankuba Minteh,Right Winger,22/07/2004 (22),€45.00m,2004,45000.0,88,86,86,65
+England,Premier League,Brighton & Hove Albion,36,Zadok Yohanna,Right Winger,29/06/2007 (19),€18.00m,2007,18000.0,80,80,78,61
+England,Premier League,Brighton & Hove Albion,39,Femi Azeez,Right Winger,05/06/2001 (25),€15.00m,2001,15000.0,81,86,84,67
+England,Premier League,Brighton & Hove Albion,10,Georginio Rutter,Centre-Forward,20/04/2002 (24),€30.00m,2002,30000.0,86,73,83,80
+England,Premier League,Brighton & Hove Albion,19,Charalampos Kostoulas,Centre-Forward,30/05/2007 (19),€25.00m,2007,25000.0,82,61,69,91
+England,Premier League,Brighton & Hove Albion,28,Evan Ferguson,Centre-Forward,19/10/2004 (21),€20.00m,2004,20000.0,82,70,69,73
+England,Premier League,Brighton & Hove Albion,9,Stefanos Tzimas,Centre-Forward,06/01/2006 (20),€18.00m,2006,18000.0,81,73,75,77
+England,Premier League,Brighton & Hove Albion,12,Promise David,Centre-Forward,03/07/2001 (25),€17.00m,2001,17000.0,82,64,61,92

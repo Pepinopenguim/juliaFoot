@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Apertura,Club Tijuana,2,Antonio Rodríguez,Goalkeeper,04/07/1992 (34),€550k,1992,550.0,60,41,47,57
+Mexico,Liga MX Apertura,Club Tijuana,29,Salim Hernández,Goalkeeper,07/12/1998 (27),€450k,1998,450.0,58,52,40,48
+Mexico,Liga MX Apertura,Club Tijuana,6,Alejandro Gómez,Centre-Back,31/01/2002 (24),€3.00m,2002,3000.0,70,60,50,77
+Mexico,Liga MX Apertura,Club Tijuana,12,Jackson Porozo,Centre-Back,04/08/2000 (26),€2.50m,2000,2500.0,69,64,61,64
+Mexico,Liga MX Apertura,Club Tijuana,4,Unai Bilbao,Centre-Back,04/02/1994 (32),€1.20m,1994,1200.0,65,50,46,55
+Mexico,Liga MX Apertura,Club Tijuana,16,Alan Vega,Left-Back,18/03/2000 (26),€1.00m,2000,1000.0,63,62,49,46
+Mexico,Liga MX Apertura,Club Tijuana,33,Pablo Ortiz,Left-Back,05/04/2002 (24),€1.00m,2002,1000.0,62,57,58,58
+Mexico,Liga MX Apertura,Club Tijuana,3,Rafael Fernández,Right-Back,05/08/2000 (26),€2.50m,2000,2500.0,69,65,60,59
+Mexico,Liga MX Apertura,Club Tijuana,-,Aarón Mejía,Right-Back,06/06/2001 (25),€1.80m,2001,1800.0,67,66,49,58
+Mexico,Liga MX Apertura,Club Tijuana,8,Iván Tona,Defensive Midfield,01/04/2000 (26),€2.00m,2000,2000.0,67,46,64,68
+Mexico,Liga MX Apertura,Club Tijuana,20,Ángel Zapata,Defensive Midfield,03/02/2001 (25),€800k,2001,800.0,61,46,48,65
+Mexico,Liga MX Apertura,Club Tijuana,34,Frank Boya,Defensive Midfield,01/07/1996 (30),€800k,1996,800.0,62,41,56,45
+Mexico,Liga MX Apertura,Club Tijuana,15,Ignacio Rivero,Central Midfield,10/04/1992 (34),€1.20m,1992,1200.0,65,63,62,59
+Mexico,Liga MX Apertura,Club Tijuana,10,Gilberto Mora,Attacking Midfield,14/10/2008 (17),€25.00m,2008,25000.0,82,66,87,62
+Mexico,Liga MX Apertura,Club Tijuana,26,Aldahir Pérez,Attacking Midfield,04/10/2004 (21),€1.00m,2004,1000.0,62,42,60,51
+Mexico,Liga MX Apertura,Club Tijuana,31,Yael Padilla,Left Winger,19/12/2005 (20),€1.80m,2005,1800.0,65,66,71,49
+Mexico,Liga MX Apertura,Club Tijuana,7,Adonis Preciado,Left Winger,23/03/1997 (29),€1.20m,1997,1200.0,64,69,73,39
+Mexico,Liga MX Apertura,Club Tijuana,17,Ramiro Árciga,Right Winger,30/08/2004 (22),€4.00m,2004,4000.0,71,78,62,50
+Mexico,Liga MX Apertura,Club Tijuana,-,Francisco González,Right Winger,06/04/2001 (25),€2.00m,2001,2000.0,67,72,68,52
+Mexico,Liga MX Apertura,Club Tijuana,19,Diego Abreu,Centre-Forward,27/08/2003 (23),€3.50m,2003,3500.0,71,66,66,76
+Mexico,Liga MX Apertura,Club Tijuana,9,Mourad El Ghezouani,Centre-Forward,27/05/1998 (28),€2.50m,1998,2500.0,69,48,52,69
+Mexico,Liga MX Apertura,Club Tijuana,-,Shamar Nicholson,Centre-Forward,16/03/1997 (29),€2.00m,1997,2000.0,68,47,60,60
+Mexico,Liga MX Apertura,Club Tijuana,13,Elias Manoel,Centre-Forward,30/11/2001 (24),€1.50m,2001,1500.0,65,57,73,65

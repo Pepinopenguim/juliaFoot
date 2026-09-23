@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Eredivisie,Go Ahead Eagles,1,Kjetil Haug,Goalkeeper,12/06/1998 (28),€400k,1998,400.0,57,38,42,61
+Netherlands,Eredivisie,Go Ahead Eagles,22,Nick Marsman,Goalkeeper,01/10/1990 (35),€125k,1990,125.0,50,44,42,48
+Netherlands,Eredivisie,Go Ahead Eagles,33,Nando Verdoni,Goalkeeper,09/07/2003 (23),€25k,2003,25.0,40,35,34,41
+Netherlands,Eredivisie,Go Ahead Eagles,30,Thomas Hulleman,Goalkeeper,25/12/2009 (16),-,2009,94.0,45,30,40,46
+Netherlands,Eredivisie,Go Ahead Eagles,4,Joris Kramer,Centre-Back,02/08/1996 (30),€1.80m,1996,1800.0,67,52,48,64
+Netherlands,Eredivisie,Go Ahead Eagles,26,Julius Dirksen,Centre-Back,02/02/2003 (23),€800k,2003,800.0,61,41,45,63
+Netherlands,Eredivisie,Go Ahead Eagles,6,Tino Jukic,Centre-Back,10/10/2001 (24),€500k,2001,500.0,58,39,39,55
+Netherlands,Eredivisie,Go Ahead Eagles,3,Gerrit Nauber,Centre-Back,13/04/1992 (34),€300k,1992,300.0,56,47,43,58
+Netherlands,Eredivisie,Go Ahead Eagles,25,Giovanni van Zwam,Centre-Back,02/01/2004 (22),€300k,2004,300.0,54,41,44,60
+Netherlands,Eredivisie,Go Ahead Eagles,28,Pim Saathof,Centre-Back,28/12/2003 (22),€75k,2003,75.0,46,34,34,45
+Netherlands,Eredivisie,Go Ahead Eagles,31,Dani Tijman,Centre-Back,13/06/2006 (20),-,2006,84.0,46,37,43,42
+Netherlands,Eredivisie,Go Ahead Eagles,5,Dean James,Left-Back,30/04/2000 (26),€1.70m,2000,1700.0,66,61,60,51
+Netherlands,Eredivisie,Go Ahead Eagles,27,Tomas Galvez,Left-Back,28/01/2005 (21),€750k,2005,750.0,60,62,48,49
+Netherlands,Eredivisie,Go Ahead Eagles,35,Terence Lantveld,Left-Back,29/12/2006 (19),-,2006,63.0,44,46,37,37
+Netherlands,Eredivisie,Go Ahead Eagles,2,Alfons Sampsted,Right-Back,06/04/1998 (28),€1.50m,1998,1500.0,66,64,60,51
+Netherlands,Eredivisie,Go Ahead Eagles,20,Eus Waayers,Right-Back,08/04/2006 (20),€350k,2006,350.0,54,43,47,53
+Netherlands,Eredivisie,Go Ahead Eagles,8,Evert Linthorst,Defensive Midfield,03/03/2000 (26),€1.20m,2000,1200.0,64,51,58,68
+Netherlands,Eredivisie,Go Ahead Eagles,21,Melle Meulensteen,Central Midfield,04/07/1999 (27),€2.50m,1999,2500.0,69,58,70,58
+Netherlands,Eredivisie,Go Ahead Eagles,34,Yassir Salah Rahmouni,Central Midfield,13/06/2006 (20),€450k,2006,450.0,56,43,56,46
+Netherlands,Eredivisie,Go Ahead Eagles,15,Robbin Weijenberg,Central Midfield,08/11/2004 (21),€200k,2004,200.0,52,50,52,48
+Netherlands,Eredivisie,Go Ahead Eagles,16,Victor Edvardsen,Attacking Midfield,14/01/1996 (30),€800k,1996,800.0,62,58,65,55
+Netherlands,Eredivisie,Go Ahead Eagles,17,Mathis Suray,Left Winger,26/07/2001 (25),€3.50m,2001,3500.0,71,67,77,63
+Netherlands,Eredivisie,Go Ahead Eagles,23,Thibo Baeten,Left Winger,04/06/2002 (24),€500k,2002,500.0,58,63,50,40
+Netherlands,Eredivisie,Go Ahead Eagles,11,Oskar Sivertsen,Left Winger,15/02/2004 (22),€450k,2004,450.0,57,58,61,44
+Netherlands,Eredivisie,Go Ahead Eagles,10,Søren Tengstedt,Right Winger,30/06/2000 (26),€700k,2000,700.0,60,59,64,46
+Netherlands,Eredivisie,Go Ahead Eagles,9,Stefán Ingi Sigurdarson,Centre-Forward,27/01/2001 (25),€2.00m,2001,2000.0,67,51,59,63
+Netherlands,Eredivisie,Go Ahead Eagles,18,Richonell Margaret,Centre-Forward,07/09/2000 (26),€600k,2000,600.0,59,51,54,69
+Netherlands,Eredivisie,Go Ahead Eagles,29,Erik Flataker,Centre-Forward,26/12/2004 (21),€600k,2004,600.0,59,48,53,54
+Netherlands,Eredivisie,Go Ahead Eagles,32,Ofosu Boakye,Centre-Forward,10/07/2007 (19),€75k,2007,75.0,44,41,27,40

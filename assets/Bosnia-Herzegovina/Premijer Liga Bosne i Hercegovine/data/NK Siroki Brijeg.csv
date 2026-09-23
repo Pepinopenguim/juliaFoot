@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,51,Ivan Puljic,Goalkeeper,24/06/2002 (24),€250k,2002,250.0,54,45,41,58
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,43,Eugen Ciban,Goalkeeper,04/03/2005 (21),-,2005,73.0,45,26,39,41
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,12,Ante Sliskovic,Goalkeeper,29/03/2006 (20),-,2006,74.0,45,19,42,46
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,5,Bartul Markovina,Centre-Back,03/08/2000 (26),€350k,2000,350.0,56,40,42,57
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,14,Niko Vukancic,Centre-Back,16/02/2002 (24),€150k,2002,150.0,50,36,51,42
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,-,Lukas Magdjinski,Centre-Back,06/07/2006 (20),€125k,2006,125.0,48,35,39,43
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,26,Marijan Orsolic,Centre-Back,07/04/1998 (28),€75k,1998,75.0,47,39,34,47
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,3,Mateo Soldo,Centre-Back,28/07/2007 (19),-,2007,93.0,46,40,35,46
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,47,Ivan Krstanovic,Left-Back,05/04/2006 (20),€250k,2006,250.0,52,52,53,48
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,-,Ante Bolanca,Left-Back,12/03/2003 (23),€200k,2003,200.0,52,53,43,45
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,33,Ivan Jelic,Left-Back,28/02/2008 (18),€100k,2008,100.0,46,46,39,48
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,2,Mateo Barac,Right-Back,07/10/2000 (25),€100k,2000,100.0,48,43,39,44
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,29,Matej Hrkac,Right-Back,25/08/2007 (19),€100k,2007,100.0,46,47,43,39
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,17,Luka Romac,Defensive Midfield,18/08/2003 (23),€300k,2003,300.0,55,42,43,60
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,-,Antoni Bajkusa,Defensive Midfield,19/10/2005 (20),€150k,2005,150.0,49,43,46,42
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,8,Mario Kordic-Gruzic,Defensive Midfield,25/04/2002 (24),€150k,2002,150.0,50,36,52,59
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,90,Tomislav Tomic,Defensive Midfield,16/11/1990 (35),€50k,1990,50.0,45,36,34,42
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,77,Robert Marijanovic,Central Midfield,11/11/2002 (23),€400k,2002,400.0,57,39,62,46
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,18,Marko Matic,Central Midfield,04/12/2005 (20),€200k,2005,200.0,51,40,50,41
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,4,Bozo Prusina,Central Midfield,08/01/2004 (22),€150k,2004,150.0,50,39,53,40
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,27,Josip Skoko,Central Midfield,04/06/2007 (19),-,2007,68.0,44,38,51,32
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,19,Filip Jelcic,Attacking Midfield,21/04/2008 (18),€50k,2008,50.0,42,34,42,35
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,7,Dominik Simcic,Left Winger,07/03/2003 (23),€250k,2003,250.0,53,63,47,45
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,80,Mario Mourelo,Left Winger,03/01/1997 (29),€250k,1997,250.0,54,54,58,44
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,11,David Virgili,Right Winger,30/09/1998 (27),€300k,1998,300.0,55,56,47,34
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,30,Ivan Kraljevic,Right Winger,13/04/2007 (19),€100k,2007,100.0,46,45,41,40
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,10,Filip Matic,Centre-Forward,04/12/2005 (20),€300k,2005,300.0,54,40,53,48
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,44,Kristijan Sesar,Centre-Forward,04/04/2001 (25),€250k,2001,250.0,54,38,48,53
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,NK Siroki Brijeg,9,Luizinho Guedes,Centre-Forward,22/05/1999 (27),€100k,1999,100.0,48,40,39,45

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Azerbaijan,Premyer Liqa,Qarabağ FK,23,Martin Zlomislic,Goalkeeper,16/08/1998 (28),€2.00m,1998,2000.0,68,48,65,74
+Azerbaijan,Premyer Liqa,Qarabağ FK,1,Shahrudin Mahammadaliyev,Goalkeeper,12/06/1994 (32),€600k,1994,600.0,60,45,50,55
+Azerbaijan,Premyer Liqa,Qarabağ FK,13,Bahlul Mustafazada,Centre-Back,27/02/1997 (29),€1.00m,1997,1000.0,63,49,60,68
+Azerbaijan,Premyer Liqa,Qarabağ FK,4,Bence Várkonyi,Centre-Back,18/03/2002 (24),€500k,2002,500.0,58,54,44,54
+Azerbaijan,Premyer Liqa,Qarabağ FK,55,Badavi Hüseynov,Centre-Back,11/07/1991 (35),€100k,1991,100.0,49,40,40,50
+Azerbaijan,Premyer Liqa,Qarabağ FK,44,Elvin Cafarquliyev,Left-Back,26/10/2000 (25),€2.00m,2000,2000.0,67,61,57,63
+Azerbaijan,Premyer Liqa,Qarabağ FK,5,Bruno Langa,Left-Back,31/10/1997 (28),€1.00m,1997,1000.0,63,60,54,54
+Azerbaijan,Premyer Liqa,Qarabağ FK,39,Jérémie Gnali,Left-Back,12/04/2002 (24),€400k,2002,400.0,57,62,44,56
+Azerbaijan,Premyer Liqa,Qarabağ FK,2,Matheus Silva,Right-Back,03/10/1997 (28),€1.20m,1997,1200.0,64,63,55,56
+Azerbaijan,Premyer Liqa,Qarabağ FK,25,Cebrail Makreckis,Right-Back,10/05/2000 (26),€1.00m,2000,1000.0,63,64,60,51
+Azerbaijan,Premyer Liqa,Qarabağ FK,30,Abbas Hüseynov,Right-Back,13/06/1995 (31),€400k,1995,400.0,57,53,57,37
+Azerbaijan,Premyer Liqa,Qarabağ FK,35,Pedro Bicalho,Defensive Midfield,23/04/2001 (25),€2.00m,2001,2000.0,67,49,57,64
+Azerbaijan,Premyer Liqa,Qarabağ FK,33,Diego Rosa,Defensive Midfield,12/10/2002 (23),€1.50m,2002,1500.0,65,55,61,65
+Azerbaijan,Premyer Liqa,Qarabağ FK,8,Marko Jankovic,Central Midfield,09/07/1995 (31),€800k,1995,800.0,62,51,66,49
+Azerbaijan,Premyer Liqa,Qarabağ FK,88,Samuel Lobato,Central Midfield,19/10/2001 (24),€450k,2001,450.0,57,57,53,43
+Azerbaijan,Premyer Liqa,Qarabağ FK,20,Kady Borges,Attacking Midfield,02/05/1996 (30),€2.00m,1996,2000.0,68,61,63,51
+Azerbaijan,Premyer Liqa,Qarabağ FK,11,Reda Khadra,Attacking Midfield,04/07/2001 (25),€1.20m,2001,1200.0,64,46,56,56
+Azerbaijan,Premyer Liqa,Qarabağ FK,10,Joni Montiel,Attacking Midfield,03/09/1998 (28),€800k,1998,800.0,61,46,65,46
+Azerbaijan,Premyer Liqa,Qarabağ FK,32,Hikmat Cabrayilzada,Attacking Midfield,02/08/2007 (19),€175k,2007,175.0,50,50,42,40
+Azerbaijan,Premyer Liqa,Qarabağ FK,19,Taofeek Ismaheel,Left Winger,16/07/2000 (26),€1.50m,2000,1500.0,65,54,66,50
+Azerbaijan,Premyer Liqa,Qarabağ FK,29,Renaldo Cephas,Left Winger,18/12/1999 (26),€900k,1999,900.0,62,61,62,40
+Azerbaijan,Premyer Liqa,Qarabağ FK,7,Jaly Mouaddib,Left Winger,18/11/2000 (25),€550k,2000,550.0,59,59,57,35
+Azerbaijan,Premyer Liqa,Qarabağ FK,21,Oleksiy Kashchuk,Right Winger,29/06/2000 (26),€1.50m,2000,1500.0,65,57,63,39
+Azerbaijan,Premyer Liqa,Qarabağ FK,9,Zakaria Sawo,Centre-Forward,11/01/2000 (26),€750k,2000,750.0,61,45,52,57
+Azerbaijan,Premyer Liqa,Qarabağ FK,22,Musa Qurbanly,Centre-Forward,13/04/2002 (24),€750k,2002,750.0,61,51,63,54

@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ukraine,Druga Liga,Rukh Lviv,31,Yegor Klymenko,Goalkeeper,01/01/2008 (18),€150k,2008,150.0,48,31,31,38
+Ukraine,Druga Liga,Rukh Lviv,12,Oleksiy Vorobyov,Goalkeeper,07/04/2007 (19),-,2007,52.0,42,31,39,39
+Ukraine,Druga Liga,Rukh Lviv,71,Vadym Glushchuk,Goalkeeper,16/02/2009 (17),-,2009,66.0,43,26,31,42
+Ukraine,Druga Liga,Rukh Lviv,93,Bogdan Levytskyi,Centre-Back,05/01/2009 (17),€100k,2009,100.0,46,34,31,44
+Ukraine,Druga Liga,Rukh Lviv,3,Kirill Denysov,Centre-Back,28/03/2009 (17),-,2009,61.0,43,37,37,38
+Ukraine,Druga Liga,Rukh Lviv,4,Vladyslav Fitsyk,Centre-Back,27/05/2007 (19),-,2007,59.0,43,35,27,45
+Ukraine,Druga Liga,Rukh Lviv,23,Maksym Barshak,Centre-Back,28/02/2007 (19),-,2007,104.0,46,34,36,47
+Ukraine,Druga Liga,Rukh Lviv,45,Oleksandr Kovach,Centre-Back,27/06/2009 (17),-,2009,81.0,44,41,33,43
+Ukraine,Druga Liga,Rukh Lviv,47,Kostyantyn Kyslyanka,Centre-Back,08/01/2010 (16),-,2010,120.0,47,37,42,53
+Ukraine,Druga Liga,Rukh Lviv,27,Arsen Zalypka,Left-Back,09/05/2008 (18),€200k,2008,200.0,50,65,54,49
+Ukraine,Druga Liga,Rukh Lviv,6,Volodymyr Yasinskyi,Right-Back,30/08/2008 (18),€100k,2008,100.0,46,43,47,31
+Ukraine,Druga Liga,Rukh Lviv,2,Yuriy Muzhylovskyi,Right-Back,27/04/2007 (19),-,2007,83.0,45,36,47,36
+Ukraine,Druga Liga,Rukh Lviv,5,Rostyslav-Nazar Dyak,Right-Back,20/03/2007 (19),-,2007,106.0,46,37,42,25
+Ukraine,Druga Liga,Rukh Lviv,44,Maksym Nanashko,Right-Back,26/02/2008 (18),-,2008,103.0,46,38,41,45
+Ukraine,Druga Liga,Rukh Lviv,66,Dmytro Solomon,Right-Back,27/08/2008 (18),-,2008,89.0,45,39,44,41
+Ukraine,Druga Liga,Rukh Lviv,15,Makar Rybalchenko,Midfielder,01/02/2009 (17),-,2009,105.0,46,36,39,37
+Ukraine,Druga Liga,Rukh Lviv,20,Ivan Savratskyi,Midfielder,12/02/2009 (17),-,2009,80.0,44,40,40,33
+Ukraine,Druga Liga,Rukh Lviv,22,Arsen Ivantsiv,Defensive Midfield,14/04/2009 (17),-,2009,67.0,43,33,44,45
+Ukraine,Druga Liga,Rukh Lviv,25,Mykhaylo Dzyun,Defensive Midfield,22/06/2007 (19),-,2007,114.0,47,50,39,43
+Ukraine,Druga Liga,Rukh Lviv,8,Mukhammad Dzhurabaev,Central Midfield,04/02/2008 (18),€50k,2008,50.0,42,38,49,32
+Ukraine,Druga Liga,Rukh Lviv,77,Danylo Slyva,Left Midfield,16/04/2008 (18),-,2008,88.0,45,42,38,36
+Ukraine,Druga Liga,Rukh Lviv,9,Ivan Denysov,Attacking Midfield,28/03/2007 (19),€100k,2007,100.0,46,37,41,37
+Ukraine,Druga Liga,Rukh Lviv,17,Artem Ugrynchuk,Attacking Midfield,16/03/2007 (19),-,2007,94.0,46,32,43,42
+Ukraine,Druga Liga,Rukh Lviv,35,Denys Gordyeyev,Attacking Midfield,30/01/2010 (16),-,2010,97.0,45,37,42,46
+Ukraine,Druga Liga,Rukh Lviv,-,Klayver,Left Winger,25/08/2003 (23),€500k,2003,500.0,58,66,55,48
+Ukraine,Druga Liga,Rukh Lviv,21,Oleksandr Kroytar,Left Winger,09/02/2008 (18),-,2008,105.0,46,48,51,37
+Ukraine,Druga Liga,Rukh Lviv,11,Oleg Dzyurynets,Right Winger,23/07/2010 (16),-,2010,113.0,46,44,41,37
+Ukraine,Druga Liga,Rukh Lviv,26,Oleksandr Goch,Right Winger,03/01/2009 (17),-,2009,72.0,44,51,41,31
+Ukraine,Druga Liga,Rukh Lviv,7,Tutti,Centre-Forward,20/02/2007 (19),€200k,2007,200.0,50,32,45,55
+Ukraine,Druga Liga,Rukh Lviv,19,Dmytro Sebro,Centre-Forward,25/01/2008 (18),€100k,2008,100.0,46,24,46,53
+Ukraine,Druga Liga,Rukh Lviv,70,Artem Litvinchuk,Striker,24/03/2009 (17),-,2009,111.0,46,35,45,46
+Ukraine,Druga Liga,Rukh Lviv,90,Maksym Ugrik,Centre-Forward,12/05/2009 (17),-,2009,99.0,46,40,31,48
+Ukraine,Druga Liga,Rukh Lviv,95,Bogdan Kyrykovych,Centre-Forward,14/02/2008 (18),-,2008,79.0,44,29,39,51
+Ukraine,Druga Liga,Rukh Lviv,97,Artem Fedushko,Centre-Forward,10/03/2010 (16),-,2010,84.0,45,43,52,45
+Ukraine,Druga Liga,Rukh Lviv,99,Ilya Bodak,Centre-Forward,15/06/2010 (16),-,2010,99.0,46,45,43,38

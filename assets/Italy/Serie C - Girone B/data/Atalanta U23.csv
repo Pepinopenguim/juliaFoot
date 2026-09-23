@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone B,Atalanta U23,1,Piotr Pardel,Goalkeeper,31/01/2005 (21),€300k,2005,300.0,54,45,37,46
+Italy,Serie C - Girone B,Atalanta U23,13,Gabriel Bugli,Goalkeeper,21/09/2007 (19),€125k,2007,125.0,47,38,49,42
+Italy,Serie C - Girone B,Atalanta U23,-,Edoardo Zanchi,Goalkeeper,22/06/2006 (20),€50k,2006,50.0,42,31,36,42
+Italy,Serie C - Girone B,Atalanta U23,12,Tommaso Bertini,Goalkeeper,13/01/2004 (22),€50k,2004,50.0,43,30,31,43
+Italy,Serie C - Girone B,Atalanta U23,22,Alessandro Anelli,Goalkeeper,16/12/2008 (17),-,2008,64.0,43,25,48,44
+Italy,Serie C - Girone B,Atalanta U23,43,Ljubo Puljić,Centre-Back,31/05/2007 (19),€2.50m,2007,2500.0,67,46,47,64
+Italy,Serie C - Girone B,Atalanta U23,37,Albert Navarro,Centre-Back,24/05/2007 (19),€2.00m,2007,2000.0,65,55,50,66
+Italy,Serie C - Girone B,Atalanta U23,19,Relja Obrić,Centre-Back,11/04/2006 (20),€1.50m,2006,1500.0,64,43,54,71
+Italy,Serie C - Girone B,Atalanta U23,14,Jacopo Mirra,Centre-Back,10/07/2006 (20),€700k,2006,700.0,59,42,55,67
+Italy,Serie C - Girone B,Atalanta U23,5,Matteo Plaia,Centre-Back,29/03/2006 (20),€500k,2006,500.0,57,43,38,63
+Italy,Serie C - Girone B,Atalanta U23,-,Gabriel Ramaj,Centre-Back,09/02/2006 (20),€300k,2006,300.0,53,43,40,61
+Italy,Serie C - Girone B,Atalanta U23,-,Manuel Maffessoli,Centre-Back,18/04/2007 (19),€250k,2007,250.0,52,33,35,62
+Italy,Serie C - Girone B,Atalanta U23,18,Alessio Guerini,Centre-Back,11/06/2004 (22),€250k,2004,250.0,53,37,43,59
+Italy,Serie C - Girone B,Atalanta U23,-,Mattia Tavanti,Centre-Back,19/05/2005 (21),€50k,2005,50.0,43,34,40,52
+Italy,Serie C - Girone B,Atalanta U23,23,Isaac Isoa,Centre-Back,02/03/2008 (18),-,2008,57.0,42,30,21,33
+Italy,Serie C - Girone B,Atalanta U23,3,Federico Simonetto,Left-Back,14/06/2006 (20),€450k,2006,450.0,56,50,50,44
+Italy,Serie C - Girone B,Atalanta U23,66,Federico Bergonzi,Right-Back,12/01/2001 (25),€300k,2001,300.0,55,51,46,52
+Italy,Serie C - Girone B,Atalanta U23,91,Filippo Mencaraglia,Defensive Midfield,19/03/2006 (20),€100k,2006,100.0,47,32,51,39
+Italy,Serie C - Girone B,Atalanta U23,47,Sergej Levak,Central Midfield,03/05/2006 (20),€2.80m,2006,2800.0,68,58,62,51
+Italy,Serie C - Girone B,Atalanta U23,25,Federico Steffanoni,Central Midfield,04/09/2008 (18),€2.00m,2008,2000.0,65,54,61,52
+Italy,Serie C - Girone B,Atalanta U23,7,Alberto Manzoni,Central Midfield,25/06/2005 (21),€1.00m,2005,1000.0,62,52,61,39
+Italy,Serie C - Girone B,Atalanta U23,8,Digne Kaelas Pounga,Central Midfield,15/05/2006 (20),€300k,2006,300.0,53,38,54,52
+Italy,Serie C - Girone B,Atalanta U23,16,Gerard Ruiz,Central Midfield,11/02/2007 (19),€150k,2007,150.0,49,41,46,38
+Italy,Serie C - Girone B,Atalanta U23,61,Javison Idele,Right Midfield,23/01/2007 (19),€800k,2007,800.0,59,53,58,62
+Italy,Serie C - Girone B,Atalanta U23,24,Davide Ghislandi,Right Midfield,16/06/2001 (25),€400k,2001,400.0,57,55,60,47
+Italy,Serie C - Girone B,Atalanta U23,31,Marco Leandri,Left Midfield,31/01/2007 (19),€400k,2007,400.0,55,45,64,49
+Italy,Serie C - Girone B,Atalanta U23,10,Andrea Bonanomi,Attacking Midfield,31/01/2006 (20),€300k,2006,300.0,53,45,55,30
+Italy,Serie C - Girone B,Atalanta U23,-,Nicolò Artesani,Attacking Midfield,16/02/2007 (19),€250k,2007,250.0,52,48,53,41
+Italy,Serie C - Girone B,Atalanta U23,28,Gabriele Bertolini,Right Winger,11/04/2006 (20),€250k,2006,250.0,52,51,52,42
+Italy,Serie C - Girone B,Atalanta U23,80,Tommaso De Nipoti,Second Striker,23/07/2003 (23),€400k,2003,400.0,56,48,50,38
+Italy,Serie C - Girone B,Atalanta U23,29,Siren Diao,Centre-Forward,21/01/2005 (21),€1.00m,2005,1000.0,62,53,50,67
+Italy,Serie C - Girone B,Atalanta U23,-,Nicolò Baldo,Centre-Forward,20/10/2006 (19),€700k,2006,700.0,59,47,55,64
+Italy,Serie C - Girone B,Atalanta U23,9,Giulio Misitano,Centre-Forward,30/01/2005 (21),€600k,2005,600.0,58,43,54,57
+Italy,Serie C - Girone B,Atalanta U23,45,Henry Camara,Centre-Forward,06/05/2006 (20),€250k,2006,250.0,52,39,46,55
+Italy,Serie C - Girone B,Atalanta U23,90,Emanuele Zanaboni,Centre-Forward,05/02/2005 (21),€250k,2005,250.0,53,52,38,50
+Italy,Serie C - Girone B,Atalanta U23,-,Frederick Ndongue,Centre-Forward,16/07/2006 (20),€125k,2006,125.0,48,42,42,56

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Premier League,FC Noah Yerevan,99,Dani Figueira,Goalkeeper,20/07/1998 (28),€500k,1998,500.0,58,41,41,64
+Armenia,Premier League,FC Noah Yerevan,29,Arthur Coneglian,Goalkeeper,30/05/2004 (22),€175k,2004,175.0,51,42,36,50
+Armenia,Premier League,FC Noah Yerevan,3,Sergey Muradyan,Centre-Back,27/08/2004 (22),€500k,2004,500.0,57,48,50,68
+Armenia,Premier League,FC Noah Yerevan,4,Stone Mambo,Centre-Back,25/03/1999 (27),€500k,1999,500.0,58,45,50,57
+Armenia,Premier League,FC Noah Yerevan,39,Nathanaël Saintini,Centre-Back,30/05/2000 (26),€500k,2000,500.0,58,48,48,56
+Armenia,Premier League,FC Noah Yerevan,5,Mark Avetisyan,Centre-Back,24/06/2005 (21),€150k,2005,150.0,49,33,32,51
+Armenia,Premier League,FC Noah Yerevan,21,Michael Pavlovic,Left-Back,12/06/2001 (25),€650k,2001,650.0,60,59,54,48
+Armenia,Premier League,FC Noah Yerevan,33,David Sualehe,Left-Back,23/03/1997 (29),€350k,1997,350.0,56,54,51,57
+Armenia,Premier League,FC Noah Yerevan,6,Eric Boakye,Right-Back,19/11/1999 (26),€600k,1999,600.0,59,58,52,51
+Armenia,Premier League,FC Noah Yerevan,19,Hovhannes Hambardzumyan,Right-Back,04/10/1990 (35),€175k,1990,175.0,53,59,46,45
+Armenia,Premier League,FC Noah Yerevan,12,Clinton Dombila,Right-Back,10/02/2005 (21),€150k,2005,150.0,49,37,48,36
+Armenia,Premier League,FC Noah Yerevan,16,Sasa Zdjelar,Defensive Midfield,20/03/1995 (31),€2.00m,1995,2000.0,68,50,72,66
+Armenia,Premier League,FC Noah Yerevan,14,Takuto Oshima,Defensive Midfield,01/06/1998 (28),€800k,1998,800.0,61,47,55,55
+Armenia,Premier League,FC Noah Yerevan,17,Gustavo Sangaré,Defensive Midfield,08/11/1996 (29),€800k,1996,800.0,62,44,54,57
+Armenia,Premier League,FC Noah Yerevan,88,Yan Eteki,Defensive Midfield,26/08/1997 (29),€700k,1997,700.0,61,47,53,58
+Armenia,Premier League,FC Noah Yerevan,23,Aram Khamoyan,Defensive Midfield,10/01/2000 (26),€250k,2000,250.0,54,37,48,57
+Armenia,Premier League,FC Noah Yerevan,20,Valentin Costache,Right Midfield,02/08/1998 (28),€800k,1998,800.0,61,62,57,52
+Armenia,Premier League,FC Noah Yerevan,10,Gor Manvelyan,Attacking Midfield,09/04/2002 (24),€400k,2002,400.0,57,49,58,46
+Armenia,Premier League,FC Noah Yerevan,57,Albert Gareginyan,Attacking Midfield,03/11/2008 (17),€100k,2008,100.0,46,40,55,32
+Armenia,Premier League,FC Noah Yerevan,44,Marin Jakolis,Left Winger,26/12/1996 (29),€800k,1996,800.0,62,57,61,55
+Armenia,Premier League,FC Noah Yerevan,71,Bilal Fofana,Left Winger,07/07/2006 (20),€150k,2006,150.0,49,48,52,32
+Armenia,Premier League,FC Noah Yerevan,7,Hélder Ferreira,Right Winger,05/04/1997 (29),€900k,1997,900.0,62,56,53,55
+Armenia,Premier League,FC Noah Yerevan,98,Brian Oddei,Right Winger,18/09/2002 (24),€200k,2002,200.0,52,63,52,41
+Armenia,Premier League,FC Noah Yerevan,24,Zaven Khudaverdyan,Second Striker,15/06/2007 (19),€200k,2007,200.0,50,44,52,40
+Armenia,Premier League,FC Noah Yerevan,8,Marko Lazetić,Centre-Forward,22/01/2004 (22),€1.00m,2004,1000.0,62,51,56,66
+Armenia,Premier League,FC Noah Yerevan,9,Mario González,Centre-Forward,25/02/1996 (30),€700k,1996,700.0,61,53,50,57

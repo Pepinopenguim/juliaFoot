@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,Club Deportivo Riestra,1,Ignacio Arce,Goalkeeper,08/02/1992 (34),€800k,1992,800.0,62,44,43,55
+Argentina,Torneo Apertura,Club Deportivo Riestra,23,Marino Arzamendia,Goalkeeper,19/01/1998 (28),€200k,1998,200.0,53,44,45,40
+Argentina,Torneo Apertura,Club Deportivo Riestra,12,Iván López,Goalkeeper,17/02/1996 (30),-,1996,55.0,45,32,40,38
+Argentina,Torneo Apertura,Club Deportivo Riestra,24,Facundo Miño,Centre-Back,16/10/1999 (26),€900k,1999,900.0,62,54,42,61
+Argentina,Torneo Apertura,Club Deportivo Riestra,22,Cristian Paz,Centre-Back,24/04/1995 (31),€500k,1995,500.0,59,41,47,54
+Argentina,Torneo Apertura,Club Deportivo Riestra,19,Juan Randazzo,Centre-Back,11/10/1994 (31),€300k,1994,300.0,56,39,52,62
+Argentina,Torneo Apertura,Club Deportivo Riestra,6,Ignacio Gariglio,Centre-Back,25/04/1998 (28),€275k,1998,275.0,55,36,36,56
+Argentina,Torneo Apertura,Club Deportivo Riestra,2,Carlos Quintana,Centre-Back,11/02/1988 (38),€75k,1988,75.0,47,43,39,61
+Argentina,Torneo Apertura,Club Deportivo Riestra,3,Eric Tovo,Centre-Back,06/03/1992 (34),€50k,1992,50.0,45,31,45,45
+Argentina,Torneo Apertura,Club Deportivo Riestra,4,Yeison Murillo,Centre-Back,15/11/1989 (36),€25k,1989,25.0,41,32,41,44
+Argentina,Torneo Apertura,Club Deportivo Riestra,5,Pedro Ramírez,Left-Back,04/04/2000 (26),€800k,2000,800.0,61,64,64,55
+Argentina,Torneo Apertura,Club Deportivo Riestra,13,Rodrigo Gallo,Left-Back,04/11/2000 (25),€250k,2000,250.0,54,53,49,43
+Argentina,Torneo Apertura,Club Deportivo Riestra,36,Mariano Bracamonte,Right-Back,24/04/1999 (27),€500k,1999,500.0,58,52,62,41
+Argentina,Torneo Apertura,Club Deportivo Riestra,15,Nicolás Sansotre,Right-Back,08/09/1993 (33),€300k,1993,300.0,56,62,42,44
+Argentina,Torneo Apertura,Club Deportivo Riestra,16,Nicolás Watson,Defensive Midfield,22/05/1998 (28),€600k,1998,600.0,60,48,60,59
+Argentina,Torneo Apertura,Club Deportivo Riestra,27,Yonatan Goitía,Defensive Midfield,08/02/1994 (32),€325k,1994,325.0,56,45,52,49
+Argentina,Torneo Apertura,Club Deportivo Riestra,14,Pablo Monje,Central Midfield,06/02/1997 (29),€600k,1997,600.0,60,51,59,48
+Argentina,Torneo Apertura,Club Deportivo Riestra,8,Milton Céliz,Central Midfield,25/07/1992 (34),€200k,1992,200.0,53,40,49,41
+Argentina,Torneo Apertura,Club Deportivo Riestra,10,Braian Sánchez,Attacking Midfield,11/06/1993 (33),€100k,1993,100.0,49,41,51,31
+Argentina,Torneo Apertura,Club Deportivo Riestra,31,Mauro Smarra,Attacking Midfield,30/04/1999 (27),€100k,1999,100.0,48,33,47,43
+Argentina,Torneo Apertura,Club Deportivo Riestra,20,Thiago Lauro,Attacking Midfield,24/05/2005 (21),€10k,2005,10.0,34,31,33,40
+Argentina,Torneo Apertura,Club Deportivo Riestra,-,Gonzalo Bravo,Attacking Midfield,18/05/1990 (36),-,1990,47.0,44,39,35,28
+Argentina,Torneo Apertura,Club Deportivo Riestra,17,Ángel Almada,Left Winger,21/09/2000 (26),€200k,2000,200.0,52,53,52,40
+Argentina,Torneo Apertura,Club Deportivo Riestra,35,Ángel Stringa,Left Winger,06/04/1996 (30),€100k,1996,100.0,48,43,56,38
+Argentina,Torneo Apertura,Club Deportivo Riestra,40,Gabriel Obredor,Right Winger,06/01/1997 (29),€175k,1997,175.0,52,59,57,40
+Argentina,Torneo Apertura,Club Deportivo Riestra,11,Alexander Díaz,Centre-Forward,22/03/2000 (26),€1.20m,2000,1200.0,64,50,50,68
+Argentina,Torneo Apertura,Club Deportivo Riestra,7,Antony Alonso,Centre-Forward,11/05/1998 (28),€1.00m,1998,1000.0,63,50,60,66
+Argentina,Torneo Apertura,Club Deportivo Riestra,21,Tomás González,Centre-Forward,18/05/2003 (23),€500k,2003,500.0,58,46,54,62
+Argentina,Torneo Apertura,Club Deportivo Riestra,9,Nicolás Benegas,Centre-Forward,01/03/1996 (30),€450k,1996,450.0,58,45,50,56
+Argentina,Torneo Apertura,Club Deportivo Riestra,29,Agustín Graneros,Centre-Forward,28/04/1996 (30),€450k,1996,450.0,58,54,50,55
+Argentina,Torneo Apertura,Club Deportivo Riestra,32,Gonzalo Flores,Centre-Forward,22/02/2002 (24),€200k,2002,200.0,52,44,54,47

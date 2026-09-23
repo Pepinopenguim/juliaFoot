@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Apertura,CA Boston River,1,Bruno Antúnez,Goalkeeper,31/01/2003 (23),€500k,2003,500.0,58,41,50,51
+Uruguay,Liga AUF Apertura,CA Boston River,12,Juan González,Goalkeeper,10/07/1993 (33),€100k,1993,100.0,49,34,34,57
+Uruguay,Liga AUF Apertura,CA Boston River,23,Mateo Rivero,Centre-Back,22/09/2004 (22),€600k,2004,600.0,59,38,55,70
+Uruguay,Liga AUF Apertura,CA Boston River,4,Ignacio Fernandez,Centre-Back,11/12/2008 (17),€350k,2008,350.0,53,47,48,43
+Uruguay,Liga AUF Apertura,CA Boston River,3,Marco Mancebo,Centre-Back,02/05/2001 (25),€250k,2001,250.0,54,41,53,56
+Uruguay,Liga AUF Apertura,CA Boston River,25,Agustín Aguirre,Centre-Back,01/01/2004 (22),€150k,2004,150.0,50,36,43,57
+Uruguay,Liga AUF Apertura,CA Boston River,30,Martín González,Centre-Back,03/06/1994 (32),€150k,1994,150.0,51,47,42,47
+Uruguay,Liga AUF Apertura,CA Boston River,22,Fredy Martínez,Left-Back,01/05/2001 (25),€450k,2001,450.0,57,50,37,41
+Uruguay,Liga AUF Apertura,CA Boston River,24,Jairo O'Neil,Left-Back,31/07/2001 (25),€250k,2001,250.0,54,50,47,48
+Uruguay,Liga AUF Apertura,CA Boston River,6,Facundo Saravia,Left-Back,09/09/2002 (24),€75k,2002,75.0,46,51,26,38
+Uruguay,Liga AUF Apertura,CA Boston River,15,Lautaro Vázquez,Right-Back,07/05/2006 (20),€300k,2006,300.0,53,55,52,39
+Uruguay,Liga AUF Apertura,CA Boston River,31,Juan Acosta,Right-Back,11/11/1993 (32),€250k,1993,250.0,54,61,60,31
+Uruguay,Liga AUF Apertura,CA Boston River,-,Kevin Rodríguez,Right-Back,29/10/2005 (20),€200k,2005,200.0,51,50,39,50
+Uruguay,Liga AUF Apertura,CA Boston River,5,Rodrigo Saravia,Defensive Midfield,17/08/2000 (26),€700k,2000,700.0,60,51,63,55
+Uruguay,Liga AUF Apertura,CA Boston River,17,Marco Oroná,Defensive Midfield,06/08/2005 (21),€100k,2005,100.0,47,43,42,44
+Uruguay,Liga AUF Apertura,CA Boston River,10,Agustín Amado,Central Midfield,06/02/2001 (25),€450k,2001,450.0,57,48,59,55
+Uruguay,Liga AUF Apertura,CA Boston River,11,Gastón Ramírez,Central Midfield,02/12/1990 (35),€50k,1990,50.0,45,47,45,37
+Uruguay,Liga AUF Apertura,CA Boston River,26,Facundo Muñoa,Attacking Midfield,11/06/2004 (22),€500k,2004,500.0,57,49,58,40
+Uruguay,Liga AUF Apertura,CA Boston River,32,Yair González,Attacking Midfield,21/03/2002 (24),€450k,2002,450.0,57,44,56,48
+Uruguay,Liga AUF Apertura,CA Boston River,21,Franco Pérez,Left Winger,01/08/2001 (25),€200k,2001,200.0,52,53,54,26
+Uruguay,Liga AUF Apertura,CA Boston River,43,Facundo Valdez,Left Winger,10/04/2006 (20),€200k,2006,200.0,51,43,51,43
+Uruguay,Liga AUF Apertura,CA Boston River,8,Leo Suárez,Right Winger,30/03/1996 (30),€1.00m,1996,1000.0,63,67,64,53
+Uruguay,Liga AUF Apertura,CA Boston River,16,Leandro Suhr,Right Winger,24/09/1997 (28),€450k,1997,450.0,58,63,50,48
+Uruguay,Liga AUF Apertura,CA Boston River,13,Facundo Aristegui,Right Winger,03/11/2007 (18),€200k,2007,200.0,50,52,46,42
+Uruguay,Liga AUF Apertura,CA Boston River,9,Francisco Bonfiglio,Centre-Forward,02/01/2002 (24),€450k,2002,450.0,57,46,68,56
+Uruguay,Liga AUF Apertura,CA Boston River,20,Felipe Avenatti,Centre-Forward,26/04/1993 (33),€250k,1993,250.0,54,53,44,49
+Uruguay,Liga AUF Apertura,CA Boston River,27,Nicolás Siri,Centre-Forward,17/04/2004 (22),€250k,2004,250.0,53,32,53,54
+Uruguay,Liga AUF Apertura,CA Boston River,7,Facundo Rodríguez,Centre-Forward,20/08/1995 (31),€150k,1995,150.0,51,43,52,49

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Eredivisie,SC Heerenveen,22,Bernt Klaverboer,Goalkeeper,26/09/2005 (20),€3.00m,2005,3000.0,69,51,56,77
+Netherlands,Eredivisie,SC Heerenveen,44,Andries Noppert,Goalkeeper,07/04/1994 (32),€300k,1994,300.0,56,45,51,45
+Netherlands,Eredivisie,SC Heerenveen,-,Sten Kremers,Goalkeeper,16/02/2004 (22),€50k,2004,50.0,43,34,25,48
+Netherlands,Eredivisie,SC Heerenveen,30,Timo Schreuder,Goalkeeper,25/09/2006 (19),-,2006,103.0,47,33,41,46
+Netherlands,Eredivisie,SC Heerenveen,3,Maas Willemsen,Centre-Back,29/04/2003 (23),€4.50m,2003,4500.0,72,57,59,65
+Netherlands,Eredivisie,SC Heerenveen,2,Mees Hilgers,Centre-Back,13/05/2001 (25),€3.00m,2001,3000.0,70,56,54,71
+Netherlands,Eredivisie,SC Heerenveen,4,Sam Kersten,Centre-Back,30/01/1998 (28),€2.00m,1998,2000.0,68,53,55,69
+Netherlands,Eredivisie,SC Heerenveen,28,Hristiyan Petrov,Centre-Back,24/06/2002 (24),€500k,2002,500.0,58,39,50,56
+Netherlands,Eredivisie,SC Heerenveen,19,Vasilios Zagaritis,Left-Back,04/05/2001 (25),€3.00m,2001,3000.0,70,77,58,53
+Netherlands,Eredivisie,SC Heerenveen,23,Darling Bladi,Left-Back,11/06/2004 (22),€300k,2004,300.0,54,51,50,42
+Netherlands,Eredivisie,SC Heerenveen,45,Oliver Braude,Right-Back,21/02/2004 (22),€5.00m,2004,5000.0,73,74,71,55
+Netherlands,Eredivisie,SC Heerenveen,13,Mats Egbring,Right-Back,17/09/2006 (20),€300k,2006,300.0,53,50,50,52
+Netherlands,Eredivisie,SC Heerenveen,41,Jimte Scholten,Right-Back,09/03/2006 (20),-,2006,116.0,47,47,45,38
+Netherlands,Eredivisie,SC Heerenveen,6,Dirk Proper,Defensive Midfield,24/02/2002 (24),€1.50m,2002,1500.0,65,36,61,71
+Netherlands,Eredivisie,SC Heerenveen,16,Marcus Linday,Central Midfield,02/06/2003 (23),€5.00m,2003,5000.0,73,64,75,70
+Netherlands,Eredivisie,SC Heerenveen,36,Nolhan Courtens,Central Midfield,20/12/2006 (19),€150k,2006,150.0,49,46,53,44
+Netherlands,Eredivisie,SC Heerenveen,10,Ringo Meerveld,Attacking Midfield,21/12/2002 (23),€5.00m,2002,5000.0,73,70,74,56
+Netherlands,Eredivisie,SC Heerenveen,14,Levi Smans,Attacking Midfield,25/03/2003 (23),€1.50m,2003,1500.0,65,62,72,51
+Netherlands,Eredivisie,SC Heerenveen,7,Maxence Rivera,Left Winger,30/05/2002 (24),€3.00m,2002,3000.0,70,69,64,44
+Netherlands,Eredivisie,SC Heerenveen,21,Marko Farji,Left Winger,16/03/2004 (22),€1.70m,2004,1700.0,65,73,57,51
+Netherlands,Eredivisie,SC Heerenveen,11,Luca Oyen,Left Winger,14/03/2003 (23),€900k,2003,900.0,62,69,63,51
+Netherlands,Eredivisie,SC Heerenveen,20,Jacob Trenskow,Right Winger,26/11/2000 (25),€7.50m,2000,7500.0,76,73,70,61
+Netherlands,Eredivisie,SC Heerenveen,47,Kirayno Schaken,Right Winger,08/08/2008 (18),-,2008,91.0,45,34,48,39
+Netherlands,Eredivisie,SC Heerenveen,9,Dylan Vente,Centre-Forward,09/05/1999 (27),€2.50m,1999,2500.0,69,52,64,71
+Netherlands,Eredivisie,SC Heerenveen,29,Lanroy Machine,Centre-Forward,13/10/2005 (20),€1.50m,2005,1500.0,64,45,63,59
+Netherlands,Eredivisie,SC Heerenveen,17,Roberts Uldrikis,Centre-Forward,03/04/1998 (28),€500k,1998,500.0,58,46,56,62

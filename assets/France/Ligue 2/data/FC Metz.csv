@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 2,FC Metz,1,Jonathan Fischer,Goalkeeper,09/11/2001 (24),€2.00m,2001,2000.0,67,49,58,66
+France,Ligue 2,FC Metz,61,Pape Sy,Goalkeeper,02/05/1997 (29),€600k,1997,600.0,60,39,42,55
+France,Ligue 2,FC Metz,40,Ousmane Ba,Goalkeeper,06/06/2002 (24),€100k,2002,100.0,48,37,50,51
+France,Ligue 2,FC Metz,5,Jean Ruiz,Centre-Back,06/04/1998 (28),€1.20m,1998,1200.0,64,52,52,54
+France,Ligue 2,FC Metz,42,Cristian Devenish,Centre-Back,25/01/2001 (25),€1.20m,2001,1200.0,64,43,43,64
+France,Ligue 2,FC Metz,4,Michel Mboula,Centre-Back,30/04/2003 (23),€900k,2003,900.0,62,55,46,56
+France,Ligue 2,FC Metz,98,Idris Mohamed,Centre-Back,25/11/2003 (22),€500k,2003,500.0,58,42,41,65
+France,Ligue 2,FC Metz,3,Florian Miguel,Left-Back,01/09/1996 (30),€1.00m,1996,1000.0,63,64,61,40
+France,Ligue 2,FC Metz,70,Bouna Sarr,Right-Back,31/01/1992 (34),€350k,1992,350.0,57,64,52,39
+France,Ligue 2,FC Metz,2,Maxime Colin,Right-Back,15/11/1991 (34),€250k,1991,250.0,55,53,50,41
+France,Ligue 2,FC Metz,12,Alpha Touré,Defensive Midfield,25/01/2006 (20),€4.00m,2006,4000.0,70,58,68,61
+France,Ligue 2,FC Metz,6,Nampalys Mendy,Defensive Midfield,23/06/1992 (34),€700k,1992,700.0,61,44,55,56
+France,Ligue 2,FC Metz,-,Alassane Sy,Defensive Midfield,02/02/2005 (21),€250k,2005,250.0,53,40,55,58
+France,Ligue 2,FC Metz,18,Believe Munongo,Central Midfield,23/11/2009 (16),€10.00m,2009,10000.0,76,66,79,63
+France,Ligue 2,FC Metz,8,Jessy Deminguet,Central Midfield,07/01/1998 (28),€2.00m,1998,2000.0,68,54,74,58
+France,Ligue 2,FC Metz,10,Téji Savanier,Attacking Midfield,22/12/1991 (34),€1.00m,1991,1000.0,64,60,57,56
+France,Ligue 2,FC Metz,9,Giorgi Abuashvili,Left Winger,08/02/2003 (23),€1.50m,2003,1500.0,65,57,58,46
+France,Ligue 2,FC Metz,21,Jahyann Pandore,Left Winger,25/11/2007 (18),€1.00m,2007,1000.0,61,54,62,50
+France,Ligue 2,FC Metz,38,Hamza Kadamani,Left Winger,13/09/2009 (17),€1.00m,2009,1000.0,60,65,56,36
+France,Ligue 2,FC Metz,19,Morgan Bokele,Left Winger,13/03/2004 (22),€900k,2004,900.0,61,59,55,52
+France,Ligue 2,FC Metz,29,Édouard Soumah-Abbad,Left Winger,31/03/2003 (23),€500k,2003,500.0,58,64,56,46
+France,Ligue 2,FC Metz,11,Pape Moussa Fall,Centre-Forward,04/07/2004 (22),€9.00m,2004,9000.0,77,63,71,79
+France,Ligue 2,FC Metz,22,Nathan Mbala,Centre-Forward,19/02/2008 (18),€4.50m,2008,4500.0,70,62,67,69
+France,Ligue 2,FC Metz,7,Ibou Sané,Centre-Forward,28/03/2005 (21),€800k,2005,800.0,60,58,48,57
+France,Ligue 2,FC Metz,33,Abdourahmane Mbodji,Centre-Forward,22/04/2008 (18),€700k,2008,700.0,58,48,52,63
+France,Ligue 2,FC Metz,17,Joseph Mangondo,Centre-Forward,06/08/2005 (21),€50k,2005,50.0,43,40,40,43

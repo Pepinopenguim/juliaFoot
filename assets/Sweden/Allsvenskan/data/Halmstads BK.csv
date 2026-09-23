@@ -1,0 +1,22 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,Halmstads BK,1,Tim Rönning,Goalkeeper,15/02/1999 (27),€400k,1999,400.0,57,42,54,57
+Sweden,Allsvenskan,Halmstads BK,3,Gabriel Wallentin,Centre-Back,03/04/2001 (25),€350k,2001,350.0,56,52,43,43
+Sweden,Allsvenskan,Halmstads BK,16,Erko Tougjas,Centre-Back,05/07/2003 (23),€350k,2003,350.0,56,44,37,50
+Sweden,Allsvenskan,Halmstads BK,4,Filip Schyberg,Centre-Back,10/03/1999 (27),€325k,1999,325.0,56,39,24,54
+Sweden,Allsvenskan,Halmstads BK,5,Pascal Gregor,Centre-Back,18/02/1994 (32),€300k,1994,300.0,56,28,37,59
+Sweden,Allsvenskan,Halmstads BK,19,Rami Kaib,Left-Back,08/05/1997 (29),€250k,1997,250.0,54,47,43,41
+Sweden,Allsvenskan,Halmstads BK,17,André Boman,Right-Back,15/11/2001 (24),€600k,2001,600.0,59,57,48,51
+Sweden,Allsvenskan,Halmstads BK,8,Niilo Mäenpää,Defensive Midfield,14/01/1998 (28),€200k,1998,200.0,53,40,45,57
+Sweden,Allsvenskan,Halmstads BK,28,Tom Trybull,Defensive Midfield,09/03/1993 (33),€100k,1993,100.0,49,39,48,50
+Sweden,Allsvenskan,Halmstads BK,31,Iddrisu Moro,Defensive Midfield,02/02/2006 (20),-,2006,90.0,46,45,36,45
+Sweden,Allsvenskan,Halmstads BK,27,Rocco Ascone,Central Midfield,12/09/2003 (23),€600k,2003,600.0,59,54,55,50
+Sweden,Allsvenskan,Halmstads BK,25,Aleksander Damnjanovic Nilsson,Central Midfield,05/09/2002 (24),€300k,2002,300.0,55,46,57,50
+Sweden,Allsvenskan,Halmstads BK,6,Joel Allansson,Central Midfield,03/11/1992 (33),€175k,1992,175.0,52,38,55,47
+Sweden,Allsvenskan,Halmstads BK,14,Hussein Carneil,Attacking Midfield,09/05/2003 (23),€225k,2003,225.0,53,48,61,40
+Sweden,Allsvenskan,Halmstads BK,23,Ajdin Zeljković,Left Winger,26/12/1997 (28),€600k,1997,600.0,60,67,52,45
+Sweden,Allsvenskan,Halmstads BK,33,Oliver Kapsimalis,Left Winger,20/06/2007 (19),€125k,2007,125.0,47,49,34,35
+Sweden,Allsvenskan,Halmstads BK,29,Ludvig Arvidsson,Right Winger,17/05/2008 (18),€2.00m,2008,2000.0,65,63,62,48
+Sweden,Allsvenskan,Halmstads BK,21,Joel Nilsson,Right Winger,11/07/1994 (32),€200k,1994,200.0,53,50,56,42
+Sweden,Allsvenskan,Halmstads BK,9,Omar Faraj,Centre-Forward,09/03/2002 (24),€650k,2002,650.0,60,57,62,58
+Sweden,Allsvenskan,Halmstads BK,18,Malte Persson,Centre-Forward,02/07/2006 (20),€500k,2006,500.0,57,48,52,58
+Sweden,Allsvenskan,Halmstads BK,19,Marvin Illary,Striker,17/10/2006 (19),€200k,2006,200.0,51,40,45,57

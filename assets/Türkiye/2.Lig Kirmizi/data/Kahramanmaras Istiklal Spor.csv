@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,44,Enes Ali Oral,Goalkeeper,02/04/2008 (18),€200k,2008,200.0,50,37,44,53
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,1,Yavuz Aygün,Goalkeeper,27/06/1996 (30),€75k,1996,75.0,47,39,37,45
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,13,Tunay Meral,Goalkeeper,16/06/1995 (31),-,1995,71.0,47,36,35,46
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,-,Halil İbrahim Kutu,Goalkeeper,01/11/2007 (18),-,2007,118.0,47,39,40,50
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,5,Alpay Çelebi,Centre-Back,04/04/1999 (27),€175k,1999,175.0,52,41,46,57
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,15,Berk Taşkın,Centre-Back,28/11/1997 (28),€125k,1997,125.0,50,39,43,45
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,4,Emir Kayacık,Centre-Back,27/02/2006 (20),€25k,2006,25.0,39,37,34,34
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,33,Alpaslan Öztürk,Centre-Back,16/07/1993 (33),€25k,1993,25.0,41,29,32,57
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,-,Yunus Emre Kılıç,Centre-Back,01/01/2008 (18),-,2008,117.0,47,25,35,41
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,74,Talha Yünkuş,Left-Back,08/01/1998 (28),€100k,1998,100.0,48,49,43,38
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,3,Cenk Doğan,Left-Back,20/03/1998 (28),€50k,1998,50.0,44,35,35,34
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,-,Mert Çevikaslan,Left-Back,27/11/2007 (18),€10k,2007,10.0,33,30,34,19
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,66,Oğuzhan Yılmaz,Right-Back,02/07/2006 (20),€375k,2006,375.0,55,47,44,37
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,77,Enes Yılmaz,Right-Back,05/01/1995 (31),€125k,1995,125.0,50,41,39,56
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,41,Sefa Narin,Defensive Midfield,06/04/1994 (32),€100k,1994,100.0,49,37,42,39
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,21,Bünyamin Yürür,Defensive Midfield,13/05/1997 (29),€75k,1997,75.0,47,41,50,47
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,-,Muhammet Gökmen Öztürk,Defensive Midfield,06/01/2005 (21),-,2005,117.0,48,36,46,42
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,49,Muhammet İmre,Central Midfield,24/01/2005 (21),€150k,2005,150.0,49,48,52,28
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,46,Ramazan Kaplan,Central Midfield,19/07/2005 (21),€25k,2005,25.0,39,43,33,35
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,-,Tarık Yalçın,Central Midfield,24/07/2006 (20),€10k,2006,10.0,34,27,36,24
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,14,Yusuf İnci,Attacking Midfield,01/02/2005 (21),-,2005,130.0,49,34,52,36
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,23,Berkan Firat,Attacking Midfield,01/12/1998 (27),-,1998,111.0,49,41,40,34
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,7,Taner Gümüş,Left Winger,26/04/2001 (25),€200k,2001,200.0,52,57,44,33
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,10,Mert Miraç Altıntaş,Left Winger,13/11/2001 (24),€150k,2001,150.0,50,47,51,37
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,40,Ömer Kuşan,Left Winger,29/08/1999 (27),€125k,1999,125.0,50,58,53,32
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,67,Tümer Oruç,Right Winger,20/04/2006 (20),-,2006,62.0,44,39,39,37
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,12,Görkem Bitin,Centre-Forward,22/06/1998 (28),€250k,1998,250.0,54,46,44,55
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,17,Yasin Abdioğlu,Centre-Forward,18/02/1996 (30),€175k,1996,175.0,52,36,44,49
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,11,İbrahim Halil Talay,Centre-Forward,15/11/1998 (27),€150k,1998,150.0,51,43,42,54
+Türkiye,2.Lig Kirmizi,Kahramanmaras Istiklal Spor,-,Sinan Akaydın,Centre-Forward,01/03/1994 (32),-,1994,74.0,47,43,35,42

@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,SuperLiga,Universitatea Craiova,90,Răzvan Sava,Goalkeeper,21/06/2002 (24),€2.50m,2002,2500.0,69,44,63,64
+Romania,SuperLiga,Universitatea Craiova,21,Laurențiu Popescu,Goalkeeper,18/01/1997 (29),€1.40m,1997,1400.0,65,58,55,69
+Romania,SuperLiga,Universitatea Craiova,77,Pavlo Isenko,Goalkeeper,21/07/2003 (23),€1.00m,2003,1000.0,62,46,46,65
+Romania,SuperLiga,Universitatea Craiova,1,Alexandru Maxim,Goalkeeper,23/01/2007 (19),€250k,2007,250.0,52,34,39,58
+Romania,SuperLiga,Universitatea Craiova,3,Oleksandr Romanchuk,Centre-Back,16/12/1999 (26),€2.50m,1999,2500.0,69,50,44,77
+Romania,SuperLiga,Universitatea Craiova,6,Vladimir Screciu,Centre-Back,13/01/2000 (26),€2.50m,2000,2500.0,69,47,55,64
+Romania,SuperLiga,Universitatea Craiova,28,Adrian Rus,Centre-Back,18/03/1996 (30),€1.20m,1996,1200.0,64,49,52,65
+Romania,SuperLiga,Universitatea Craiova,24,Nikola Stevanovic,Centre-Back,13/09/1998 (28),€1.00m,1998,1000.0,63,50,62,57
+Romania,SuperLiga,Universitatea Craiova,5,Baptiste Roux,Centre-Back,26/11/1999 (26),€800k,1999,800.0,61,57,44,64
+Romania,SuperLiga,Universitatea Craiova,11,Nicușor Bancu,Left-Back,18/09/1992 (34),€900k,1992,900.0,63,54,55,49
+Romania,SuperLiga,Universitatea Craiova,31,Ronaldo Webster,Left-Back,04/07/2001 (25),€600k,2001,600.0,59,62,49,48
+Romania,SuperLiga,Universitatea Craiova,8,Tudor Băluță,Defensive Midfield,27/03/1999 (27),€1.70m,1999,1700.0,66,39,53,62
+Romania,SuperLiga,Universitatea Craiova,16,João Lameira,Defensive Midfield,19/04/1999 (27),€800k,1999,800.0,61,44,54,52
+Romania,SuperLiga,Universitatea Craiova,4,Alexandru Crețu,Defensive Midfield,24/04/1992 (34),€350k,1992,350.0,57,37,58,54
+Romania,SuperLiga,Universitatea Craiova,20,Alexandru Cicâldău,Central Midfield,08/07/1997 (29),€2.50m,1997,2500.0,69,52,69,52
+Romania,SuperLiga,Universitatea Craiova,23,Samuel Teles,Central Midfield,28/02/1997 (29),€1.00m,1997,1000.0,63,55,61,58
+Romania,SuperLiga,Universitatea Craiova,17,Carlos Mora,Right Midfield,18/03/2001 (25),€2.00m,2001,2000.0,67,59,61,55
+Romania,SuperLiga,Universitatea Craiova,10,Ștefan Baiaram,Left Winger,31/12/2002 (23),€5.00m,2002,5000.0,73,71,70,59
+Romania,SuperLiga,Universitatea Craiova,19,Heri Tavares,Left Winger,19/02/1997 (29),€750k,1997,750.0,61,61,61,52
+Romania,SuperLiga,Universitatea Craiova,29,Luca Băsceanu,Left Winger,17/05/2006 (20),€600k,2006,600.0,58,50,51,54
+Romania,SuperLiga,Universitatea Craiova,14,Alexandru Iamandache,Left Winger,14/09/1999 (27),€100k,1999,100.0,48,55,42,45
+Romania,SuperLiga,Universitatea Craiova,30,David Matei,Right Winger,19/07/2006 (20),€1.70m,2006,1700.0,65,67,62,50
+Romania,SuperLiga,Universitatea Craiova,12,Monday Etim,Right Winger,04/12/1998 (27),€700k,1998,700.0,61,65,65,48
+Romania,SuperLiga,Universitatea Craiova,18,Mihnea Rădulescu,Right Winger,17/09/2005 (21),€500k,2005,500.0,57,69,54,46
+Romania,SuperLiga,Universitatea Craiova,9,Assad Al-Hamlawi,Centre-Forward,27/10/2000 (25),€2.00m,2000,2000.0,67,65,55,73
+Romania,SuperLiga,Universitatea Craiova,22,Simon Elisor,Centre-Forward,22/07/1999 (27),€1.50m,1999,1500.0,66,57,58,63
+Romania,SuperLiga,Universitatea Craiova,7,Steven Nsimba,Centre-Forward,31/05/1996 (30),€1.00m,1996,1000.0,63,43,57,62
+Romania,SuperLiga,Universitatea Craiova,-,David Barbu,Centre-Forward,26/06/2006 (20),€200k,2006,200.0,51,41,46,44

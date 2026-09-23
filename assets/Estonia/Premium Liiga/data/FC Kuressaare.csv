@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Estonia,Premium Liiga,FC Kuressaare,31,Karl-Romet Nomm,Goalkeeper,04/01/1998 (28),€150k,1998,150.0,51,29,43,51
+Estonia,Premium Liiga,FC Kuressaare,22,Sander Ristna,Goalkeeper,28/10/2008 (17),-,2008,48.0,41,25,36,49
+Estonia,Premium Liiga,FC Kuressaare,68,Johann Vahermägi,Centre-Back,22/10/2006 (19),€50k,2006,50.0,42,31,19,47
+Estonia,Premium Liiga,FC Kuressaare,14,Joosep Kobin,Centre-Back,17/09/2004 (22),€25k,2004,25.0,39,35,26,31
+Estonia,Premium Liiga,FC Kuressaare,18,Mikhail Dzemesjuk,Centre-Back,08/07/2008 (18),€25k,2008,25.0,38,39,37,31
+Estonia,Premium Liiga,FC Kuressaare,36,Rico Piil,Centre-Back,18/05/2006 (20),€25k,2006,25.0,39,36,27,42
+Estonia,Premium Liiga,FC Kuressaare,44,Oscar Joost,Centre-Back,08/08/2007 (19),-,2007,60.0,43,37,32,50
+Estonia,Premium Liiga,FC Kuressaare,58,Alexander Medvedev,Centre-Back,03/10/2008 (17),-,2008,51.0,42,30,33,44
+Estonia,Premium Liiga,FC Kuressaare,21,Marco Lukka,Left-Back,04/12/1996 (29),€150k,1996,150.0,51,49,43,41
+Estonia,Premium Liiga,FC Kuressaare,27,Sten Prunn,Right-Back,07/06/2005 (21),€75k,2005,75.0,45,43,31,47
+Estonia,Premium Liiga,FC Kuressaare,23,Rasmus Saar,Right-Back,02/03/2000 (26),€50k,2000,50.0,44,38,27,37
+Estonia,Premium Liiga,FC Kuressaare,70,Joonas Vahermägi,Right-Back,26/04/2003 (23),€25k,2003,25.0,40,35,42,36
+Estonia,Premium Liiga,FC Kuressaare,37,Markus Leivategija,Defensive Midfield,24/04/2006 (20),€75k,2006,75.0,45,34,38,45
+Estonia,Premium Liiga,FC Kuressaare,8,Deivid Andreas,Central Midfield,01/06/2002 (24),€150k,2002,150.0,50,40,57,35
+Estonia,Premium Liiga,FC Kuressaare,9,Aleksander Svedovski,Central Midfield,26/11/2004 (21),€100k,2004,100.0,47,40,46,46
+Estonia,Premium Liiga,FC Kuressaare,5,Sander Sinilaid,Central Midfield,07/10/1990 (35),€50k,1990,50.0,45,35,37,42
+Estonia,Premium Liiga,FC Kuressaare,80,Rando Tarkmeel,Right Midfield,23/05/2004 (22),€10k,2004,10.0,34,35,38,34
+Estonia,Premium Liiga,FC Kuressaare,28,Roland Lukas,Attacking Midfield,28/06/2006 (20),€10k,2006,10.0,34,20,32,23
+Estonia,Premium Liiga,FC Kuressaare,7,Rasmus Talu,Left Winger,27/07/2007 (19),€50k,2007,50.0,42,49,30,29
+Estonia,Premium Liiga,FC Kuressaare,11,Taavi Jürisoo,Right Winger,23/05/2005 (21),€150k,2005,150.0,49,44,50,32
+Estonia,Premium Liiga,FC Kuressaare,77,Jevgeni Demidov,Right Winger,11/02/2000 (26),€75k,2000,75.0,46,40,41,30
+Estonia,Premium Liiga,FC Kuressaare,10,Andero Kivi,Centre-Forward,07/11/2003 (22),€150k,2003,150.0,50,34,45,53
+Estonia,Premium Liiga,FC Kuressaare,17,Gregor Roivassepp,Centre-Forward,25/04/2006 (20),€50k,2006,50.0,42,28,35,40
+Estonia,Premium Liiga,FC Kuressaare,13,Aston Visse,Centre-Forward,14/02/2009 (17),€25k,2009,25.0,38,33,28,40

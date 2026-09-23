@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Bundesliga,Bayern Munich,40,Jonas Urbig,Goalkeeper,08/08/2003 (23),€18.00m,2003,18000.0,82,63,71,87
+Germany,Bundesliga,Bayern Munich,1,Manuel Neuer,Goalkeeper,27/03/1986 (40),€4.00m,1986,4000.0,73,51,52,75
+Germany,Bundesliga,Bayern Munich,26,Sven Ulreich,Goalkeeper,03/08/1988 (38),€500k,1988,500.0,59,36,43,64
+Germany,Bundesliga,Bayern Munich,2,Dayot Upamecano,Centre-Back,27/10/1998 (27),€75.00m,1998,75000.0,93,77,74,95
+Germany,Bundesliga,Bayern Munich,4,Jonathan Tah,Centre-Back,11/02/1996 (30),€28.00m,1996,28000.0,86,59,55,86
+Germany,Bundesliga,Bayern Munich,3,Min-jae Kim,Centre-Back,15/11/1996 (29),€20.00m,1996,20000.0,84,68,66,86
+Germany,Bundesliga,Bayern Munich,21,Hiroki Ito,Centre-Back,12/05/1999 (27),€18.00m,1999,18000.0,83,69,56,86
+Germany,Bundesliga,Bayern Munich,11,Nathaniel Brown,Left-Back,16/06/2003 (23),€50.00m,2003,50000.0,89,83,85,74
+Germany,Bundesliga,Bayern Munich,19,Alphonso Davies,Left-Back,02/11/2000 (25),€40.00m,2000,40000.0,88,85,81,73
+Germany,Bundesliga,Bayern Munich,44,Josip Stanisic,Right-Back,02/04/2000 (26),€40.00m,2000,40000.0,88,90,85,83
+Germany,Bundesliga,Bayern Munich,27,Konrad Laimer,Right-Back,27/05/1997 (29),€32.00m,1997,32000.0,87,81,77,76
+Germany,Bundesliga,Bayern Munich,23,Sacha Boey,Right-Back,13/09/2000 (26),€10.00m,2000,10000.0,78,76,73,70
+Germany,Bundesliga,Bayern Munich,45,Aleksandar Pavlovic,Defensive Midfield,03/05/2004 (22),€90.00m,2004,90000.0,93,76,81,91
+Germany,Bundesliga,Bayern Munich,6,Joshua Kimmich,Defensive Midfield,08/02/1995 (31),€35.00m,1995,35000.0,88,66,86,85
+Germany,Bundesliga,Bayern Munich,8,Tom Bischof,Central Midfield,28/06/2005 (21),€40.00m,2005,40000.0,87,69,86,82
+Germany,Bundesliga,Bayern Munich,39,Bara Sapoko Ndiaye,Central Midfield,31/12/2007 (18),€4.00m,2007,4000.0,70,63,74,69
+Germany,Bundesliga,Bayern Munich,10,Jamal Musiala,Attacking Midfield,26/02/2003 (23),€100.00m,2003,100000.0,94,78,86,67
+Germany,Bundesliga,Bayern Munich,42,Lennart Karl,Attacking Midfield,22/02/2008 (18),€60.00m,2008,60000.0,88,78,91,72
+Germany,Bundesliga,Bayern Munich,34,Ismael Saibari,Attacking Midfield,28/01/2001 (25),€55.00m,2001,55000.0,90,78,88,69
+Germany,Bundesliga,Bayern Munich,14,Luis Díaz,Left Winger,13/01/1997 (29),€70.00m,1997,70000.0,93,97,86,69
+Germany,Bundesliga,Bayern Munich,17,Michael Olise,Right Winger,12/12/2001 (24),€170.00m,2001,170000.0,99,94,94,74
+Germany,Bundesliga,Bayern Munich,7,Serge Gnabry,Second Striker,14/07/1995 (31),€18.00m,1995,18000.0,83,84,80,69
+Germany,Bundesliga,Bayern Munich,9,Harry Kane,Centre-Forward,28/07/1993 (33),€60.00m,1993,60000.0,92,68,80,90

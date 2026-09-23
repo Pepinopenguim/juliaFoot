@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,1,Pedro Morisco,Goalkeeper,10/01/2004 (22),€5.00m,2004,5000.0,73,42,57,76
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,22,Pedro Rangel,Goalkeeper,29/06/2000 (26),€1.00m,2000,1000.0,63,42,40,57
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,13,Keiller,Goalkeeper,29/10/1996 (29),€500k,1996,500.0,59,41,47,53
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,67,Benassi,Goalkeeper,17/12/2003 (22),€50k,2003,50.0,44,21,26,33
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,55,Jacy,Centre-Back,11/07/1997 (29),€2.50m,1997,2500.0,69,56,55,67
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,23,Tiago Cóser,Centre-Back,16/01/2004 (22),€1.50m,2004,1500.0,65,59,53,62
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,3,Maicon,Centre-Back,14/09/1988 (38),€100k,1988,100.0,49,38,41,44
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,4,Rodrigo Moledo,Centre-Back,27/10/1987 (38),€100k,1987,100.0,49,39,30,49
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,21,Thiago Santos,Centre-Back,05/09/1989 (37),€100k,1989,100.0,49,44,32,54
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,6,Felipe Jonatan,Left-Back,15/02/1998 (28),€2.00m,1998,2000.0,68,62,63,62
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,66,Rodrigo Gelado,Left-Back,28/09/2003 (22),€300k,2003,300.0,55,52,47,46
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,26,Bruno Melo,Left-Back,26/10/1992 (33),€250k,1992,250.0,55,54,51,45
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,44,JP Chermont,Right-Back,18/01/2006 (20),€4.00m,2006,4000.0,70,67,61,56
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,14,Fabricio Bustos,Right-Back,28/04/1996 (30),€1.80m,1996,1800.0,67,70,53,60
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,2,Tinga,Right-Back,01/09/1993 (33),€450k,1993,450.0,58,54,50,49
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,5,Nicolás Fonseca,Defensive Midfield,19/10/1998 (27),€3.00m,1998,3000.0,70,61,66,67
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,25,Richard,Defensive Midfield,18/02/1994 (32),€500k,1994,500.0,59,55,55,54
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,19,Sebastián Gómez,Central Midfield,03/06/1996 (30),€1.80m,1996,1800.0,67,60,76,57
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,36,Vini Paulista,Central Midfield,22/03/2001 (25),€1.00m,2001,1000.0,63,44,63,52
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,39,Gustavo,Attacking Midfield,11/09/2002 (24),€500k,2002,500.0,58,62,68,53
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,10,Josué,Attacking Midfield,17/09/1990 (36),€350k,1990,350.0,57,49,62,38
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,7,Joaquín Lavega,Left Winger,03/02/2005 (21),€4.00m,2005,4000.0,71,73,69,55
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,77,Breno Lopes,Left Winger,24/01/1996 (30),€3.00m,1996,3000.0,71,79,72,57
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,17,Brian Ocampo,Left Winger,25/06/1999 (27),€1.00m,1999,1000.0,63,75,56,46
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,20,Keno,Left Winger,10/09/1989 (37),€300k,1989,300.0,56,56,49,48
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,11,Lucas Ronier,Right Winger,26/11/2004 (21),€6.00m,2004,6000.0,74,65,78,61
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,28,Fabinho,Right Winger,18/11/1999 (26),€1.00m,1999,1000.0,63,53,55,43
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,32,Pedro Rocha,Centre-Forward,01/10/1994 (31),€1.50m,1994,1500.0,66,54,60,66
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,78,Renato Marques,Centre-Forward,09/12/2003 (22),€1.00m,2003,1000.0,62,44,53,64
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,99,Rodrigo Rodrigues,Centre-Forward,18/06/1996 (30),€500k,1996,500.0,59,40,53,65
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,-,Éberth,Centre-Forward,19/06/2003 (23),€250k,2003,250.0,53,45,49,53
+Brazil,Campeonato Brasileiro Série A,Coritiba Foot Ball Club,18,Paulo Roberto,Centre-Forward,20/05/2005 (21),-,2005,114.0,48,37,42,52

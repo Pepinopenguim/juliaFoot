@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belgium,Jupiler Pro League,Union Saint-Gilloise,99,Hervé Koffi,Goalkeeper,16/10/1996 (29),€6.00m,1996,6000.0,75,62,63,78
+Belgium,Jupiler Pro League,Union Saint-Gilloise,1,Vic Chambaere,Goalkeeper,10/01/2003 (23),€700k,2003,700.0,60,29,42,62
+Belgium,Jupiler Pro League,Union Saint-Gilloise,18,Giorgi Kavlashvili,Goalkeeper,24/01/2007 (19),€100k,2007,100.0,46,34,33,55
+Belgium,Jupiler Pro League,Union Saint-Gilloise,71,Keo Boets,Goalkeeper,21/12/2003 (22),-,2003,78.0,46,33,33,42
+Belgium,Jupiler Pro League,Union Saint-Gilloise,5,Kevin Mac Allister,Centre-Back,07/11/1997 (28),€12.00m,1997,12000.0,80,74,67,90
+Belgium,Jupiler Pro League,Union Saint-Gilloise,26,Ross Sykes,Centre-Back,26/03/1999 (27),€4.50m,1999,4500.0,73,51,55,76
+Belgium,Jupiler Pro League,Union Saint-Gilloise,29,Massiré Sylla,Centre-Back,07/01/2005 (21),€800k,2005,800.0,60,44,43,79
+Belgium,Jupiler Pro League,Union Saint-Gilloise,55,Nikki Havenaar,Centre-Back,16/02/1995 (31),€500k,1995,500.0,59,45,49,72
+Belgium,Jupiler Pro League,Union Saint-Gilloise,4,Nohim Chibani,Centre-Back,06/10/2003 (22),€400k,2003,400.0,56,35,37,54
+Belgium,Jupiler Pro League,Union Saint-Gilloise,27,Louis Patris,Right-Back,07/06/2001 (25),€2.50m,2001,2500.0,69,69,58,58
+Belgium,Jupiler Pro League,Union Saint-Gilloise,21,Denzel De Roeve,Right-Back,10/08/2004 (22),€1.80m,2004,1800.0,66,71,54,50
+Belgium,Jupiler Pro League,Union Saint-Gilloise,80,Ondrej Kricfalusi,Defensive Midfield,09/03/2004 (22),€3.50m,2004,3500.0,70,56,56,78
+Belgium,Jupiler Pro League,Union Saint-Gilloise,8,Adem Zorgane,Central Midfield,06/01/2000 (26),€12.00m,2000,12000.0,80,63,82,64
+Belgium,Jupiler Pro League,Union Saint-Gilloise,6,Kamiel Van de Perre,Central Midfield,12/02/2004 (22),€8.00m,2004,8000.0,76,59,78,62
+Belgium,Jupiler Pro League,Union Saint-Gilloise,23,Besfort Zeneli,Central Midfield,21/11/2002 (23),€6.00m,2002,6000.0,75,57,71,61
+Belgium,Jupiler Pro League,Union Saint-Gilloise,17,Rob Schoofs,Central Midfield,23/03/1994 (32),€2.00m,1994,2000.0,68,52,63,62
+Belgium,Jupiler Pro League,Union Saint-Gilloise,14,Ivan Pavlic,Central Midfield,10/11/2001 (24),€400k,2001,400.0,57,50,54,63
+Belgium,Jupiler Pro League,Union Saint-Gilloise,10,Anouar Ait El Hadj,Attacking Midfield,20/04/2002 (24),€5.00m,2002,5000.0,73,68,78,47
+Belgium,Jupiler Pro League,Union Saint-Gilloise,28,Darius Olaru,Attacking Midfield,03/03/1998 (28),€4.50m,1998,4500.0,73,67,82,58
+Belgium,Jupiler Pro League,Union Saint-Gilloise,11,Guilherme Smith,Left Winger,11/06/2003 (23),€4.00m,2003,4000.0,72,76,64,57
+Belgium,Jupiler Pro League,Union Saint-Gilloise,20,Dylan Aquino,Left Winger,04/06/2005 (21),€3.50m,2005,3500.0,70,76,72,52
+Belgium,Jupiler Pro League,Union Saint-Gilloise,38,Relebohile Mofokeng,Left Winger,23/10/2004 (21),€3.00m,2004,3000.0,69,72,65,61
+Belgium,Jupiler Pro League,Union Saint-Gilloise,21,Ilan Hurtevent,Right Winger,25/05/2005 (21),€500k,2005,500.0,57,57,50,38
+Belgium,Jupiler Pro League,Union Saint-Gilloise,13,Kevin Rodríguez,Centre-Forward,04/03/2000 (26),€6.00m,2000,6000.0,75,53,69,81
+Belgium,Jupiler Pro League,Union Saint-Gilloise,30,Raul Florucz,Centre-Forward,10/06/2001 (25),€4.00m,2001,4000.0,72,48,69,67
+Belgium,Jupiler Pro League,Union Saint-Gilloise,9,Mateo Biondic,Centre-Forward,24/07/2003 (23),€2.00m,2003,2000.0,67,58,63,70

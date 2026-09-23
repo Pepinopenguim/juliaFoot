@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Clausura,CA Peñarol,29,Washington Aguerre,Goalkeeper,23/04/1993 (33),€400k,1993,400.0,57,33,54,46
+Uruguay,Liga AUF Clausura,CA Peñarol,1,Sebastián Britos,Goalkeeper,02/01/1988 (38),€50k,1988,50.0,45,35,32,44
+Uruguay,Liga AUF Clausura,CA Peñarol,34,Nahuel Herrera,Centre-Back,01/12/2004 (21),€3.00m,2004,3000.0,69,47,54,68
+Uruguay,Liga AUF Clausura,CA Peñarol,6,Lucas Ferreira,Centre-Back,16/06/2000 (26),€1.50m,2000,1500.0,65,51,48,67
+Uruguay,Liga AUF Clausura,CA Peñarol,3,Mauricio Lemos,Centre-Back,28/12/1995 (30),€500k,1995,500.0,59,57,35,60
+Uruguay,Liga AUF Clausura,CA Peñarol,2,Germán Pezzella,Centre-Back,27/06/1991 (35),€400k,1991,400.0,58,41,45,48
+Uruguay,Liga AUF Clausura,CA Peñarol,4,Franco Romero,Centre-Back,11/02/1995 (31),€300k,1995,300.0,55,44,35,40
+Uruguay,Liga AUF Clausura,CA Peñarol,22,Facundo Álvez,Centre-Back,28/04/2007 (19),€100k,2007,100.0,46,28,35,43
+Uruguay,Liga AUF Clausura,CA Peñarol,26,Thiago Espinosa,Left-Back,09/11/2004 (21),€1.50m,2004,1500.0,65,63,58,55
+Uruguay,Liga AUF Clausura,CA Peñarol,93,Diego Laxalt,Left-Back,07/02/1993 (33),€500k,1993,500.0,59,65,50,51
+Uruguay,Liga AUF Clausura,CA Peñarol,15,Maximiliano Olivera,Left-Back,05/03/1992 (34),€100k,1992,100.0,49,46,46,50
+Uruguay,Liga AUF Clausura,CA Peñarol,27,Lucas Hernández,Left-Back,05/08/1992 (34),€100k,1992,100.0,49,37,41,45
+Uruguay,Liga AUF Clausura,CA Peñarol,36,Brian Barboza,Right-Back,14/05/2008 (18),€250k,2008,250.0,51,56,43,40
+Uruguay,Liga AUF Clausura,CA Peñarol,5,Eric Remedi,Defensive Midfield,04/06/1995 (31),€1.00m,1995,1000.0,63,51,63,65
+Uruguay,Liga AUF Clausura,CA Peñarol,21,Jesús Trindade,Defensive Midfield,10/07/1993 (33),€400k,1993,400.0,57,52,51,46
+Uruguay,Liga AUF Clausura,CA Peñarol,8,Nicolás Fernández,Central Midfield,02/03/1998 (28),€2.00m,1998,2000.0,68,53,61,60
+Uruguay,Liga AUF Clausura,CA Peñarol,13,Eduardo Darias,Central Midfield,28/02/1998 (28),€1.00m,1998,1000.0,63,54,67,52
+Uruguay,Liga AUF Clausura,CA Peñarol,16,Tomás Olase,Central Midfield,17/02/2004 (22),€50k,2004,50.0,43,39,42,33
+Uruguay,Liga AUF Clausura,CA Peñarol,30,Stiven Muhlethaler,Right Midfield,31/01/2006 (20),€300k,2006,300.0,53,42,53,42
+Uruguay,Liga AUF Clausura,CA Peñarol,10,Leonardo Fernández,Attacking Midfield,08/11/1998 (27),€4.00m,1998,4000.0,72,58,71,61
+Uruguay,Liga AUF Clausura,CA Peñarol,32,Leandro Umpiérrez,Attacking Midfield,20/03/2004 (22),€1.00m,2004,1000.0,62,48,72,54
+Uruguay,Liga AUF Clausura,CA Peñarol,80,Franco González,Attacking Midfield,22/06/2004 (22),€250k,2004,250.0,53,48,51,41
+Uruguay,Liga AUF Clausura,CA Peñarol,11,Leonel Jaime,Left Winger,14/07/2006 (20),€3.00m,2006,3000.0,68,66,69,56
+Uruguay,Liga AUF Clausura,CA Peñarol,77,Luis Angulo,Left Winger,23/03/2004 (22),€1.50m,2004,1500.0,65,59,65,45
+Uruguay,Liga AUF Clausura,CA Peñarol,40,Brandon Álvarez,Left Winger,14/10/2007 (18),-,2007,105.0,46,65,44,40
+Uruguay,Liga AUF Clausura,CA Peñarol,23,Gonzalo Gelini,Right Winger,15/12/2006 (19),€250k,2006,250.0,52,55,42,34
+Uruguay,Liga AUF Clausura,CA Peñarol,7,Javier Cabrera,Right Winger,18/03/1992 (34),€200k,1992,200.0,53,49,46,37
+Uruguay,Liga AUF Clausura,CA Peñarol,19,Matías Arezo,Centre-Forward,21/11/2002 (23),€4.00m,2002,4000.0,72,60,64,66
+Uruguay,Liga AUF Clausura,CA Peñarol,9,Facundo Batista,Centre-Forward,16/01/1999 (27),€600k,1999,600.0,59,39,54,67
+Uruguay,Liga AUF Clausura,CA Peñarol,33,Jonathan Rodríguez,Centre-Forward,06/07/1993 (33),€500k,1993,500.0,59,47,47,51
+Uruguay,Liga AUF Clausura,CA Peñarol,99,Abel Hernández,Centre-Forward,08/08/1990 (36),€100k,1990,100.0,49,41,40,42
+Uruguay,Liga AUF Clausura,CA Peñarol,17,Luciano González,Centre-Forward,01/01/2006 (20),€50k,2006,50.0,42,34,37,35

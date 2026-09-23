@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Athletic Bilbao,1,Unai Simón,Goalkeeper,11/06/1997 (29),€22.00m,1997,22000.0,84,62,77,77
+Spain,LaLiga,Athletic Bilbao,13,Álex Padilla,Goalkeeper,01/09/2003 (23),€3.00m,2003,3000.0,70,48,59,69
+Spain,LaLiga,Athletic Bilbao,3,Dani Vivian,Centre-Back,05/07/1999 (27),€20.00m,1999,20000.0,83,58,69,89
+Spain,LaLiga,Athletic Bilbao,14,Aymeric Laporte,Centre-Back,27/05/1994 (32),€8.00m,1994,8000.0,77,67,60,83
+Spain,LaLiga,Athletic Bilbao,4,Aitor Paredes,Centre-Back,29/04/2000 (26),€7.50m,2000,7500.0,76,69,60,80
+Spain,LaLiga,Athletic Bilbao,5,Yeray Álvarez,Centre-Back,24/01/1995 (31),€900k,1995,900.0,63,53,46,59
+Spain,LaLiga,Athletic Bilbao,-,Unai Egiluz,Centre-Back,19/03/2002 (24),€400k,2002,400.0,57,53,44,62
+Spain,LaLiga,Athletic Bilbao,17,Yuri Berchiche,Left-Back,10/02/1990 (36),€1.00m,1990,1000.0,64,58,60,50
+Spain,LaLiga,Athletic Bilbao,31,Johaneko Louis-Jean,Left-Back,28/06/2004 (22),€200k,2004,200.0,52,48,58,38
+Spain,LaLiga,Athletic Bilbao,12,Jesús Areso,Right-Back,02/07/1999 (27),€5.00m,1999,5000.0,74,73,68,62
+Spain,LaLiga,Athletic Bilbao,15,Hugo Rincón,Right-Back,27/01/2003 (23),€3.50m,2003,3500.0,71,64,63,64
+Spain,LaLiga,Athletic Bilbao,18,Mikel Jauregizar,Central Midfield,13/11/2003 (22),€30.00m,2003,30000.0,86,77,86,70
+Spain,LaLiga,Athletic Bilbao,6,Beñat Prados,Central Midfield,08/02/2001 (25),€15.00m,2001,15000.0,81,67,90,71
+Spain,LaLiga,Athletic Bilbao,20,Alejandro Rego,Central Midfield,11/06/2003 (23),€5.00m,2003,5000.0,73,70,69,71
+Spain,LaLiga,Athletic Bilbao,16,Iñigo Ruiz de Galarreta,Central Midfield,06/08/1993 (33),€2.00m,1993,2000.0,68,64,60,51
+Spain,LaLiga,Athletic Bilbao,24,Beñat Gerenabarrena,Central Midfield,29/03/2003 (23),€1.00m,2003,1000.0,62,54,75,50
+Spain,LaLiga,Athletic Bilbao,8,Oihan Sancet,Attacking Midfield,25/04/2000 (26),€25.00m,2000,25000.0,85,63,84,76
+Spain,LaLiga,Athletic Bilbao,28,Peio Canales,Attacking Midfield,17/01/2005 (21),€10.00m,2005,10000.0,77,60,67,58
+Spain,LaLiga,Athletic Bilbao,10,Nico Williams,Left Winger,12/07/2002 (24),€40.00m,2002,40000.0,88,88,87,62
+Spain,LaLiga,Athletic Bilbao,7,Álex Berenguer,Left Winger,04/07/1995 (31),€4.00m,1995,4000.0,73,80,72,55
+Spain,LaLiga,Athletic Bilbao,25,Álvaro Djaló,Left Winger,16/08/1999 (27),€4.00m,1999,4000.0,72,74,64,47
+Spain,LaLiga,Athletic Bilbao,22,Nico Serrano,Left Winger,05/03/2003 (23),€1.50m,2003,1500.0,65,70,61,51
+Spain,LaLiga,Athletic Bilbao,23,Robert Navarro,Right Winger,12/04/2002 (24),€6.00m,2002,6000.0,75,74,71,48
+Spain,LaLiga,Athletic Bilbao,9,Iñaki Williams,Centre-Forward,15/06/1994 (32),€8.00m,1994,8000.0,77,62,67,80
+Spain,LaLiga,Athletic Bilbao,11,Gorka Guruzeta,Centre-Forward,12/09/1996 (30),€5.00m,1996,5000.0,74,72,64,67
+Spain,LaLiga,Athletic Bilbao,21,Maroan Sannadi,Centre-Forward,01/02/2001 (25),€3.00m,2001,3000.0,70,56,57,66

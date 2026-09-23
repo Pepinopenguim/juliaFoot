@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Clausura,Atlético de San Luis,1,Andrés Sánchez,Goalkeeper,03/10/1997 (28),€2.00m,1997,2000.0,68,51,55,71
+Mexico,Liga MX Clausura,Atlético de San Luis,23,César López,Goalkeeper,10/06/2000 (26),€450k,2000,450.0,58,36,49,43
+Mexico,Liga MX Clausura,Atlético de San Luis,25,Gibrán Lajud,Goalkeeper,25/12/1993 (32),€350k,1993,350.0,57,41,46,51
+Mexico,Liga MX Clausura,Atlético de San Luis,31,Eduardo Águila,Centre-Back,17/05/2002 (24),€3.50m,2002,3500.0,71,63,54,80
+Mexico,Liga MX Clausura,Atlético de San Luis,3,Robson Bambu,Centre-Back,12/11/1997 (28),€2.50m,1997,2500.0,69,53,60,65
+Mexico,Liga MX Clausura,Atlético de San Luis,30,Benjamín Galindo,Centre-Back,10/03/1999 (27),€800k,1999,800.0,61,49,43,61
+Mexico,Liga MX Clausura,Atlético de San Luis,6,Juanpe,Centre-Back,30/04/1991 (35),€400k,1991,400.0,58,55,45,55
+Mexico,Liga MX Clausura,Atlético de San Luis,16,Lucas Esteves,Left-Back,24/06/2000 (26),€1.80m,2000,1800.0,67,50,69,53
+Mexico,Liga MX Clausura,Atlético de San Luis,18,Aldo Cruz,Left-Back,24/09/1997 (28),€1.00m,1997,1000.0,63,65,68,47
+Mexico,Liga MX Clausura,Atlético de San Luis,2,Román Torres,Right-Back,22/12/2004 (21),€1.00m,2004,1000.0,62,65,63,60
+Mexico,Liga MX Clausura,Atlético de San Luis,5,Roberto Meraz,Defensive Midfield,04/08/1999 (27),€2.00m,1999,2000.0,67,46,50,65
+Mexico,Liga MX Clausura,Atlético de San Luis,13,Johan Caicedo,Defensive Midfield,13/03/2004 (22),€1.00m,2004,1000.0,62,51,54,58
+Mexico,Liga MX Clausura,Atlético de San Luis,35,Kevin Ortega,Defensive Midfield,04/01/2002 (24),€75k,2002,75.0,46,45,49,39
+Mexico,Liga MX Clausura,Atlético de San Luis,10,Sébastien Salles-Lamonge,Central Midfield,28/01/1996 (30),€2.00m,1996,2000.0,68,62,71,66
+Mexico,Liga MX Clausura,Atlético de San Luis,14,Miguel García,Central Midfield,14/10/2001 (24),€2.00m,2001,2000.0,67,50,69,59
+Mexico,Liga MX Clausura,Atlético de San Luis,26,Sebastián Pérez-Bouquet,Attacking Midfield,22/06/2003 (23),€1.80m,2003,1800.0,66,64,69,55
+Mexico,Liga MX Clausura,Atlético de San Luis,21,Óscar Macías,Attacking Midfield,09/07/1998 (28),€900k,1998,900.0,62,61,67,50
+Mexico,Liga MX Clausura,Atlético de San Luis,11,David Rodríguez,Attacking Midfield,05/05/2002 (24),€250k,2002,250.0,54,41,45,45
+Mexico,Liga MX Clausura,Atlético de San Luis,8,Ronaldo Nájera,Left Winger,24/02/2003 (23),€500k,2003,500.0,58,55,57,45
+Mexico,Liga MX Clausura,Atlético de San Luis,7,Benjamín Galdames,Right Winger,24/02/2001 (25),€2.50m,2001,2500.0,69,67,66,57
+Mexico,Liga MX Clausura,Atlético de San Luis,17,Anderson Duarte,Right Winger,23/03/2004 (22),€2.00m,2004,2000.0,67,62,63,56
+Mexico,Liga MX Clausura,Atlético de San Luis,28,Jesús Medina,Right Winger,30/04/1997 (29),€2.00m,1997,2000.0,68,69,68,51
+Mexico,Liga MX Clausura,Atlético de San Luis,22,Rafa Llorente,Right Winger,06/12/2002 (23),€400k,2002,400.0,57,51,58,35
+Mexico,Liga MX Clausura,Atlético de San Luis,19,Santiago Muñóz,Centre-Forward,14/08/2002 (24),€2.00m,2002,2000.0,67,58,58,71
+Mexico,Liga MX Clausura,Atlético de San Luis,99,Felipe Mora,Centre-Forward,02/08/1993 (33),€1.80m,1993,1800.0,67,57,57,71
+Mexico,Liga MX Clausura,Atlético de San Luis,9,João Pedro,Centre-Forward,09/03/1992 (34),€1.50m,1992,1500.0,66,58,65,61
+Mexico,Liga MX Clausura,Atlético de San Luis,20,Leonardo Flores,Centre-Forward,21/04/2003 (23),€1.00m,2003,1000.0,62,45,67,69

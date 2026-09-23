@@ -1,0 +1,21 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish Championship,Partick Thistle FC,1,Lewis Budinauckas,Goalkeeper,19/06/2002 (24),€50k,2002,50.0,44,25,35,42
+Scotland,Scottish Championship,Partick Thistle FC,12,Liam McFarlane,Goalkeeper,26/09/2004 (21),-,2004,79.0,46,37,35,33
+Scotland,Scottish Championship,Partick Thistle FC,20,Daniel O'Reilly,Centre-Back,11/04/1995 (31),€175k,1995,175.0,52,42,25,60
+Scotland,Scottish Championship,Partick Thistle FC,5,Lee Ashcroft,Centre-Back,29/08/1993 (33),€75k,1993,75.0,47,33,48,47
+Scotland,Scottish Championship,Partick Thistle FC,22,Cale Loughrey,Centre-Back,04/08/2001 (25),€50k,2001,50.0,44,29,28,39
+Scotland,Scottish Championship,Partick Thistle FC,3,Paddy Reading,Left-Back,29/05/1999 (27),€225k,1999,225.0,53,50,44,37
+Scotland,Scottish Championship,Partick Thistle FC,17,Ethan Ingram,Right-Back,16/04/2003 (23),€250k,2003,250.0,53,49,55,43
+Scotland,Scottish Championship,Partick Thistle FC,24,Ben McPherson,Right-Back,19/03/2004 (22),€200k,2004,200.0,52,48,52,47
+Scotland,Scottish Championship,Partick Thistle FC,2,Cammy Logan,Right-Back,28/01/2002 (24),€50k,2002,50.0,44,43,38,41
+Scotland,Scottish Championship,Partick Thistle FC,26,Ben Stanway,Defensive Midfield,20/09/2004 (22),€400k,2004,400.0,56,41,52,48
+Scotland,Scottish Championship,Partick Thistle FC,64,Tsoanelo Letsosa,Central Midfield,06/06/2004 (22),€175k,2004,175.0,51,39,45,45
+Scotland,Scottish Championship,Partick Thistle FC,6,Ben Dempsey,Central Midfield,25/11/1999 (26),€150k,1999,150.0,51,45,49,37
+Scotland,Scottish Championship,Partick Thistle FC,14,Robbie Crawford,Central Midfield,22/06/1994 (32),€75k,1994,75.0,47,40,41,37
+Scotland,Scottish Championship,Partick Thistle FC,21,Aidan Fitzpatrick,Right Midfield,20/03/2001 (25),€225k,2001,225.0,53,47,48,35
+Scotland,Scottish Championship,Partick Thistle FC,11,Gary Mackay-Steven,Left Midfield,31/08/1990 (36),€25k,1990,25.0,41,37,43,37
+Scotland,Scottish Championship,Partick Thistle FC,8,Oisin Smyth,Attacking Midfield,05/05/2000 (26),€325k,2000,325.0,55,45,63,42
+Scotland,Scottish Championship,Partick Thistle FC,10,Euan Henderson,Left Winger,29/06/2000 (26),€125k,2000,125.0,49,53,50,45
+Scotland,Scottish Championship,Partick Thistle FC,7,Seb Drozd,Right Winger,28/04/2003 (23),€125k,2003,125.0,49,48,50,27
+Scotland,Scottish Championship,Partick Thistle FC,9,Alex Samuel,Centre-Forward,20/09/1995 (31),€125k,1995,125.0,50,37,47,41
+Scotland,Scottish Championship,Partick Thistle FC,32,Tony Watt,Centre-Forward,29/12/1993 (32),€100k,1993,100.0,49,36,47,45

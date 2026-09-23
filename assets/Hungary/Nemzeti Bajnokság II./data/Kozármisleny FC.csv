@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,66,Soma Lékai,Goalkeeper,20/09/1995 (31),€150k,1995,150.0,51,39,40,46
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,1,Márton Tóth,Goalkeeper,17/03/2008 (18),€50k,2008,50.0,42,23,39,47
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,41,Marcell Kátai-Urbán,Goalkeeper,05/02/2007 (19),-,2007,71.0,44,28,27,30
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,13,Kristóf Laveczky,Defender,27/04/2007 (19),-,2007,71.0,44,36,37,46
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,81,Roland Vajda,Centre-Back,05/06/2005 (21),€175k,2005,175.0,50,50,33,56
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,55,Gábor Stumpf,Centre-Back,16/11/2006 (19),€100k,2006,100.0,47,38,32,54
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,90,Csanád Fehér,Centre-Back,13/06/2002 (24),€75k,2002,75.0,46,34,35,49
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,5,Kristóf Freyer,Centre-Back,26/04/2007 (19),€50k,2007,50.0,42,29,32,42
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,19,Donát Dóra,Centre-Back,19/03/2002 (24),€50k,2002,50.0,44,35,41,45
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,20,Zalán Debreceni,Centre-Back,06/07/2002 (24),€50k,2002,50.0,44,36,33,47
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,77,Tamás Turi,Left-Back,19/08/1995 (31),€150k,1995,150.0,51,37,49,45
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,17,Márk Bíró,Right-Back,18/08/2003 (23),€75k,2003,75.0,46,45,38,39
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,24,Dominik Kocsis,Defensive Midfield,21/02/2004 (22),€125k,2004,125.0,49,35,48,29
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,22,Barnabás Kozics,Defensive Midfield,07/09/1996 (30),€75k,1996,75.0,47,35,43,42
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,16,Gergő Nógrádi,Defensive Midfield,03/05/2007 (19),-,2007,77.0,45,38,39,43
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,13,Bálint Geiger,Central Midfield,26/03/2004 (22),€225k,2004,225.0,52,40,54,52
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,70,Krisztián László,Central Midfield,23/03/2007 (19),€100k,2007,100.0,46,43,45,41
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,-,Vajk Gazdag,Central Midfield,16/08/2003 (23),€50k,2003,50.0,44,44,45,35
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,15,Axel Gellér,Central Midfield,18/08/2003 (23),€10k,2003,10.0,35,29,37,39
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,23,Domonkos Bene,Central Midfield,09/06/2003 (23),€10k,2003,10.0,35,28,26,22
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,14,Péter Molnár,Central Midfield,14/04/2007 (19),-,2007,122.0,47,42,53,39
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,90,Balázs Jádi,Right Midfield,28/06/2007 (19),€25k,2007,25.0,38,36,43,28
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,6,Krisztián Kirchner,Attacking Midfield,27/02/1993 (33),€125k,1993,125.0,50,49,49,39
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,7,Patrik Szűcs,Attacking Midfield,04/08/2005 (21),€100k,2005,100.0,47,51,58,36
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,21,Botond Herczeg,Attacking Midfield,06/05/2006 (20),€50k,2006,50.0,42,35,46,27
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,8,Balázs Vogyicska,Left Winger,27/02/2003 (23),€50k,2003,50.0,44,45,44,30
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,3,Richárd Jelena,Centre-Forward,08/01/1998 (28),€50k,1998,50.0,44,40,42,35
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,10,Balázs Zamostny,Centre-Forward,31/01/1992 (34),€50k,1992,50.0,45,36,30,50
+Hungary,Nemzeti Bajnokság II.,Kozármisleny FC,28,Zoltán Csucsánszky,Striker,16/06/2007 (19),€25k,2007,25.0,38,30,25,38

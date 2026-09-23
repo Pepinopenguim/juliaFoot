@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,Kalmar FF,1,Samuel Brolin,Goalkeeper,29/09/2000 (25),€750k,2000,750.0,61,36,47,58
+Sweden,Allsvenskan,Kalmar FF,30,Jakob Kindberg,Goalkeeper,07/02/1994 (32),€150k,1994,150.0,51,39,44,51
+Sweden,Allsvenskan,Kalmar FF,32,Casper Andersson,Goalkeeper,24/06/2005 (21),-,2005,87.0,46,30,43,44
+Sweden,Allsvenskan,Kalmar FF,2,Victor Larsson,Centre-Back,19/04/2000 (26),€650k,2000,650.0,60,36,46,64
+Sweden,Allsvenskan,Kalmar FF,47,Aboubacar Keita,Centre-Back,06/04/2000 (26),€550k,2000,550.0,59,44,59,49
+Sweden,Allsvenskan,Kalmar FF,20,Alexander Almqvist,Centre-Back,20/04/2000 (26),€500k,2000,500.0,58,53,40,57
+Sweden,Allsvenskan,Kalmar FF,39,Lars Sætra,Centre-Back,24/07/1991 (35),€275k,1991,275.0,55,48,41,55
+Sweden,Allsvenskan,Kalmar FF,4,Jesper Löfgren,Centre-Back,03/05/1997 (29),€150k,1997,150.0,51,41,44,56
+Sweden,Allsvenskan,Kalmar FF,3,Sivert Øverby,Left-Back,10/06/1999 (27),€300k,1999,300.0,55,56,46,43
+Sweden,Allsvenskan,Kalmar FF,18,Sodiq Lawal,Left-Back,14/01/2008 (18),-,2008,90.0,45,49,26,44
+Sweden,Allsvenskan,Kalmar FF,26,Miska Ylitolva,Right-Back,23/05/2004 (22),€300k,2004,300.0,54,58,47,44
+Sweden,Allsvenskan,Kalmar FF,-,Wilmer Andersson,Midfielder,28/04/2005 (21),-,2005,102.0,47,34,50,42
+Sweden,Allsvenskan,Kalmar FF,17,Carl Gustafsson,Central Midfield,18/03/2000 (26),€1.00m,2000,1000.0,63,49,65,38
+Sweden,Allsvenskan,Kalmar FF,22,Tobias Lauritsen,Central Midfield,18/06/2004 (22),€800k,2004,800.0,61,52,69,58
+Sweden,Allsvenskan,Kalmar FF,5,Melker Hallberg,Central Midfield,20/10/1995 (30),€600k,1995,600.0,60,48,57,57
+Sweden,Allsvenskan,Kalmar FF,7,Nassef Chourak,Central Midfield,21/07/2004 (22),€350k,2004,350.0,55,41,57,48
+Sweden,Allsvenskan,Kalmar FF,23,Robert Gojani,Central Midfield,19/10/1992 (33),€250k,1992,250.0,55,45,56,51
+Sweden,Allsvenskan,Kalmar FF,16,William Andersson,Central Midfield,28/02/2006 (20),-,2006,115.0,47,40,47,40
+Sweden,Allsvenskan,Kalmar FF,-,Kasper Paananen,Attacking Midfield,16/03/2003 (23),€500k,2003,500.0,58,50,67,36
+Sweden,Allsvenskan,Kalmar FF,10,Marius Söderbäck,Attacking Midfield,06/02/2004 (22),€400k,2004,400.0,56,46,57,37
+Sweden,Allsvenskan,Kalmar FF,21,Abdussalam Magashy,Attacking Midfield,06/04/1998 (28),€175k,1998,175.0,52,49,46,46
+Sweden,Allsvenskan,Kalmar FF,14,Elion Imeri,Attacking Midfield,21/06/2009 (17),-,2009,75.0,44,40,51,34
+Sweden,Allsvenskan,Kalmar FF,24,Charles Sagoe Jr,Left Winger,24/07/2004 (22),€2.50m,2004,2500.0,68,64,58,41
+Sweden,Allsvenskan,Kalmar FF,25,Noah Shamoun,Left Winger,08/12/2002 (23),€275k,2002,275.0,54,54,60,39
+Sweden,Allsvenskan,Kalmar FF,-,Amara Camara,Right Winger,04/07/2008 (18),-,2008,84.0,45,45,36,36
+Sweden,Allsvenskan,Kalmar FF,9,Malcolm Stolt,Centre-Forward,30/12/2000 (25),€250k,2000,250.0,54,51,44,53
+Sweden,Allsvenskan,Kalmar FF,70,Emeka Nnamani,Centre-Forward,04/11/2001 (24),€225k,2001,225.0,53,43,51,57
+Sweden,Allsvenskan,Kalmar FF,19,Eskild Dall,Centre-Forward,08/01/2003 (23),€150k,2003,150.0,50,37,44,50

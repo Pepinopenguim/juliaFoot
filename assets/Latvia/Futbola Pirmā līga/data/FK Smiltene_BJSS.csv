@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,95,Dagnis Sausais,Goalkeeper,27/02/1995 (31),-,1995,67,46,41,48,45
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,99,Emils Eglitis,Goalkeeper,02/04/2007 (19),-,2007,97,46,30,49,50
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,-,Daniels Nemirskis,Defender,23/04/2008 (18),-,2008,101,46,36,41,51
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,8,Emils Kalnins,Defender,22/10/2008 (17),-,2008,82,44,35,40,39
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,-,Roberts Bleikss,Centre-Back,25/05/2004 (22),-,2004,115,48,43,40,56
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,4,Bruno Cakurs,Centre-Back,17/09/2003 (23),-,2003,117,49,42,39,52
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,15,Roberts Sislakovs,Centre-Back,30/01/2006 (20),-,2006,100,47,44,40,45
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,31,Arnaud Fezui,Centre-Back,02/01/1995 (31),-,1995,71,47,35,55,51
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,32,Nils Freimanis,Left-Back,22/08/2007 (19),-,2007,63,43,44,47,33
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,2,Reinholds Klots,Right-Back,02/03/1999 (27),-,1999,108,49,48,43,45
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,77,Karlis Snepsts,Right-Back,08/02/2008 (18),-,2008,111,46,43,28,45
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,9,Karlis Zvirbulis,Defensive Midfield,16/03/2001 (25),-,2001,98,48,37,45,40
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,-,Kristaps Ponomarovs,Midfielder,26/02/2008 (18),-,2008,101,46,45,48,43
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,-,Miks Bisenieks,Midfielder,27/07/2009 (17),-,2009,119,47,37,38,40
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,-,Karlis Purmalis,Midfielder,20/04/2009 (17),-,2009,96,45,33,46,37
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,3,Mcalbert Hills,Midfielder,25/11/2005 (20),-,2005,68,45,46,36,35
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,5,Maris Spalvins,Midfielder,24/03/1992 (34),-,1992,78,47,40,41,40
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,21,Salvijs Cipruss,Defensive Midfield,25/08/2008 (18),-,2008,118,47,28,47,48
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,23,Bruno Duks,Midfielder,24/07/2009 (17),-,2009,79,44,38,42,37
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,29,Deivids Miks,Midfielder,18/01/2008 (18),-,2008,122,47,40,47,39
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,88,Eduards Stipnieks,Defensive Midfield,28/11/1998 (27),-,1998,66,46,39,46,43
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,13,Emils Dumins,Central Midfield,18/06/2007 (19),-,2007,55,43,34,43,38
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,16,Valters Gaismins,Right Midfield,18/12/2005 (20),-,2005,60,44,54,48,29
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,7,Kristers Purins,Left Midfield,25/06/1999 (27),-,1999,83,47,42,44,42
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,22,Ritvars Zauska,Left Midfield,12/04/2006 (20),-,2006,68,44,51,40,30
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,29,Emile Ngai Eba,Attacking Midfield,13/06/2005 (21),-,2005,66,45,38,43,25
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,14,Edgars Jansons,Left Winger,16/02/1992 (34),-,1992,118,50,51,49,50
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,11,Emils Tomass,Left Winger,05/03/2008 (18),-,2008,122,47,51,41,42
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,17,Janis Lapins,Right Winger,04/05/2008 (18),-,2008,92,45,47,34,33
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,-,Pauls Lukstins,Striker,29/10/2005 (20),-,2005,69,45,38,41,37
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,10,Bilal Attia,Centre-Forward,21/08/2003 (23),-,2003,121,49,40,42,53
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,18,Renars Rams,Centre-Forward,17/07/2006 (20),-,2006,114,47,42,41,51
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,19,Tomass Rubnikovics,Centre-Forward,17/09/2007 (19),-,2007,92,46,35,44,48
+Latvia,Futbola Pirmā līga,FK Smiltene_BJSS,20,Rudolfs Lakis,Centre-Forward,30/03/2006 (20),-,2006,122,48,40,47,43

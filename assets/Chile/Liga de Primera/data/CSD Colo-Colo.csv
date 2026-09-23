@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,CSD Colo-Colo,29,Vozinha,Goalkeeper,03/06/1986 (40),€500k,1986,500.0,60,42,55,59
+Chile,Liga de Primera,CSD Colo-Colo,25,Gabriel Maureira,Goalkeeper,06/02/2007 (19),€350k,2007,350.0,54,33,47,55
+Chile,Liga de Primera,CSD Colo-Colo,1,Fernando de Paul,Goalkeeper,25/04/1991 (35),€250k,1991,250.0,55,34,44,57
+Chile,Liga de Primera,CSD Colo-Colo,12,Eduardo Villanueva,Goalkeeper,11/10/2004 (21),-,2004,64.0,45,23,49,34
+Chile,Liga de Primera,CSD Colo-Colo,17,Iván Román,Centre-Back,12/07/2006 (20),€1.50m,2006,1500.0,64,50,55,71
+Chile,Liga de Primera,CSD Colo-Colo,2,Jonathan Villagra,Centre-Back,28/03/2001 (25),€1.00m,2001,1000.0,63,56,50,65
+Chile,Liga de Primera,CSD Colo-Colo,4,Joaquín Sosa,Centre-Back,10/01/2002 (24),€900k,2002,900.0,62,57,37,64
+Chile,Liga de Primera,CSD Colo-Colo,20,Javier Méndez,Centre-Back,05/12/1994 (31),€350k,1994,350.0,57,38,49,47
+Chile,Liga de Primera,CSD Colo-Colo,40,Miguel Toledo,Centre-Back,31/01/2004 (22),-,2004,74.0,46,29,42,58
+Chile,Liga de Primera,CSD Colo-Colo,26,Diego Ulloa,Left-Back,16/06/2003 (23),€750k,2003,750.0,60,51,57,55
+Chile,Liga de Primera,CSD Colo-Colo,21,Erick Wiemberg,Left-Back,20/06/1994 (32),€350k,1994,350.0,57,42,62,47
+Chile,Liga de Primera,CSD Colo-Colo,28,Jeyson Rojas,Right-Back,23/01/2002 (24),€500k,2002,500.0,58,65,52,54
+Chile,Liga de Primera,CSD Colo-Colo,13,Matías Fernández,Right-Back,14/08/1995 (31),€300k,1995,300.0,55,58,45,42
+Chile,Liga de Primera,CSD Colo-Colo,5,Víctor Méndez,Defensive Midfield,23/09/1999 (27),€1.50m,1999,1500.0,66,54,65,66
+Chile,Liga de Primera,CSD Colo-Colo,6,Tomás Alarcón,Defensive Midfield,19/01/1999 (27),€700k,1999,700.0,60,50,49,55
+Chile,Liga de Primera,CSD Colo-Colo,8,Álvaro Madrid,Central Midfield,05/04/1995 (31),€600k,1995,600.0,60,51,66,55
+Chile,Liga de Primera,CSD Colo-Colo,23,Arturo Vidal,Central Midfield,22/05/1987 (39),€175k,1987,175.0,53,45,60,38
+Chile,Liga de Primera,CSD Colo-Colo,41,Bastián Silva,Central Midfield,05/01/2004 (22),€150k,2004,150.0,50,42,43,51
+Chile,Liga de Primera,CSD Colo-Colo,10,Lautaro Pastrán,Attacking Midfield,27/06/2002 (24),€600k,2002,600.0,59,57,52,61
+Chile,Liga de Primera,CSD Colo-Colo,22,Claudio Aquino,Attacking Midfield,24/07/1991 (35),€500k,1991,500.0,59,47,57,54
+Chile,Liga de Primera,CSD Colo-Colo,24,Leandro Hernández,Attacking Midfield,13/06/2005 (21),€500k,2005,500.0,57,43,59,53
+Chile,Liga de Primera,CSD Colo-Colo,7,Francisco Marchant,Right Winger,31/07/2006 (20),€700k,2006,700.0,59,72,58,48
+Chile,Liga de Primera,CSD Colo-Colo,11,Marcos Bolados,Right Winger,28/02/1996 (30),€275k,1996,275.0,55,60,57,46
+Chile,Liga de Primera,CSD Colo-Colo,19,Maximiliano Romero,Centre-Forward,09/01/1999 (27),€2.50m,1999,2500.0,69,53,57,63
+Chile,Liga de Primera,CSD Colo-Colo,9,Javier Correa,Centre-Forward,23/10/1992 (33),€750k,1992,750.0,62,49,51,57
+Chile,Liga de Primera,CSD Colo-Colo,30,Yastin Cuevas,Centre-Forward,29/03/2008 (18),€400k,2008,400.0,54,50,62,61

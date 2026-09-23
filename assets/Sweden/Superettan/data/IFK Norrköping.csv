@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,IFK Norrköping,1,Theo Krantz,Goalkeeper,14/06/2006 (20),€450k,2006,450.0,56,41,42,65
+Sweden,Superettan,IFK Norrköping,91,David Mitov Nilsson,Goalkeeper,12/01/1991 (35),€75k,1991,75.0,47,30,33,50
+Sweden,Superettan,IFK Norrköping,40,Hugo Fagerberg,Goalkeeper,04/05/2004 (22),-,2004,69.0,45,38,27,52
+Sweden,Superettan,IFK Norrköping,23,Aleksander Opsahl,Centre-Back,15/11/2004 (21),€600k,2004,600.0,59,51,47,52
+Sweden,Superettan,IFK Norrköping,24,Anton Eriksson,Centre-Back,05/03/2000 (26),€550k,2000,550.0,59,47,47,61
+Sweden,Superettan,IFK Norrköping,25,Filip Dagerstal,Centre-Back,01/02/1997 (29),€275k,1997,275.0,55,49,38,55
+Sweden,Superettan,IFK Norrköping,4,Jonas Weber,Centre-Back,22/10/2004 (21),€200k,2004,200.0,52,37,43,56
+Sweden,Superettan,IFK Norrköping,37,Moutaz Neffati,Right-Back,04/09/2004 (22),€1.20m,2004,1200.0,63,67,64,65
+Sweden,Superettan,IFK Norrköping,30,Fabian Holst-Larsen,Right-Back,30/12/2004 (21),€125k,2004,125.0,49,52,42,42
+Sweden,Superettan,IFK Norrköping,6,Viktor Christiansson,Defensive Midfield,26/09/2001 (24),€300k,2001,300.0,55,54,43,44
+Sweden,Superettan,IFK Norrköping,3,Viggo Fälth,Midfielder,15/04/2009 (17),€100k,2009,100.0,46,33,46,44
+Sweden,Superettan,IFK Norrköping,20,Axel Brönner,Central Midfield,04/04/2008 (18),€1.00m,2008,1000.0,60,54,57,51
+Sweden,Superettan,IFK Norrköping,34,Noel Sernelius,Central Midfield,24/07/2006 (20),€800k,2006,800.0,60,57,56,50
+Sweden,Superettan,IFK Norrköping,38,Ture Sandberg,Central Midfield,12/05/2005 (21),€500k,2005,500.0,57,66,57,47
+Sweden,Superettan,IFK Norrköping,7,Alexander Fransson,Central Midfield,02/04/1994 (32),€175k,1994,175.0,52,41,50,38
+Sweden,Superettan,IFK Norrköping,19,Leo Lif,Central Midfield,24/05/2005 (21),€150k,2005,150.0,49,39,46,29
+Sweden,Superettan,IFK Norrköping,35,Stephen Bolma,Central Midfield,09/12/2004 (21),€100k,2004,100.0,47,35,47,43
+Sweden,Superettan,IFK Norrköping,14,Ísak Andri Sigurgeirsson,Left Winger,11/09/2003 (23),€600k,2003,600.0,59,61,65,53
+Sweden,Superettan,IFK Norrköping,11,Elias Jemal,Left Winger,03/03/2003 (23),€500k,2003,500.0,58,60,54,45
+Sweden,Superettan,IFK Norrköping,10,Albert Aleksanjan,Left Winger,10/03/2006 (20),€150k,2006,150.0,49,40,40,45
+Sweden,Superettan,IFK Norrköping,22,Mbaye Cissé,Left Winger,18/03/2007 (19),-,2007,122.0,47,40,41,35
+Sweden,Superettan,IFK Norrköping,8,Ryan Nelson,Right Winger,14/10/1997 (28),€700k,1997,700.0,61,64,67,46
+Sweden,Superettan,IFK Norrköping,5,Christoffer Nyman,Centre-Forward,05/10/1992 (33),€600k,1992,600.0,60,47,50,63
+Sweden,Superettan,IFK Norrköping,9,Tim Prica,Centre-Forward,23/04/2002 (24),€550k,2002,550.0,59,48,55,69
+Sweden,Superettan,IFK Norrköping,15,Kylian Seka,Centre-Forward,23/11/2006 (19),€125k,2006,125.0,48,45,48,48

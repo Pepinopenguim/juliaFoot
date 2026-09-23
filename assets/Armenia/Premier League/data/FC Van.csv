@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Premier League,FC Van,45,Danila Bokov,Goalkeeper,09/08/2002 (24),€200k,2002,200.0,52,35,39,42
+Armenia,Premier League,FC Van,16,Poghos Ayvazyan,Goalkeeper,09/06/1995 (31),€50k,1995,50.0,44,35,37,43
+Armenia,Premier League,FC Van,59,Hunan Gyurjinyan,Goalkeeper,16/01/2005 (21),€10k,2005,10.0,34,26,25,40
+Armenia,Premier League,FC Van,20,Iago Viana,Defender,13/07/2008 (18),€10k,2008,10.0,33,21,23,34
+Armenia,Premier League,FC Van,-,Taron Voskanyan,Centre-Back,22/02/1993 (33),€150k,1993,150.0,51,48,45,55
+Armenia,Premier League,FC Van,2,Javier Torres,Centre-Back,05/03/2000 (26),€150k,2000,150.0,51,40,36,54
+Armenia,Premier League,FC Van,53,Andranik Hakobyan,Centre-Back,04/09/2007 (19),€10k,2007,10.0,33,27,16,37
+Armenia,Premier League,FC Van,19,Vaspurak Minasyan,Left-Back,29/06/1994 (32),€100k,1994,100.0,49,55,40,46
+Armenia,Premier League,FC Van,25,Enoch Mensah Nkrumah,Left-Back,05/10/2006 (19),€75k,2006,75.0,45,43,38,40
+Armenia,Premier League,FC Van,13,Alex,Right-Back,20/05/2007 (19),€100k,2007,100.0,46,52,43,46
+Armenia,Premier League,FC Van,15,Adebayo Saheed Akanni,Right-Back,13/08/2008 (18),€50k,2008,50.0,42,40,35,38
+Armenia,Premier League,FC Van,27,Josue Gaba,Right-Back,12/01/2002 (24),€50k,2002,50.0,44,36,35,41
+Armenia,Premier League,FC Van,50,Sargis Gaboyan,Right-Back,15/12/2005 (20),-,2005,101.0,47,40,46,39
+Armenia,Premier League,FC Van,23,Ibrahim Isty Daniel,Defensive Midfield,23/03/2005 (21),€125k,2005,125.0,48,41,40,43
+Armenia,Premier League,FC Van,36,Vahram Makhsudyan,Defensive Midfield,22/01/2003 (23),€125k,2003,125.0,49,43,34,38
+Armenia,Premier League,FC Van,21,Chimuka Lweendo,Central Midfield,08/05/2008 (18),€125k,2008,125.0,47,29,44,40
+Armenia,Premier League,FC Van,90,Inusa Aminu Ajanda,Central Midfield,(-),€10k,False,10.0,36,40,34,32
+Armenia,Premier League,FC Van,9,Tigran Sargsyan,Right Midfield,14/08/2003 (23),€25k,2003,25.0,40,37,35,25
+Armenia,Premier League,FC Van,7,Petros Avetisyan,Attacking Midfield,07/01/1996 (30),€175k,1996,175.0,52,50,59,41
+Armenia,Premier League,FC Van,-,Danylo Polonskyi,Attacking Midfield,14/11/2001 (24),€50k,2001,50.0,44,36,47,41
+Armenia,Premier League,FC Van,14,Emmanuel Prince Obinna,Left Winger,29/08/2007 (19),€100k,2007,100.0,46,44,33,47
+Armenia,Premier League,FC Van,77,Brayann Santiago,Left Winger,03/08/2008 (18),€50k,2008,50.0,42,42,42,42
+Armenia,Premier League,FC Van,10,Narek Manukyan,Right Winger,19/12/2003 (22),€125k,2003,125.0,49,46,54,42
+Armenia,Premier League,FC Van,38,Tigran Gevorgyan,Right Winger,28/09/2006 (19),€75k,2006,75.0,45,44,46,26
+Armenia,Premier League,FC Van,11,Aris Karapetyan,Centre-Forward,24/05/2005 (21),€75k,2005,75.0,45,42,31,45
+Armenia,Premier League,FC Van,17,Khalil Ahmad Sammani,Centre-Forward,20/01/2008 (18),€50k,2008,50.0,42,41,35,53
+Armenia,Premier League,FC Van,28,Kone Kleyba Boukari,Centre-Forward,16/12/2007 (18),€25k,2007,25.0,38,24,35,31

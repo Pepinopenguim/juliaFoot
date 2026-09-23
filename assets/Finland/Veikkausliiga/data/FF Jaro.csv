@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Veikkausliiga,FF Jaro,1,Senne Vits,Goalkeeper,31/08/1996 (30),€50k,1996,50.0,44,28,37,40
+Finland,Veikkausliiga,FF Jaro,12,Joas Snellman,Goalkeeper,22/03/2002 (24),€25k,2002,25.0,40,26,27,37
+Finland,Veikkausliiga,FF Jaro,31,Anton Finell,Goalkeeper,29/12/2007 (18),-,2007,91.0,46,26,39,44
+Finland,Veikkausliiga,FF Jaro,3,Erik Gunnarsson,Centre-Back,08/02/1999 (27),€200k,1999,200.0,52,47,43,64
+Finland,Veikkausliiga,FF Jaro,4,Michael Ogungbaro,Centre-Back,10/07/1996 (30),€150k,1996,150.0,51,32,42,56
+Finland,Veikkausliiga,FF Jaro,6,Johan Brunell,Centre-Back,29/05/1991 (35),€25k,1991,25.0,41,32,32,41
+Finland,Veikkausliiga,FF Jaro,2,Felix Kass,Centre-Back,13/03/2007 (19),-,2007,81.0,45,32,31,38
+Finland,Veikkausliiga,FF Jaro,20,Ted Söderström,Centre-Back,02/07/2009 (17),-,2009,94.0,45,29,39,44
+Finland,Veikkausliiga,FF Jaro,19,Fabian Østigård Ness,Left-Back,15/07/1999 (27),€150k,1999,150.0,51,57,43,47
+Finland,Veikkausliiga,FF Jaro,5,Aron Bjonbäck,Right-Back,18/04/2002 (24),€100k,2002,100.0,48,39,40,40
+Finland,Veikkausliiga,FF Jaro,25,Gergő Kocsis,Defensive Midfield,07/03/1994 (32),€250k,1994,250.0,54,48,46,45
+Finland,Veikkausliiga,FF Jaro,7,Jesper Svenungsen Skau,Defensive Midfield,19/05/2003 (23),€150k,2003,150.0,50,43,50,53
+Finland,Veikkausliiga,FF Jaro,26,Mats Pedersen,Central Midfield,27/04/2005 (21),€250k,2005,250.0,53,36,57,47
+Finland,Veikkausliiga,FF Jaro,13,Altti Hellemaa,Central Midfield,25/07/2004 (22),€125k,2004,125.0,49,47,45,34
+Finland,Veikkausliiga,FF Jaro,8,Oliver Isak Kass Kawo,Central Midfield,03/12/2001 (24),€100k,2001,100.0,48,43,48,46
+Finland,Veikkausliiga,FF Jaro,16,Adam Vidjeskog,Central Midfield,07/07/1998 (28),€100k,1998,100.0,48,40,39,32
+Finland,Veikkausliiga,FF Jaro,21,Jim Myrevik,Central Midfield,20/01/1996 (30),€100k,1996,100.0,48,39,50,39
+Finland,Veikkausliiga,FF Jaro,24,Valde Löfs,Central Midfield,25/06/2008 (18),-,2008,67.0,43,29,36,45
+Finland,Veikkausliiga,FF Jaro,22,Kaius Hardén,Attacking Midfield,10/06/2004 (22),€50k,2004,50.0,43,38,46,32
+Finland,Veikkausliiga,FF Jaro,77,Abdi Sabriye,Left Winger,05/03/2002 (24),€100k,2002,100.0,48,47,46,37
+Finland,Veikkausliiga,FF Jaro,10,Luca Weckström,Left Winger,05/06/2003 (23),€50k,2003,50.0,44,46,45,32
+Finland,Veikkausliiga,FF Jaro,27,Joas Vikström,Left Winger,13/04/2008 (18),€50k,2008,50.0,42,37,37,36
+Finland,Veikkausliiga,FF Jaro,91,Ville Vuorinen,Left Winger,21/02/2005 (21),€50k,2005,50.0,43,47,41,37
+Finland,Veikkausliiga,FF Jaro,18,Elliot Holmäng,Left Winger,14/03/2007 (19),-,2007,61.0,43,46,35,37
+Finland,Veikkausliiga,FF Jaro,30,Morteza Najafi,Right Winger,02/07/2009 (17),-,2009,100.0,46,60,40,40
+Finland,Veikkausliiga,FF Jaro,9,Linus Zetterström,Centre-Forward,30/04/1997 (29),€50k,1997,50.0,44,38,37,33
+Finland,Veikkausliiga,FF Jaro,-,Devin Laroussi,Centre-Forward,02/12/2007 (18),-,2007,125.0,47,39,39,50
+Finland,Veikkausliiga,FF Jaro,23,Jonathan Lawson,Centre-Forward,16/10/2005 (20),-,2005,88.0,46,45,42,55

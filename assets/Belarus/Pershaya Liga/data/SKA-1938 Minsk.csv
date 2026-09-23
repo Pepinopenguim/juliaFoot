@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Pershaya Liga,SKA-1938 Minsk,1,Denis Seledtsov,Goalkeeper,28/03/2003 (23),€100k,2003,100.0,48,30,41,46
+Belarus,Pershaya Liga,SKA-1938 Minsk,13,Vladislav Matskevich,Goalkeeper,08/10/2006 (19),-,2006,115.0,47,31,36,42
+Belarus,Pershaya Liga,SKA-1938 Minsk,19,Vadim Kazlovskiy,Goalkeeper,12/01/2005 (21),-,2005,123.0,48,35,33,49
+Belarus,Pershaya Liga,SKA-1938 Minsk,26,Artem Kulaga,Defender,13/08/2008 (18),-,2008,80.0,44,39,45,41
+Belarus,Pershaya Liga,SKA-1938 Minsk,2,Artem Sakovich,Centre-Back,19/06/2006 (20),€75k,2006,75.0,45,36,44,41
+Belarus,Pershaya Liga,SKA-1938 Minsk,4,Denis Royko,Centre-Back,14/08/2008 (18),€50k,2008,50.0,42,42,30,41
+Belarus,Pershaya Liga,SKA-1938 Minsk,3,Fedor Fedorovich,Left-Back,05/02/2006 (20),€75k,2006,75.0,45,42,38,35
+Belarus,Pershaya Liga,SKA-1938 Minsk,80,Nikita Knyshev,Left-Back,02/10/2003 (22),€75k,2003,75.0,46,42,47,40
+Belarus,Pershaya Liga,SKA-1938 Minsk,14,Ilya Kazakov,Left-Back,23/06/2005 (21),€50k,2005,50.0,43,36,36,32
+Belarus,Pershaya Liga,SKA-1938 Minsk,21,Aleksey Konyakhin,Right-Back,27/09/2006 (19),€50k,2006,50.0,42,42,40,29
+Belarus,Pershaya Liga,SKA-1938 Minsk,23,Maksim Yaskevich,Right-Back,18/02/2008 (18),€50k,2008,50.0,42,37,39,38
+Belarus,Pershaya Liga,SKA-1938 Minsk,26,Timofey Kontsevoy,Right-Back,16/05/2009 (17),-,2009,59.0,43,35,39,37
+Belarus,Pershaya Liga,SKA-1938 Minsk,27,Yaroslav Shaban,Right-Back,09/07/2009 (17),-,2009,66.0,43,27,40,24
+Belarus,Pershaya Liga,SKA-1938 Minsk,22,Aleksandr Guz,Defensive Midfield,22/05/2004 (22),€150k,2004,150.0,50,32,47,47
+Belarus,Pershaya Liga,SKA-1938 Minsk,8,Egor Lukashenko,Defensive Midfield,28/07/2005 (21),€50k,2005,50.0,43,37,43,40
+Belarus,Pershaya Liga,SKA-1938 Minsk,5,Arseniy Medvedev,Defensive Midfield,18/03/2005 (21),€25k,2005,25.0,39,21,38,46
+Belarus,Pershaya Liga,SKA-1938 Minsk,6,Vyacheslav Prigodich,Central Midfield,18/10/2004 (21),€100k,2004,100.0,47,40,50,29
+Belarus,Pershaya Liga,SKA-1938 Minsk,98,Aleksey Slivin,Central Midfield,10/05/2003 (23),€100k,2003,100.0,48,45,47,35
+Belarus,Pershaya Liga,SKA-1938 Minsk,25,Timofey Bobovik,Central Midfield,09/02/2009 (17),-,2009,66.0,43,43,38,45
+Belarus,Pershaya Liga,SKA-1938 Minsk,27,Roman Silkin,Central Midfield,21/10/2008 (17),-,2008,61.0,43,43,43,24
+Belarus,Pershaya Liga,SKA-1938 Minsk,11,Aleksandr Zhlobich,Attacking Midfield,08/08/2007 (19),€50k,2007,50.0,42,28,48,33
+Belarus,Pershaya Liga,SKA-1938 Minsk,7,Matvey Nikiforenko,Attacking Midfield,22/11/2008 (17),€25k,2008,25.0,38,24,34,29
+Belarus,Pershaya Liga,SKA-1938 Minsk,18,Fedor Egiptsev,Attacking Midfield,26/08/2009 (17),-,2009,110.0,46,46,48,31
+Belarus,Pershaya Liga,SKA-1938 Minsk,17,Ali Kartoev,Left Winger,20/11/2005 (20),€75k,2005,75.0,45,34,45,36
+Belarus,Pershaya Liga,SKA-1938 Minsk,18,Aleksandr Mazko,Left Winger,11/05/2004 (22),€75k,2004,75.0,46,52,44,34
+Belarus,Pershaya Liga,SKA-1938 Minsk,77,Kirill Parmonov,Left Winger,16/03/2004 (22),€50k,2004,50.0,43,36,47,25
+Belarus,Pershaya Liga,SKA-1938 Minsk,10,Danila Chul,Right Winger,14/02/2005 (21),€150k,2005,150.0,49,47,41,37
+Belarus,Pershaya Liga,SKA-1938 Minsk,9,Miron Korytko,Centre-Forward,30/09/2007 (18),€250k,2007,250.0,52,44,37,58
+Belarus,Pershaya Liga,SKA-1938 Minsk,16,Viktor Lisovskiy,Centre-Forward,14/11/2005 (20),€25k,2005,25.0,39,28,40,39
+Belarus,Pershaya Liga,SKA-1938 Minsk,21,Timur Isaev,Centre-Forward,28/07/2009 (17),€25k,2009,25.0,38,31,38,39
+Belarus,Pershaya Liga,SKA-1938 Minsk,16,Abdullokh Yunusov,Centre-Forward,15/10/2006 (19),-,2006,62.0,44,38,32,51
+Belarus,Pershaya Liga,SKA-1938 Minsk,20,Artem Kholyusev,Striker,01/03/2005 (21),-,2005,118.0,48,39,47,36

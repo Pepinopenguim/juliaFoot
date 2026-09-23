@@ -1,0 +1,22 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Armenian First League,FC Sardarapat II,-,Henri Baghdasaryan,Goalkeeper,(-),-,False,50.0,45,38,30,45
+Armenia,Armenian First League,FC Sardarapat II,30,Vigen Sargsyan,Goalkeeper,30/06/2009 (17),-,2009,74.0,44,41,42,43
+Armenia,Armenian First League,FC Sardarapat II,55,Davit Kirakosyan,Defender,28/06/2005 (21),€10k,2005,10.0,34,28,17,39
+Armenia,Armenian First League,FC Sardarapat II,-,Alen Amirkhanyan,Defender,13/11/2009 (16),-,2009,88.0,45,46,36,31
+Armenia,Armenian First League,FC Sardarapat II,52,Arman Gasparyan,Defender,(-),-,False,21.0,40,34,35,41
+Armenia,Armenian First League,FC Sardarapat II,54,Stepan Hovsepyan,Defender,(-),-,False,75.0,48,37,48,53
+Armenia,Armenian First League,FC Sardarapat II,81,Varazdat Gevorgyan,Defender,(-),-,False,96.0,49,35,39,43
+Armenia,Armenian First League,FC Sardarapat II,80,Joao Torres,Defensive Midfield,21/08/2008 (18),€10k,2008,10.0,33,30,23,37
+Armenia,Armenian First League,FC Sardarapat II,51,Davit Aristakesyan,Midfielder,(-),-,False,86.0,48,49,45,42
+Armenia,Armenian First League,FC Sardarapat II,53,Armen Safaryan,Midfielder,(-),-,False,80.0,48,43,42,43
+Armenia,Armenian First League,FC Sardarapat II,57,Narek Margaryan,Midfielder,(-),-,False,33.0,43,41,52,37
+Armenia,Armenian First League,FC Sardarapat II,58,Narek Gabrielyan,Midfielder,(-),-,False,36.0,43,35,43,38
+Armenia,Armenian First League,FC Sardarapat II,59,Artur Karoyan,Midfielder,(-),-,False,71.0,47,41,44,41
+Armenia,Armenian First League,FC Sardarapat II,60,Alex Harutyunyan,Midfielder,(-),-,False,101.0,49,41,52,34
+Armenia,Armenian First League,FC Sardarapat II,70,Erik Poghosyan,Midfielder,(-),-,False,62.0,46,41,47,36
+Armenia,Armenian First League,FC Sardarapat II,71,Andranik Beglaryan,Midfielder,(-),-,False,79.0,48,35,50,42
+Armenia,Armenian First League,FC Sardarapat II,83,Tigran Kartashyan,Midfielder,(-),-,False,64.0,47,43,40,31
+Armenia,Armenian First League,FC Sardarapat II,87,Armen Khanjyan,Striker,23/07/2007 (19),€10k,2007,10.0,33,32,23,26
+Armenia,Armenian First League,FC Sardarapat II,90,Narek Khachatryan,Striker,15/04/2010 (16),-,2010,78.0,44,31,42,46
+Armenia,Armenian First League,FC Sardarapat II,91,Artyom Arshakyan,Striker,(-),-,False,77.0,48,51,38,46
+Armenia,Armenian First League,FC Sardarapat II,96,Narek Manukyan,Striker,(-),-,False,45.0,45,41,39,38

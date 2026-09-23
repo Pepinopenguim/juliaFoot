@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,1,Sergey Ignatovich,Goalkeeper,29/06/1992 (34),€225k,1992,225.0,54,39,45,52
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,25,Timofey Yurasov,Goalkeeper,25/02/2003 (23),€75k,2003,75.0,46,44,33,49
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,99,Makar Maslenikov,Goalkeeper,15/05/2007 (19),-,2007,92.0,46,32,40,47
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,3,Yevgeniy Chagovets,Centre-Back,24/03/1998 (28),€200k,1998,200.0,53,26,39,57
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,13,Aleksey Zaleskiy,Centre-Back,07/10/1994 (31),€200k,1994,200.0,53,34,33,59
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,22,Zakhar Baranok,Centre-Back,05/05/2006 (20),€150k,2006,150.0,49,32,37,44
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,6,Kirill Premudrov,Centre-Back,11/06/1992 (34),€125k,1992,125.0,50,38,41,57
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,5,Arseniy Stanul,Centre-Back,04/01/2007 (19),€50k,2007,50.0,42,33,26,36
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,88,Matvey Mikhayrin,Centre-Back,22/09/2005 (21),€50k,2005,50.0,43,32,27,48
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,4,Vladimir Manaev,Centre-Back,15/01/2004 (22),€25k,2004,25.0,39,29,22,39
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,96,Vladislav Melko,Left-Back,19/07/2004 (22),€200k,2004,200.0,52,54,46,47
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,20,Grigoriy Martyanov,Left-Back,22/08/2002 (24),€125k,2002,125.0,49,52,43,44
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,19,Ilya Rutskiy,Right-Back,03/12/1999 (26),€350k,1999,350.0,56,56,57,46
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,66,Arseniy Ageev,Right-Back,19/07/2004 (22),€250k,2004,250.0,53,52,44,48
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,18,Nikita Korzun,Defensive Midfield,06/03/1995 (31),€400k,1995,400.0,57,48,53,50
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,68,Danila Zhulpa,Central Midfield,16/07/2004 (22),€350k,2004,350.0,55,51,53,45
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,7,Artem Bykov,Central Midfield,19/10/1992 (33),€275k,1992,275.0,55,40,57,43
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,2,Mohamed Bamba,Central Midfield,22/05/2005 (21),€250k,2005,250.0,53,43,48,42
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,27,Maksim Gaevoy,Central Midfield,27/05/2002 (24),€75k,2002,75.0,46,41,41,35
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,14,Mikhail Ladutko,Central Midfield,02/04/2004 (22),€25k,2004,25.0,39,42,45,40
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,30,Vadim Pobudey,Left Midfield,17/12/1994 (31),€300k,1994,300.0,56,55,52,51
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,8,Maksim Budko,Attacking Midfield,30/01/2004 (22),€75k,2004,75.0,46,36,50,43
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,47,Vladislav Nalivayko,Left Winger,18/06/2008 (18),-,2008,101.0,46,44,53,39
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,10,Timofey Sharkovskiy,Right Winger,04/02/2004 (22),€300k,2004,300.0,54,46,55,49
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,11,Aleksandr Lomovitskiy,Right Winger,27/01/1998 (28),€300k,1998,300.0,55,60,56,48
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,12,Pedro Acácio,Right Winger,28/06/2002 (24),€75k,2002,75.0,46,55,43,35
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,89,Aleksandr Frantsuzov,Centre-Forward,19/05/2004 (22),€250k,2004,250.0,53,45,42,55
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,16,Great Agbo,Centre-Forward,27/03/2006 (20),€200k,2006,200.0,51,46,40,46
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,9,Grenik Petrosyan,Centre-Forward,05/12/2001 (24),€175k,2001,175.0,51,49,39,51
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,28,Dmytro Yusov,Centre-Forward,11/05/1993 (33),€150k,1993,150.0,51,32,50,48
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,29,Steven Alfred,Centre-Forward,11/10/1997 (28),€150k,1997,150.0,51,41,38,53
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,15,Roman Zheleznyi,Centre-Forward,20/12/2004 (21),€25k,2004,25.0,39,36,39,29
+Belarus,Vysheyshaya Liga,Torpedo-BelAZ Zhodino,90,Nikita Matusevich,Centre-Forward,16/05/2009 (17),-,2009,72.0,44,35,40,47

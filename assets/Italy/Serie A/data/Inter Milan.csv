@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,Inter Milan,1,Josep Martínez,Goalkeeper,27/05/1998 (28),€10.00m,1998,10000.0,79,55,57,81
+Italy,Serie A,Inter Milan,49,Ivan Provedel,Goalkeeper,17/03/1994 (32),€3.00m,1994,3000.0,71,57,56,60
+Italy,Serie A,Inter Milan,12,Raffaele Di Gennaro,Goalkeeper,03/10/1993 (32),€300k,1993,300.0,56,40,47,50
+Italy,Serie A,Inter Milan,95,Alessandro Bastoni,Centre-Back,13/04/1999 (27),€65.00m,1999,65000.0,92,71,74,84
+Italy,Serie A,Inter Milan,31,Yann Bisseck,Centre-Back,29/11/2000 (25),€50.00m,2000,50000.0,90,70,67,91
+Italy,Serie A,Inter Milan,25,Manuel Akanji,Centre-Back,19/07/1995 (31),€17.00m,1995,17000.0,83,61,62,71
+Italy,Serie A,Inter Milan,6,John Stones,Centre-Back,28/05/1994 (32),€12.00m,1994,12000.0,80,61,62,83
+Italy,Serie A,Inter Milan,28,Benjamin Pavard,Centre-Back,28/03/1996 (30),€12.00m,1996,12000.0,80,59,66,85
+Italy,Serie A,Inter Milan,32,Federico Dimarco,Left-Back,10/11/1997 (28),€50.00m,1997,50000.0,90,89,85,81
+Italy,Serie A,Inter Milan,30,Carlos Augusto,Left-Back,07/01/1999 (27),€23.00m,1999,23000.0,84,80,68,67
+Italy,Serie A,Inter Milan,99,Djed Spence,Right-Back,09/08/2000 (26),€35.00m,2000,35000.0,87,85,77,88
+Italy,Serie A,Inter Milan,5,Aleksandar Stanković,Defensive Midfield,03/08/2005 (21),€32.00m,2005,32000.0,85,69,84,77
+Italy,Serie A,Inter Milan,20,Hakan Çalhanoğlu,Defensive Midfield,08/02/1994 (32),€16.00m,1994,16000.0,82,79,73,91
+Italy,Serie A,Inter Milan,23,Nicolò Barella,Central Midfield,07/02/1997 (29),€50.00m,1997,50000.0,90,78,97,83
+Italy,Serie A,Inter Milan,8,Petar Sučić,Central Midfield,25/10/2003 (22),€45.00m,2003,45000.0,89,77,96,75
+Italy,Serie A,Inter Milan,21,Curtis Jones,Central Midfield,30/01/2001 (25),€35.00m,2001,35000.0,87,77,82,67
+Italy,Serie A,Inter Milan,17,Andy Diouf,Central Midfield,17/05/2003 (23),€30.00m,2003,30000.0,86,75,82,78
+Italy,Serie A,Inter Milan,7,Piotr Zielinski,Central Midfield,20/05/1994 (32),€10.00m,1994,10000.0,79,57,83,72
+Italy,Serie A,Inter Milan,22,Henrikh Mkhitaryan,Central Midfield,21/01/1989 (37),€3.00m,1989,3000.0,71,65,62,58
+Italy,Serie A,Inter Milan,11,Luis Henrique,Right Midfield,14/12/2001 (24),€20.00m,2001,20000.0,83,76,78,60
+Italy,Serie A,Inter Milan,10,Lautaro Martínez,Centre-Forward,22/08/1997 (29),€85.00m,1997,85000.0,94,84,85,100
+Italy,Serie A,Inter Milan,9,Marcus Thuram,Centre-Forward,06/08/1997 (29),€50.00m,1997,50000.0,90,71,82,86
+Italy,Serie A,Inter Milan,94,Pio Esposito,Centre-Forward,28/06/2005 (21),€50.00m,2005,50000.0,88,73,78,84
+Italy,Serie A,Inter Milan,14,Ange-Yoan Bonny,Centre-Forward,25/10/2003 (22),€35.00m,2003,35000.0,87,68,79,87

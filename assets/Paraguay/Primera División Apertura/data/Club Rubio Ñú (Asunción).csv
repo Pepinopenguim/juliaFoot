@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),25,Franco Fragueda,Goalkeeper,25/07/2000 (26),€275k,2000,275.0,54,31,41,44
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),1,Tomás Canteros,Goalkeeper,16/07/2001 (25),€150k,2001,150.0,50,35,41,42
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),22,Carlos Servín,Goalkeeper,24/05/1987 (39),€25k,1987,25.0,41,31,32,37
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),32,Lautaro Maldonado,Goalkeeper,05/01/2001 (25),€25k,2001,25.0,40,24,30,45
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),3,Javier Vallejos,Centre-Back,07/01/2004 (22),€300k,2004,300.0,54,46,46,48
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),5,Pedro Álvarez,Centre-Back,10/02/2001 (25),€150k,2001,150.0,50,41,45,50
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),16,Jorge González,Centre-Back,02/02/1997 (29),€150k,1997,150.0,51,41,37,55
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),31,Brian Blasi,Centre-Back,08/02/1996 (30),€150k,1996,150.0,51,51,50,53
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),24,Lucas Gómez,Centre-Back,23/04/2005 (21),€75k,2005,75.0,45,36,40,41
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),19,Maximiliano Garrone,Left-Back,19/12/2006 (19),€50k,2006,50.0,42,51,46,42
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),14,Mariano Ramos,Right-Back,03/05/2004 (22),€300k,2004,300.0,54,52,36,50
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),2,Rodi Ferreira,Right-Back,29/05/1998 (28),€200k,1998,200.0,53,47,48,48
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),13,Víctor Cabañas,Right-Back,13/02/2003 (23),€125k,2003,125.0,49,60,42,30
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),27,Alan Ledesma,Defensive Midfield,04/09/2008 (18),€500k,2008,500.0,56,36,53,53
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),15,Cristian Núñez,Defensive Midfield,20/09/1997 (29),€150k,1997,150.0,51,35,50,54
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),23,Tobías Leiva,Central Midfield,09/02/2004 (22),€350k,2004,350.0,55,48,54,44
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),18,Marcelo Acosta,Central Midfield,06/12/2000 (25),€275k,2000,275.0,54,47,70,44
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),-,Pablo Ayala,Central Midfield,30/06/1995 (31),€25k,1995,25.0,40,27,35,39
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),8,Rodrigo Rojas,Central Midfield,09/04/1988 (38),€25k,1988,25.0,41,33,37,36
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),29,Octavio Alfonso,Attacking Midfield,18/12/2005 (20),€150k,2005,150.0,49,33,42,43
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),10,William Mendieta,Attacking Midfield,09/01/1989 (37),€50k,1989,50.0,45,34,41,40
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),36,Carlos Giménez,Left Winger,11/06/2006 (20),€250k,2006,250.0,52,49,48,45
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),26,Sergio Fretes,Left Winger,07/02/1999 (27),€125k,1999,125.0,50,46,51,41
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),7,Elías Alfonso,Right Winger,25/09/1999 (26),€275k,1999,275.0,54,52,57,41
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),17,Kevin Paredes,Right Winger,05/06/2007 (19),€25k,2007,25.0,38,42,39,34
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),40,Estiven Pérez,Centre-Forward,05/08/2000 (26),€250k,2000,250.0,54,47,53,50
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),9,Rodrigo Ruiz Díaz,Centre-Forward,15/01/1999 (27),€225k,1999,225.0,53,44,37,40
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),-,Pedro Báez,Centre-Forward,15/01/1997 (29),€200k,1997,200.0,53,51,40,47
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),11,Mauricio Roldán,Centre-Forward,10/02/2005 (21),€100k,2005,100.0,47,42,56,55
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),20,Aaron Páez,Centre-Forward,03/02/2005 (21),€75k,2005,75.0,45,45,42,51
+Paraguay,Primera División Apertura,Club Rubio Ñú (Asunción),30,Mauricio De Carvalho,Centre-Forward,04/02/2008 (18),€25k,2008,25.0,38,25,28,37

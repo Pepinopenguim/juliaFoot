@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Israel,Liga Leumit,Maccabi Herzliya,1,Matan Zalmanovich,Goalkeeper,13/08/1994 (32),€50k,1994,50.0,45,29,39,48
+Israel,Liga Leumit,Maccabi Herzliya,22,Shon Ben Nesher,Goalkeeper,28/10/2005 (20),€25k,2005,25.0,39,34,31,33
+Israel,Liga Leumit,Maccabi Herzliya,19,Roy Hazan,Defender,01/10/2005 (20),€50k,2005,50.0,43,30,36,47
+Israel,Liga Leumit,Maccabi Herzliya,3,Ido David,Defender,08/04/2007 (19),-,2007,51.0,42,44,39,34
+Israel,Liga Leumit,Maccabi Herzliya,25,Ziv Leigh,Centre-Back,01/04/2004 (22),€175k,2004,175.0,51,41,41,59
+Israel,Liga Leumit,Maccabi Herzliya,5,Alon Ginat,Centre-Back,26/04/2002 (24),€125k,2002,125.0,49,34,34,40
+Israel,Liga Leumit,Maccabi Herzliya,18,Avi Turgeman,Centre-Back,13/05/2005 (21),€125k,2005,125.0,48,44,29,51
+Israel,Liga Leumit,Maccabi Herzliya,14,Ali Kayal,Centre-Back,28/09/1995 (30),€75k,1995,75.0,47,42,45,49
+Israel,Liga Leumit,Maccabi Herzliya,4,Liam Shahar,Centre-Back,25/09/2005 (20),€25k,2005,25.0,39,30,29,45
+Israel,Liga Leumit,Maccabi Herzliya,-,Rom Elias,Right-Back,01/05/2001 (25),€100k,2001,100.0,48,51,37,43
+Israel,Liga Leumit,Maccabi Herzliya,2,Or Raich,Right-Back,18/09/2003 (23),-,2003,112.0,48,46,38,53
+Israel,Liga Leumit,Maccabi Herzliya,6,Shay Ayzen,Defensive Midfield,27/08/2000 (26),€175k,2000,175.0,52,44,48,41
+Israel,Liga Leumit,Maccabi Herzliya,-,Ori Ziv,Midfielder,01/05/2005 (21),-,2005,108.0,47,44,47,44
+Israel,Liga Leumit,Maccabi Herzliya,-,Tom Alen Tolic,Central Midfield,09/04/1999 (27),€150k,1999,150.0,51,50,53,39
+Israel,Liga Leumit,Maccabi Herzliya,8,Amit Yeverbaum,Central Midfield,12/08/2001 (25),€75k,2001,75.0,46,41,47,44
+Israel,Liga Leumit,Maccabi Herzliya,23,Mahmoud Abu Fani,Central Midfield,26/04/2001 (25),€75k,2001,75.0,46,34,49,44
+Israel,Liga Leumit,Maccabi Herzliya,15,Idan Kapellner,Central Midfield,12/04/2007 (19),-,2007,115.0,47,34,46,40
+Israel,Liga Leumit,Maccabi Herzliya,27,Iliyan Stefanov,Attacking Midfield,20/09/1998 (28),€700k,1998,700.0,61,57,67,47
+Israel,Liga Leumit,Maccabi Herzliya,20,Ofek Mishan,Attacking Midfield,15/12/2006 (19),€75k,2006,75.0,45,34,56,40
+Israel,Liga Leumit,Maccabi Herzliya,-,Or Inbrum,Left Winger,12/01/1996 (30),€75k,1996,75.0,47,49,49,46
+Israel,Liga Leumit,Maccabi Herzliya,11,Sagi Genis,Left Winger,10/01/2004 (22),€75k,2004,75.0,46,36,46,28
+Israel,Liga Leumit,Maccabi Herzliya,7,Shay Balahsan,Right Winger,22/12/2001 (24),€10k,2001,10.0,35,28,33,29
+Israel,Liga Leumit,Maccabi Herzliya,9,Emmanuel Apeh,Centre-Forward,25/10/1996 (29),€125k,1996,125.0,50,31,53,59
+Israel,Liga Leumit,Maccabi Herzliya,10,Idan Dahan,Centre-Forward,07/03/2001 (25),€125k,2001,125.0,49,40,39,56
+Israel,Liga Leumit,Maccabi Herzliya,30,Ansumana Sanyang,Centre-Forward,07/01/2007 (19),€25k,2007,25.0,38,43,40,40
+Israel,Liga Leumit,Maccabi Herzliya,-,Nadav Ivgi,Striker,01/02/2005 (21),-,2005,90.0,46,49,46,43
+Israel,Liga Leumit,Maccabi Herzliya,28,Amit Ben Kish,Centre-Forward,01/04/2006 (20),-,2006,67.0,44,31,41,45

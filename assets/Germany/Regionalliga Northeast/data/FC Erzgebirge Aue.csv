@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,36,Max Uhlig,Goalkeeper,08/09/2006 (20),€100k,2006,100.0,47,27,38,44
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,1,Martin Männel,Goalkeeper,16/03/1988 (38),€75k,1988,75.0,47,31,43,36
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,38,Theo Kretschmer,Goalkeeper,16/02/2007 (19),-,2007,93.0,46,28,33,42
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,16,Patrick Kapp,Centre-Back,20/07/1997 (29),€150k,1997,150.0,51,49,43,50
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,4,Daniel Fisl,Centre-Back,17/06/2000 (26),€100k,2000,100.0,48,36,43,45
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,5,Bastian Strietzel,Centre-Back,19/06/1998 (28),€100k,1998,100.0,48,40,38,55
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,13,Leon Prosche,Centre-Back,13/02/2007 (19),€75k,2007,75.0,44,35,40,47
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,14,Paul Wagner,Left-Back,14/07/2003 (23),€150k,2003,150.0,50,45,49,53
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,29,Stylianos Kokovas,Left-Back,06/07/2001 (25),€150k,2001,150.0,50,48,42,41
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,23,Hugo Kaps,Left-Back,23/03/2007 (19),€10k,2007,10.0,33,38,29,30
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,21,Maxim Burghardt,Right-Back,30/11/2004 (21),€150k,2004,150.0,50,54,44,47
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,2,Jonas Kehl,Right-Back,26/02/2001 (25),€50k,2001,50.0,44,39,46,45
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,3,Devin Angleberger,Defensive Midfield,05/03/2003 (23),€150k,2003,150.0,50,41,37,42
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,6,Finn Heidrich,Defensive Midfield,24/10/2006 (19),€75k,2006,75.0,45,34,33,40
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,8,Nils Lihsek,Central Midfield,24/09/1999 (26),€125k,1999,125.0,50,46,52,36
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,22,Willi Kamm,Central Midfield,14/09/2002 (24),€100k,2002,100.0,48,33,48,45
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,27,Tim Maciejewski,Right Midfield,05/03/2001 (25),€175k,2001,175.0,51,47,46,49
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,17,Chadi Ramadan,Left Midfield,21/07/2003 (23),€100k,2003,100.0,48,42,36,47
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,30,Simon Skarlatidis,Attacking Midfield,06/06/1991 (35),€125k,1991,125.0,50,49,49,40
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,11,Aurel Loubongo,Left Winger,19/06/2001 (25),€75k,2001,75.0,46,51,48,38
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,19,Christoph Pauling,Right Winger,30/06/2000 (26),€75k,2000,75.0,46,43,42,39
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,15,Marcel Bär,Centre-Forward,08/06/1992 (34),€200k,1992,200.0,53,47,38,58
+Germany,Regionalliga Northeast,FC Erzgebirge Aue,10,Linus Queißer,Centre-Forward,14/10/2003 (22),€150k,2003,150.0,50,40,48,47

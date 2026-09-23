@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,FC Südtirol,22,Alessandro Plizzari,Goalkeeper,12/03/2000 (26),€900k,2000,900.0,62,39,52,62
+Italy,Serie B,FC Südtirol,12,Rok Vadjunec,Goalkeeper,20/09/2006 (20),€250k,2006,250.0,52,30,59,47
+Italy,Serie B,FC Südtirol,55,Andrea Giorgini,Centre-Back,22/04/2002 (24),€2.00m,2002,2000.0,67,52,59,64
+Italy,Serie B,FC Südtirol,27,Giacomo Stabile,Centre-Back,12/04/2005 (21),€1.20m,2005,1200.0,63,51,62,60
+Italy,Serie B,FC Südtirol,3,Davide Veroli,Centre-Back,29/01/2003 (23),€800k,2003,800.0,61,53,55,66
+Italy,Serie B,FC Südtirol,13,Marco Varnier,Centre-Back,08/06/1998 (28),€500k,1998,500.0,58,57,33,53
+Italy,Serie B,FC Südtirol,19,Mattia Pellini,Centre-Back,23/02/2007 (19),€300k,2007,300.0,53,43,40,49
+Italy,Serie B,FC Südtirol,4,Riccardo Stivanello,Centre-Back,24/04/2004 (22),€225k,2004,225.0,52,42,36,56
+Italy,Serie B,FC Südtirol,24,Simone Davi,Left-Back,16/09/1999 (27),€700k,1999,700.0,60,53,57,64
+Italy,Serie B,FC Südtirol,94,Hamza El Kaouakibi,Right-Back,22/05/1998 (28),€650k,1998,650.0,60,52,54,54
+Italy,Serie B,FC Südtirol,23,Federico Davi,Right-Back,02/04/2002 (24),€300k,2002,300.0,55,47,51,45
+Italy,Serie B,FC Südtirol,46,Dhirar Brik,Defensive Midfield,13/10/2007 (18),€300k,2007,300.0,53,51,44,56
+Italy,Serie B,FC Südtirol,80,Elias Schrott,Defensive Midfield,21/05/2009 (17),€250k,2009,250.0,51,53,37,61
+Italy,Serie B,FC Südtirol,10,Fabio Rispoli,Central Midfield,28/09/2006 (19),€4.50m,2006,4500.0,71,62,77,57
+Italy,Serie B,FC Südtirol,18,Kevin Zeroli,Central Midfield,11/01/2005 (21),€3.30m,2005,3300.0,69,48,69,58
+Italy,Serie B,FC Südtirol,8,Niklas Pyyhtiä,Central Midfield,25/09/2003 (22),€1.30m,2003,1300.0,64,58,70,53
+Italy,Serie B,FC Südtirol,5,Simone Tronchin,Central Midfield,17/10/2002 (23),€1.20m,2002,1200.0,64,65,66,61
+Italy,Serie B,FC Südtirol,14,Aljosa Vasic,Central Midfield,21/04/2002 (24),€1.00m,2002,1000.0,62,53,74,55
+Italy,Serie B,FC Südtirol,21,Fabian Tait,Central Midfield,10/02/1993 (33),€250k,1993,250.0,54,51,56,51
+Italy,Serie B,FC Südtirol,79,Salvatore Molina,Right Midfield,01/01/1992 (34),€250k,1992,250.0,55,62,50,47
+Italy,Serie B,FC Südtirol,20,Bjarki Bjarkason,Left Midfield,11/05/2000 (26),€700k,2000,700.0,60,61,70,54
+Italy,Serie B,FC Südtirol,11,Vasco Lopes,Right Winger,02/09/1999 (27),€400k,1999,400.0,57,60,53,37
+Italy,Serie B,FC Südtirol,17,Lorenzo Anghelè,Second Striker,26/02/2005 (21),€600k,2005,600.0,58,54,51,48
+Italy,Serie B,FC Südtirol,90,Alvin Okoro,Centre-Forward,26/03/2005 (21),€2.00m,2005,2000.0,66,56,67,65
+Italy,Serie B,FC Südtirol,9,Rareș Burnete,Centre-Forward,31/01/2004 (22),€500k,2004,500.0,57,40,42,50
+Italy,Serie B,FC Südtirol,25,Kenny Mixtur,Centre-Forward,09/10/2003 (22),€200k,2003,200.0,52,44,53,62

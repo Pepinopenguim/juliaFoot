@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belgium,Jupiler Pro League,RAAL La Louvière,21,Marcos Peano,Goalkeeper,15/10/1998 (27),€2.00m,1998,2000.0,68,49,57,64
+Belgium,Jupiler Pro League,RAAL La Louvière,16,Tiago Pereira Cardoso,Goalkeeper,07/04/2006 (20),€1.50m,2006,1500.0,64,47,52,55
+Belgium,Jupiler Pro League,RAAL La Louvière,71,Lucas Monteiro,Goalkeeper,04/08/2005 (21),€100k,2005,100.0,47,38,44,46
+Belgium,Jupiler Pro League,RAAL La Louvière,91,Théo Radelet,Goalkeeper,15/11/2007 (18),€50k,2007,50.0,42,25,44,32
+Belgium,Jupiler Pro League,RAAL La Louvière,99,Yllan Okou,Centre-Back,23/12/2002 (23),€2.00m,2002,2000.0,67,43,59,66
+Belgium,Jupiler Pro League,RAAL La Louvière,25,Djibril Lamego,Centre-Back,25/02/2003 (23),€1.50m,2003,1500.0,65,48,50,67
+Belgium,Jupiler Pro League,RAAL La Louvière,22,Siad Gourville,Centre-Back,25/05/2000 (26),€800k,2000,800.0,61,50,49,59
+Belgium,Jupiler Pro League,RAAL La Louvière,33,Patrick Nkoa,Centre-Back,11/07/1999 (27),€800k,1999,800.0,61,46,55,62
+Belgium,Jupiler Pro League,RAAL La Louvière,44,Mehdi Boukamir,Centre-Back,26/01/2004 (22),€500k,2004,500.0,57,50,39,57
+Belgium,Jupiler Pro League,RAAL La Louvière,4,Wagane Faye,Centre-Back,20/11/1993 (32),€400k,1993,400.0,57,51,38,53
+Belgium,Jupiler Pro League,RAAL La Louvière,5,Thierry Lutonda,Left-Back,27/10/2000 (25),€600k,2000,600.0,59,56,44,45
+Belgium,Jupiler Pro League,RAAL La Louvière,3,Nolan Gillot,Left-Back,31/10/2002 (23),€500k,2002,500.0,58,49,61,50
+Belgium,Jupiler Pro League,RAAL La Louvière,18,Shaquil Delos,Right-Back,16/06/1999 (27),€500k,1999,500.0,58,57,49,50
+Belgium,Jupiler Pro League,RAAL La Louvière,29,Marius Courcoul,Defensive Midfield,01/01/2007 (19),€2.50m,2007,2500.0,67,56,59,72
+Belgium,Jupiler Pro League,RAAL La Louvière,48,Ismaila Coulibaly,Central Midfield,25/12/2000 (25),€700k,2000,700.0,60,57,54,51
+Belgium,Jupiler Pro League,RAAL La Louvière,78,Anas Tajaouart,Central Midfield,07/09/2005 (21),€400k,2005,400.0,56,55,46,44
+Belgium,Jupiler Pro League,RAAL La Louvière,10,Mame Wade,Central Midfield,10/10/2002 (23),€300k,2002,300.0,55,49,45,49
+Belgium,Jupiler Pro League,RAAL La Louvière,7,Mátyás Kovács,Right Midfield,07/07/2003 (23),€500k,2003,500.0,58,49,50,41
+Belgium,Jupiler Pro League,RAAL La Louvière,23,Joël Ito,Attacking Midfield,27/03/1998 (28),€900k,1998,900.0,62,46,58,50
+Belgium,Jupiler Pro League,RAAL La Louvière,28,Bryan Soumaré,Attacking Midfield,11/02/1999 (27),€200k,1999,200.0,52,58,44,41
+Belgium,Jupiler Pro League,RAAL La Louvière,20,Noah Makembo-Ntemo,Attacking Midfield,14/03/2007 (19),€100k,2007,100.0,46,39,53,47
+Belgium,Jupiler Pro League,RAAL La Louvière,19,Timéo Kerckhofs,Attacking Midfield,09/12/2008 (17),-,2008,56.0,42,43,40,33
+Belgium,Jupiler Pro League,RAAL La Louvière,43,Quentin Benaets,Right Winger,26/08/2003 (23),€100k,2003,100.0,48,49,56,45
+Belgium,Jupiler Pro League,RAAL La Louvière,30,Zsombor Gruber,Centre-Forward,07/09/2004 (22),€1.50m,2004,1500.0,65,56,63,70
+Belgium,Jupiler Pro League,RAAL La Louvière,90,Léandro Rousseau,Centre-Forward,07/07/2003 (23),€1.00m,2003,1000.0,62,52,48,65
+Belgium,Jupiler Pro League,RAAL La Louvière,11,Mustapha Isah,Centre-Forward,23/07/2004 (22),€700k,2004,700.0,60,56,56,67
+Belgium,Jupiler Pro League,RAAL La Louvière,9,Elias Filet,Centre-Forward,06/03/2002 (24),€600k,2002,600.0,59,47,56,60
+Belgium,Jupiler Pro League,RAAL La Louvière,14,Mouhamed Belkheir,Centre-Forward,02/01/1999 (27),€500k,1999,500.0,58,45,48,62

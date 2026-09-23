@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,22,Cristopher Rauda,Goalkeeper,10/04/1995 (31),€125k,1995,125.0,50,33,36,39
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,-,William Torres,Goalkeeper,08/02/1993 (33),€25k,1993,25.0,41,25,36,34
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,25,Carlos Castro,Goalkeeper,25/03/1999 (27),€25k,1999,25.0,40,27,37,41
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,-,Máximo Sandoval,Goalkeeper,04/01/2008 (18),-,2008,83.0,45,34,41,47
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,3,Brandao Zetino,Centre-Back,20/11/2003 (22),€100k,2003,100.0,48,24,43,45
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,-,Kevin Calderón,Centre-Back,10/09/1993 (33),€75k,1993,75.0,47,43,37,48
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,2,Xavier García,Centre-Back,26/06/1990 (36),€50k,1990,50.0,45,27,36,44
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,21,Brayam Palacios,Centre-Back,02/08/1998 (28),€50k,1998,50.0,44,29,28,42
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,24,Carlos Arévalo,Left-Back,23/03/1988 (38),€10k,1988,10.0,36,36,23,32
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,4,Jonathan Palma,Left-Back,05/02/1992 (34),-,1992,65.0,46,51,50,35
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,19,Alexis Ramos,Left-Back,16/07/2000 (26),-,2000,123.0,49,40,40,40
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,20,Diego Mejía,Right-Back,28/04/2006 (20),€225k,2006,225.0,52,57,47,48
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,6,Josué Palacios,Midfielder,20/10/2002 (23),€150k,2002,150.0,50,49,41,48
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,-,José Ventura,Midfielder,27/08/1994 (32),€75k,1994,75.0,47,44,47,36
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,12,Beethoven Martínez,Midfielder,20/06/2005 (21),€50k,2005,50.0,43,35,30,35
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,32,Roberto Rivera,Midfielder,(-),€25k,False,25.0,41,37,39,38
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,29,Jorge Mundo,Central Midfield,29/08/2005 (21),€225k,2005,225.0,52,46,53,52
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,5,Anthony Roque,Central Midfield,28/02/1996 (30),€125k,1996,125.0,50,37,33,49
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,30,Jefferson Roque,Central Midfield,22/06/2007 (19),€125k,2007,125.0,47,46,52,42
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,8,Vinicio Muñoz,Central Midfield,12/11/2001 (24),€75k,2001,75.0,46,35,49,43
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,15,Sebastian Ortiz,Central Midfield,18/05/2002 (24),€75k,2002,75.0,46,39,47,39
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,28,Alejandro Bonito,Central Midfield,11/11/2006 (19),€75k,2006,75.0,45,43,41,44
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,7,Wilmer Novoa,Right Midfield,27/04/1995 (31),€125k,1995,125.0,50,43,43,41
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,17,Isaí Aguilar,Right Midfield,12/12/1997 (28),-,1997,122.0,50,60,48,48
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,26,Franklin Martínez,Left Midfield,10/04/2005 (21),€75k,2005,75.0,45,40,39,36
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,10,Manuel González,Left Winger,12/07/1990 (36),-,1990,79.0,48,42,45,46
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,11,Carlos Bogotá,Right Winger,03/12/2001 (24),€275k,2001,275.0,54,59,52,40
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,9,Nayan Bello,Right Winger,02/10/2002 (23),€150k,2002,150.0,50,54,45,32
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,14,Denis Bautista,Striker,25/11/2005 (20),€75k,2005,75.0,45,41,44,40
+El Salvador,Primera División Clausura,CD Platense Zacatecoluca,16,David Zayas,Striker,10/02/2004 (22),-,2004,88.0,47,41,41,32

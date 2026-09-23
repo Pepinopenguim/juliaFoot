@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,1,Bence Gundel-Takács,Goalkeeper,06/04/1998 (28),€400k,1998,400.0,57,42,48,53
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,31,Zan Mauricio,Goalkeeper,16/11/2004 (21),€200k,2004,200.0,52,36,45,39
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,4,Joseth Peraza,Centre-Back,09/12/2004 (21),€400k,2004,400.0,56,41,36,54
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,13,Tiago Peñalba,Centre-Back,23/04/2004 (22),€250k,2004,250.0,53,42,48,52
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,33,Diogo Silva,Centre-Back,06/10/2005 (20),€150k,2005,150.0,49,41,41,52
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,3,Fernando Vera,Centre-Back,05/03/2005 (21),-,2005,78.0,46,24,30,55
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,66,Máté Rózsa,Centre-Back,06/05/2007 (19),-,2007,52.0,42,37,31,41
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,18,José Calderón,Left-Back,07/01/2000 (26),€500k,2000,500.0,58,57,57,35
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,99,Zétény Garai,Left-Back,21/11/2007 (18),€200k,2007,200.0,50,50,48,32
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,2,Aiden Harangi,Right-Back,08/02/2006 (20),€350k,2006,350.0,54,59,50,40
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,12,David López,Right-Back,21/02/2004 (22),€200k,2004,200.0,52,55,45,46
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,30,Fabricio Amato,Defensive Midfield,04/06/2004 (22),€700k,2004,700.0,60,56,63,60
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,8,András Csonka,Defensive Midfield,01/05/2000 (26),€350k,2000,350.0,56,35,53,53
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,10,Bence Kiss,Central Midfield,01/07/1999 (27),€400k,1999,400.0,57,46,60,46
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,6,Emin Kujovic,Central Midfield,29/09/2004 (21),€300k,2004,300.0,54,42,55,37
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,15,Nicolás Elosú,Central Midfield,01/02/2005 (21),€50k,2005,50.0,43,28,44,40
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,7,Danylo Krevsun,Attacking Midfield,21/04/2005 (21),€500k,2005,500.0,57,36,53,50
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,17,Guilherme Teixeira,Attacking Midfield,10/02/2005 (21),€150k,2005,150.0,49,40,57,37
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,14,Jude Madaki,Attacking Midfield,25/06/2007 (19),-,2007,80.0,45,35,46,33
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,23,Maxsuell Alegria,Left Winger,09/01/2004 (22),€350k,2004,350.0,55,65,47,43
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,20,Moisés Richards,Left Winger,03/02/2008 (18),€200k,2008,200.0,50,51,47,33
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,77,Arthur Henrique,Left Winger,15/06/2007 (19),€150k,2007,150.0,49,53,56,40
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,47,Queyrell Tchicamboud,Left Winger,08/12/2005 (20),€100k,2005,100.0,47,40,42,36
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,74,Bence Babos,Right Winger,12/02/2004 (22),€300k,2004,300.0,54,57,52,56
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,21,Tahir Maigana,Right Winger,30/06/2008 (18),€75k,2008,75.0,44,44,35,41
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,9,Matheus Machado,Centre-Forward,13/03/2003 (23),€300k,2003,300.0,55,38,49,54
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,32,Lucas Alfonso,Centre-Forward,18/07/2006 (20),€100k,2006,100.0,47,38,45,54
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,75,Máté Kiss,Centre-Forward,24/03/2009 (17),-,2009,89.0,45,39,34,41
+Hungary,Nemzeti Bajnokság,Zalaegerszegi TE FC,80,Marlon Santos,Centre-Forward,11/01/2005 (21),-,2005,55.0,43,34,30,44

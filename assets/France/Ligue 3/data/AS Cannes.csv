@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,AS Cannes,1,Quentin Beunardeau,Goalkeeper,27/02/1994 (32),€150k,1994,150.0,51,32,37,54
+France,Ligue 3,AS Cannes,30,Fabio Vanni,Goalkeeper,20/07/2002 (24),-,2002,69.0,46,27,35,48
+France,Ligue 3,AS Cannes,17,Loup-Diwan Gueho,Centre-Back,24/05/2004 (22),€300k,2004,300.0,54,42,48,58
+France,Ligue 3,AS Cannes,24,Léandro Morante,Centre-Back,18/04/1997 (29),€200k,1997,200.0,53,39,37,65
+France,Ligue 3,AS Cannes,19,Jonas Smith,Centre-Back,09/10/1999 (26),-,1999,88.0,47,31,40,57
+France,Ligue 3,AS Cannes,5,Grégoire Pineau,Centre-Back,27/05/1999 (27),-,1999,60.0,45,32,37,41
+France,Ligue 3,AS Cannes,3,Cédric Makutungu,Left-Back,03/10/1997 (28),€250k,1997,250.0,54,50,51,46
+France,Ligue 3,AS Cannes,27,Houssen Abderrahmane,Left-Back,03/02/1995 (31),€100k,1995,100.0,49,46,42,37
+France,Ligue 3,AS Cannes,28,Yanis Hadjem,Right-Back,17/05/2001 (25),€200k,2001,200.0,52,52,46,36
+France,Ligue 3,AS Cannes,14,Sébastien Corchia,Right-Back,01/11/1990 (35),€100k,1990,100.0,49,48,41,35
+France,Ligue 3,AS Cannes,6,Cédric Gonçalves,Defensive Midfield,06/08/1993 (33),€100k,1993,100.0,49,45,37,52
+France,Ligue 3,AS Cannes,8,Enzo Caumont,Defensive Midfield,13/03/2004 (22),-,2004,72.0,45,39,39,40
+France,Ligue 3,AS Cannes,4,Loup Hervieu,Central Midfield,05/04/2000 (26),€300k,2000,300.0,55,45,66,46
+France,Ligue 3,AS Cannes,25,Almike N'Diaye,Central Midfield,26/10/1996 (29),€150k,1996,150.0,51,49,55,41
+France,Ligue 3,AS Cannes,18,Ahmed Majid,Central Midfield,28/03/2002 (24),€100k,2002,100.0,48,39,43,43
+France,Ligue 3,AS Cannes,15,Cheikh N'Doye,Central Midfield,29/03/1986 (40),€50k,1986,50.0,45,31,44,40
+France,Ligue 3,AS Cannes,20,Julien Lopez,Left Winger,01/03/1992 (34),€150k,1992,150.0,51,40,49,54
+France,Ligue 3,AS Cannes,11,Alan Kerouedan,Right Winger,12/01/2000 (26),€250k,2000,250.0,54,63,42,37
+France,Ligue 3,AS Cannes,22,Oumar Sidibé,Right Winger,12/01/2001 (25),€250k,2001,250.0,54,54,50,46
+France,Ligue 3,AS Cannes,7,Malhory Noc,Right Winger,09/01/1998 (28),€200k,1998,200.0,53,46,63,33
+France,Ligue 3,AS Cannes,26,Brice Oggad,Right Winger,22/05/1997 (29),€100k,1997,100.0,48,53,44,34
+France,Ligue 3,AS Cannes,9,George Morgan,Centre-Forward,08/09/2006 (20),€200k,2006,200.0,51,26,56,54
+France,Ligue 3,AS Cannes,23,Raphaël Gerbeaud,Centre-Forward,04/08/2000 (26),€150k,2000,150.0,51,44,39,42
+France,Ligue 3,AS Cannes,29,Samuel Dié,Centre-Forward,17/01/2006 (20),€25k,2006,25.0,39,24,37,36

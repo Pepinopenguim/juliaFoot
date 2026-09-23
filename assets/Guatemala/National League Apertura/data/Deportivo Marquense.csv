@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Guatemala,National League Apertura,Deportivo Marquense,1,Gustavo Gutiérrez,Goalkeeper,01/11/1996 (29),€500k,1996,500.0,59,44,42,64
+Guatemala,National League Apertura,Deportivo Marquense,13,Jordy Cifuentes,Goalkeeper,09/06/2001 (25),€25k,2001,25.0,40,25,29,34
+Guatemala,National League Apertura,Deportivo Marquense,3,Fernando Fuentes,Centre-Back,05/04/1999 (27),€150k,1999,150.0,51,44,38,62
+Guatemala,National League Apertura,Deportivo Marquense,20,Gerardo Gordillo,Centre-Back,17/08/1994 (32),€100k,1994,100.0,49,36,44,43
+Guatemala,National League Apertura,Deportivo Marquense,79,Óscar Linton,Centre-Back,29/01/1993 (33),€100k,1993,100.0,49,45,36,53
+Guatemala,National League Apertura,Deportivo Marquense,2,Elías Enoc Vásquez,Centre-Back,18/06/1992 (34),€75k,1992,75.0,47,33,33,49
+Guatemala,National League Apertura,Deportivo Marquense,21,Javier Ledesma,Centre-Back,25/05/1988 (38),€75k,1988,75.0,47,42,48,44
+Guatemala,National League Apertura,Deportivo Marquense,12,Keyner Agustín,Left-Back,29/01/1997 (29),€175k,1997,175.0,52,53,49,47
+Guatemala,National League Apertura,Deportivo Marquense,6,Randall Corado,Right-Back,01/09/2004 (22),€200k,2004,200.0,52,53,43,58
+Guatemala,National League Apertura,Deportivo Marquense,99,Marco Rodas,Right-Back,02/01/1992 (34),€50k,1992,50.0,45,38,41,34
+Guatemala,National League Apertura,Deportivo Marquense,66,Carlos Santos,Defensive Midfield,05/08/2003 (23),€150k,2003,150.0,50,32,56,54
+Guatemala,National League Apertura,Deportivo Marquense,5,Josué Cano,Defensive Midfield,26/05/1995 (31),€125k,1995,125.0,50,39,52,47
+Guatemala,National League Apertura,Deportivo Marquense,30,Brandón de León,Defensive Midfield,30/09/1993 (32),€100k,1993,100.0,49,34,53,48
+Guatemala,National League Apertura,Deportivo Marquense,8,Elio Velásquez,Defensive Midfield,31/01/2006 (20),-,2006,127.0,48,38,37,54
+Guatemala,National League Apertura,Deportivo Marquense,70,Yordin Hernández,Central Midfield,24/08/1996 (30),€150k,1996,150.0,51,44,49,29
+Guatemala,National League Apertura,Deportivo Marquense,31,Christian López,Central Midfield,20/04/2009 (17),€50k,2009,50.0,42,30,41,37
+Guatemala,National League Apertura,Deportivo Marquense,19,Fernando Escalante,Central Midfield,06/01/1998 (28),-,1998,126.0,50,40,51,44
+Guatemala,National League Apertura,Deportivo Marquense,10,Luis García,Attacking Midfield,25/03/1993 (33),€250k,1993,250.0,54,57,52,39
+Guatemala,National League Apertura,Deportivo Marquense,11,Denilson Ochaeta,Attacking Midfield,10/06/1998 (28),€125k,1998,125.0,50,37,51,31
+Guatemala,National League Apertura,Deportivo Marquense,17,David Chuc,Left Winger,10/12/1995 (30),€175k,1995,175.0,52,53,46,26
+Guatemala,National League Apertura,Deportivo Marquense,91,Alexis Matta,Left Winger,16/03/1990 (36),€25k,1990,25.0,41,41,49,30
+Guatemala,National League Apertura,Deportivo Marquense,18,Erick Sánchez,Centre-Forward,11/04/2004 (22),€150k,2004,150.0,50,34,46,62
+Guatemala,National League Apertura,Deportivo Marquense,9,David Grande,Centre-Forward,08/02/1991 (35),-,1991,100.0,49,44,47,53

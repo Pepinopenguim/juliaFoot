@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,1,Tobias Keller,Goalkeeper,13/06/2007 (19),-,2007,117.0,47,42,39,61
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,30,Tobias Soucek,Goalkeeper,06/07/2006 (20),-,2006,106.0,47,43,46,50
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,30,Samuel Magnus,Goalkeeper,06/04/2009 (17),-,2009,61.0,43,25,49,36
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,21,Matyas Mechl,Defender,20/05/2007 (19),-,2007,61.0,43,34,36,42
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,4,Danis Karacic,Centre-Back,08/07/2005 (21),€125k,2005,125.0,48,34,38,53
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,-,Ivan N'Takpe,Centre-Back,26/10/2007 (18),-,2007,79.0,45,37,33,45
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,3,Oumar Kamara,Centre-Back,29/03/2003 (23),-,2003,81.0,47,41,44,47
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,18,Jan Behal,Centre-Back,17/10/2006 (19),-,2006,106.0,47,38,40,57
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,33,Petr Hönig,Centre-Back,24/01/2004 (22),-,2004,91.0,47,27,30,62
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,2,Jakub Galik,Left-Back,02/07/2006 (20),-,2006,98.0,46,45,35,43
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,12,Justice Jonathan,Left-Back,01/07/2005 (21),-,2005,93.0,47,44,45,42
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,-,Mahadi Junaid,Right-Back,07/05/2006 (20),-,2006,54.0,43,41,39,35
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,5,Waliu Ojetoye,Right-Back,29/04/2004 (22),-,2004,94.0,47,50,49,45
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,20,Tadeas Kowalczyk,Right-Back,05/01/2006 (20),-,2006,124.0,48,55,49,29
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,-,Marcelin Caporaso,Midfielder,06/04/2005 (21),-,2005,110.0,48,37,41,45
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,6,John Danladi,Defensive Midfield,21/07/2006 (20),-,2006,109.0,47,43,40,48
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,10,Patrik Jurasek,Midfielder,05/01/2008 (18),-,2008,85.0,45,34,38,45
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,16,Martin Hloch,Midfielder,28/07/2007 (19),-,2007,62.0,43,33,37,50
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,18,Huba Hómann,Defensive Midfield,30/04/2006 (20),-,2006,128.0,48,41,45,37
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,7,Marek Svach,Central Midfield,16/08/2004 (22),-,2004,71.0,45,39,43,30
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,8,Jakub Drozd,Central Midfield,13/06/2003 (23),-,2003,125.0,49,30,59,41
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,27,Jakub Graclik,Central Midfield,13/07/2007 (19),-,2007,111.0,47,49,41,51
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,-,Radim Sudak,Left Midfield,02/03/2004 (22),€100k,2004,100.0,47,46,52,32
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,11,Nemanja Kuzmanovic,Attacking Midfield,27/05/1989 (37),-,1989,49.0,45,33,50,38
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,17,Damian Prepsl,Attacking Midfield,30/06/2007 (19),-,2007,73.0,44,35,55,40
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,9,Michal Malek,Left Winger,28/07/2005 (21),€150k,2005,150.0,49,51,50,39
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,10,Oleksandr Gazha,Left Winger,29/09/2006 (19),-,2006,94.0,46,53,49,28
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,19,Dominik Zajac,Right Winger,21/06/2008 (18),-,2008,83.0,45,40,51,39
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,14,Tobias Nieslanik,Second Striker,15/03/2005 (21),-,2005,70.0,45,35,41,41
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,29,Lukas Raab,Centre-Forward,06/01/2000 (26),€75k,2000,75.0,46,30,41,46
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,13,Denis Nieslanik,Centre-Forward,17/03/1999 (27),-,1999,131.0,50,46,47,52
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,15,Martin Klauco,Centre-Forward,22/02/2006 (20),-,2006,105.0,47,38,45,50
+Czech Republic,Moravskoslezska fotbalova liga,MFK Vitkovice,21,Jean Paul Diatta,Centre-Forward,10/05/2007 (19),-,2007,105.0,46,36,48,44

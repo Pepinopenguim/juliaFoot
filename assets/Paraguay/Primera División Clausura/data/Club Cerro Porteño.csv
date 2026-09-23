@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Paraguay,Primera División Clausura,Club Cerro Porteño,1,Manuel Roffo,Goalkeeper,04/04/2000 (26),€2.50m,2000,2500.0,69,53,55,67
+Paraguay,Primera División Clausura,Club Cerro Porteño,12,Ángel Martínez,Goalkeeper,31/07/2002 (24),€350k,2002,350.0,56,32,41,50
+Paraguay,Primera División Clausura,Club Cerro Porteño,25,Roberto Fernández,Goalkeeper,29/03/1988 (38),€100k,1988,100.0,49,41,39,57
+Paraguay,Primera División Clausura,Club Cerro Porteño,14,Lucas Quintana,Centre-Back,02/01/2005 (21),€4.00m,2005,4000.0,71,53,53,69
+Paraguay,Primera División Clausura,Club Cerro Porteño,6,Lucas Merolla,Centre-Back,27/06/1995 (31),€1.00m,1995,1000.0,63,41,55,65
+Paraguay,Primera División Clausura,Club Cerro Porteño,4,Alexis Cañete,Centre-Back,27/08/2003 (23),€600k,2003,600.0,59,44,50,47
+Paraguay,Primera División Clausura,Club Cerro Porteño,23,Gustavo Velázquez,Centre-Back,17/04/1991 (35),€400k,1991,400.0,58,42,51,64
+Paraguay,Primera División Clausura,Club Cerro Porteño,33,Abel Luciatti,Centre-Back,18/03/1993 (33),€200k,1993,200.0,53,46,44,59
+Paraguay,Primera División Clausura,Club Cerro Porteño,15,Blas Riveros,Left-Back,03/02/1998 (28),€1.00m,1998,1000.0,63,61,61,51
+Paraguay,Primera División Clausura,Club Cerro Porteño,35,Marcelo Chaparro,Left-Back,30/04/2007 (19),€900k,2007,900.0,60,54,52,49
+Paraguay,Primera División Clausura,Club Cerro Porteño,13,Guillermo Benítez,Left-Back,08/12/1993 (32),€225k,1993,225.0,54,53,48,50
+Paraguay,Primera División Clausura,Club Cerro Porteño,2,Fabricio Domínguez,Right-Back,24/06/1998 (28),€1.00m,1998,1000.0,63,65,55,49
+Paraguay,Primera División Clausura,Club Cerro Porteño,16,Iván Ramírez,Right-Back,08/12/1994 (31),€650k,1994,650.0,61,67,56,50
+Paraguay,Primera División Clausura,Club Cerro Porteño,5,Jorge Morel,Defensive Midfield,22/01/1998 (28),€1.00m,1998,1000.0,63,51,62,54
+Paraguay,Primera División Clausura,Club Cerro Porteño,26,Piris da Motta,Defensive Midfield,26/07/1994 (32),€600k,1994,600.0,60,47,48,53
+Paraguay,Primera División Clausura,Club Cerro Porteño,30,Gastón Giménez,Defensive Midfield,27/07/1991 (35),€300k,1991,300.0,56,44,50,58
+Paraguay,Primera División Clausura,Club Cerro Porteño,20,Agustín Almendra,Central Midfield,11/02/2000 (26),€2.00m,2000,2000.0,67,54,67,62
+Paraguay,Primera División Clausura,Club Cerro Porteño,8,Cristhian Paredes,Central Midfield,18/05/1998 (28),€1.00m,1998,1000.0,63,56,63,57
+Paraguay,Primera División Clausura,Club Cerro Porteño,18,Ariel Gamarra,Central Midfield,26/02/2003 (23),€900k,2003,900.0,62,54,54,42
+Paraguay,Primera División Clausura,Club Cerro Porteño,32,Cesar Bobadilla,Central Midfield,29/12/2006 (19),€600k,2006,600.0,58,46,54,43
+Paraguay,Primera División Clausura,Club Cerro Porteño,38,Amín Cristaldo,Central Midfield,11/06/2007 (19),€200k,2007,200.0,50,49,46,58
+Paraguay,Primera División Clausura,Club Cerro Porteño,34,Carlos Chena,Central Midfield,27/04/2007 (19),-,2007,127.0,48,39,44,36
+Paraguay,Primera División Clausura,Club Cerro Porteño,40,Mateo Klimowicz,Attacking Midfield,06/07/2000 (26),€1.60m,2000,1600.0,66,53,62,59
+Paraguay,Primera División Clausura,Club Cerro Porteño,28,Carlos Franco,Attacking Midfield,05/01/2008 (18),€500k,2008,500.0,56,49,54,43
+Paraguay,Primera División Clausura,Club Cerro Porteño,31,Ignacio Aliseda,Left Winger,14/03/2000 (26),€1.80m,2000,1800.0,67,70,70,50
+Paraguay,Primera División Clausura,Club Cerro Porteño,7,Derlis Rodríguez,Left Winger,18/09/1997 (29),€750k,1997,750.0,61,62,42,51
+Paraguay,Primera División Clausura,Club Cerro Porteño,-,Santiago Mosquera,Left Winger,07/02/1995 (31),€350k,1995,350.0,56,54,60,34
+Paraguay,Primera División Clausura,Club Cerro Porteño,17,Gabriel Aguayo,Right Winger,10/02/2005 (21),€1.80m,2005,1800.0,65,73,66,55
+Paraguay,Primera División Clausura,Club Cerro Porteño,10,Cecilio Domínguez,Right Winger,11/08/1994 (32),€700k,1994,700.0,61,67,60,50
+Paraguay,Primera División Clausura,Club Cerro Porteño,11,Juan Iturbe,Second Striker,04/06/1993 (33),€400k,1993,400.0,57,56,58,46
+Paraguay,Primera División Clausura,Club Cerro Porteño,27,Jonatan Torres,Centre-Forward,29/12/1996 (29),€800k,1996,800.0,62,45,49,52
+Paraguay,Primera División Clausura,Club Cerro Porteño,19,Pablo Vegetti,Centre-Forward,15/10/1988 (37),€300k,1988,300.0,56,43,48,65
+Paraguay,Primera División Clausura,Club Cerro Porteño,21,Sergio Araujo,Centre-Forward,28/01/1992 (34),€100k,1992,100.0,49,45,46,57
+Paraguay,Primera División Clausura,Club Cerro Porteño,36,Freddy Noguera,Centre-Forward,09/01/2004 (22),€100k,2004,100.0,47,36,45,45

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,IF Elfsborg,12,Theo Sander,Goalkeeper,08/01/2005 (21),€1.00m,2005,1000.0,62,32,57,69
+Sweden,Allsvenskan,IF Elfsborg,31,Isak Pettersson,Goalkeeper,06/06/1997 (29),€600k,1997,600.0,60,45,39,57
+Sweden,Allsvenskan,IF Elfsborg,30,Lucas Hägg Johansson,Goalkeeper,11/07/1994 (32),€150k,1994,150.0,51,39,43,56
+Sweden,Allsvenskan,IF Elfsborg,6,Rasmus Wikström,Centre-Back,18/03/2001 (25),€1.30m,2001,1300.0,64,62,61,59
+Sweden,Allsvenskan,IF Elfsborg,4,Thomas Isherwood,Centre-Back,28/01/1998 (28),€800k,1998,800.0,61,52,45,59
+Sweden,Allsvenskan,IF Elfsborg,8,Sebastian Holmén,Centre-Back,29/04/1992 (34),€350k,1992,350.0,57,43,53,51
+Sweden,Allsvenskan,IF Elfsborg,2,Viggo Elfström,Centre-Back,05/03/2007 (19),-,2007,96.0,46,38,50,51
+Sweden,Allsvenskan,IF Elfsborg,23,Niklas Hult,Left-Back,13/02/1990 (36),€150k,1990,150.0,52,48,42,40
+Sweden,Allsvenskan,IF Elfsborg,3,Jonathan Esenga,Left-Back,09/02/2007 (19),-,2007,119.0,47,49,53,28
+Sweden,Allsvenskan,IF Elfsborg,16,Alexander Jensen,Right-Back,24/08/2001 (25),€1.50m,2001,1500.0,65,57,44,51
+Sweden,Allsvenskan,IF Elfsborg,15,Simon Hedlund,Right-Back,11/03/1993 (33),€400k,1993,400.0,57,58,51,57
+Sweden,Allsvenskan,IF Elfsborg,18,Júlíus Magnússon,Defensive Midfield,28/06/1998 (28),€1.00m,1998,1000.0,63,51,55,67
+Sweden,Allsvenskan,IF Elfsborg,5,Ossian Nordvall,Defensive Midfield,19/04/2007 (19),€200k,2007,200.0,50,41,34,42
+Sweden,Allsvenskan,IF Elfsborg,27,Abdulmuiz Oluwatimil Oladimeji,Midfielder,05/06/2008 (18),-,2008,121.0,47,36,42,42
+Sweden,Allsvenskan,IF Elfsborg,10,Simon Olsson,Central Midfield,14/09/1997 (29),€2.00m,1997,2000.0,68,60,69,64
+Sweden,Allsvenskan,IF Elfsborg,19,Julius Beck,Central Midfield,27/04/2005 (21),€600k,2005,600.0,58,47,58,44
+Sweden,Allsvenskan,IF Elfsborg,7,Marcus Rohdén,Central Midfield,11/05/1991 (35),€350k,1991,350.0,57,44,64,52
+Sweden,Allsvenskan,IF Elfsborg,29,Momoh Kamara,Attacking Midfield,06/05/2005 (21),€350k,2005,350.0,55,49,55,34
+Sweden,Allsvenskan,IF Elfsborg,9,Arbër Zeneli,Left Winger,25/02/1995 (31),€1.30m,1995,1300.0,65,71,66,46
+Sweden,Allsvenskan,IF Elfsborg,25,Ari Sigurpálsson,Left Winger,17/03/2003 (23),€450k,2003,450.0,57,61,60,39
+Sweden,Allsvenskan,IF Elfsborg,21,Leo Östman,Centre-Forward,15/03/2006 (20),€1.50m,2006,1500.0,64,48,59,63
+Sweden,Allsvenskan,IF Elfsborg,11,Taylor Silverholt,Centre-Forward,04/04/2001 (25),€500k,2001,500.0,58,54,43,56
+Sweden,Allsvenskan,IF Elfsborg,22,Dion Krasniqi,Centre-Forward,24/08/2003 (23),€200k,2003,200.0,52,38,56,42
+Sweden,Allsvenskan,IF Elfsborg,17,Per Frick,Centre-Forward,14/04/1992 (34),€150k,1992,150.0,51,49,48,58
+Sweden,Allsvenskan,IF Elfsborg,14,Gabríel Snaer Gunnarsson,Centre-Forward,23/07/2008 (18),€25k,2008,25.0,38,32,25,37

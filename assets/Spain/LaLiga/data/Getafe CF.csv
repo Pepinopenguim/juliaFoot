@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Getafe CF,13,David Soria,Goalkeeper,04/04/1993 (33),€2.80m,1993,2800.0,70,46,58,71
+Spain,LaLiga,Getafe CF,1,Jiri Letacek,Goalkeeper,09/01/1999 (27),€2.00m,1999,2000.0,67,39,54,72
+Spain,LaLiga,Getafe CF,5,Abdel Abqar,Centre-Back,10/03/1999 (27),€3.50m,1999,3500.0,71,61,61,71
+Spain,LaLiga,Getafe CF,24,Zaid Romero,Centre-Back,15/12/1999 (26),€2.50m,1999,2500.0,69,54,60,69
+Spain,LaLiga,Getafe CF,15,Sebastián Boselli,Centre-Back,04/12/2003 (22),€1.50m,2003,1500.0,65,52,57,66
+Spain,LaLiga,Getafe CF,2,Dakonam Djené,Centre-Back,31/12/1991 (34),€1.40m,1991,1400.0,66,42,53,62
+Spain,LaLiga,Getafe CF,4,Saba Sazonov,Centre-Back,01/02/2002 (24),€800k,2002,800.0,61,47,48,61
+Spain,LaLiga,Getafe CF,26,Jean Ives Valou,Centre-Back,22/12/2005 (20),€600k,2005,600.0,58,43,41,69
+Spain,LaLiga,Getafe CF,22,Johan Mojica,Left-Back,21/08/1992 (34),€1.50m,1992,1500.0,66,59,64,54
+Spain,LaLiga,Getafe CF,3,Davinchi,Left-Back,16/10/2007 (18),€1.00m,2007,1000.0,61,54,48,51
+Spain,LaLiga,Getafe CF,21,Andrés García,Right-Back,07/02/2003 (23),€6.00m,2003,6000.0,74,68,60,69
+Spain,LaLiga,Getafe CF,17,Kiko Femenía,Right-Back,02/02/1991 (35),€700k,1991,700.0,61,54,55,47
+Spain,LaLiga,Getafe CF,6,Mario Martín,Defensive Midfield,05/03/2004 (22),€10.00m,2004,10000.0,78,55,77,76
+Spain,LaLiga,Getafe CF,23,Orel Mangala,Defensive Midfield,18/03/1998 (28),€9.00m,1998,9000.0,78,53,70,70
+Spain,LaLiga,Getafe CF,8,Nemanja Gudelj,Defensive Midfield,16/11/1991 (34),€2.00m,1991,2000.0,68,56,62,63
+Spain,LaLiga,Getafe CF,11,Ramón Terrats,Central Midfield,18/10/2000 (25),€3.00m,2000,3000.0,70,57,60,67
+Spain,LaLiga,Getafe CF,16,Francho Serrano,Central Midfield,17/10/2001 (24),€3.00m,2001,3000.0,70,55,74,70
+Spain,LaLiga,Getafe CF,7,Juanmi,Left Winger,20/05/1993 (33),€1.00m,1993,1000.0,63,63,52,49
+Spain,LaLiga,Getafe CF,18,Christantus Uche,Centre-Forward,19/05/2003 (23),€12.00m,2003,12000.0,79,55,61,89
+Spain,LaLiga,Getafe CF,10,Martín Satriano,Centre-Forward,20/02/2001 (25),€10.00m,2001,10000.0,78,63,63,85
+Spain,LaLiga,Getafe CF,19,Enes Ünal,Centre-Forward,10/05/1997 (29),€7.00m,1997,7000.0,76,70,68,78
+Spain,LaLiga,Getafe CF,9,Borja Mayoral,Centre-Forward,05/04/1997 (29),€6.00m,1997,6000.0,75,69,59,73
+Spain,LaLiga,Getafe CF,20,Iván Azón,Centre-Forward,24/12/2002 (23),€5.00m,2002,5000.0,73,61,67,79

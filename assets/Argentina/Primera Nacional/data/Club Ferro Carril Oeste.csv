@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Fernando Monetti,Goalkeeper,21/02/1989 (37),€50k,1989,50.0,45,42,31,48
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Lucas Ruiz,Goalkeeper,22/07/2002 (24),€50k,2002,50.0,44,20,29,41
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Federico Tévez,Centre-Back,12/08/1999 (27),€200k,1999,200.0,52,49,45,54
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Gustavo Canto,Centre-Back,25/02/1994 (32),€175k,1994,175.0,52,44,45,50
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Misael Tarón,Centre-Back,05/03/2000 (26),€175k,2000,175.0,52,41,32,58
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Juan Orellana,Centre-Back,01/05/1997 (29),€125k,1997,125.0,50,28,38,42
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Matías Zubowicz,Centre-Back,18/03/2003 (23),€25k,2003,25.0,40,37,26,47
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Leandro Peña Biafore,Centre-Back,07/05/2003 (23),-,2003,53.0,44,27,48,41
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Sebastián Corda,Left-Back,29/06/1995 (31),€150k,1995,150.0,51,54,43,44
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Nazareno Kihm,Right-Back,05/06/2005 (21),€200k,2005,200.0,51,49,46,43
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Fernando Torrent,Right-Back,02/10/1991 (34),€10k,1991,10.0,36,31,30,33
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Felipe Obradovich,Defensive Midfield,26/12/2006 (19),€225k,2006,225.0,52,44,61,50
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Gino Olguín,Defensive Midfield,13/03/2000 (26),€75k,2000,75.0,46,36,29,46
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Matías Kabalin,Central Midfield,26/10/1998 (27),€200k,1998,200.0,53,46,57,47
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Nicolás Gómez,Central Midfield,25/02/1996 (30),€200k,1996,200.0,53,45,63,51
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Gonzalo Castellani,Central Midfield,10/08/1987 (39),€25k,1987,25.0,41,34,43,32
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Santiago García,Right Midfield,03/07/2002 (24),€10k,2002,10.0,35,43,35,26
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Sebastián Flores,Right Midfield,16/11/2005 (20),-,2005,121.0,48,46,39,49
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Emiliano Ozuna,Left Midfield,09/02/1996 (30),€150k,1996,150.0,51,52,44,45
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Enzo Hoyos,Attacking Midfield,10/05/2000 (26),€400k,2000,400.0,57,49,62,34
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Laureano Marra,Attacking Midfield,20/03/2003 (23),€200k,2003,200.0,52,45,51,47
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Martín Campos,Attacking Midfield,06/05/2002 (24),€125k,2002,125.0,49,34,54,44
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Jonathan Menéndez,Left Winger,05/03/1994 (32),€100k,1994,100.0,49,38,51,37
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Ángel González,Right Winger,16/05/1994 (32),€175k,1994,175.0,52,57,55,41
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Emanuel Dening,Right Winger,14/12/1988 (37),€100k,1988,100.0,49,50,58,31
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Nicolás Reniero,Centre-Forward,18/03/1995 (31),€200k,1995,200.0,53,35,45,55
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Franco García,Centre-Forward,30/05/1998 (28),€175k,1998,175.0,52,41,43,68
+Argentina,Primera Nacional,Club Ferro Carril Oeste,-,Lautaro Parisi,Centre-Forward,22/03/1994 (32),€150k,1994,150.0,51,41,55,45

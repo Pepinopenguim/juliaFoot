@@ -1,0 +1,39 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,98,Anderson,Goalkeeper,05/03/1998 (28),€450k,1998,450.0,58,34,41,54
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,1,Rafael Santos,Goalkeeper,14/03/1989 (37),€75k,1989,75.0,47,33,35,44
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,-,Gabriel Werner,Goalkeeper,14/07/2003 (23),-,2003,130.0,49,30,46,48
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,30,Matheus Aurélio,Goalkeeper,23/06/1999 (27),-,1999,74.0,46,44,41,37
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,3,Doma,Centre-Back,29/08/1998 (28),€1.20m,1998,1200.0,64,48,52,62
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,4,João Paulo,Centre-Back,04/07/1997 (29),€700k,1997,700.0,61,47,40,67
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,25,Victor Caetano,Centre-Back,19/10/1997 (28),€700k,1997,700.0,61,40,51,61
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,15,Rafael Thyere,Centre-Back,17/05/1993 (33),€250k,1993,250.0,54,45,42,52
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,21,Kauan Faria,Centre-Back,07/04/2003 (23),-,2003,119.0,49,34,42,55
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,35,Vinicius Eduardo,Centre-Back,18/02/2005 (21),-,2005,81.0,46,33,44,52
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,6,Mancha,Left-Back,13/02/2001 (25),€500k,2001,500.0,58,52,52,54
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,12,Fernando,Left-Back,14/09/1999 (27),€400k,1999,400.0,57,54,54,45
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,91,Bruno Pacheco,Left-Back,08/12/1991 (34),€250k,1991,250.0,55,46,46,55
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,-,Da Silva,Left-Back,16/11/1999 (26),-,1999,119.0,49,51,46,50
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,23,Dudu,Right-Back,30/05/1997 (29),€700k,1997,700.0,61,60,59,56
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,5,Heitor,Right-Back,05/11/2000 (25),€450k,2000,450.0,58,64,59,58
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,26,Everton,Right-Back,10/04/1995 (31),€300k,1995,300.0,55,52,51,44
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,23,Gustavo Talles,Right-Back,14/07/2003 (23),-,2003,122.0,49,40,50,43
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,99,Carvalheira,Defensive Midfield,26/05/1999 (27),€2.50m,1999,2500.0,69,49,73,60
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,27,Camilo,Defensive Midfield,23/02/1999 (27),€2.00m,1999,2000.0,67,55,65,70
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,17,Vinicius Balieiro,Defensive Midfield,28/05/1999 (27),€400k,1999,400.0,57,52,60,57
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,55,Rosivan,Defensive Midfield,20/03/2000 (26),-,2000,56.0,45,38,42,47
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,88,Yago Felipe,Central Midfield,03/02/1995 (31),€1.20m,1995,1200.0,64,46,66,51
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,16,Bruno Matias,Central Midfield,24/02/1999 (27),€500k,1999,500.0,58,44,59,46
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,19,David Antunes,Central Midfield,17/08/2005 (21),€200k,2005,200.0,51,43,43,45
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,8,Robert Santos,Attacking Midfield,20/07/2003 (23),€1.00m,2003,1000.0,62,51,55,49
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,22,Max,Attacking Midfield,12/05/2001 (25),€600k,2001,600.0,59,54,62,58
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,80,Miguel Carvalho,Attacking Midfield,09/03/2005 (21),€325k,2005,325.0,54,43,52,47
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,10,Giovanni Augusto,Attacking Midfield,05/09/1989 (37),€150k,1989,150.0,52,45,52,41
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,77,Dylan Borrero,Left Winger,05/01/2002 (24),€1.00m,2002,1000.0,62,69,67,49
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,31,Maurício Garcez,Left Winger,16/03/1997 (29),€800k,1997,800.0,62,68,58,47
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,94,Kevin Ramírez,Left Winger,01/04/1994 (32),€400k,1994,400.0,57,63,63,41
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,7,Marcinho,Right Winger,08/06/1995 (31),€650k,1995,650.0,60,57,54,48
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,20,Bruno Tubarão,Right Winger,05/03/1995 (31),€400k,1995,400.0,57,60,49,46
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,70,Rubens,Right Winger,28/03/2003 (23),€250k,2003,250.0,53,54,48,52
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,29,Franco Rossi,Centre-Forward,26/06/2002 (24),€1.50m,2002,1500.0,65,51,57,61
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,11,Yannick Bolasie,Centre-Forward,24/05/1989 (37),€150k,1989,150.0,52,39,43,61
+Brazil,Campeonato Brasileiro Série A,Associação Chapecoense de Futebol,9,Tulio Eduardo,Centre-Forward,27/10/2004 (21),-,2004,80.0,46,43,28,45

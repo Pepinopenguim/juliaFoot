@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,Juventus FC,1,Kamil Grabara,Goalkeeper,08/01/1999 (27),€12.00m,1999,12000.0,80,51,63,75
+Italy,Serie A,Juventus FC,25,Guglielmo Vicario,Goalkeeper,07/10/1996 (29),€12.00m,1996,12000.0,80,54,68,72
+Italy,Serie A,Juventus FC,23,Carlo Pinsoglio,Goalkeeper,16/03/1990 (36),€200k,1990,200.0,53,43,48,50
+Italy,Serie A,Juventus FC,3,Bremer,Centre-Back,18/03/1997 (29),€35.00m,1997,35000.0,88,54,78,95
+Italy,Serie A,Juventus FC,15,Pierre Kalulu,Centre-Back,05/06/2000 (26),€32.00m,2000,32000.0,87,71,82,85
+Italy,Serie A,Juventus FC,6,Lloyd Kelly,Centre-Back,06/10/1998 (27),€23.00m,1998,23000.0,84,74,62,83
+Italy,Serie A,Juventus FC,26,Jhon Lucumí,Centre-Back,26/06/1998 (28),€22.00m,1998,22000.0,84,68,64,77
+Italy,Serie A,Juventus FC,4,Federico Gatti,Centre-Back,24/06/1998 (28),€10.00m,1998,10000.0,79,64,66,74
+Italy,Serie A,Juventus FC,24,Daniele Rugani,Centre-Back,29/07/1994 (32),€2.00m,1994,2000.0,68,52,55,65
+Italy,Serie A,Juventus FC,20,Andrea Cambiaso,Left-Back,20/02/2000 (26),€15.00m,2000,15000.0,81,68,72,60
+Italy,Serie A,Juventus FC,32,Juan Cabal,Left-Back,08/01/2001 (25),€7.00m,2001,7000.0,76,75,73,60
+Italy,Serie A,Juventus FC,2,Zeki Çelik,Right-Back,17/02/1997 (29),€14.00m,1997,14000.0,81,88,74,59
+Italy,Serie A,Juventus FC,5,Manuel Locatelli,Defensive Midfield,08/01/1998 (28),€25.00m,1998,25000.0,85,67,82,85
+Italy,Serie A,Juventus FC,8,Teun Koopmeiners,Defensive Midfield,28/02/1998 (28),€14.00m,1998,14000.0,81,51,76,82
+Italy,Serie A,Juventus FC,19,Khéphren Thuram,Central Midfield,26/03/2001 (25),€35.00m,2001,35000.0,87,84,100,74
+Italy,Serie A,Juventus FC,22,Weston McKennie,Central Midfield,28/08/1998 (28),€30.00m,1998,30000.0,86,68,83,68
+Italy,Serie A,Juventus FC,29,Pape Matar Sarr,Central Midfield,14/09/2002 (24),€30.00m,2002,30000.0,86,76,85,85
+Italy,Serie A,Juventus FC,12,Douglas Luiz,Central Midfield,09/05/1998 (28),€18.00m,1998,18000.0,83,73,84,78
+Italy,Serie A,Juventus FC,10,Kenan Yıldız,Left Winger,04/05/2005 (21),€75.00m,2005,75000.0,91,85,93,73
+Italy,Serie A,Juventus FC,17,Kerim Alajbegovic,Left Winger,21/09/2007 (19),€32.00m,2007,32000.0,84,97,79,67
+Italy,Serie A,Juventus FC,31,Nico González,Left Winger,06/04/1998 (28),€22.00m,1998,22000.0,84,85,80,53
+Italy,Serie A,Juventus FC,13,Jérémie Boga,Left Winger,03/01/1997 (29),€8.00m,1997,8000.0,77,88,80,67
+Italy,Serie A,Juventus FC,7,Francisco Conceição,Right Winger,14/12/2002 (23),€30.00m,2002,30000.0,86,85,78,69
+Italy,Serie A,Juventus FC,11,Edon Zhegrova,Right Winger,31/03/1999 (27),€10.00m,1999,10000.0,78,84,63,58
+Italy,Serie A,Juventus FC,27,Nick Woltemade,Centre-Forward,14/02/2002 (24),€50.00m,2002,50000.0,90,78,75,83
+Italy,Serie A,Juventus FC,9,Randal Kolo Muani,Centre-Forward,05/12/1998 (27),€30.00m,1998,30000.0,86,66,79,91
+Italy,Serie A,Juventus FC,18,Jeff Ekhator,Centre-Forward,11/11/2006 (19),€18.00m,2006,18000.0,81,74,70,80
+Italy,Serie A,Juventus FC,14,Arkadiusz Milik,Centre-Forward,28/02/1994 (32),€1.50m,1994,1500.0,66,53,62,61

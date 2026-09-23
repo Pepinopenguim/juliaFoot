@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Málaga CF,1,Alfonso Herrero,Goalkeeper,21/04/1994 (32),€400k,1994,400.0,57,29,45,56
+Spain,LaLiga,Málaga CF,13,Carlos López,Goalkeeper,13/11/2004 (21),€100k,2004,100.0,47,36,32,43
+Spain,LaLiga,Málaga CF,20,Fernando Calero,Centre-Back,14/09/1995 (31),€2.00m,1995,2000.0,68,53,44,79
+Spain,LaLiga,Málaga CF,16,Diego Murillo,Centre-Back,14/03/2001 (25),€1.50m,2001,1500.0,65,49,60,69
+Spain,LaLiga,Málaga CF,25,Juan Berrocal,Centre-Back,05/02/1999 (27),€1.50m,1999,1500.0,66,52,66,65
+Spain,LaLiga,Málaga CF,4,Einar Galilea,Centre-Back,22/05/1994 (32),€350k,1994,350.0,57,46,47,54
+Spain,LaLiga,Málaga CF,5,Álex Pastor,Centre-Back,01/10/1999 (26),€300k,1999,300.0,55,49,49,49
+Spain,LaLiga,Málaga CF,15,Ángel Recio,Centre-Back,05/01/2003 (23),€300k,2003,300.0,55,43,41,46
+Spain,LaLiga,Málaga CF,39,Adam Aznou,Left-Back,02/06/2006 (20),€6.00m,2006,6000.0,73,66,67,60
+Spain,LaLiga,Málaga CF,12,José Salinas,Left-Back,30/09/2000 (25),€2.00m,2000,2000.0,67,70,58,60
+Spain,LaLiga,Málaga CF,31,Rafita Garrido,Right-Back,09/11/2004 (21),€1.00m,2004,1000.0,62,59,54,49
+Spain,LaLiga,Málaga CF,3,Carlos Puga,Right-Back,26/11/2000 (25),€800k,2000,800.0,61,62,54,52
+Spain,LaLiga,Málaga CF,2,Jens Cajuste,Defensive Midfield,10/08/1999 (27),€7.00m,1999,7000.0,76,66,75,81
+Spain,LaLiga,Málaga CF,18,Pablo Martínez,Central Midfield,22/02/1998 (28),€3.00m,1998,3000.0,70,66,71,67
+Spain,LaLiga,Málaga CF,23,Izan Merino,Central Midfield,15/04/2006 (20),€2.00m,2006,2000.0,66,56,64,56
+Spain,LaLiga,Málaga CF,8,Carlos Dotor,Central Midfield,15/03/2001 (25),€1.20m,2001,1200.0,64,52,65,59
+Spain,LaLiga,Málaga CF,6,Ramón Enríquez,Central Midfield,19/04/2001 (25),€200k,2001,200.0,52,47,54,48
+Spain,LaLiga,Málaga CF,22,Dani Lorenzo,Attacking Midfield,05/04/2003 (23),€1.50m,2003,1500.0,65,60,63,46
+Spain,LaLiga,Málaga CF,14,Rafa Rodríguez,Attacking Midfield,10/07/2003 (23),€1.00m,2003,1000.0,62,61,63,48
+Spain,LaLiga,Málaga CF,35,Aarón Ochoa,Attacking Midfield,18/04/2007 (19),€800k,2007,800.0,59,41,58,52
+Spain,LaLiga,Málaga CF,19,Juan Cruz,Left Winger,25/04/2000 (26),€1.80m,2000,1800.0,67,67,68,51
+Spain,LaLiga,Málaga CF,11,Joaquín Muñoz,Left Winger,10/03/1999 (27),€1.50m,1999,1500.0,66,67,67,49
+Spain,LaLiga,Málaga CF,24,Julen Lobete,Left Winger,18/09/2000 (26),€1.20m,2000,1200.0,64,63,60,44
+Spain,LaLiga,Málaga CF,10,David Larrubia,Right Winger,20/04/2002 (24),€5.00m,2002,5000.0,73,82,70,65
+Spain,LaLiga,Málaga CF,7,Haitam Abaida,Right Winger,01/06/2002 (24),€200k,2002,200.0,52,56,53,33
+Spain,LaLiga,Málaga CF,9,Chupe,Centre-Forward,24/08/2004 (22),€10.00m,2004,10000.0,78,63,63,75
+Spain,LaLiga,Málaga CF,21,Adrián Niño,Centre-Forward,19/06/2004 (22),€2.00m,2004,2000.0,67,54,54,61
+Spain,LaLiga,Málaga CF,17,Eneko Jauregi,Centre-Forward,13/07/1996 (30),€700k,1996,700.0,61,43,57,65

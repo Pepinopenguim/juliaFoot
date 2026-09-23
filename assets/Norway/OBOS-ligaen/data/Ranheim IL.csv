@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,OBOS-ligaen,Ranheim IL,1,Jacob Storevik,Goalkeeper,29/07/1996 (30),€250k,1996,250.0,54,36,43,55
+Norway,OBOS-ligaen,Ranheim IL,12,Oliver Madsen,Goalkeeper,12/03/2003 (23),€25k,2003,25.0,40,26,27,36
+Norway,OBOS-ligaen,Ranheim IL,2,Philip Slørdahl,Centre-Back,14/11/2000 (25),€275k,2000,275.0,54,38,40,48
+Norway,OBOS-ligaen,Ranheim IL,4,Thomas Eeg Kongerud,Centre-Back,03/10/2000 (25),€150k,2000,150.0,51,35,42,60
+Norway,OBOS-ligaen,Ranheim IL,-,Mamadou Diang,Centre-Back,03/03/2004 (22),€50k,2004,50.0,43,34,38,45
+Norway,OBOS-ligaen,Ranheim IL,5,Noah Pallas,Left-Back,09/02/2001 (25),€300k,2001,300.0,55,50,54,46
+Norway,OBOS-ligaen,Ranheim IL,3,Christoffer Aasbak,Left-Back,22/07/1993 (33),€75k,1993,75.0,47,43,41,48
+Norway,OBOS-ligaen,Ranheim IL,24,Håkon Gangstad,Left-Back,20/01/2002 (24),€50k,2002,50.0,44,53,36,34
+Norway,OBOS-ligaen,Ranheim IL,19,Jonas Pereira,Right-Back,31/05/1998 (28),€200k,1998,200.0,53,55,49,52
+Norway,OBOS-ligaen,Ranheim IL,22,Tage Haukeberg,Right-Back,11/10/2000 (25),€200k,2000,200.0,52,54,46,44
+Norway,OBOS-ligaen,Ranheim IL,15,Karl Martin Rolstad,Right-Back,31/01/2001 (25),€100k,2001,100.0,48,47,49,41
+Norway,OBOS-ligaen,Ranheim IL,26,Stian Sjøvold,Defensive Midfield,16/05/2006 (20),€450k,2006,450.0,56,44,59,46
+Norway,OBOS-ligaen,Ranheim IL,8,Oliver Holden,Central Midfield,24/03/2005 (21),€350k,2005,350.0,55,37,61,41
+Norway,OBOS-ligaen,Ranheim IL,21,Elias Johnsson Solberg,Central Midfield,06/02/2008 (18),€200k,2008,200.0,50,44,47,38
+Norway,OBOS-ligaen,Ranheim IL,25,Leander Skammelsrud,Central Midfield,26/10/2008 (17),€150k,2008,150.0,48,40,53,40
+Norway,OBOS-ligaen,Ranheim IL,23,Gjermund Åsen,Central Midfield,22/05/1991 (35),€100k,1991,100.0,49,33,57,37
+Norway,OBOS-ligaen,Ranheim IL,11,Maurice Sylva,Right Winger,28/11/2007 (18),€400k,2007,400.0,55,55,54,34
+Norway,OBOS-ligaen,Ranheim IL,17,Franklin Nyenetue,Right Winger,16/11/2000 (25),€300k,2000,300.0,55,54,52,44
+Norway,OBOS-ligaen,Ranheim IL,7,Maill Lundgren,Right Winger,01/06/2001 (25),€175k,2001,175.0,51,57,48,48
+Norway,OBOS-ligaen,Ranheim IL,10,Mikael Tørset Johnsen,Centre-Forward,04/07/2000 (26),€600k,2000,600.0,59,47,52,59
+Norway,OBOS-ligaen,Ranheim IL,20,Andreas Fossli,Centre-Forward,28/07/1997 (29),€350k,1997,350.0,56,42,43,50
+Norway,OBOS-ligaen,Ranheim IL,9,Sebastian Haugland,Centre-Forward,12/06/1996 (30),€150k,1996,150.0,51,36,43,42
+Norway,OBOS-ligaen,Ranheim IL,27,Gustav Mogensen,Centre-Forward,19/04/2001 (25),€50k,2001,50.0,44,38,41,44

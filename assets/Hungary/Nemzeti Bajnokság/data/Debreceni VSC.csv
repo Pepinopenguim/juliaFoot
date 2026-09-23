@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,Debreceni VSC,1,Plamen Andreev,Goalkeeper,15/12/2004 (21),€1.30m,2004,1300.0,64,38,53,66
+Hungary,Nemzeti Bajnokság,Debreceni VSC,12,Benedek Erdélyi,Goalkeeper,28/09/2005 (20),€300k,2005,300.0,54,30,48,55
+Hungary,Nemzeti Bajnokság,Debreceni VSC,89,Dániel Póser,Goalkeeper,12/01/1990 (36),€50k,1990,50.0,45,32,43,43
+Hungary,Nemzeti Bajnokság,Debreceni VSC,90,Bálint Tuska,Goalkeeper,24/04/2008 (18),-,2008,83.0,45,37,34,34
+Hungary,Nemzeti Bajnokság,Debreceni VSC,4,Josua Mejías,Centre-Back,09/06/1998 (28),€450k,1998,450.0,58,49,48,57
+Hungary,Nemzeti Bajnokság,Debreceni VSC,2,Dénes Szakál,Centre-Back,10/04/2009 (17),€300k,2009,300.0,52,45,53,55
+Hungary,Nemzeti Bajnokság,Debreceni VSC,26,Ádám Lang,Centre-Back,17/01/1993 (33),€250k,1993,250.0,54,41,47,67
+Hungary,Nemzeti Bajnokság,Debreceni VSC,28,Maximilian Hofmann,Centre-Back,07/08/1993 (33),€200k,1993,200.0,53,46,35,65
+Hungary,Nemzeti Bajnokság,Debreceni VSC,3,Adrián Guerrero,Left-Back,28/01/1998 (28),€400k,1998,400.0,57,52,55,50
+Hungary,Nemzeti Bajnokság,Debreceni VSC,72,Rotem Keller,Left-Back,09/11/2002 (23),€350k,2002,350.0,56,50,45,53
+Hungary,Nemzeti Bajnokság,Debreceni VSC,23,Gergő Tercza,Right-Back,09/01/2007 (19),€250k,2007,250.0,52,47,45,45
+Hungary,Nemzeti Bajnokság,Debreceni VSC,29,Erik Kusnyír,Right-Back,07/02/2000 (26),€250k,2000,250.0,54,49,47,42
+Hungary,Nemzeti Bajnokság,Debreceni VSC,96,Julien Dacosta,Right-Back,29/05/1996 (30),€200k,1996,200.0,53,55,47,46
+Hungary,Nemzeti Bajnokság,Debreceni VSC,40,Dávid Hermann,Right-Back,03/02/2010 (16),-,2010,92.0,45,46,41,34
+Hungary,Nemzeti Bajnokság,Debreceni VSC,66,Jocelyn Janneh,Defensive Midfield,06/12/2002 (23),€800k,2002,800.0,61,49,58,51
+Hungary,Nemzeti Bajnokság,Debreceni VSC,6,Blaz Boskovic,Defensive Midfield,15/12/2001 (24),€600k,2001,600.0,59,45,55,53
+Hungary,Nemzeti Bajnokság,Debreceni VSC,16,Sergi Samper,Defensive Midfield,20/01/1995 (31),€300k,1995,300.0,55,48,56,61
+Hungary,Nemzeti Bajnokság,Debreceni VSC,5,Bence Batik,Defensive Midfield,08/11/1993 (32),€150k,1993,150.0,51,27,36,45
+Hungary,Nemzeti Bajnokság,Debreceni VSC,20,Máté Macsó,Central Midfield,10/05/2006 (20),€150k,2006,150.0,49,46,45,49
+Hungary,Nemzeti Bajnokság,Debreceni VSC,22,Botond Vajda,Left Midfield,15/03/2004 (22),€300k,2004,300.0,54,44,51,46
+Hungary,Nemzeti Bajnokság,Debreceni VSC,75,Dávid Patai,Attacking Midfield,13/03/2007 (19),€200k,2007,200.0,50,47,45,32
+Hungary,Nemzeti Bajnokság,Debreceni VSC,78,Balázs Sain,Attacking Midfield,09/06/2006 (20),€150k,2006,150.0,49,42,39,40
+Hungary,Nemzeti Bajnokság,Debreceni VSC,10,Balázs Dzsudzsák,Attacking Midfield,23/12/1986 (39),€100k,1986,100.0,49,43,50,41
+Hungary,Nemzeti Bajnokság,Debreceni VSC,99,Flórián Cibla,Left Winger,23/03/2005 (21),€400k,2005,400.0,56,51,51,47
+Hungary,Nemzeti Bajnokság,Debreceni VSC,-,Imre Egri,Left Winger,18/08/2007 (19),€100k,2007,100.0,46,38,51,36
+Hungary,Nemzeti Bajnokság,Debreceni VSC,8,Leon Myrtaj,Left Winger,28/03/2008 (18),€100k,2008,100.0,46,41,43,44
+Hungary,Nemzeti Bajnokság,Debreceni VSC,97,Csanád Vilmos Dénes,Right Winger,17/11/2004 (21),€500k,2004,500.0,57,51,58,47
+Hungary,Nemzeti Bajnokság,Debreceni VSC,19,Dominik Kocsis,Right Winger,01/08/2002 (24),€450k,2002,450.0,57,60,56,41
+Hungary,Nemzeti Bajnokság,Debreceni VSC,39,Bryan Adinany,Centre-Forward,13/03/2000 (26),€600k,2000,600.0,59,59,60,63
+Hungary,Nemzeti Bajnokság,Debreceni VSC,11,Ákos Szendrei,Centre-Forward,23/01/2003 (23),€400k,2003,400.0,56,53,52,57
+Hungary,Nemzeti Bajnokság,Debreceni VSC,25,Sohan Baldoni,Centre-Forward,03/12/2003 (22),€350k,2003,350.0,56,42,51,59
+Hungary,Nemzeti Bajnokság,Debreceni VSC,77,Márk Szécsi,Centre-Forward,22/05/1994 (32),€250k,1994,250.0,54,50,42,56
+Hungary,Nemzeti Bajnokság,Debreceni VSC,18,Shedrach Kaye,Centre-Forward,17/12/2005 (20),€150k,2005,150.0,49,49,49,53
+Hungary,Nemzeti Bajnokság,Debreceni VSC,-,Máté Kohut,Centre-Forward,02/03/2006 (20),€75k,2006,75.0,45,47,27,48

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Celta de Vigo,13,Ionuț Radu,Goalkeeper,28/05/1997 (29),€9.00m,1997,9000.0,78,58,59,69
+Spain,LaLiga,Celta de Vigo,1,Altay Bayındır,Goalkeeper,14/04/1998 (28),€5.00m,1998,5000.0,74,53,69,69
+Spain,LaLiga,Celta de Vigo,25,Iván Villar,Goalkeeper,09/07/1997 (29),€900k,1997,900.0,62,39,59,70
+Spain,LaLiga,Celta de Vigo,20,Javi Rodríguez,Centre-Back,27/06/2003 (23),€18.00m,2003,18000.0,82,61,62,84
+Spain,LaLiga,Celta de Vigo,2,Carl Starfelt,Centre-Back,01/06/1995 (31),€4.50m,1995,4500.0,73,44,54,70
+Spain,LaLiga,Celta de Vigo,4,Abdoulaye Faye,Centre-Back,22/09/2004 (22),€4.50m,2004,4500.0,72,53,63,64
+Spain,LaLiga,Celta de Vigo,21,Sebastián Cáceres,Centre-Back,18/08/1999 (27),€4.50m,1999,4500.0,73,57,51,78
+Spain,LaLiga,Celta de Vigo,18,Yoel Lago,Centre-Back,25/03/2004 (22),€4.00m,2004,4000.0,71,71,47,71
+Spain,LaLiga,Celta de Vigo,3,Marcos Alonso,Centre-Back,28/12/1990 (35),€1.20m,1990,1200.0,65,47,52,58
+Spain,LaLiga,Celta de Vigo,22,Javi Galán,Left-Back,19/11/1994 (31),€1.80m,1994,1800.0,67,81,61,64
+Spain,LaLiga,Celta de Vigo,5,Sergio Carreira,Right-Back,13/10/2000 (25),€12.00m,2000,12000.0,80,80,71,68
+Spain,LaLiga,Celta de Vigo,17,Javi Rueda,Right-Back,08/05/2002 (24),€6.00m,2002,6000.0,75,72,59,66
+Spain,LaLiga,Celta de Vigo,15,Álvaro Núñez,Right-Back,07/07/2000 (26),€4.00m,2000,4000.0,72,70,63,67
+Spain,LaLiga,Celta de Vigo,6,Ilaix Moriba,Central Midfield,19/01/2003 (23),€15.00m,2003,15000.0,81,68,87,69
+Spain,LaLiga,Celta de Vigo,8,Miguel Román,Central Midfield,26/12/2002 (23),€15.00m,2002,15000.0,81,68,82,70
+Spain,LaLiga,Celta de Vigo,14,Aleix Febas,Central Midfield,02/02/1996 (30),€5.00m,1996,5000.0,74,65,90,75
+Spain,LaLiga,Celta de Vigo,19,Williot Swedberg,Left Winger,01/02/2004 (22),€20.00m,2004,20000.0,82,76,79,56
+Spain,LaLiga,Celta de Vigo,23,Hugo Álvarez,Left Winger,02/07/2003 (23),€8.00m,2003,8000.0,76,84,64,58
+Spain,LaLiga,Celta de Vigo,24,Couhaib Driouech,Left Winger,17/04/2002 (24),€7.50m,2002,7500.0,76,79,80,55
+Spain,LaLiga,Celta de Vigo,9,Ferran Jutglà,Right Winger,01/02/1999 (27),€10.00m,1999,10000.0,78,78,83,63
+Spain,LaLiga,Celta de Vigo,39,Jones El-Abdellaoui,Right Winger,12/01/2006 (20),€8.00m,2006,8000.0,75,77,80,57
+Spain,LaLiga,Celta de Vigo,16,Hugo González,Right Winger,07/02/2003 (23),€700k,2003,700.0,60,66,58,47
+Spain,LaLiga,Celta de Vigo,11,Pablo Durán,Centre-Forward,25/05/2001 (25),€4.00m,2001,4000.0,72,58,69,71
+Spain,LaLiga,Celta de Vigo,7,Borja Iglesias,Centre-Forward,17/01/1993 (33),€2.80m,1993,2800.0,70,56,66,72
+Spain,LaLiga,Celta de Vigo,10,Iago Aspas,Centre-Forward,01/08/1987 (39),€1.60m,1987,1600.0,67,43,64,67

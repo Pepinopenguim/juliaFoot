@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,24,Jeremy Espinoza,Goalkeeper,13/05/2001 (25),€175k,2001,175.0,51,40,54,50
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,25,Pablo Hernández,Goalkeeper,07/06/1994 (32),€150k,1994,150.0,51,34,42,50
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,1,Denvorn Fox,Goalkeeper,22/11/1997 (28),€25k,1997,25.0,40,27,32,44
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,2,Franco Rondina,Centre-Back,23/07/1997 (29),€125k,1997,125.0,50,47,44,58
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,-,Emilio Vargas,Centre-Back,(-),€50k,False,50.0,45,39,32,46
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,3,Randy Benavídez,Centre-Back,26/12/1991 (34),-,1991,117.0,50,38,41,54
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,4,Rafael Almeida,Centre-Back,17/07/1992 (34),-,1992,93.0,48,33,30,45
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,12,Jerson Lora,Left-Back,14/10/2001 (24),€125k,2001,125.0,49,54,51,35
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,-,Axel Castillo,Left-Back,12/10/1999 (26),€50k,1999,50.0,44,39,29,25
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,8,Raúl Dávila,Right-Back,04/05/2000 (26),€75k,2000,75.0,46,43,33,44
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,20,Ariel Velásquez,Right-Back,24/04/1994 (32),€75k,1994,75.0,47,40,43,31
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,16,Felipe Herrera,Right-Back,25/07/1998 (28),€50k,1998,50.0,44,52,36,38
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,5,Leonardo Tercero,Defensive Midfield,(-),€50k,False,50.0,45,34,43,45
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,30,Lesnar Dávila,Midfielder,(-),€50k,False,50.0,45,46,47,37
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,34,Anders García,Midfielder,(-),€50k,False,50.0,45,43,42,40
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,7,Stward Castillo,Defensive Midfield,10/02/2000 (26),€25k,2000,25.0,40,34,41,35
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,19,Gabriel Gutiérrez,Midfielder,(-),€10k,False,10.0,36,27,25,25
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,-,Franklin Toledo,Midfielder,(-),-,False,31.0,42,46,35,37
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,6,Jose Medrano,Midfielder,(-),-,False,98.0,49,46,50,34
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,23,José Zeledón,Midfielder,(-),-,False,28.0,42,43,53,39
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,-,Giancarlo Cañas-Jarquin,Central Midfield,07/10/1997 (28),-,1997,87.0,48,42,42,44
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,22,Alexander Zúñiga,Attacking Midfield,23/03/2001 (25),€50k,2001,50.0,44,42,36,32
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,18,Carlos Guardado,Attacking Midfield,26/11/2000 (25),€25k,2000,25.0,40,36,41,36
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,21,Vinícius,Attacking Midfield,24/11/1989 (36),€25k,1989,25.0,41,36,34,27
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,-,Jhoinner Flórez,Left Winger,30/01/2001 (25),-,2001,84.0,47,36,56,44
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,14,Bryan González,Right Winger,12/02/2002 (24),-,2002,55.0,44,48,47,33
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,9,Jorge García,Centre-Forward,27/08/1998 (28),€200k,1998,200.0,53,42,55,55
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,17,Isaac Sequeira,Centre-Forward,17/10/1999 (26),€50k,1999,50.0,44,40,42,40
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,10,Robinson Luiz,Centre-Forward,26/04/1986 (40),€25k,1986,25.0,41,26,40,39
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,13,Samuel Reyes,Striker,(-),€10k,False,10.0,36,33,36,43
+Nicaragua,Liga Primera de Nicaragua Apertura,Matagalpa FC,11,Douglas Caé,Centre-Forward,24/10/1987 (38),-,1987,85.0,48,41,49,55

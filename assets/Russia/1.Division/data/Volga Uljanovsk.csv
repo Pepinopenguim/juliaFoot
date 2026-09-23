@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,Volga Uljanovsk,23,Egor Baburin,Goalkeeper,09/08/1993 (33),€275k,1993,275.0,55,34,44,57
+Russia,1.Division,Volga Uljanovsk,1,Rinat Shakerov,Goalkeeper,16/02/2002 (24),€200k,2002,200.0,52,29,49,55
+Russia,1.Division,Volga Uljanovsk,95,Andrey Khodanovich,Goalkeeper,08/09/2004 (22),€100k,2004,100.0,47,34,33,40
+Russia,1.Division,Volga Uljanovsk,88,Maks Dziov,Centre-Back,09/08/2001 (25),€500k,2001,500.0,58,36,49,65
+Russia,1.Division,Volga Uljanovsk,30,Aydar Khabibullin,Centre-Back,25/07/1995 (31),€350k,1995,350.0,56,50,37,62
+Russia,1.Division,Volga Uljanovsk,4,Kamil Ibragimov,Centre-Back,27/03/1997 (29),€300k,1997,300.0,55,47,46,64
+Russia,1.Division,Volga Uljanovsk,50,Artem Bykov,Centre-Back,18/08/2004 (22),€300k,2004,300.0,54,36,40,59
+Russia,1.Division,Volga Uljanovsk,15,Devid Kokoev,Centre-Back,02/11/2003 (22),€175k,2003,175.0,51,52,36,49
+Russia,1.Division,Volga Uljanovsk,31,Sergey Ustimov,Centre-Back,23/01/2007 (19),-,2007,64.0,43,32,39,41
+Russia,1.Division,Volga Uljanovsk,3,Oleg Krasilnichenko,Left-Back,21/01/1997 (29),€300k,1997,300.0,55,51,53,39
+Russia,1.Division,Volga Uljanovsk,5,Danil Stepanov,Left-Back,25/01/2000 (26),€300k,2000,300.0,55,59,62,47
+Russia,1.Division,Volga Uljanovsk,84,Artem Gutsa,Left-Back,12/11/2004 (21),€200k,2004,200.0,52,57,44,49
+Russia,1.Division,Volga Uljanovsk,20,Konstantin Kovalev,Right-Back,14/01/2000 (26),€200k,2000,200.0,52,45,51,48
+Russia,1.Division,Volga Uljanovsk,99,Andrey Kostin,Defensive Midfield,31/07/2002 (24),€250k,2002,250.0,54,41,54,44
+Russia,1.Division,Volga Uljanovsk,10,Ruslan Shagiakhmetov,Defensive Midfield,19/12/2003 (22),€125k,2003,125.0,49,35,45,49
+Russia,1.Division,Volga Uljanovsk,9,Kirill Folmer,Central Midfield,25/02/2000 (26),€600k,2000,600.0,59,51,69,52
+Russia,1.Division,Volga Uljanovsk,60,Ignat Kasyanov,Central Midfield,19/01/2007 (19),€50k,2007,50.0,42,48,52,39
+Russia,1.Division,Volga Uljanovsk,17,Igor Gershun,Left Midfield,10/09/2003 (23),€250k,2003,250.0,53,55,56,52
+Russia,1.Division,Volga Uljanovsk,55,Aleksandr Saplinov,Attacking Midfield,12/08/1997 (29),€500k,1997,500.0,59,57,54,48
+Russia,1.Division,Volga Uljanovsk,28,Danil Novikov,Attacking Midfield,26/12/2002 (23),€250k,2002,250.0,54,49,60,46
+Russia,1.Division,Volga Uljanovsk,22,Dmitriy Rakhmanov,Attacking Midfield,21/09/1995 (31),€75k,1995,75.0,47,38,47,45
+Russia,1.Division,Volga Uljanovsk,76,Vadim Livadnov,Attacking Midfield,26/07/2007 (19),€50k,2007,50.0,42,36,44,43
+Russia,1.Division,Volga Uljanovsk,7,Andrey Nikitin,Left Winger,26/10/2000 (25),€450k,2000,450.0,58,67,52,55
+Russia,1.Division,Volga Uljanovsk,77,Luka Bagatelia,Right Winger,29/06/2004 (22),€250k,2004,250.0,53,53,58,48
+Russia,1.Division,Volga Uljanovsk,8,Denis Rakhmanov,Right Winger,21/09/1995 (31),€200k,1995,200.0,53,53,52,37
+Russia,1.Division,Volga Uljanovsk,11,Astemir Khashkulov,Centre-Forward,19/06/2005 (21),€275k,2005,275.0,53,40,38,48
+Russia,1.Division,Volga Uljanovsk,14,Vladislav Yakovlev,Centre-Forward,14/02/2002 (24),€275k,2002,275.0,54,38,51,57

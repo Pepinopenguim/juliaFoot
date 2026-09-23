@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,CD Ñublense,1,Nicola Pérez,Goalkeeper,05/02/1990 (36),€200k,1990,200.0,53,39,39,47
+Chile,Liga de Primera,CD Ñublense,25,Hernán Muñoz,Goalkeeper,09/08/1988 (38),€25k,1988,25.0,41,30,28,44
+Chile,Liga de Primera,CD Ñublense,4,Osvaldo Bosso,Centre-Back,14/10/1993 (32),€300k,1993,300.0,56,36,42,57
+Chile,Liga de Primera,CD Ñublense,6,Pablo Calderón,Centre-Back,13/05/1998 (28),€300k,1998,300.0,55,47,39,52
+Chile,Liga de Primera,CD Ñublense,15,Sebastián Valencia,Centre-Back,13/02/2000 (26),€275k,2000,275.0,54,34,41,66
+Chile,Liga de Primera,CD Ñublense,5,Felipe Campos,Centre-Back,08/11/1993 (32),€250k,1993,250.0,54,43,47,51
+Chile,Liga de Primera,CD Ñublense,3,Carlos Salomón,Centre-Back,28/03/2000 (26),€150k,2000,150.0,51,43,33,54
+Chile,Liga de Primera,CD Ñublense,14,Jovany Campusano,Left-Back,11/01/1993 (33),€300k,1993,300.0,56,50,54,45
+Chile,Liga de Primera,CD Ñublense,16,Diego Sanhueza,Right-Back,30/06/2002 (24),€500k,2002,500.0,58,66,51,52
+Chile,Liga de Primera,CD Ñublense,23,Joaquín González,Right-Back,06/08/2001 (25),€100k,2001,100.0,48,57,45,35
+Chile,Liga de Primera,CD Ñublense,18,Diego Céspedes,Defensive Midfield,25/09/1998 (27),€500k,1998,500.0,58,52,49,46
+Chile,Liga de Primera,CD Ñublense,21,Lorenzo Reyes,Defensive Midfield,13/06/1991 (35),€200k,1991,200.0,53,33,51,56
+Chile,Liga de Primera,CD Ñublense,28,Manuel Rivera,Central Midfield,17/02/1996 (30),€500k,1996,500.0,59,57,57,59
+Chile,Liga de Primera,CD Ñublense,13,Daniel Saavedra,Central Midfield,12/02/2004 (22),€150k,2004,150.0,50,40,49,48
+Chile,Liga de Primera,CD Ñublense,35,León Mansilla,Central Midfield,18/03/2006 (20),-,2006,75.0,45,38,46,41
+Chile,Liga de Primera,CD Ñublense,10,Matías Plaza,Attacking Midfield,22/02/2001 (25),€650k,2001,650.0,60,60,63,52
+Chile,Liga de Primera,CD Ñublense,19,Ignacio Tapia,Attacking Midfield,01/09/2004 (22),€300k,2004,300.0,54,39,55,41
+Chile,Liga de Primera,CD Ñublense,11,Lucas Molina,Left Winger,27/02/2006 (20),€300k,2006,300.0,53,48,46,39
+Chile,Liga de Primera,CD Ñublense,29,Giovanny Ávalos,Left Winger,30/03/2005 (21),€250k,2005,250.0,53,49,53,44
+Chile,Liga de Primera,CD Ñublense,22,Alex Valdés,Left Winger,08/08/2002 (24),€225k,2002,225.0,53,52,48,32
+Chile,Liga de Primera,CD Ñublense,8,Gabriel Graciani,Right Winger,28/11/1993 (32),€500k,1993,500.0,59,62,53,49
+Chile,Liga de Primera,CD Ñublense,7,Fernando Ovelar,Right Winger,06/01/2004 (22),€400k,2004,400.0,56,55,46,40
+Chile,Liga de Primera,CD Ñublense,20,Ignacio Jeraldino,Centre-Forward,06/12/1995 (30),€500k,1995,500.0,59,40,47,61
+Chile,Liga de Primera,CD Ñublense,26,Esteban Calderón,Centre-Forward,13/02/2004 (22),€400k,2004,400.0,56,45,49,59
+Chile,Liga de Primera,CD Ñublense,9,Franco Rami,Centre-Forward,31/03/2003 (23),€375k,2003,375.0,56,46,52,52

@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,SS Arezzo,14,Alessandro Nunziante,Goalkeeper,14/03/2007 (19),€1.80m,2007,1800.0,64,48,50,60
+Italy,Serie B,SS Arezzo,1,Luca Trombini,Goalkeeper,04/02/2001 (25),€200k,2001,200.0,52,40,42,55
+Italy,Serie B,SS Arezzo,22,Francesco Șerban,Goalkeeper,03/07/2008 (18),€200k,2008,200.0,50,40,39,43
+Italy,Serie B,SS Arezzo,90,Andrea Seculin,Goalkeeper,14/07/1990 (36),€100k,1990,100.0,49,32,40,54
+Italy,Serie B,SS Arezzo,5,Julián Illanes,Centre-Back,10/03/1997 (29),€1.00m,1997,1000.0,63,49,50,74
+Italy,Serie B,SS Arezzo,13,Matteo Gilli,Centre-Back,03/03/1997 (29),€400k,1997,400.0,57,47,45,54
+Italy,Serie B,SS Arezzo,4,Mauro Coppolaro,Centre-Back,10/03/1997 (29),€300k,1997,300.0,55,50,48,55
+Italy,Serie B,SS Arezzo,19,Marco Chiosa,Centre-Back,19/11/1993 (32),€250k,1993,250.0,54,40,45,57
+Italy,Serie B,SS Arezzo,33,Davide Mancini,Centre-Back,02/05/2005 (21),€250k,2005,250.0,53,40,51,51
+Italy,Serie B,SS Arezzo,37,Samuele Righetti,Left-Back,10/10/2001 (24),€500k,2001,500.0,58,55,46,38
+Italy,Serie B,SS Arezzo,32,Andrea Cagnano,Left-Back,17/06/1998 (28),€350k,1998,350.0,56,54,54,55
+Italy,Serie B,SS Arezzo,2,Marlon Mena Martinez,Right-Back,05/10/2006 (19),€300k,2006,300.0,53,49,41,44
+Italy,Serie B,SS Arezzo,6,Alessandro Renzi,Right-Back,27/01/2004 (22),€300k,2004,300.0,54,64,53,47
+Italy,Serie B,SS Arezzo,26,Filippo De Col,Right-Back,28/10/1993 (32),€200k,1993,200.0,53,47,38,42
+Italy,Serie B,SS Arezzo,23,Mattia Viviani,Defensive Midfield,04/09/2000 (26),€100k,2000,100.0,48,34,53,51
+Italy,Serie B,SS Arezzo,7,Kevin Leone,Central Midfield,28/03/2005 (21),€600k,2005,600.0,58,56,62,49
+Italy,Serie B,SS Arezzo,24,Luca Chierico,Central Midfield,26/09/2001 (24),€600k,2001,600.0,59,50,63,44
+Italy,Serie B,SS Arezzo,8,Eklu Shaka Mawuli,Central Midfield,16/05/1998 (28),€300k,1998,300.0,55,47,52,52
+Italy,Serie B,SS Arezzo,16,Mattia Sala,Central Midfield,25/03/2005 (21),€200k,2005,200.0,51,45,49,45
+Italy,Serie B,SS Arezzo,78,Gennaro Iaccarino,Central Midfield,01/07/2003 (23),€200k,2003,200.0,52,43,43,41
+Italy,Serie B,SS Arezzo,17,Artur Ioniță,Central Midfield,17/08/1990 (36),€175k,1990,175.0,53,43,53,44
+Italy,Serie B,SS Arezzo,47,Aleandro Manes,Attacking Midfield,15/05/2006 (20),€75k,2006,75.0,45,34,53,35
+Italy,Serie B,SS Arezzo,21,Camillo Tavernelli,Left Winger,10/07/1999 (27),€700k,1999,700.0,60,59,55,54
+Italy,Serie B,SS Arezzo,10,Emiliano Pattarello,Right Winger,30/07/1999 (27),€1.00m,1999,1000.0,63,67,55,47
+Italy,Serie B,SS Arezzo,30,Alessandro Arena,Right Winger,03/08/2000 (26),€400k,2000,400.0,57,50,56,45
+Italy,Serie B,SS Arezzo,9,Alberto Cerri,Centre-Forward,16/04/1996 (30),€500k,1996,500.0,59,49,49,61
+Italy,Serie B,SS Arezzo,71,Pietro Cianci,Centre-Forward,02/02/1996 (30),€500k,1996,500.0,59,51,57,59
+Italy,Serie B,SS Arezzo,11,Leonardo Mancuso,Centre-Forward,26/05/1992 (34),€350k,1992,350.0,57,65,51,59
+Italy,Serie B,SS Arezzo,99,Marco Olivieri,Centre-Forward,30/06/1999 (27),€350k,1999,350.0,56,49,45,61

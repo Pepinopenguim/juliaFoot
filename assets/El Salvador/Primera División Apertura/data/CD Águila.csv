@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+El Salvador,Primera División Apertura,CD Águila,1,Jairo Guardado,Goalkeeper,24/05/2000 (26),€75k,2000,75.0,46,26,47,51
+El Salvador,Primera División Apertura,CD Águila,22,Benjí Villalobos,Goalkeeper,15/07/1988 (38),€25k,1988,25.0,41,44,35,32
+El Salvador,Primera División Apertura,CD Águila,36,Jefferson Perla,Defender,22/08/2009 (17),€25k,2009,25.0,38,40,29,42
+El Salvador,Primera División Apertura,CD Águila,28,Ronald Rodríguez,Centre-Back,22/09/1998 (28),€250k,1998,250.0,54,30,42,50
+El Salvador,Primera División Apertura,CD Águila,35,José Guatemala,Centre-Back,08/02/2008 (18),€125k,2008,125.0,47,40,41,55
+El Salvador,Primera División Apertura,CD Águila,3,Stiven Dávila,Centre-Back,01/01/1995 (31),€100k,1995,100.0,49,24,41,46
+El Salvador,Primera División Apertura,CD Águila,2,Walter Pineda,Left-Back,04/05/2003 (23),€175k,2003,175.0,51,43,44,44
+El Salvador,Primera División Apertura,CD Águila,7,Tereso Benítez,Right-Back,15/03/2002 (24),€225k,2002,225.0,53,53,48,45
+El Salvador,Primera División Apertura,CD Águila,4,Daniel Márquez,Right-Back,27/09/1996 (29),€175k,1996,175.0,52,53,43,39
+El Salvador,Primera División Apertura,CD Águila,8,Bryan Amaya,Midfielder,19/11/2005 (20),€100k,2005,100.0,47,44,48,39
+El Salvador,Primera División Apertura,CD Águila,20,Tomás Granitto,Defensive Midfield,12/06/1993 (33),€100k,1993,100.0,49,45,41,47
+El Salvador,Primera División Apertura,CD Águila,27,Marcelo Díaz,Central Midfield,19/12/2000 (25),€200k,2000,200.0,52,51,52,47
+El Salvador,Primera División Apertura,CD Águila,5,Óscar Rodríguez,Central Midfield,16/04/1995 (31),€125k,1995,125.0,50,43,50,48
+El Salvador,Primera División Apertura,CD Águila,14,Jairo Martínez,Central Midfield,01/04/2000 (26),€100k,2000,100.0,48,44,51,40
+El Salvador,Primera División Apertura,CD Águila,19,Wálter Chigüila,Central Midfield,05/10/1997 (28),€75k,1997,75.0,47,48,49,44
+El Salvador,Primera División Apertura,CD Águila,24,Carlos Peña,Central Midfield,10/01/2004 (22),€75k,2004,75.0,46,33,49,45
+El Salvador,Primera División Apertura,CD Águila,15,Melqui Prudencio,Central Midfield,08/01/2006 (20),-,2006,101.0,47,41,47,43
+El Salvador,Primera División Apertura,CD Águila,16,Alexander Márquez,Left Midfield,27/09/1996 (29),€225k,1996,225.0,54,55,60,43
+El Salvador,Primera División Apertura,CD Águila,13,Joel Turcios,Left Midfield,08/03/1998 (28),€125k,1998,125.0,50,46,59,37
+El Salvador,Primera División Apertura,CD Águila,10,Diego Gregori,Attacking Midfield,26/07/1995 (31),€225k,1995,225.0,54,46,58,41
+El Salvador,Primera División Apertura,CD Águila,50,Marvin Benítez Jr,Attacking Midfield,07/01/2007 (19),€125k,2007,125.0,47,33,55,32
+El Salvador,Primera División Apertura,CD Águila,11,Ricardo Villatoro,Left Winger,12/10/2005 (20),€250k,2005,250.0,53,59,45,40
+El Salvador,Primera División Apertura,CD Águila,6,Dixon Rivas,Left Winger,08/11/1999 (26),€175k,1999,175.0,52,54,56,42
+El Salvador,Primera División Apertura,CD Águila,30,Carlos Garay,Right Winger,22/02/2006 (20),€125k,2006,125.0,48,39,53,29
+El Salvador,Primera División Apertura,CD Águila,12,Santos Ortiz,Right Winger,22/01/1993 (33),€100k,1993,100.0,49,46,53,37
+El Salvador,Primera División Apertura,CD Águila,17,Eduardo Cruz,Striker,13/06/2007 (19),€150k,2007,150.0,49,37,38,48
+El Salvador,Primera División Apertura,CD Águila,9,Federico Andrada,Centre-Forward,03/03/1994 (32),€100k,1994,100.0,49,44,50,52
+El Salvador,Primera División Apertura,CD Águila,23,Santiago Ayala,Centre-Forward,06/05/2002 (24),-,2002,133.0,50,46,40,47
+El Salvador,Primera División Apertura,CD Águila,21,Bryan Cea,Striker,(-),-,False,47.0,45,39,37,41

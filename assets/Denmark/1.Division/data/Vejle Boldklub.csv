@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Denmark,1.Division,Vejle Boldklub,1,Nicolai Larsen,Goalkeeper,09/03/1991 (35),€150k,1991,150.0,51,35,32,44
+Denmark,1.Division,Vejle Boldklub,31,Kasper Kristensen,Goalkeeper,04/08/1999 (27),€150k,1999,150.0,51,33,29,50
+Denmark,1.Division,Vejle Boldklub,24,Thorbjørn Pløger,Goalkeeper,05/11/2008 (17),-,2008,100.0,46,33,40,47
+Denmark,1.Division,Vejle Boldklub,5,Valdemar Lund,Centre-Back,28/05/2003 (23),€900k,2003,900.0,62,40,49,65
+Denmark,1.Division,Vejle Boldklub,15,Gunnar Vatnhamar,Centre-Back,29/03/1995 (31),€300k,1995,300.0,55,52,46,58
+Denmark,1.Division,Vejle Boldklub,4,Lasse Nielsen,Centre-Back,08/01/1988 (38),€25k,1988,25.0,41,33,37,44
+Denmark,1.Division,Vejle Boldklub,14,Hjalte Gitz,Centre-Back,07/09/2007 (19),-,2007,57.0,43,41,31,53
+Denmark,1.Division,Vejle Boldklub,21,Giorgi Tabatadze,Left-Back,29/10/2005 (20),€400k,2005,400.0,56,47,48,52
+Denmark,1.Division,Vejle Boldklub,3,Christian Sørensen,Left-Back,06/08/1992 (34),€200k,1992,200.0,53,59,43,37
+Denmark,1.Division,Vejle Boldklub,2,Thomas Gundelund,Right-Back,06/11/2001 (24),€750k,2001,750.0,61,48,57,47
+Denmark,1.Division,Vejle Boldklub,23,Johan Karlsson,Right-Back,20/06/2001 (25),€450k,2001,450.0,57,58,48,45
+Denmark,1.Division,Vejle Boldklub,34,Lundrim Hetemi,Defensive Midfield,18/02/2000 (26),€500k,2000,500.0,58,53,56,54
+Denmark,1.Division,Vejle Boldklub,6,Mike Vestergård,Defensive Midfield,19/11/1997 (28),€350k,1997,350.0,56,38,53,57
+Denmark,1.Division,Vejle Boldklub,8,Mathias Jensen,Central Midfield,14/04/2005 (21),€750k,2005,750.0,60,45,62,47
+Denmark,1.Division,Vejle Boldklub,17,Andrew Hjulsager,Central Midfield,15/01/1995 (31),€400k,1995,400.0,57,52,52,49
+Denmark,1.Division,Vejle Boldklub,25,Max Jensen,Central Midfield,27/03/2008 (18),€25k,2008,25.0,38,26,46,44
+Denmark,1.Division,Vejle Boldklub,26,Sander Ravn,Central Midfield,08/04/2007 (19),€25k,2007,25.0,38,35,45,36
+Denmark,1.Division,Vejle Boldklub,18,Gustav Marcussen,Left Winger,12/06/1998 (28),€750k,1998,750.0,61,58,62,54
+Denmark,1.Division,Vejle Boldklub,16,Tobias Bach,Left Winger,04/06/2003 (23),€650k,2003,650.0,60,64,56,50
+Denmark,1.Division,Vejle Boldklub,10,Mikkel Duelund,Left Winger,29/06/1997 (29),€400k,1997,400.0,57,61,57,45
+Denmark,1.Division,Vejle Boldklub,20,Abdoulaye Camara,Left Winger,21/12/2006 (19),€250k,2006,250.0,52,49,51,34
+Denmark,1.Division,Vejle Boldklub,30,Nicolas Gammelgaard,Left Winger,06/11/2008 (17),-,2008,60.0,43,48,31,30
+Denmark,1.Division,Vejle Boldklub,11,Lucas From,Right Winger,22/05/1999 (27),€400k,1999,400.0,57,61,55,40
+Denmark,1.Division,Vejle Boldklub,32,Bismark Edjeodji,Centre-Forward,24/04/2007 (19),€500k,2007,500.0,56,47,41,67
+Denmark,1.Division,Vejle Boldklub,19,Wahid Faghir,Centre-Forward,29/07/2003 (23),€400k,2003,400.0,56,52,53,58
+Denmark,1.Division,Vejle Boldklub,9,Jelle Duin,Centre-Forward,27/01/1999 (27),€200k,1999,200.0,52,45,46,55

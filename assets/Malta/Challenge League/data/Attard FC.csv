@@ -1,0 +1,44 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Malta,Challenge League,Attard FC,12,Clive Caruana,Goalkeeper,14/08/1991 (35),-,1991,116.0,50,42,32,46
+Malta,Challenge League,Attard FC,29,Isaac Falzon,Goalkeeper,19/06/2003 (23),-,2003,79.0,46,24,53,49
+Malta,Challenge League,Attard FC,93,Zach Valletta,Goalkeeper,14/10/1993 (32),-,1993,130.0,50,44,47,39
+Malta,Challenge League,Attard FC,-,Adam Buttigieg,Goalkeeper,15/09/2004 (22),-,2004,72.0,45,35,42,43
+Malta,Challenge League,Attard FC,1,Miguel Caruana,Goalkeeper,14/06/2006 (20),-,2006,64.0,44,27,34,38
+Malta,Challenge League,Attard FC,3,Roderick Camilleri,Goalkeeper,24/04/1984 (42),-,1984,57.0,46,28,40,45
+Malta,Challenge League,Attard FC,25,Kayden Farrugia,Defender,02/04/2006 (20),€10k,2006,10.0,34,24,26,31
+Malta,Challenge League,Attard FC,-,Dylan Mifsud,Defender,21/11/2000 (25),-,2000,69.0,46,30,45,49
+Malta,Challenge League,Attard FC,-,Warren Borg,Defender,19/04/2006 (20),-,2006,51.0,43,39,27,34
+Malta,Challenge League,Attard FC,2,Adrian Sammut,Defender,28/01/2000 (26),-,2000,102.0,48,49,39,55
+Malta,Challenge League,Attard FC,8,Dale Ellul,Defender,07/08/2002 (24),-,2002,81.0,47,38,40,42
+Malta,Challenge League,Attard FC,11,Staline Degabriele,Defender,27/12/2004 (21),-,2004,76.0,46,35,33,38
+Malta,Challenge League,Attard FC,14,Keith Fedele,Defender,03/07/1992 (34),-,1992,82.0,48,40,31,44
+Malta,Challenge League,Attard FC,14,Josmar Galea,Defender,02/09/2000 (26),-,2000,94.0,48,35,40,42
+Malta,Challenge League,Attard FC,15,Kingsley Ibitoye,Defender,02/09/2006 (20),-,2006,113.0,47,44,42,50
+Malta,Challenge League,Attard FC,19,Jurgen Gauci,Defender,13/07/1992 (34),-,1992,108.0,49,42,39,51
+Malta,Challenge League,Attard FC,19,Justin Cassar,Defender,07/07/2004 (22),-,2004,112.0,48,37,41,39
+Malta,Challenge League,Attard FC,24,Cody Gatt,Defender,24/08/2005 (21),-,2005,85.0,46,27,37,56
+Malta,Challenge League,Attard FC,24,Hasan Degabriele,Defender,25/10/2007 (18),-,2007,71.0,44,31,33,51
+Malta,Challenge League,Attard FC,19,Shaun Bugeja,Centre-Back,03/08/1995 (31),€50k,1995,50.0,44,22,29,44
+Malta,Challenge League,Attard FC,4,Duván Torres,Centre-Back,16/02/1999 (27),-,1999,100.0,48,35,38,49
+Malta,Challenge League,Attard FC,5,Nick Ghio,Centre-Back,18/06/1998 (28),-,1998,108.0,49,40,30,43
+Malta,Challenge League,Attard FC,-,Neil Cassar,Midfielder,12/03/2004 (22),€50k,2004,50.0,43,33,36,32
+Malta,Challenge League,Attard FC,-,Liam Micallef,Midfielder,13/03/2007 (19),€50k,2007,50.0,42,31,44,42
+Malta,Challenge League,Attard FC,-,Matthias Fenech,Midfielder,28/05/2005 (21),-,2005,74.0,45,35,45,44
+Malta,Challenge League,Attard FC,3,Luca Martinelli,Defensive Midfield,03/02/1991 (35),-,1991,98.0,49,36,37,44
+Malta,Challenge League,Attard FC,6,Fabian Zammit,Midfielder,21/01/1993 (33),-,1993,101.0,49,46,40,47
+Malta,Challenge League,Attard FC,22,Nicolas Schembri,Midfielder,22/08/1996 (30),-,1996,112.0,49,45,47,45
+Malta,Challenge League,Attard FC,24,Andrew Agius,Defensive Midfield,01/06/1991 (35),-,1991,78.0,47,27,44,42
+Malta,Challenge League,Attard FC,-,Jamie Sixsmith,Midfielder,12/07/2001 (25),-,2001,69.0,46,40,43,48
+Malta,Challenge League,Attard FC,10,Lydon Cuschieri,Midfielder,27/05/2000 (26),-,2000,90.0,47,44,46,39
+Malta,Challenge League,Attard FC,17,Souleymane Kante,Midfielder,29/06/2006 (20),-,2006,97.0,46,44,44,43
+Malta,Challenge League,Attard FC,21,Nicolai Sammut,Midfielder,21/08/1998 (28),-,1998,118.0,49,35,34,54
+Malta,Challenge League,Attard FC,-,Glending Farrugia,Central Midfield,27/03/2003 (23),-,2003,114.0,49,42,50,51
+Malta,Challenge League,Attard FC,70,Russell Fenech,Left Winger,07/02/1998 (28),-,1998,128.0,50,50,54,36
+Malta,Challenge League,Attard FC,-,Sebastian Cassar Torregiani,Right Winger,05/02/2003 (23),-,2003,118.0,49,50,48,35
+Malta,Challenge League,Attard FC,-,Onyeka Osemene,Centre-Forward,18/06/1995 (31),-,1995,120.0,50,36,30,49
+Malta,Challenge League,Attard FC,7,Jonatan Silva,Centre-Forward,04/07/1996 (30),-,1996,109.0,49,42,44,47
+Malta,Challenge League,Attard FC,21,Jean Claude Bugeja,Striker,10/02/2004 (22),-,2004,55.0,44,41,35,38
+Malta,Challenge League,Attard FC,-,Luke Micallef,Striker,20/06/1996 (30),-,1996,105.0,49,43,38,43
+Malta,Challenge League,Attard FC,13,Lee Borg,Striker,28/03/1991 (35),-,1991,101.0,49,32,48,43
+Malta,Challenge League,Attard FC,15,Ayorinde Ebenezer Tejumola,Centre-Forward,01/01/1999 (27),-,1999,65.0,46,34,30,47
+Malta,Challenge League,Attard FC,28,Jake Micallef,Striker,28/11/2001 (24),-,2001,97.0,48,36,42,37

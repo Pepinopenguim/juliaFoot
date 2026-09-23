@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Tweede Divisie,VV Katwijk,1,Mitchel Michaelis,Goalkeeper,01/07/1993 (33),-,1993,87.0,48,33,45,43
+Netherlands,Tweede Divisie,VV Katwijk,41,Stan van Bladeren,Goalkeeper,01/10/1997 (28),-,1997,70.0,46,26,42,50
+Netherlands,Tweede Divisie,VV Katwijk,2,Victor van den Bogert,Centre-Back,12/08/1999 (27),-,1999,125.0,50,37,39,52
+Netherlands,Tweede Divisie,VV Katwijk,4,Dalian Maatsen,Centre-Back,02/01/1994 (32),-,1994,64.0,46,26,29,48
+Netherlands,Tweede Divisie,VV Katwijk,14,Kaj van der Veldt,Centre-Back,06/02/2003 (23),-,2003,115.0,49,35,48,40
+Netherlands,Tweede Divisie,VV Katwijk,21,Levi Bouwense,Centre-Back,27/06/2000 (26),-,2000,56.0,45,33,37,42
+Netherlands,Tweede Divisie,VV Katwijk,26,Justin Bakker,Centre-Back,03/03/1998 (28),-,1998,106.0,49,45,38,61
+Netherlands,Tweede Divisie,VV Katwijk,5,Django Warmerdam,Left-Back,02/09/1995 (31),-,1995,66.0,46,47,34,45
+Netherlands,Tweede Divisie,VV Katwijk,15,Bart Sinteur,Right-Back,31/05/1998 (28),-,1998,59.0,45,47,36,43
+Netherlands,Tweede Divisie,VV Katwijk,16,Dylan van Wageningen,Right-Back,18/01/2003 (23),-,2003,104.0,48,45,45,46
+Netherlands,Tweede Divisie,VV Katwijk,25,Cheick Touré,Right-Back,07/02/2001 (25),-,2001,101.0,48,55,41,37
+Netherlands,Tweede Divisie,VV Katwijk,6,Rick van der Meer,Defensive Midfield,14/06/1997 (29),-,1997,126.0,50,43,55,51
+Netherlands,Tweede Divisie,VV Katwijk,17,Gianni Tiebosch,Central Midfield,11/11/1996 (29),-,1996,104.0,49,43,56,26
+Netherlands,Tweede Divisie,VV Katwijk,-,Remsey van der Linden,Central Midfield,17/02/2004 (22),-,2004,91.0,47,43,50,42
+Netherlands,Tweede Divisie,VV Katwijk,8,Finn Janmaat,Central Midfield,02/03/2003 (23),-,2003,93.0,47,35,47,32
+Netherlands,Tweede Divisie,VV Katwijk,20,Owen van der Meer,Central Midfield,(-),-,False,63.0,47,37,47,48
+Netherlands,Tweede Divisie,VV Katwijk,22,Maurizio Brenna,Attacking Midfield,04/03/1999 (27),-,1999,54.0,45,32,52,32
+Netherlands,Tweede Divisie,VV Katwijk,10,Mukhtar Suleiman,Left Winger,10/08/1998 (28),€50k,1998,50.0,44,44,47,26
+Netherlands,Tweede Divisie,VV Katwijk,11,Matthijs Jesse,Left Winger,08/07/1996 (30),-,1996,86.0,48,47,56,39
+Netherlands,Tweede Divisie,VV Katwijk,37,Lahcen Aissaoui,Left Winger,02/03/2006 (20),-,2006,126.0,48,61,53,34
+Netherlands,Tweede Divisie,VV Katwijk,7,Giovanni Korte,Right Winger,01/08/1993 (33),-,1993,64.0,46,48,53,34
+Netherlands,Tweede Divisie,VV Katwijk,9,Mike van Duinen,Centre-Forward,06/11/1991 (34),€150k,1991,150.0,51,38,47,51
+Netherlands,Tweede Divisie,VV Katwijk,23,Wessel Been,Centre-Forward,06/03/2003 (23),-,2003,117.0,49,42,45,48
+Netherlands,Tweede Divisie,VV Katwijk,38,Ilyas el Moussaoui,Centre-Forward,24/02/2004 (22),-,2004,119.0,48,42,39,42

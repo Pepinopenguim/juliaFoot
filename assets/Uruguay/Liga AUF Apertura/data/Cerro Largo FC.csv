@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Apertura,Cerro Largo FC,12,Pedro González,Goalkeeper,21/02/1999 (27),€300k,1999,300.0,55,40,46,50
+Uruguay,Liga AUF Apertura,Cerro Largo FC,24,Lukas González,Goalkeeper,11/02/2002 (24),-,2002,70.0,46,34,38,47
+Uruguay,Liga AUF Apertura,Cerro Largo FC,2,Martín Gianoli,Centre-Back,27/09/2000 (25),€300k,2000,300.0,55,41,37,49
+Uruguay,Liga AUF Apertura,Cerro Largo FC,3,Alexis Piegas,Centre-Back,11/02/2002 (24),€300k,2002,300.0,55,45,46,59
+Uruguay,Liga AUF Apertura,Cerro Largo FC,14,Lucas Correa,Centre-Back,07/05/1996 (30),€300k,1996,300.0,55,46,37,64
+Uruguay,Liga AUF Apertura,Cerro Largo FC,28,Nicolás Ramos,Centre-Back,01/04/2005 (21),€250k,2005,250.0,53,31,45,42
+Uruguay,Liga AUF Apertura,Cerro Largo FC,19,Axel Prado,Centre-Back,17/11/2002 (23),€100k,2002,100.0,48,49,35,41
+Uruguay,Liga AUF Apertura,Cerro Largo FC,20,Santiago Franca,Left-Back,26/10/2002 (23),€300k,2002,300.0,55,46,53,47
+Uruguay,Liga AUF Apertura,Cerro Largo FC,-,Mateo Monserrat,Left-Back,31/01/2005 (21),€25k,2005,25.0,39,42,41,37
+Uruguay,Liga AUF Apertura,Cerro Largo FC,16,Facundo Acosta,Left-Back,15/04/2006 (20),-,2006,85.0,46,49,44,34
+Uruguay,Liga AUF Apertura,Cerro Largo FC,17,Alexander Hernández,Right-Back,18/08/2004 (22),€300k,2004,300.0,54,53,49,42
+Uruguay,Liga AUF Apertura,Cerro Largo FC,27,Facundo Alvez,Right-Back,28/10/2006 (19),-,2006,117.0,48,37,36,41
+Uruguay,Liga AUF Apertura,Cerro Largo FC,25,Emiliano Jourdan,Defensive Midfield,03/02/2004 (22),€200k,2004,200.0,52,47,64,45
+Uruguay,Liga AUF Apertura,Cerro Largo FC,22,Nicolás Bertocchi,Defensive Midfield,09/06/1989 (37),€25k,1989,25.0,41,26,22,42
+Uruguay,Liga AUF Apertura,Cerro Largo FC,5,Santiago Marcel,Central Midfield,17/03/2002 (24),€350k,2002,350.0,56,44,63,47
+Uruguay,Liga AUF Apertura,Cerro Largo FC,8,Mario García,Central Midfield,08/09/1999 (27),€250k,1999,250.0,54,49,58,50
+Uruguay,Liga AUF Apertura,Cerro Largo FC,15,Sebastián Assís,Central Midfield,04/03/1993 (33),€200k,1993,200.0,53,41,51,50
+Uruguay,Liga AUF Apertura,Cerro Largo FC,21,Ezequiel Cabral,Central Midfield,01/03/1998 (28),-,1998,75.0,47,35,36,41
+Uruguay,Liga AUF Apertura,Cerro Largo FC,10,Axel Pandiani,Attacking Midfield,23/08/2000 (26),€450k,2000,450.0,58,55,57,42
+Uruguay,Liga AUF Apertura,Cerro Largo FC,29,Brian Lozano,Left Winger,23/02/1994 (32),€300k,1994,300.0,56,53,53,41
+Uruguay,Liga AUF Apertura,Cerro Largo FC,23,Andrés Córdoba,Left Winger,01/10/1997 (28),€275k,1997,275.0,55,48,55,46
+Uruguay,Liga AUF Apertura,Cerro Largo FC,30,Bruno Hernández,Left Winger,17/09/2004 (22),€150k,2004,150.0,50,53,43,41
+Uruguay,Liga AUF Apertura,Cerro Largo FC,9,Lucas Píriz,Left Winger,18/03/2002 (24),€25k,2002,25.0,40,40,37,28
+Uruguay,Liga AUF Apertura,Cerro Largo FC,11,Alfonso de Luca,Right Winger,03/10/2005 (20),€250k,2005,250.0,53,54,56,44
+Uruguay,Liga AUF Apertura,Cerro Largo FC,21,Alexis Segovia,Right Winger,15/06/2004 (22),€225k,2004,225.0,52,54,54,43
+Uruguay,Liga AUF Apertura,Cerro Largo FC,7,Gustavo Viera,Centre-Forward,21/10/2000 (25),€175k,2000,175.0,52,42,48,57
+Uruguay,Liga AUF Apertura,Cerro Largo FC,26,Elías de León,Centre-Forward,17/08/2005 (21),€150k,2005,150.0,49,39,46,52
+Uruguay,Liga AUF Apertura,Cerro Largo FC,18,Diego Daguerre,Centre-Forward,29/04/2005 (21),€100k,2005,100.0,47,44,35,43
+Uruguay,Liga AUF Apertura,Cerro Largo FC,-,Ihojan Pérez,Centre-Forward,17/02/2006 (20),€75k,2006,75.0,45,44,37,63
+Uruguay,Liga AUF Apertura,Cerro Largo FC,13,Borys Barone,Centre-Forward,31/05/1994 (32),€50k,1994,50.0,45,39,37,54

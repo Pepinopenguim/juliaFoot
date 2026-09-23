@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,Deportivo Cuenca,1,Facundo Ferrero,Goalkeeper,05/03/1996 (30),€500k,1996,500.0,59,37,32,71
+Ecuador,LigaPro Serie A,Deportivo Cuenca,12,Ethan Minda,Goalkeeper,04/07/2004 (22),€100k,2004,100.0,47,37,34,41
+Ecuador,LigaPro Serie A,Deportivo Cuenca,82,Josué Méndez,Goalkeeper,12/03/2006 (20),-,2006,73.0,45,28,31,32
+Ecuador,LigaPro Serie A,Deportivo Cuenca,6,Santiago Postel,Centre-Back,26/03/2003 (23),€300k,2003,300.0,55,37,42,50
+Ecuador,LigaPro Serie A,Deportivo Cuenca,3,Gian Nardelli,Centre-Back,11/03/2000 (26),€275k,2000,275.0,54,40,47,55
+Ecuador,LigaPro Serie A,Deportivo Cuenca,28,Patricio Boolsen,Centre-Back,28/01/1998 (28),€250k,1998,250.0,54,38,38,46
+Ecuador,LigaPro Serie A,Deportivo Cuenca,23,Eddie Guevara,Centre-Back,02/04/1990 (36),€175k,1990,175.0,53,40,50,55
+Ecuador,LigaPro Serie A,Deportivo Cuenca,55,Félix Angüisaca,Centre-Back,02/12/2004 (21),€25k,2004,25.0,39,20,32,45
+Ecuador,LigaPro Serie A,Deportivo Cuenca,18,Mateo Piedra,Left-Back,23/03/2000 (26),€350k,2000,350.0,56,44,66,50
+Ecuador,LigaPro Serie A,Deportivo Cuenca,53,Yeltzin Erique,Left-Back,27/03/2003 (23),€350k,2003,350.0,56,50,47,48
+Ecuador,LigaPro Serie A,Deportivo Cuenca,2,Ignacio Mosquera,Right-Back,18/02/2004 (22),€350k,2004,350.0,55,48,52,41
+Ecuador,LigaPro Serie A,Deportivo Cuenca,25,Andrés López,Right-Back,04/02/1993 (33),€300k,1993,300.0,56,41,50,47
+Ecuador,LigaPro Serie A,Deportivo Cuenca,30,Mateo Maccari,Defensive Midfield,29/12/2000 (25),€350k,2000,350.0,56,35,54,65
+Ecuador,LigaPro Serie A,Deportivo Cuenca,8,Edison Vega,Defensive Midfield,08/03/1990 (36),€200k,1990,200.0,53,36,47,46
+Ecuador,LigaPro Serie A,Deportivo Cuenca,5,David Noboa,Defensive Midfield,16/05/1995 (31),€50k,1995,50.0,44,28,34,39
+Ecuador,LigaPro Serie A,Deportivo Cuenca,21,Marcel Jimenez,Defensive Midfield,22/10/2005 (20),-,2005,68.0,45,37,49,46
+Ecuador,LigaPro Serie A,Deportivo Cuenca,14,Jeremy Chacón,Central Midfield,11/03/2003 (23),€500k,2003,500.0,58,51,57,42
+Ecuador,LigaPro Serie A,Deportivo Cuenca,20,Bryan García,Central Midfield,18/01/2001 (25),€300k,2001,300.0,55,46,55,53
+Ecuador,LigaPro Serie A,Deportivo Cuenca,57,Paulo Uruchima,Central Midfield,05/09/2008 (18),-,2008,82.0,44,42,38,40
+Ecuador,LigaPro Serie A,Deportivo Cuenca,49,David González,Attacking Midfield,08/07/2003 (23),€500k,2003,500.0,58,36,61,51
+Ecuador,LigaPro Serie A,Deportivo Cuenca,19,Melvin Díaz,Left Winger,26/11/2001 (24),€250k,2001,250.0,54,54,51,39
+Ecuador,LigaPro Serie A,Deportivo Cuenca,10,Romario Ibarra,Left Winger,24/09/1994 (31),€225k,1994,225.0,54,59,43,47
+Ecuador,LigaPro Serie A,Deportivo Cuenca,37,Carlos Arboleda,Left Winger,24/01/1991 (35),€200k,1991,200.0,53,48,52,39
+Ecuador,LigaPro Serie A,Deportivo Cuenca,15,Mathías Solís,Left Winger,13/11/2004 (21),€50k,2004,50.0,43,52,37,29
+Ecuador,LigaPro Serie A,Deportivo Cuenca,16,Jeremy Mejía,Right Winger,30/08/2006 (20),€500k,2006,500.0,57,60,55,46
+Ecuador,LigaPro Serie A,Deportivo Cuenca,43,Jorge Ordóñez,Right Winger,27/06/1995 (31),€400k,1995,400.0,57,50,53,59
+Ecuador,LigaPro Serie A,Deportivo Cuenca,7,Lucas Mancinelli,Right Winger,06/07/1989 (37),€125k,1989,125.0,51,59,48,32
+Ecuador,LigaPro Serie A,Deportivo Cuenca,29,Matías Klimowicz,Centre-Forward,24/03/2007 (19),€600k,2007,600.0,57,54,51,64
+Ecuador,LigaPro Serie A,Deportivo Cuenca,88,Cristhian Benalcazar,Centre-Forward,09/06/2001 (25),€150k,2001,150.0,50,48,43,51
+Ecuador,LigaPro Serie A,Deportivo Cuenca,11,Germán Rivero,Centre-Forward,17/03/1992 (34),€75k,1992,75.0,47,37,34,48

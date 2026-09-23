@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,33,Agustín Buffa,Goalkeeper,08/01/1998 (28),€400k,1998,400.0,57,38,39,55
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,12,José Río,Goalkeeper,31/01/2004 (22),€125k,2004,125.0,49,35,42,54
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,21,Santiago Benítez,Centre-Back,12/08/2003 (23),€400k,2003,400.0,56,48,43,63
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,2,Nicolás Cabral,Centre-Back,09/10/1999 (26),€300k,1999,300.0,55,46,49,56
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,13,Fabricio Formiliano,Centre-Back,14/01/1993 (33),€300k,1993,300.0,56,46,37,55
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,14,Mateo Acosta,Centre-Back,04/03/2003 (23),€250k,2003,250.0,53,45,40,58
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,6,Leandro Zazpe,Centre-Back,29/04/1994 (32),€200k,1994,200.0,53,49,37,57
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,15,Darlin Mencía,Left-Back,09/04/2003 (23),€250k,2003,250.0,53,50,42,43
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,3,Guillermo Borthagaray,Left-Back,31/07/2005 (21),€125k,2005,125.0,48,46,41,47
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,31,Nahuel Furtado,Right-Back,20/03/1998 (28),€500k,1998,500.0,58,56,45,56
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,17,Alan García,Right-Back,14/09/1999 (27),€300k,1999,300.0,55,61,44,59
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,25,Gonzalo Freitas,Defensive Midfield,02/10/1991 (34),€125k,1991,125.0,50,43,53,46
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,8,Sergi Oriol,Defensive Midfield,24/04/2004 (22),-,2004,116.0,48,41,46,40
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,16,José Alberti,Central Midfield,29/03/1997 (29),€450k,1997,450.0,58,47,57,62
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,5,Nicolás Queiróz,Central Midfield,07/05/1996 (30),€300k,1996,300.0,55,49,59,49
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,11,Jonás Luna,Attacking Midfield,10/05/2005 (21),€350k,2005,350.0,55,44,53,40
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,80,Jonathan Urretaviscaya,Attacking Midfield,19/03/1990 (36),€50k,1990,50.0,45,32,52,35
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,7,Rodrigo Rivero,Left Winger,27/12/1995 (30),€300k,1995,300.0,55,57,54,39
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,10,Luciano Cosentino,Right Winger,18/05/2001 (25),€450k,2001,450.0,57,64,48,45
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,30,Facundo Labandeira,Right Winger,03/03/1996 (30),€400k,1996,400.0,57,70,57,41
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,26,Renzo Sánchez,Right Winger,17/02/2004 (22),€100k,2004,100.0,47,41,48,41
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,20,Santiago Guzmán,Second Striker,08/03/2004 (22),€100k,2004,100.0,47,42,46,43
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,24,Joaquín Zeballos,Centre-Forward,13/11/1996 (29),€250k,1996,250.0,54,38,54,60
+Uruguay,Liga AUF Clausura,Montevideo Wanderers,9,Santiago Ormeño,Centre-Forward,04/02/1994 (32),€175k,1994,175.0,52,49,42,51

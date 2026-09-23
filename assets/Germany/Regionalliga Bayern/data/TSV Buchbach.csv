@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Bayern,TSV Buchbach,1,Ludwig Zech,Goalkeeper,23/02/2001 (25),€75k,2001,75.0,46,35,40,53
+Germany,Regionalliga Bayern,TSV Buchbach,31,Oskar Preil,Goalkeeper,14/09/2003 (23),€25k,2003,25.0,40,23,34,40
+Germany,Regionalliga Bayern,TSV Buchbach,5,Rocco Tavra,Centre-Back,16/11/2001 (24),€75k,2001,75.0,46,21,34,48
+Germany,Regionalliga Bayern,TSV Buchbach,6,Philipp Walter,Centre-Back,21/02/1996 (30),€75k,1996,75.0,47,24,35,54
+Germany,Regionalliga Bayern,TSV Buchbach,22,Tizian Zimmermann,Centre-Back,02/01/2002 (24),€50k,2002,50.0,44,38,40,50
+Germany,Regionalliga Bayern,TSV Buchbach,4,Leo Kainz,Centre-Back,08/06/2006 (20),€25k,2006,25.0,39,30,30,43
+Germany,Regionalliga Bayern,TSV Buchbach,15,Faton Dzemailji,Left-Back,15/11/1998 (27),€50k,1998,50.0,44,34,41,39
+Germany,Regionalliga Bayern,TSV Buchbach,33,Alexander Mehring,Left-Back,22/04/2003 (23),€25k,2003,25.0,40,40,44,33
+Germany,Regionalliga Bayern,TSV Buchbach,-,Fadhel Morou,Left-Back,06/07/1997 (29),-,1997,84.0,47,43,37,44
+Germany,Regionalliga Bayern,TSV Buchbach,37,Jonas Wieselsberger,Right-Back,07/10/1998 (27),€75k,1998,75.0,47,49,35,37
+Germany,Regionalliga Bayern,TSV Buchbach,3,Marinus Erber,Right-Back,05/09/2005 (21),€10k,2005,10.0,34,29,34,21
+Germany,Regionalliga Bayern,TSV Buchbach,8,Samed Bahar,Defensive Midfield,20/10/1997 (28),€125k,1997,125.0,50,46,45,49
+Germany,Regionalliga Bayern,TSV Buchbach,16,Dominik Auerhammer,Defensive Midfield,12/06/2003 (23),€25k,2003,25.0,40,29,39,30
+Germany,Regionalliga Bayern,TSV Buchbach,23,Daniel Muteba,Central Midfield,16/12/1999 (26),€75k,1999,75.0,46,25,43,40
+Germany,Regionalliga Bayern,TSV Buchbach,27,Leo Haas,Central Midfield,27/08/2004 (22),€50k,2004,50.0,43,41,48,44
+Germany,Regionalliga Bayern,TSV Buchbach,7,Florian Wiedl,Central Midfield,04/04/2004 (22),€25k,2004,25.0,39,44,37,32
+Germany,Regionalliga Bayern,TSV Buchbach,20,Romeo Ivelj,Central Midfield,10/01/2005 (21),€25k,2005,25.0,39,27,37,41
+Germany,Regionalliga Bayern,TSV Buchbach,19,Philipp Zimmerer,Central Midfield,16/08/2006 (20),€10k,2006,10.0,34,34,35,30
+Germany,Regionalliga Bayern,TSV Buchbach,10,Tobias Heiland,Left Midfield,24/01/2000 (26),€125k,2000,125.0,49,51,46,44
+Germany,Regionalliga Bayern,TSV Buchbach,34,Albano Gashi,Attacking Midfield,14/01/1995 (31),€100k,1995,100.0,49,37,37,50
+Germany,Regionalliga Bayern,TSV Buchbach,18,Josué Mbila,Attacking Midfield,21/08/1999 (27),€25k,1999,25.0,40,30,33,36
+Germany,Regionalliga Bayern,TSV Buchbach,28,Tobias Sztaf,Right Winger,26/01/2000 (26),€75k,2000,75.0,46,41,38,36
+Germany,Regionalliga Bayern,TSV Buchbach,17,Andreas Hirtlreiter,Right Winger,22/03/2003 (23),€25k,2003,25.0,40,43,38,27
+Germany,Regionalliga Bayern,TSV Buchbach,11,Tobias Stoßberger,Centre-Forward,31/10/1999 (26),€150k,1999,150.0,51,30,52,52

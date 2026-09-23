@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Poland,PKO BP Ekstraklasa,Lech Poznań,1,Mateusz Lis,Goalkeeper,27/02/1997 (29),€2.50m,1997,2500.0,69,47,64,60
+Poland,PKO BP Ekstraklasa,Lech Poznań,33,Mateusz Pruchniewski,Goalkeeper,15/02/2007 (19),€200k,2007,200.0,50,36,30,45
+Poland,PKO BP Ekstraklasa,Lech Poznań,-,Aleks Olsztyn,Goalkeeper,23/02/2010 (16),-,2010,100.0,46,32,26,49
+Poland,PKO BP Ekstraklasa,Lech Poznań,31,Wiktor Obremski,Goalkeeper,08/03/2008 (18),-,2008,111.0,46,42,33,44
+Poland,PKO BP Ekstraklasa,Lech Poznań,27,Wojciech Mońka,Centre-Back,18/01/2007 (19),€10.00m,2007,10000.0,76,54,57,75
+Poland,PKO BP Ekstraklasa,Lech Poznań,59,Terry Yegbe,Centre-Back,25/01/2001 (25),€3.00m,2001,3000.0,70,57,56,80
+Poland,PKO BP Ekstraklasa,Lech Poznań,3,Alex Douglas,Centre-Back,17/08/2001 (25),€800k,2001,800.0,61,45,47,67
+Poland,PKO BP Ekstraklasa,Lech Poznań,72,Mateusz Skrzypczak,Centre-Back,22/08/2000 (26),€600k,2000,600.0,59,41,49,63
+Poland,PKO BP Ekstraklasa,Lech Poznań,90,Hubert Janyszka,Centre-Back,18/03/2009 (17),€50k,2009,50.0,42,28,38,41
+Poland,PKO BP Ekstraklasa,Lech Poznań,15,Michał Gurgul,Left-Back,30/01/2006 (20),€4.50m,2006,4500.0,71,73,60,69
+Poland,PKO BP Ekstraklasa,Lech Poznań,4,João Moutinho,Left-Back,12/01/1998 (28),€600k,1998,600.0,60,61,48,49
+Poland,PKO BP Ekstraklasa,Lech Poznań,-,Piotr Bartczak,Left-Back,19/01/2009 (17),-,2009,102.0,46,45,37,45
+Poland,PKO BP Ekstraklasa,Lech Poznań,2,Joel Pereira,Right-Back,28/09/1996 (29),€2.00m,1996,2000.0,68,59,61,61
+Poland,PKO BP Ekstraklasa,Lech Poznań,20,Robert Gumny,Right-Back,04/06/1998 (28),€800k,1998,800.0,61,46,56,51
+Poland,PKO BP Ekstraklasa,Lech Poznań,43,Antoni Kozubal,Defensive Midfield,18/08/2004 (22),€6.00m,2004,6000.0,74,64,79,70
+Poland,PKO BP Ekstraklasa,Lech Poznań,5,Gustav Berggren,Defensive Midfield,07/09/1997 (29),€2.50m,1997,2500.0,69,47,63,67
+Poland,PKO BP Ekstraklasa,Lech Poznań,22,Radosław Murawski,Defensive Midfield,22/04/1994 (32),€350k,1994,350.0,57,45,59,49
+Poland,PKO BP Ekstraklasa,Lech Poznań,21,Pablo Rodríguez,Attacking Midfield,04/08/2001 (25),€2.00m,2001,2000.0,67,66,65,55
+Poland,PKO BP Ekstraklasa,Lech Poznań,24,Filip Jagiełło,Attacking Midfield,08/08/1997 (29),€1.00m,1997,1000.0,63,65,69,55
+Poland,PKO BP Ekstraklasa,Lech Poznań,53,Karol Delikat,Attacking Midfield,11/03/2008 (18),-,2008,122.0,47,42,51,36
+Poland,PKO BP Ekstraklasa,Lech Poznań,77,Luis Palma,Left Winger,17/01/2000 (26),€4.00m,2000,4000.0,72,73,72,73
+Poland,PKO BP Ekstraklasa,Lech Poznań,14,Leo Bengtsson,Left Winger,26/05/1998 (28),€2.00m,1998,2000.0,68,59,65,49
+Poland,PKO BP Ekstraklasa,Lech Poznań,11,Daniel Håkans,Left Winger,26/10/2000 (25),€1.50m,2000,1500.0,65,64,62,49
+Poland,PKO BP Ekstraklasa,Lech Poznań,-,Eryk Śledziński,Left Winger,24/06/2008 (18),-,2008,64.0,43,54,47,31
+Poland,PKO BP Ekstraklasa,Lech Poznań,17,Allahyar Sayyadmanesh,Right Winger,29/06/2001 (25),€3.50m,2001,3500.0,71,64,73,52
+Poland,PKO BP Ekstraklasa,Lech Poznań,10,Patrik Wålemark,Right Winger,14/10/2001 (24),€2.50m,2001,2500.0,69,71,71,48
+Poland,PKO BP Ekstraklasa,Lech Poznań,8,Ali Gholizadeh,Right Winger,10/03/1996 (30),€2.00m,1996,2000.0,68,75,76,46
+Poland,PKO BP Ekstraklasa,Lech Poznań,7,Yannick Agnero,Centre-Forward,20/02/2003 (23),€1.50m,2003,1500.0,65,60,57,64
+Poland,PKO BP Ekstraklasa,Lech Poznań,9,Mikael Ishak,Centre-Forward,31/03/1993 (33),€600k,1993,600.0,60,54,61,53

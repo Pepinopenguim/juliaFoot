@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,Varbergs BoIS,1,Oscar Ekman,Goalkeeper,17/12/1998 (27),€225k,1998,225.0,53,31,46,51
+Sweden,Superettan,Varbergs BoIS,29,Daniel Strindholm,Goalkeeper,07/10/2001 (24),€100k,2001,100.0,48,39,40,46
+Sweden,Superettan,Varbergs BoIS,17,Edvin Tellgren,Centre-Back,19/01/2005 (21),€650k,2005,650.0,59,40,45,56
+Sweden,Superettan,Varbergs BoIS,2,Gustav Broman,Centre-Back,25/07/2001 (25),€500k,2001,500.0,58,42,43,66
+Sweden,Superettan,Varbergs BoIS,15,Noah Johansson,Centre-Back,21/09/2003 (23),€225k,2003,225.0,53,37,38,49
+Sweden,Superettan,Varbergs BoIS,3,Hampus Zackrisson,Centre-Back,24/08/1994 (32),€125k,1994,125.0,50,29,43,56
+Sweden,Superettan,Varbergs BoIS,18,Joakim Lindner,Centre-Back,22/03/1991 (35),€75k,1991,75.0,47,36,37,57
+Sweden,Superettan,Varbergs BoIS,5,Emil Hellman,Left-Back,20/04/2001 (25),€250k,2001,250.0,54,44,43,38
+Sweden,Superettan,Varbergs BoIS,22,Niklas Dahlström,Right-Back,28/05/1997 (29),€300k,1997,300.0,55,42,52,52
+Sweden,Superettan,Varbergs BoIS,8,Albin Winbo,Central Midfield,27/10/1997 (28),€500k,1997,500.0,59,55,60,52
+Sweden,Superettan,Varbergs BoIS,28,Erion Sadiku,Central Midfield,23/01/2002 (24),€500k,2002,500.0,58,46,55,45
+Sweden,Superettan,Varbergs BoIS,21,Isak Vidjeskog,Central Midfield,28/03/2004 (22),€325k,2004,325.0,55,52,54,45
+Sweden,Superettan,Varbergs BoIS,10,Axel Vidjeskog,Central Midfield,14/04/2001 (25),€275k,2001,275.0,54,40,49,35
+Sweden,Superettan,Varbergs BoIS,12,Lucas Kåhed,Central Midfield,26/07/2002 (24),€250k,2002,250.0,54,47,59,46
+Sweden,Superettan,Varbergs BoIS,16,Anton Thorsson,Central Midfield,12/08/1999 (27),€75k,1999,75.0,46,39,38,52
+Sweden,Superettan,Varbergs BoIS,23,Lucas Sibelius,Left Winger,07/09/2002 (24),€400k,2002,400.0,57,50,60,44
+Sweden,Superettan,Varbergs BoIS,9,Laorent Shabani,Left Winger,19/08/1999 (27),€300k,1999,300.0,55,51,48,37
+Sweden,Superettan,Varbergs BoIS,19,Jonathan Nilsson,Left Winger,16/11/2001 (24),€200k,2001,200.0,52,57,52,43
+Sweden,Superettan,Varbergs BoIS,24,Oliver Brynéus,Left Winger,05/09/1998 (28),€25k,1998,25.0,40,38,46,29
+Sweden,Superettan,Varbergs BoIS,7,Wilhelm Ärlig,Right Winger,02/07/2000 (26),€300k,2000,300.0,55,61,48,49
+Sweden,Superettan,Varbergs BoIS,14,Oliver Alfonsi,Centre-Forward,03/06/2003 (23),€600k,2003,600.0,59,52,43,52
+Sweden,Superettan,Varbergs BoIS,49,Shanyder Borgelin,Centre-Forward,19/10/2001 (24),€400k,2001,400.0,57,44,58,64
+Sweden,Superettan,Varbergs BoIS,11,Nuurdin Ali Mohudin,Centre-Forward,31/12/2006 (19),€150k,2006,150.0,49,31,48,42
+Sweden,Superettan,Varbergs BoIS,20,Olle Werner,Striker,10/02/2005 (21),€25k,2005,25.0,39,24,34,42

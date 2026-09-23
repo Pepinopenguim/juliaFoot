@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Honduras,Liga Nacional Apertura,CD Olimpia,1,Edrick Menjívar,Goalkeeper,01/03/1993 (33),€400k,1993,400.0,57,38,48,49
+Honduras,Liga Nacional Apertura,CD Olimpia,40,Onan Rodríguez,Goalkeeper,04/12/2002 (23),€200k,2002,200.0,52,34,46,49
+Honduras,Liga Nacional Apertura,CD Olimpia,2,Emanuel Hernández,Centre-Back,30/10/1997 (28),€450k,1997,450.0,58,44,52,65
+Honduras,Liga Nacional Apertura,CD Olimpia,3,Clinton Bennett,Centre-Back,31/10/2002 (23),€250k,2002,250.0,54,45,37,62
+Honduras,Liga Nacional Apertura,CD Olimpia,12,Cristián Canales,Centre-Back,01/01/2007 (19),€175k,2007,175.0,50,35,33,47
+Honduras,Liga Nacional Apertura,CD Olimpia,5,Emanuel Cuello,Left-Back,15/08/1994 (32),€175k,1994,175.0,52,45,42,37
+Honduras,Liga Nacional Apertura,CD Olimpia,4,Edwin Lobo,Right-Back,27/06/2005 (21),€300k,2005,300.0,54,52,48,41
+Honduras,Liga Nacional Apertura,CD Olimpia,15,Kevin Güity,Right-Back,08/03/2003 (23),€300k,2003,300.0,55,51,45,49
+Honduras,Liga Nacional Apertura,CD Olimpia,6,Félix García,Right-Back,02/02/2004 (22),€150k,2004,150.0,50,52,41,44
+Honduras,Liga Nacional Apertura,CD Olimpia,23,Jorge Álvarez,Defensive Midfield,28/01/1998 (28),€400k,1998,400.0,57,50,55,55
+Honduras,Liga Nacional Apertura,CD Olimpia,18,Raul García,Defensive Midfield,13/03/2004 (22),€350k,2004,350.0,55,44,48,54
+Honduras,Liga Nacional Apertura,CD Olimpia,14,Jack Jean-Baptiste,Defensive Midfield,20/12/1999 (26),€250k,1999,250.0,54,48,56,52
+Honduras,Liga Nacional Apertura,CD Olimpia,20,Axel Maldonado,Defensive Midfield,24/07/2001 (25),€150k,2001,150.0,50,25,37,49
+Honduras,Liga Nacional Apertura,CD Olimpia,25,Didier Paguada,Right Midfield,03/08/2005 (21),€25k,2005,25.0,39,34,39,38
+Honduras,Liga Nacional Apertura,CD Olimpia,39,Anthony Ortiz,Left Midfield,23/03/2007 (19),€50k,2007,50.0,42,43,29,37
+Honduras,Liga Nacional Apertura,CD Olimpia,45,Bryan Cortés,Attacking Midfield,08/04/2008 (18),-,2008,108.0,46,35,31,30
+Honduras,Liga Nacional Apertura,CD Olimpia,24,Jainer Bermúdez,Left Winger,18/09/2008 (18),€100k,2008,100.0,46,50,46,34
+Honduras,Liga Nacional Apertura,CD Olimpia,8,Edwin Rodríguez,Right Winger,25/09/1999 (26),€375k,1999,375.0,56,59,51,43
+Honduras,Liga Nacional Apertura,CD Olimpia,33,Michaell Chirinos,Right Winger,17/06/1995 (31),€300k,1995,300.0,55,49,57,45
+Honduras,Liga Nacional Apertura,CD Olimpia,9,Jorge Benguché,Centre-Forward,21/05/1996 (30),€300k,1996,300.0,55,44,50,67
+Honduras,Liga Nacional Apertura,CD Olimpia,26,David Flores,Centre-Forward,13/01/2008 (18),€200k,2008,200.0,50,48,43,43
+Honduras,Liga Nacional Apertura,CD Olimpia,21,Kilmar Peña,Centre-Forward,09/03/1997 (29),€175k,1997,175.0,52,42,50,62
+Honduras,Liga Nacional Apertura,CD Olimpia,31,Nicolás Dibble,Centre-Forward,27/05/1994 (32),€150k,1994,150.0,51,42,47,48
+Honduras,Liga Nacional Apertura,CD Olimpia,7,Imanol Enríquez,Centre-Forward,13/02/2000 (26),€100k,2000,100.0,48,30,38,51
+Honduras,Liga Nacional Apertura,CD Olimpia,19,Yustin Arboleda,Centre-Forward,18/09/1991 (35),€75k,1991,75.0,47,42,36,46
+Honduras,Liga Nacional Apertura,CD Olimpia,47,Bryan Sáenz,Centre-Forward,28/02/2006 (20),€10k,2006,10.0,34,31,41,30
+Honduras,Liga Nacional Apertura,CD Olimpia,68,Jeremy Rodríguez,Striker,19/08/2009 (17),-,2009,105.0,46,32,48,41

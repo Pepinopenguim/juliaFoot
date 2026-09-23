@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,FAI National League,University College Cork,-,Karol Malecki,Goalkeeper,15/07/2006 (20),-,2006,53,43,27,40,58
+Ireland,FAI National League,University College Cork,1,Robert Barry,Goalkeeper,24/05/2006 (20),-,2006,76,45,38,37,43
+Ireland,FAI National League,University College Cork,-,Ayden McCarthy,Defender,25/06/2006 (20),-,2006,53,43,34,38,44
+Ireland,FAI National League,University College Cork,5,John O'Donovan,Centre-Back,05/02/2004 (22),-,2004,52,44,42,38,46
+Ireland,FAI National League,University College Cork,-,Prince Iyalla,Centre-Back,20/02/2006 (20),-,2006,129,48,38,40,41
+Ireland,FAI National League,University College Cork,-,Ross Cunningham,Centre-Back,28/01/2004 (22),-,2004,127,49,30,33,52
+Ireland,FAI National League,University College Cork,-,Garvan Twomey,Centre-Back,(-),-,False,39,44,32,44,44
+Ireland,FAI National League,University College Cork,4,Mark Carey,Centre-Back,06/03/2003 (23),-,2003,104,48,40,33,45
+Ireland,FAI National League,University College Cork,8,Evan Lynch,Centre-Back,18/11/2006 (19),-,2006,125,48,39,31,52
+Ireland,FAI National League,University College Cork,18,Sam Bailey,Centre-Back,01/05/2006 (20),-,2006,118,48,41,43,43
+Ireland,FAI National League,University College Cork,3,Shane O'Neill,Left-Back,07/07/2004 (22),-,2004,124,49,40,38,46
+Ireland,FAI National League,University College Cork,6,Daniel McCarthy,Left-Back,27/01/2004 (22),-,2004,105,48,47,46,39
+Ireland,FAI National League,University College Cork,-,Oluwafisayo Tonade,Right-Back,(-),-,False,91,49,45,44,43
+Ireland,FAI National League,University College Cork,2,Ronan Murphy,Right-Back,21/06/2004 (22),-,2004,112,48,50,34,37
+Ireland,FAI National League,University College Cork,12,Noah Sowinski,Right-Back,22/11/2005 (20),-,2005,92,47,41,47,41
+Ireland,FAI National League,University College Cork,17,Ramsey Miller,Right-Back,(-),-,False,36,43,40,47,44
+Ireland,FAI National League,University College Cork,15,Finn Bond-Smith,Midfielder,(-),-,False,35,43,36,47,41
+Ireland,FAI National League,University College Cork,-,Matthew Broderick,Central Midfield,(-),-,False,77,48,40,42,38
+Ireland,FAI National League,University College Cork,7,Eanna Fitzgerald,Central Midfield,11/04/2005 (21),-,2005,92,47,44,53,36
+Ireland,FAI National League,University College Cork,13,Ethan Ballard,Central Midfield,28/03/2008 (18),-,2008,98,46,31,51,47
+Ireland,FAI National League,University College Cork,16,Darragh O'Brien,Central Midfield,(-),-,False,25,41,41,44,36
+Ireland,FAI National League,University College Cork,21,Eric O'Sullivan,Central Midfield,27/08/2004 (22),-,2004,90,47,35,49,51
+Ireland,FAI National League,University College Cork,-,Elias Zippel,Right Midfield,09/08/2003 (23),-,2003,77,46,38,45,38
+Ireland,FAI National League,University College Cork,-,Josh Roberts,Right Midfield,16/09/2002 (24),-,2002,63,45,42,42,39
+Ireland,FAI National League,University College Cork,11,Darragh Bowdren,Left Midfield,(-),-,False,47,45,42,38,45
+Ireland,FAI National League,University College Cork,-,Ciaran O'Sullivan,Attacking Midfield,(-),-,False,96,49,51,48,26
+Ireland,FAI National League,University College Cork,10,Ronan O'Shea,Attacking Midfield,05/09/2006 (20),-,2006,72,45,30,43,37
+Ireland,FAI National League,University College Cork,14,Derry Howard,Left Winger,08/07/2004 (22),-,2004,83,46,56,31,36
+Ireland,FAI National League,University College Cork,19,Oscar Ahern,Left Winger,13/07/2005 (21),-,2005,91,46,56,46,43
+Ireland,FAI National League,University College Cork,-,Zack O'Brien,Centre-Forward,28/09/2004 (21),-,2004,117,48,37,45,47
+Ireland,FAI National League,University College Cork,-,Josh Suleiman,Centre-Forward,(-),-,False,34,43,40,41,45
+Ireland,FAI National League,University College Cork,9,Conor O'Sullivan,Centre-Forward,(-),-,False,87,49,53,47,59

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bulgaria,Vtora Liga,Marek,21,Konstantin Kostadinov,Goalkeeper,05/06/2003 (23),€250k,2003,250.0,53,42,50,56
+Bulgaria,Vtora Liga,Marek,1,Hristiyan Peychev,Goalkeeper,01/01/2009 (17),€10k,2009,10.0,33,29,31,37
+Bulgaria,Vtora Liga,Marek,12,Plamen Mladenov,Goalkeeper,04/09/1987 (39),€10k,1987,10.0,36,28,28,30
+Bulgaria,Vtora Liga,Marek,72,Martin Krastev,Defender,01/03/2008 (18),€10k,2008,10.0,33,20,32,36
+Bulgaria,Vtora Liga,Marek,5,Mario Petkov,Centre-Back,04/12/1996 (29),€150k,1996,150.0,51,40,39,45
+Bulgaria,Vtora Liga,Marek,33,Daniel Kirilov,Centre-Back,28/09/2008 (17),€100k,2008,100.0,46,41,33,45
+Bulgaria,Vtora Liga,Marek,23,Emil Viyachki,Centre-Back,18/05/1990 (36),€25k,1990,25.0,41,29,30,44
+Bulgaria,Vtora Liga,Marek,2,Nikolay Plyakov,Centre-Back,16/06/2008 (18),€10k,2008,10.0,33,22,21,39
+Bulgaria,Vtora Liga,Marek,38,Aleksandar Dyulgerov,Centre-Back,19/04/1990 (36),€10k,1990,10.0,36,21,19,43
+Bulgaria,Vtora Liga,Marek,55,Rumen Sandev,Centre-Back,19/11/1988 (37),€10k,1988,10.0,36,34,33,33
+Bulgaria,Vtora Liga,Marek,44,Hristo Kaymakanski,Left-Back,13/08/1998 (28),€200k,1998,200.0,53,56,41,42
+Bulgaria,Vtora Liga,Marek,99,Kiril Kaninski,Right-Back,19/02/2007 (19),-,2007,56.0,43,41,40,49
+Bulgaria,Vtora Liga,Marek,27,Nikola Todorov,Defensive Midfield,13/11/2005 (20),€50k,2005,50.0,43,34,45,36
+Bulgaria,Vtora Liga,Marek,16,Simeon Mechev,Defensive Midfield,16/03/1990 (36),€10k,1990,10.0,36,28,27,39
+Bulgaria,Vtora Liga,Marek,14,Hristiyan Dzhadzharov,Central Midfield,14/04/2006 (20),€150k,2006,150.0,49,42,46,38
+Bulgaria,Vtora Liga,Marek,8,Valeri Yordanov,Central Midfield,23/08/2005 (21),€75k,2005,75.0,45,33,46,39
+Bulgaria,Vtora Liga,Marek,88,Emmanuel Ajoku,Central Midfield,17/07/2006 (20),€75k,2006,75.0,45,36,43,46
+Bulgaria,Vtora Liga,Marek,13,Veselin Lyubomirov,Right Midfield,02/02/1996 (30),€150k,1996,150.0,51,48,44,36
+Bulgaria,Vtora Liga,Marek,-,Preslav Georgiev,Attacking Midfield,17/10/2005 (20),€75k,2005,75.0,45,40,44,34
+Bulgaria,Vtora Liga,Marek,20,Anzhelo Kyuchukov,Attacking Midfield,23/11/2002 (23),€25k,2002,25.0,40,35,43,34
+Bulgaria,Vtora Liga,Marek,10,Nikolay Ganchev,Centre-Forward,16/10/1999 (26),€150k,1999,150.0,51,46,37,56
+Bulgaria,Vtora Liga,Marek,11,Marko Miletic,Centre-Forward,25/03/2007 (19),€100k,2007,100.0,46,42,41,49
+Bulgaria,Vtora Liga,Marek,19,Dimitar Goranov,Centre-Forward,07/10/2003 (22),€50k,2003,50.0,44,43,41,50
+Bulgaria,Vtora Liga,Marek,8,Boycho Velichkov,Centre-Forward,19/07/2006 (20),€10k,2006,10.0,34,35,33,34
+Bulgaria,Vtora Liga,Marek,18,Rosen Yordanov,Centre-Forward,06/04/1992 (34),€10k,1992,10.0,36,36,20,38
+Bulgaria,Vtora Liga,Marek,22,Martin Georgiev,Striker,22/08/2009 (17),-,2009,78.0,44,48,36,44

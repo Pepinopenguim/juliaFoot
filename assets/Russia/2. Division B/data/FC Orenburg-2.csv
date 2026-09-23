@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,2. Division B,FC Orenburg-2,-,Vladimir Manakov,Goalkeeper,19/08/2008 (18),-,2008,117.0,47,28,35,43
+Russia,2. Division B,FC Orenburg-2,53,Vyacheslav Korobov,Goalkeeper,09/11/2005 (20),-,2005,94.0,47,37,51,53
+Russia,2. Division B,FC Orenburg-2,64,Egor Postrigan,Goalkeeper,06/02/2007 (19),-,2007,108.0,47,24,45,56
+Russia,2. Division B,FC Orenburg-2,92,Timofey Visyagin,Goalkeeper,29/04/2010 (16),-,2010,51.0,42,34,34,49
+Russia,2. Division B,FC Orenburg-2,93,Kirill Mikheev,Goalkeeper,11/08/2007 (19),-,2007,101.0,46,29,37,42
+Russia,2. Division B,FC Orenburg-2,45,Vladislav Davydov,Centre-Back,26/05/2005 (21),€100k,2005,100.0,47,31,38,49
+Russia,2. Division B,FC Orenburg-2,54,Nikolay Koserik,Centre-Back,28/05/2007 (19),€100k,2007,100.0,46,47,39,44
+Russia,2. Division B,FC Orenburg-2,34,Semen Zverev,Centre-Back,07/02/2005 (21),-,2005,80.0,46,40,37,56
+Russia,2. Division B,FC Orenburg-2,79,Gleb Levadnyi,Centre-Back,08/06/2007 (19),-,2007,123.0,47,40,34,51
+Russia,2. Division B,FC Orenburg-2,84,Arkhip Efremov,Centre-Back,18/04/2008 (18),-,2008,87.0,45,42,35,55
+Russia,2. Division B,FC Orenburg-2,87,Oleg Nekrasov,Centre-Back,14/06/2006 (20),-,2006,91.0,46,35,44,48
+Russia,2. Division B,FC Orenburg-2,56,Evgeniy Novikov,Left-Back,09/01/2007 (19),-,2007,81.0,45,41,41,42
+Russia,2. Division B,FC Orenburg-2,68,Sevastian Bulatov,Left-Back,13/08/2008 (18),-,2008,54.0,42,34,49,40
+Russia,2. Division B,FC Orenburg-2,97,Sergey Kazhura,Left-Back,07/06/2007 (19),-,2007,122.0,47,55,44,34
+Russia,2. Division B,FC Orenburg-2,-,Pavel Klinov,Right-Back,12/07/2005 (21),-,2005,65.0,44,36,38,38
+Russia,2. Division B,FC Orenburg-2,66,Leonid Ivanov,Right-Back,02/11/2007 (18),-,2007,128.0,48,39,48,37
+Russia,2. Division B,FC Orenburg-2,86,Umakhan Chamsadinov,Right-Back,23/11/2007 (18),-,2007,90.0,45,46,37,38
+Russia,2. Division B,FC Orenburg-2,65,Ivan Ivashchenko,Defensive Midfield,31/10/2007 (18),€200k,2007,200.0,50,48,52,51
+Russia,2. Division B,FC Orenburg-2,52,Timofey Efimov,Defensive Midfield,08/09/2008 (18),-,2008,75.0,44,45,38,45
+Russia,2. Division B,FC Orenburg-2,74,Samir Zakirzyanov,Midfielder,21/01/2008 (18),-,2008,68.0,43,37,45,42
+Russia,2. Division B,FC Orenburg-2,80,Mikhail Pykhcheev,Defensive Midfield,01/07/2006 (20),-,2006,124.0,48,39,38,40
+Russia,2. Division B,FC Orenburg-2,85,Aleksandr Chernykh,Midfielder,31/03/2009 (17),-,2009,50.0,42,30,42,31
+Russia,2. Division B,FC Orenburg-2,63,Omar Minatulaev,Central Midfield,04/01/2006 (20),€100k,2006,100.0,47,43,41,36
+Russia,2. Division B,FC Orenburg-2,48,Egor Antsiperov,Central Midfield,30/09/2007 (18),-,2007,49.0,42,35,45,46
+Russia,2. Division B,FC Orenburg-2,94,Dmitriy Miller,Central Midfield,10/08/2005 (21),-,2005,106.0,47,33,54,37
+Russia,2. Division B,FC Orenburg-2,69,Yaroslav Svanson,Attacking Midfield,20/08/2006 (20),-,2006,62.0,44,42,44,31
+Russia,2. Division B,FC Orenburg-2,83,Dmitriy Cherkasov,Attacking Midfield,07/11/2006 (19),-,2006,52.0,43,43,39,36
+Russia,2. Division B,FC Orenburg-2,91,Ivan Morozov,Attacking Midfield,04/06/2005 (21),-,2005,80.0,46,40,35,32
+Russia,2. Division B,FC Orenburg-2,98,Bakhammad Khadzhimusala,Attacking Midfield,15/01/2008 (18),-,2008,68.0,43,53,43,41
+Russia,2. Division B,FC Orenburg-2,96,Kirill Dudarin,Left Winger,24/01/2006 (20),-,2006,110.0,47,47,36,33
+Russia,2. Division B,FC Orenburg-2,67,Yaroslav Pitintsev,Left Winger,18/08/2006 (20),-,2006,107.0,47,45,45,31
+Russia,2. Division B,FC Orenburg-2,51,Egor Berketov,Right Winger,17/01/2011 (15),-,2011,50.0,42,51,43,37
+Russia,2. Division B,FC Orenburg-2,17,Osman Minatulaev,Centre-Forward,04/01/2006 (20),€250k,2006,250.0,52,41,52,40
+Russia,2. Division B,FC Orenburg-2,31,Vladislav Galkin,Centre-Forward,16/10/2008 (17),-,2008,66.0,43,37,38,46
+Russia,2. Division B,FC Orenburg-2,82,Ilya Vsyakikh,Centre-Forward,07/02/2008 (18),-,2008,46.0,41,37,32,41
+Russia,2. Division B,FC Orenburg-2,89,Yaroslav Frolov,Centre-Forward,19/12/2007 (18),-,2007,76.0,44,40,38,48

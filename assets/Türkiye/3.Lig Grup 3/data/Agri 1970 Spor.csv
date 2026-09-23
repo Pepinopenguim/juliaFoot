@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,29,Ömercan Avci,Goalkeeper,23/10/1998 (27),€10k,1998,10.0,35,27,30,23
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,-,Baran Balıkçı,Goalkeeper,01/02/2005 (21),-,2005,94.0,47,37,35,53
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,1,Can Türk,Goalkeeper,25/11/2002 (23),-,2002,61.0,45,32,37,48
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,6,Ramazan Karakurt,Centre-Back,13/01/2004 (22),-,2004,100.0,47,28,42,45
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,3,Atalay Kalma,Centre-Back,23/12/2005 (20),-,2005,107.0,47,37,37,46
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,4,Halitcan Hicin,Centre-Back,01/01/2004 (22),-,2004,123.0,49,31,39,54
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,61,Ertuğrul Usta,Centre-Back,03/09/1999 (27),-,1999,54.0,45,33,37,52
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,19,Berkant Yaylan,Left-Back,05/07/2002 (24),-,2002,117.0,49,56,45,31
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,-,Yunus Kulazli,Left-Back,11/06/2003 (23),-,2003,53.0,44,44,42,38
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,93,Hivan Özkurt,Left-Back,25/04/2004 (22),-,2004,87.0,47,46,37,40
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,-,Ahmet Taner Çukadar,Right-Back,04/08/1998 (28),-,1998,77.0,47,47,43,33
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,55,Ali Tarkan,Right-Back,18/03/2006 (20),-,2006,106.0,47,46,41,43
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,2,Emirhan Balarısı,Right-Back,26/02/2006 (20),-,2006,129.0,48,49,30,43
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,60,Serkan Gürses,Defensive Midfield,31/05/1992 (34),-,1992,126.0,50,35,49,41
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,27,Üzeyir Kaya,Defensive Midfield,05/07/2004 (22),-,2004,98.0,47,39,39,41
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,30,Bayduhan Taşova,Defensive Midfield,31/03/2002 (24),-,2002,112.0,49,36,48,43
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,58,Mustafa Kerim Sözen,Midfielder,25/11/2006 (19),-,2006,98.0,46,30,43,45
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,7,Musa Orak,Central Midfield,21/08/2003 (23),-,2003,65.0,45,36,39,35
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,14,Alper Efe Pazar,Central Midfield,08/02/2005 (21),-,2005,104.0,47,30,48,25
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,10,Ali Gündoğdu,Attacking Midfield,13/09/2001 (25),-,2001,55.0,44,43,44,43
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,-,Emre Yaşar,Attacking Midfield,15/09/1998 (28),-,1998,125.0,50,44,43,36
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,-,Ömer Ok,Attacking Midfield,12/04/2004 (22),-,2004,105.0,48,44,41,41
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,8,Yusuf Akdeniz,Attacking Midfield,20/09/2004 (22),-,2004,126.0,49,34,47,42
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,80,Mert Dursun,Left Winger,30/11/2004 (21),-,2004,107.0,48,47,44,38
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,77,Gökay Eser,Right Winger,01/08/1999 (27),-,1999,111.0,49,48,53,36
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,88,Hüseyin Emir İkiz,Right Winger,07/08/2003 (23),-,2003,120.0,49,51,50,48
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,69,İbrahimcan Dursun,Right Winger,15/03/2005 (21),-,2005,103.0,47,53,49,36
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,9,Alperen Yılmaz,Centre-Forward,29/07/2005 (21),-,2005,123.0,48,44,38,56
+Türkiye,3.Lig Grup 3,Agri 1970 Spor,33,Ahmed Kağan Gürbüz,Centre-Forward,23/12/2003 (22),-,2003,88.0,47,42,35,48

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,CD Everton,25,Esteban Kirkman,Goalkeeper,16/07/2002 (24),€125k,2002,125.0,49,21,38,47
+Chile,Liga de Primera,CD Everton,1,Ignacio González,Goalkeeper,02/12/1989 (36),€100k,1989,100.0,49,46,49,60
+Chile,Liga de Primera,CD Everton,12,Isaac Esquenazi,Goalkeeper,31/03/2004 (22),€25k,2004,25.0,39,28,23,40
+Chile,Liga de Primera,CD Everton,4,Hugo Magallanes,Centre-Back,26/08/1997 (29),€400k,1997,400.0,57,50,44,61
+Chile,Liga de Primera,CD Everton,37,Valentín Vidal,Centre-Back,12/05/2004 (22),€400k,2004,400.0,56,39,42,63
+Chile,Liga de Primera,CD Everton,24,Diego Oyarzún,Centre-Back,19/01/1993 (33),€225k,1993,225.0,54,37,43,54
+Chile,Liga de Primera,CD Everton,19,Vicente Vega,Centre-Back,06/05/2004 (22),€125k,2004,125.0,49,27,38,46
+Chile,Liga de Primera,CD Everton,5,Ramiro González,Centre-Back,21/11/1990 (35),€100k,1990,100.0,49,43,45,41
+Chile,Liga de Primera,CD Everton,15,Vicente Fernández,Left-Back,17/02/1999 (27),€400k,1999,400.0,57,59,48,57
+Chile,Liga de Primera,CD Everton,14,Nicolás Baeza,Left-Back,07/05/1997 (29),€250k,1997,250.0,54,57,45,51
+Chile,Liga de Primera,CD Everton,8,Lucas Soto,Right-Back,24/02/2003 (23),€650k,2003,650.0,60,47,54,44
+Chile,Liga de Primera,CD Everton,17,Cristopher Barrera,Right-Back,18/04/1998 (28),€200k,1998,200.0,53,50,52,48
+Chile,Liga de Primera,CD Everton,23,Martín Guzmán,Right-Back,10/06/2004 (22),€125k,2004,125.0,49,49,32,46
+Chile,Liga de Primera,CD Everton,16,Óscar Opazo,Right-Back,18/10/1990 (35),€75k,1990,75.0,47,46,40,46
+Chile,Liga de Primera,CD Everton,21,Benjamín Berríos,Central Midfield,09/03/1998 (28),€600k,1998,600.0,60,39,67,52
+Chile,Liga de Primera,CD Everton,6,Gustavo Charrupí,Central Midfield,22/07/2004 (22),€550k,2004,550.0,58,53,57,55
+Chile,Liga de Primera,CD Everton,7,Joaquín Moya,Central Midfield,13/12/1993 (32),€300k,1993,300.0,56,50,61,46
+Chile,Liga de Primera,CD Everton,28,Amaro León,Attacking Midfield,04/10/2007 (18),€25k,2007,25.0,38,43,39,18
+Chile,Liga de Primera,CD Everton,11,Emiliano Ramos,Left Winger,08/03/2005 (21),€450k,2005,450.0,56,48,53,43
+Chile,Liga de Primera,CD Everton,29,Braian Martínez,Left Winger,18/08/1999 (27),€450k,1999,450.0,58,54,53,49
+Chile,Liga de Primera,CD Everton,20,Josué Ovalle,Right Winger,20/05/2000 (26),€1.50m,2000,1500.0,65,69,63,58
+Chile,Liga de Primera,CD Everton,9,Julián Alfaro,Right Winger,09/02/2001 (25),€350k,2001,350.0,56,55,55,48
+Chile,Liga de Primera,CD Everton,10,Alan Medina,Second Striker,10/04/1998 (28),€1.30m,1998,1300.0,65,69,73,51
+Chile,Liga de Primera,CD Everton,40,Nicolás Montiel,Centre-Forward,28/02/2005 (21),€175k,2005,175.0,50,43,41,53
+Chile,Liga de Primera,CD Everton,30,Cristian Palacios,Centre-Forward,02/09/1990 (36),€100k,1990,100.0,49,47,45,51

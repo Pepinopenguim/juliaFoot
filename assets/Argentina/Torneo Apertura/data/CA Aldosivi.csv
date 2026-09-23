@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA Aldosivi,42,Lucas Acosta,Goalkeeper,12/03/1995 (31),€600k,1995,600.0,60,36,46,53
+Argentina,Torneo Apertura,CA Aldosivi,23,Ignacio Chicco,Goalkeeper,30/06/1996 (30),€250k,1996,250.0,54,48,54,53
+Argentina,Torneo Apertura,CA Aldosivi,-,Sebastián Moyano,Goalkeeper,26/08/1990 (36),€75k,1990,75.0,47,33,28,48
+Argentina,Torneo Apertura,CA Aldosivi,33,Nicolás Zalazar,Centre-Back,29/01/1997 (29),€800k,1997,800.0,62,48,64,74
+Argentina,Torneo Apertura,CA Aldosivi,32,Joaquín Pombo,Centre-Back,18/03/2001 (25),€450k,2001,450.0,57,46,45,50
+Argentina,Torneo Apertura,CA Aldosivi,28,Santiago Moya,Centre-Back,13/06/2003 (23),€300k,2003,300.0,55,35,37,49
+Argentina,Torneo Apertura,CA Aldosivi,25,Néstor Breitenbruch,Centre-Back,13/09/1995 (31),€250k,1995,250.0,54,43,43,52
+Argentina,Torneo Apertura,CA Aldosivi,2,Leonardo Sigali,Centre-Back,29/05/1987 (39),€50k,1987,50.0,45,41,43,40
+Argentina,Torneo Apertura,CA Aldosivi,17,Federico Laurelli,Centre-Back,10/07/2004 (22),€25k,2004,25.0,39,26,31,48
+Argentina,Torneo Apertura,CA Aldosivi,13,Braian Cufré,Left-Back,15/12/1996 (29),€1.00m,1996,1000.0,63,64,52,51
+Argentina,Torneo Apertura,CA Aldosivi,-,Lucas Rodríguez,Left-Back,27/09/1993 (32),€175k,1993,175.0,52,54,53,47
+Argentina,Torneo Apertura,CA Aldosivi,4,Rodrigo González,Right-Back,14/04/2000 (26),€375k,2000,375.0,56,54,51,43
+Argentina,Torneo Apertura,CA Aldosivi,14,Elías López,Right-Back,08/07/2000 (26),€225k,2000,225.0,53,53,39,36
+Argentina,Torneo Apertura,CA Aldosivi,5,Nicolás Linares,Defensive Midfield,06/03/1996 (30),€400k,1996,400.0,57,42,56,61
+Argentina,Torneo Apertura,CA Aldosivi,-,Roberto Bochi,Defensive Midfield,06/07/1987 (39),€25k,1987,25.0,41,36,26,43
+Argentina,Torneo Apertura,CA Aldosivi,15,Francisco Perruzzi,Central Midfield,09/02/2001 (25),€200k,2001,200.0,52,36,45,46
+Argentina,Torneo Apertura,CA Aldosivi,-,Federico Gino,Central Midfield,26/02/1993 (33),€150k,1993,150.0,51,35,54,36
+Argentina,Torneo Apertura,CA Aldosivi,8,Martín García,Central Midfield,06/08/2005 (21),€150k,2005,150.0,49,35,41,39
+Argentina,Torneo Apertura,CA Aldosivi,19,Lucas Castro,Attacking Midfield,09/04/1989 (37),€125k,1989,125.0,51,51,45,45
+Argentina,Torneo Apertura,CA Aldosivi,-,Lautaro Chávez,Attacking Midfield,17/01/2001 (25),€50k,2001,50.0,44,37,44,29
+Argentina,Torneo Apertura,CA Aldosivi,10,Nico Gaitán,Attacking Midfield,23/02/1988 (38),€50k,1988,50.0,45,38,46,43
+Argentina,Torneo Apertura,CA Aldosivi,21,Matías Godoy,Left Winger,10/01/2002 (24),€450k,2002,450.0,57,64,50,39
+Argentina,Torneo Apertura,CA Aldosivi,22,Alan Sosa,Left Winger,05/05/2003 (23),€450k,2003,450.0,57,51,56,45
+Argentina,Torneo Apertura,CA Aldosivi,11,Agustín Palavecino,Left Winger,09/03/2003 (23),€250k,2003,250.0,53,64,45,43
+Argentina,Torneo Apertura,CA Aldosivi,27,Tomás Fernández,Right Winger,11/02/1998 (28),€325k,1998,325.0,56,54,51,46
+Argentina,Torneo Apertura,CA Aldosivi,7,Natanael Guzmán,Right Winger,11/08/1999 (27),€175k,1999,175.0,52,52,47,44
+Argentina,Torneo Apertura,CA Aldosivi,29,Andrés Vombergar,Centre-Forward,20/11/1994 (31),€2.00m,1994,2000.0,68,50,56,66
+Argentina,Torneo Apertura,CA Aldosivi,9,Nicolás Cordero,Centre-Forward,11/04/1999 (27),€300k,1999,300.0,55,44,51,62
+Argentina,Torneo Apertura,CA Aldosivi,16,Bautista Dadín,Centre-Forward,20/05/2006 (20),€250k,2006,250.0,52,45,41,54
+Argentina,Torneo Apertura,CA Aldosivi,18,Andrés Chávez,Centre-Forward,21/03/1991 (35),€50k,1991,50.0,45,31,41,38

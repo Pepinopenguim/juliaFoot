@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,Carrarese Calcio 1908,1,Semuel Pizzignacco,Goalkeeper,01/09/2001 (25),€600k,2001,600.0,59,37,53,62
+Italy,Serie B,Carrarese Calcio 1908,12,Giovanni Garofani,Goalkeeper,20/10/2002 (23),€75k,2002,75.0,46,33,37,49
+Italy,Serie B,Carrarese Calcio 1908,-,Stefano Mazzini,Goalkeeper,06/12/1998 (27),€50k,1998,50.0,44,21,42,40
+Italy,Serie B,Carrarese Calcio 1908,30,Nicola Ravaglia,Goalkeeper,12/12/1988 (37),€50k,1988,50.0,45,25,38,42
+Italy,Serie B,Carrarese Calcio 1908,4,David Vujevic,Centre-Back,20/10/2006 (19),€1.20m,2006,1200.0,62,45,57,65
+Italy,Serie B,Carrarese Calcio 1908,13,Fabio Andrea Ruggeri,Centre-Back,13/12/2004 (21),€1.20m,2004,1200.0,63,47,69,63
+Italy,Serie B,Carrarese Calcio 1908,6,Filippo Oliana,Centre-Back,30/06/1999 (27),€750k,1999,750.0,61,43,52,65
+Italy,Serie B,Carrarese Calcio 1908,33,Filippo Reale,Centre-Back,24/02/2006 (20),€750k,2006,750.0,59,44,36,59
+Italy,Serie B,Carrarese Calcio 1908,41,Lorenzo Romani,Centre-Back,28/02/2005 (21),€400k,2005,400.0,56,48,41,57
+Italy,Serie B,Carrarese Calcio 1908,5,Tommaso Macchioni,Centre-Back,04/04/2006 (20),€150k,2006,150.0,49,40,37,52
+Italy,Serie B,Carrarese Calcio 1908,27,Giulio Cianti,Centre-Back,02/07/2009 (17),€100k,2009,100.0,46,38,38,54
+Italy,Serie B,Carrarese Calcio 1908,20,Gonçalo Esteves,Right-Back,27/02/2004 (22),€500k,2004,500.0,57,53,45,44
+Italy,Serie B,Carrarese Calcio 1908,78,Tommaso Guercio,Right-Back,01/06/2005 (21),€400k,2005,400.0,56,52,49,56
+Italy,Serie B,Carrarese Calcio 1908,18,Nicolás Schiavi,Defensive Midfield,01/02/1995 (31),€450k,1995,450.0,58,44,51,55
+Italy,Serie B,Carrarese Calcio 1908,66,Pietro Pinelli,Defensive Midfield,18/02/2006 (20),€75k,2006,75.0,45,36,46,42
+Italy,Serie B,Carrarese Calcio 1908,17,Luka Topalović,Central Midfield,23/02/2006 (20),€3.00m,2006,3000.0,68,48,68,58
+Italy,Serie B,Carrarese Calcio 1908,28,Jacopo Martini,Central Midfield,28/12/2004 (21),€1.20m,2004,1200.0,63,61,59,60
+Italy,Serie B,Carrarese Calcio 1908,8,Yanis Khafi,Central Midfield,23/04/2006 (20),€800k,2006,800.0,60,54,66,49
+Italy,Serie B,Carrarese Calcio 1908,23,Matthias Braunöder,Central Midfield,27/03/2002 (24),€750k,2002,750.0,61,58,66,52
+Italy,Serie B,Carrarese Calcio 1908,77,Gabriele Parlanti,Central Midfield,28/01/2004 (22),€750k,2004,750.0,60,37,54,63
+Italy,Serie B,Carrarese Calcio 1908,71,Giulio Baroncelli,Central Midfield,18/10/2008 (17),€100k,2008,100.0,46,32,55,34
+Italy,Serie B,Carrarese Calcio 1908,2,Colin Dagba,Right Midfield,09/09/1998 (28),€500k,1998,500.0,58,56,56,50
+Italy,Serie B,Carrarese Calcio 1908,70,Nicolò Cudrig,Right Midfield,07/08/2002 (24),€125k,2002,125.0,49,55,51,34
+Italy,Serie B,Carrarese Calcio 1908,73,Jonas Rouhi,Left Midfield,07/01/2004 (22),€2.00m,2004,2000.0,67,63,64,64
+Italy,Serie B,Carrarese Calcio 1908,7,Niccolò Belloni,Left Midfield,10/07/1994 (32),€150k,1994,150.0,51,49,42,42
+Italy,Serie B,Carrarese Calcio 1908,10,Tommaso Rubino,Attacking Midfield,10/11/2006 (19),€2.50m,2006,2500.0,67,63,64,53
+Italy,Serie B,Carrarese Calcio 1908,9,Fabio Abiuso,Centre-Forward,02/02/2003 (23),€2.00m,2003,2000.0,67,52,71,75
+Italy,Serie B,Carrarese Calcio 1908,21,Nicholas Bonfanti,Centre-Forward,28/03/2002 (24),€800k,2002,800.0,61,47,55,60
+Italy,Serie B,Carrarese Calcio 1908,11,Moustapha Cissé,Centre-Forward,14/09/2003 (23),€600k,2003,600.0,59,48,47,61
+Italy,Serie B,Carrarese Calcio 1908,32,Mattia Finotto,Centre-Forward,28/12/1992 (33),€200k,1992,200.0,53,43,50,55
+Italy,Serie B,Carrarese Calcio 1908,91,Giacomo Marconi,Centre-Forward,01/08/2005 (21),€125k,2005,125.0,48,40,38,49

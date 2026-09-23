@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Iceland,Lengjudeild,ÍF Grótta,12,Guðmundur Rafn Ingason,Goalkeeper,13/08/2004 (22),€25k,2004,25.0,39,29,44,40
+Iceland,Lengjudeild,ÍF Grótta,1,Alexander Arnarsson,Goalkeeper,17/02/2005 (21),-,2005,92.0,47,34,43,42
+Iceland,Lengjudeild,ÍF Grótta,16,Halldór Hilmir Thorsteinson,Defender,16/08/2007 (19),€25k,2007,25.0,38,40,38,37
+Iceland,Lengjudeild,ÍF Grótta,8,Caden Robert McLagan,Centre-Back,22/04/2002 (24),€50k,2002,50.0,44,20,34,47
+Iceland,Lengjudeild,ÍF Grótta,24,Nökkvi Már Nökkvason,Centre-Back,02/07/2000 (26),€50k,2000,50.0,44,40,28,44
+Iceland,Lengjudeild,ÍF Grótta,3,Jonatan Bragason,Centre-Back,14/09/2006 (20),€10k,2006,10.0,34,22,26,37
+Iceland,Lengjudeild,ÍF Grótta,24,Dadi Már Jóhannsson,Centre-Back,11/06/2001 (25),-,2001,102.0,48,34,42,54
+Iceland,Lengjudeild,ÍF Grótta,21,Tristan Freyr Ingólfsson,Left-Back,07/04/1999 (27),€50k,1999,50.0,44,41,40,43
+Iceland,Lengjudeild,ÍF Grótta,-,Emil Skúli Einarsson,Left-Back,15/07/2003 (23),€25k,2003,25.0,40,47,41,43
+Iceland,Lengjudeild,ÍF Grótta,14,Einar Tómas Sveinbjarnarson,Left-Back,14/09/1999 (27),€10k,1999,10.0,35,41,34,26
+Iceland,Lengjudeild,ÍF Grótta,4,Dagur Bjarkason,Right-Back,20/07/2006 (20),€50k,2006,50.0,42,40,44,34
+Iceland,Lengjudeild,ÍF Grótta,5,Patrik Pétursson,Right-Back,17/12/2000 (25),-,2000,102.0,48,50,46,28
+Iceland,Lengjudeild,ÍF Grótta,2,Hrannar Ingi Magnússon,Right-Back,04/05/2005 (21),-,2005,94.0,47,47,39,48
+Iceland,Lengjudeild,ÍF Grótta,10,Grímur Ingi Jakobsson,Defensive Midfield,26/06/2003 (23),€75k,2003,75.0,46,37,38,43
+Iceland,Lengjudeild,ÍF Grótta,25,Elmar Freyr Hauksson,Midfielder,08/05/2006 (20),€25k,2006,25.0,39,42,30,30
+Iceland,Lengjudeild,ÍF Grótta,77,Daníel Agnar Ásgeirsson,Defensive Midfield,04/01/1997 (29),-,1997,117.0,49,39,48,51
+Iceland,Lengjudeild,ÍF Grótta,22,Viktor Orri Gudmundsson,Central Midfield,22/03/2007 (19),€10k,2007,10.0,33,18,39,27
+Iceland,Lengjudeild,ÍF Grótta,30,Mattías Kjeld,Attacking Midfield,21/09/2009 (17),€150k,2009,150.0,48,28,51,28
+Iceland,Lengjudeild,ÍF Grótta,27,Birgir Davidsson Scheving,Attacking Midfield,03/02/2009 (17),-,2009,68.0,43,45,40,32
+Iceland,Lengjudeild,ÍF Grótta,7,Björgvin Brimi Andrésson,Left Winger,03/07/2008 (18),€50k,2008,50.0,42,42,37,39
+Iceland,Lengjudeild,ÍF Grótta,11,Axel Sigurdarson,Left Winger,18/04/1998 (28),€10k,1998,10.0,35,37,38,25
+Iceland,Lengjudeild,ÍF Grótta,20,Kristófer Dan Þórðarson,Right Winger,20/04/2000 (26),€25k,2000,25.0,40,37,25,36
+Iceland,Lengjudeild,ÍF Grótta,7,Valdimar Dadi Saevarsson,Right Winger,12/11/2002 (23),-,2002,133.0,50,65,41,43
+Iceland,Lengjudeild,ÍF Grótta,9,Andri Freyr Jónasson,Centre-Forward,17/02/1998 (28),€50k,1998,50.0,44,41,44,43
+Iceland,Lengjudeild,ÍF Grótta,17,Björgvin Stefánsson,Centre-Forward,20/12/1994 (31),-,1994,67.0,46,46,41,65

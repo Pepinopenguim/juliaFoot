@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,League of Ireland Premier Division,Derry City,1,Brian Maher,Goalkeeper,01/11/2000 (25),€175k,2000,175.0,52,31,42,57
+Ireland,League of Ireland Premier Division,Derry City,-,Conal McDermott,Goalkeeper,23/07/2007 (19),-,2007,112.0,47,40,36,49
+Ireland,League of Ireland Premier Division,Derry City,13,Tom Norcott,Goalkeeper,22/11/2004 (21),-,2004,102.0,48,35,48,49
+Ireland,League of Ireland Premier Division,Derry City,4,Jamie Stott,Centre-Back,22/12/1997 (28),€175k,1997,175.0,52,39,44,47
+Ireland,League of Ireland Premier Division,Derry City,3,Patrick McClean,Centre-Back,22/11/1996 (29),€125k,1996,125.0,50,34,34,52
+Ireland,League of Ireland Premier Division,Derry City,25,Christy Grogan,Centre-Back,27/10/2005 (20),-,2005,128.0,49,32,39,43
+Ireland,League of Ireland Premier Division,Derry City,19,Brandon Fleming,Left-Back,03/12/1999 (26),€250k,1999,250.0,54,54,42,43
+Ireland,League of Ireland Premier Division,Derry City,24,Brooklyn Lyons-Foster,Right-Back,01/12/2000 (25),€200k,2000,200.0,52,59,45,45
+Ireland,League of Ireland Premier Division,Derry City,22,Conor Barr,Right-Back,19/12/2005 (20),€125k,2005,125.0,48,50,43,38
+Ireland,League of Ireland Premier Division,Derry City,23,Cameron Dummigan,Right-Back,02/06/1996 (30),€100k,1996,100.0,48,38,47,36
+Ireland,League of Ireland Premier Division,Derry City,-,Ciaran Mullan,Right-Back,20/03/2007 (19),-,2007,106.0,46,51,41,42
+Ireland,League of Ireland Premier Division,Derry City,33,Oisin O'Brien,Right-Back,08/07/2010 (16),-,2010,72.0,44,38,48,41
+Ireland,League of Ireland Premier Division,Derry City,17,Nick Twisk,Defensive Midfield,13/03/2003 (23),€250k,2003,250.0,53,40,53,47
+Ireland,League of Ireland Premier Division,Derry City,20,Carl Winchester,Defensive Midfield,12/04/1993 (33),€175k,1993,175.0,52,47,48,43
+Ireland,League of Ireland Premier Division,Derry City,8,Adam O'Reilly,Central Midfield,11/05/2001 (25),€250k,2001,250.0,54,50,52,54
+Ireland,League of Ireland Premier Division,Derry City,28,James Olayinka,Central Midfield,05/10/2000 (25),€175k,2000,175.0,52,44,56,42
+Ireland,League of Ireland Premier Division,Derry City,31,Callum Downey,Central Midfield,01/01/2008 (18),-,2008,54.0,42,39,50,28
+Ireland,League of Ireland Premier Division,Derry City,35,Liam Kelly,Central Midfield,07/08/2010 (16),-,2010,117.0,47,37,40,45
+Ireland,League of Ireland Premier Division,Derry City,12,Darragh Burns,Right Midfield,06/08/2002 (24),€200k,2002,200.0,52,45,46,37
+Ireland,League of Ireland Premier Division,Derry City,16,James McClean,Left Midfield,22/04/1989 (37),€100k,1989,100.0,49,53,63,42
+Ireland,League of Ireland Premier Division,Derry City,15,James Clarke,Attacking Midfield,28/01/2001 (25),€225k,2001,225.0,53,42,51,36
+Ireland,League of Ireland Premier Division,Derry City,14,Ellis Chapman,Attacking Midfield,08/01/2001 (25),€175k,2001,175.0,51,36,58,43
+Ireland,League of Ireland Premier Division,Derry City,10,Darragh Markey,Attacking Midfield,23/05/1997 (29),€150k,1997,150.0,51,51,58,40
+Ireland,League of Ireland Premier Division,Derry City,34,Caolan O'Donnell,Attacking Midfield,07/06/2008 (18),-,2008,88.0,45,45,50,35
+Ireland,League of Ireland Premier Division,Derry City,7,Michael Duffy,Left Winger,28/07/1994 (32),€275k,1994,275.0,55,48,63,38
+Ireland,League of Ireland Premier Division,Derry City,21,Kevin dos Santos,Left Winger,20/11/1999 (26),€175k,1999,175.0,52,40,53,38
+Ireland,League of Ireland Premier Division,Derry City,38,Yoann Prigent,Left Winger,14/11/2008 (17),-,2008,55.0,42,42,38,35
+Ireland,League of Ireland Premier Division,Derry City,11,Gavin Whyte,Right Winger,31/01/1996 (30),€300k,1996,300.0,55,61,46,47
+Ireland,League of Ireland Premier Division,Derry City,37,Eoghan Curran,Right Winger,25/10/2009 (16),-,2009,48.0,41,43,44,30
+Ireland,League of Ireland Premier Division,Derry City,27,Liam Boyce,Centre-Forward,08/04/1991 (35),€100k,1991,100.0,49,47,35,39
+Ireland,League of Ireland Premier Division,Derry City,29,Tyler Smith,Centre-Forward,04/12/1998 (27),-,1998,69.0,46,40,42,52
+Ireland,League of Ireland Premier Division,Derry City,32,Terence Doherty,Centre-Forward,21/06/2009 (17),-,2009,96.0,45,37,31,58
+Ireland,League of Ireland Premier Division,Derry City,36,Michael McColgan,Centre-Forward,(-),-,False,81.0,48,37,48,45

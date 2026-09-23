@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,Paksi FC,1,Ádám Kovácsik,Goalkeeper,04/04/1991 (35),€150k,1991,150.0,51,29,49,49
+Hungary,Nemzeti Bajnokság,Paksi FC,28,Márk Gyetván,Goalkeeper,01/02/2005 (21),€150k,2005,150.0,49,40,45,50
+Hungary,Nemzeti Bajnokság,Paksi FC,25,Gergő Rácz,Goalkeeper,20/11/1995 (30),€125k,1995,125.0,50,31,42,46
+Hungary,Nemzeti Bajnokság,Paksi FC,12,Gábor Vas,Centre-Back,29/08/2003 (23),€600k,2003,600.0,59,47,52,49
+Hungary,Nemzeti Bajnokság,Paksi FC,24,Bence Lenzsér,Centre-Back,09/04/1996 (30),€350k,1996,350.0,56,44,42,61
+Hungary,Nemzeti Bajnokság,Paksi FC,2,Ákos Kinyik,Centre-Back,12/05/1993 (33),€250k,1993,250.0,54,31,43,60
+Hungary,Nemzeti Bajnokság,Paksi FC,3,Ákos Debreceni,Centre-Back,24/03/2003 (23),€250k,2003,250.0,53,38,50,50
+Hungary,Nemzeti Bajnokság,Paksi FC,15,Csaba Belényesi,Centre-Back,03/03/1994 (32),€250k,1994,250.0,54,52,45,50
+Hungary,Nemzeti Bajnokság,Paksi FC,4,Andor Lapu,Centre-Back,21/05/2005 (21),€150k,2005,150.0,49,36,33,54
+Hungary,Nemzeti Bajnokság,Paksi FC,11,Hunor Kuzma,Centre-Back,24/06/2006 (20),€150k,2006,150.0,49,33,39,46
+Hungary,Nemzeti Bajnokság,Paksi FC,14,Erik Silye,Left-Back,12/06/1996 (30),€450k,1996,450.0,58,58,51,49
+Hungary,Nemzeti Bajnokság,Paksi FC,30,János Szabó,Left-Back,11/07/1989 (37),€50k,1989,50.0,45,60,37,34
+Hungary,Nemzeti Bajnokság,Paksi FC,6,Milán Győrfi,Right-Back,23/11/2006 (19),€350k,2006,350.0,54,59,38,47
+Hungary,Nemzeti Bajnokság,Paksi FC,20,Mario Simuț,Right-Back,23/09/2003 (22),€250k,2003,250.0,53,47,41,40
+Hungary,Nemzeti Bajnokság,Paksi FC,11,Zsombor Bévárdi,Right-Back,30/01/1999 (27),€200k,1999,200.0,52,49,57,37
+Hungary,Nemzeti Bajnokság,Paksi FC,21,Kristóf Papp,Defensive Midfield,14/05/1993 (33),€350k,1993,350.0,57,46,62,57
+Hungary,Nemzeti Bajnokság,Paksi FC,22,József Windecker,Defensive Midfield,02/12/1992 (33),€350k,1992,350.0,57,45,56,58
+Hungary,Nemzeti Bajnokság,Paksi FC,5,Bálint Vécsei,Central Midfield,13/07/1993 (33),€400k,1993,400.0,57,43,55,57
+Hungary,Nemzeti Bajnokság,Paksi FC,8,Balázs Balogh,Central Midfield,11/06/1990 (36),€100k,1990,100.0,49,43,50,44
+Hungary,Nemzeti Bajnokság,Paksi FC,19,Kevin Horváth,Attacking Midfield,02/03/2005 (21),€500k,2005,500.0,57,43,61,46
+Hungary,Nemzeti Bajnokság,Paksi FC,18,Gergő Gyurkits,Attacking Midfield,05/06/2002 (24),€400k,2002,400.0,57,52,61,43
+Hungary,Nemzeti Bajnokság,Paksi FC,17,Milán Pető,Attacking Midfield,25/01/2005 (21),€350k,2005,350.0,55,49,57,46
+Hungary,Nemzeti Bajnokság,Paksi FC,10,Zsolt Haraszti,Right Winger,04/11/1991 (34),€100k,1991,100.0,49,40,37,47
+Hungary,Nemzeti Bajnokság,Paksi FC,29,Barna Tóth,Centre-Forward,13/03/1995 (31),€600k,1995,600.0,60,43,50,60
+Hungary,Nemzeti Bajnokság,Paksi FC,7,József Szalai,Centre-Forward,11/11/2002 (23),€500k,2002,500.0,58,48,50,51
+Hungary,Nemzeti Bajnokság,Paksi FC,9,János Hahn,Centre-Forward,15/03/1995 (31),€350k,1995,350.0,56,57,56,52
+Hungary,Nemzeti Bajnokság,Paksi FC,27,János Galambos,Centre-Forward,09/01/2008 (18),€150k,2008,150.0,48,46,39,50
+Hungary,Nemzeti Bajnokság,Paksi FC,13,Dániel Böde,Centre-Forward,24/10/1986 (39),€50k,1986,50.0,45,28,45,35
+Hungary,Nemzeti Bajnokság,Paksi FC,16,Balázs Wiesner,Striker,28/02/2009 (17),-,2009,105.0,46,37,36,38

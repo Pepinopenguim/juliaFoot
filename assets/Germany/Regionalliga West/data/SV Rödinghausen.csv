@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga West,SV Rödinghausen,1,Tim Paterok,Goalkeeper,05/08/1992 (34),€100k,1992,100.0,49,45,40,64
+Germany,Regionalliga West,SV Rödinghausen,33,Lukas van Ingen,Goalkeeper,21/03/2004 (22),€25k,2004,25.0,39,22,30,38
+Germany,Regionalliga West,SV Rödinghausen,38,Max Koch,Goalkeeper,16/03/2008 (18),-,2008,65.0,43,33,28,48
+Germany,Regionalliga West,SV Rödinghausen,31,Henri Weigelt,Centre-Back,17/01/1998 (28),€100k,1998,100.0,48,47,41,55
+Germany,Regionalliga West,SV Rödinghausen,4,Fabian Rüth,Centre-Back,02/07/2001 (25),€75k,2001,75.0,46,47,34,50
+Germany,Regionalliga West,SV Rödinghausen,6,Jeff Mensah,Centre-Back,11/12/2001 (24),€75k,2001,75.0,46,38,31,39
+Germany,Regionalliga West,SV Rödinghausen,23,Louis Hiepen,Centre-Back,24/06/2000 (26),€75k,2000,75.0,46,32,31,52
+Germany,Regionalliga West,SV Rödinghausen,19,Cottrell Ezekwem,Centre-Back,13/05/1999 (27),€50k,1999,50.0,44,40,31,47
+Germany,Regionalliga West,SV Rödinghausen,5,Alexander Höck,Centre-Back,30/03/2002 (24),€10k,2002,10.0,35,26,27,28
+Germany,Regionalliga West,SV Rödinghausen,32,Maxim Gresler,Left-Back,03/06/2003 (23),€75k,2003,75.0,46,61,30,42
+Germany,Regionalliga West,SV Rödinghausen,13,Noah-Henry Köse,Left-Back,27/08/2003 (23),€25k,2003,25.0,40,42,38,28
+Germany,Regionalliga West,SV Rödinghausen,16,Manuel Reutter,Right-Back,22/07/2001 (25),€75k,2001,75.0,46,44,30,28
+Germany,Regionalliga West,SV Rödinghausen,20,Timon Kramer,Right-Back,22/07/2005 (21),€75k,2005,75.0,45,47,41,33
+Germany,Regionalliga West,SV Rödinghausen,42,Moritz Brasas,Defensive Midfield,19/12/2007 (18),€10k,2007,10.0,33,29,26,28
+Germany,Regionalliga West,SV Rödinghausen,44,Fatlum Elezi,Central Midfield,19/07/1998 (28),€125k,1998,125.0,50,42,51,39
+Germany,Regionalliga West,SV Rödinghausen,8,Mikail Polat,Central Midfield,21/06/2003 (23),€100k,2003,100.0,48,34,50,46
+Germany,Regionalliga West,SV Rödinghausen,11,Allan Firmino Dantas,Central Midfield,28/01/1997 (29),€75k,1997,75.0,47,51,54,41
+Germany,Regionalliga West,SV Rödinghausen,17,Ben Klefisch,Central Midfield,02/06/2003 (23),€75k,2003,75.0,46,41,48,39
+Germany,Regionalliga West,SV Rödinghausen,18,Tim Schleinitz,Central Midfield,10/06/2005 (21),€75k,2005,75.0,45,40,46,39
+Germany,Regionalliga West,SV Rödinghausen,25,Mika Lehnfeld,Right Midfield,06/12/2005 (20),€50k,2005,50.0,43,45,35,34
+Germany,Regionalliga West,SV Rödinghausen,10,Marius Bauer,Attacking Midfield,02/06/2003 (23),€50k,2003,50.0,44,41,41,39
+Germany,Regionalliga West,SV Rödinghausen,27,Lasse Zumdieck,Left Winger,25/02/2005 (21),€10k,2005,10.0,34,44,32,29
+Germany,Regionalliga West,SV Rödinghausen,9,Cedric Euschen,Second Striker,07/03/1998 (28),€125k,1998,125.0,50,45,44,44
+Germany,Regionalliga West,SV Rödinghausen,26,Ansgar Kuhlmann,Second Striker,02/04/2005 (21),€50k,2005,50.0,43,31,42,38
+Germany,Regionalliga West,SV Rödinghausen,21,Luis Frieling,Centre-Forward,27/09/2002 (23),€75k,2002,75.0,46,36,43,45
+Germany,Regionalliga West,SV Rödinghausen,22,Niklas Burlage,Centre-Forward,17/01/2005 (21),€10k,2005,10.0,34,24,30,37

@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Ascenso,Curicó Unido,22,Damián Tello,Goalkeeper,23/09/1995 (31),€250k,1995,250.0,54,42,49,53
+Chile,Liga de Ascenso,Curicó Unido,1,Thomas Vergara,Goalkeeper,24/09/2002 (23),€125k,2002,125.0,49,34,51,48
+Chile,Liga de Ascenso,Curicó Unido,12,Juan Ruz,Goalkeeper,26/08/2004 (22),-,2004,82.0,46,34,35,45
+Chile,Liga de Ascenso,Curicó Unido,40,Francisco Oliver,Centre-Back,30/05/1995 (31),€200k,1995,200.0,53,37,40,57
+Chile,Liga de Ascenso,Curicó Unido,3,Gabriel Sarria,Centre-Back,16/10/1999 (26),€175k,1999,175.0,52,46,39,49
+Chile,Liga de Ascenso,Curicó Unido,4,Rodrigo Colombo,Centre-Back,19/11/1992 (33),€150k,1992,150.0,51,36,41,55
+Chile,Liga de Ascenso,Curicó Unido,2,Diego Muñoz,Centre-Back,01/04/2002 (24),€100k,2002,100.0,48,48,40,50
+Chile,Liga de Ascenso,Curicó Unido,23,Lucas López,Centre-Back,03/04/2009 (17),€75k,2009,75.0,44,40,37,40
+Chile,Liga de Ascenso,Curicó Unido,24,Williams Sáez,Left-Back,19/12/2003 (22),€200k,2003,200.0,52,48,48,33
+Chile,Liga de Ascenso,Curicó Unido,37,Ronald Guzmán,Left-Back,21/12/2001 (24),€150k,2001,150.0,50,40,44,40
+Chile,Liga de Ascenso,Curicó Unido,19,Ronald de la Fuente,Left-Back,25/01/1991 (35),€125k,1991,125.0,50,40,43,39
+Chile,Liga de Ascenso,Curicó Unido,14,Cristopher Medina,Right-Back,13/02/2001 (25),€375k,2001,375.0,56,50,56,54
+Chile,Liga de Ascenso,Curicó Unido,39,Juan Pablo Gómez,Right-Back,11/05/1991 (35),€100k,1991,100.0,49,52,59,44
+Chile,Liga de Ascenso,Curicó Unido,20,Antonio Ramírez,Right-Back,03/11/1998 (27),€50k,1998,50.0,44,41,33,40
+Chile,Liga de Ascenso,Curicó Unido,-,Braulio Guisolfo,Defensive Midfield,07/05/2002 (24),€350k,2002,350.0,56,47,59,49
+Chile,Liga de Ascenso,Curicó Unido,15,Henry Sanhueza,Defensive Midfield,24/03/1996 (30),€300k,1996,300.0,55,48,53,55
+Chile,Liga de Ascenso,Curicó Unido,21,Enzo Ormeño,Defensive Midfield,11/01/2000 (26),€300k,2000,300.0,55,38,53,59
+Chile,Liga de Ascenso,Curicó Unido,5,Bruno Veglio,Central Midfield,12/02/1998 (28),€300k,1998,300.0,55,47,56,52
+Chile,Liga de Ascenso,Curicó Unido,8,Joaquín Romo,Central Midfield,19/11/1999 (26),€300k,1999,300.0,55,44,52,51
+Chile,Liga de Ascenso,Curicó Unido,6,Dilan Acevedo,Central Midfield,23/05/2003 (23),-,2003,92.0,47,46,50,37
+Chile,Liga de Ascenso,Curicó Unido,10,Javier Retamales,Attacking Midfield,30/07/1997 (29),€200k,1997,200.0,53,41,55,41
+Chile,Liga de Ascenso,Curicó Unido,28,Hans Ibarra,Attacking Midfield,01/12/2005 (20),€125k,2005,125.0,48,38,37,37
+Chile,Liga de Ascenso,Curicó Unido,25,Mauro Lópes,Left Winger,23/01/1997 (29),€225k,1997,225.0,53,49,57,49
+Chile,Liga de Ascenso,Curicó Unido,17,Benjamín Inostroza,Left Winger,25/04/1997 (29),€175k,1997,175.0,52,50,43,46
+Chile,Liga de Ascenso,Curicó Unido,27,Joaquín Alfaro,Left Winger,07/10/2005 (20),€25k,2005,25.0,39,40,42,38
+Chile,Liga de Ascenso,Curicó Unido,7,Nicolás Fernández,Right Winger,17/06/1999 (27),€350k,1999,350.0,56,56,61,34
+Chile,Liga de Ascenso,Curicó Unido,18,Francis Pérez,Right Winger,10/02/2003 (23),-,2003,66.0,45,49,54,31
+Chile,Liga de Ascenso,Curicó Unido,13,Cristian Bustamante,Centre-Forward,18/05/2002 (24),€150k,2002,150.0,50,33,42,48
+Chile,Liga de Ascenso,Curicó Unido,11,Ian Aliaga,Centre-Forward,27/03/2002 (24),€100k,2002,100.0,48,33,41,51
+Chile,Liga de Ascenso,Curicó Unido,9,Leandro Benegas,Centre-Forward,27/11/1988 (37),€75k,1988,75.0,47,36,42,54
+Chile,Liga de Ascenso,Curicó Unido,29,Diego Avendaño,Centre-Forward,27/05/2009 (17),€75k,2009,75.0,44,42,38,48

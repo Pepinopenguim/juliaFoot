@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Pershaya Liga,FK Osipovichi,16,Rustam Gurinovich,Goalkeeper,05/08/2006 (20),€50k,2006,50.0,42,19,37,46
+Belarus,Pershaya Liga,FK Osipovichi,1,Maksim Makarov,Goalkeeper,30/05/2001 (25),€25k,2001,25.0,40,26,23,43
+Belarus,Pershaya Liga,FK Osipovichi,33,Evgeniy Yaroshevich,Goalkeeper,09/01/2005 (21),€25k,2005,25.0,39,30,30,38
+Belarus,Pershaya Liga,FK Osipovichi,14,Timur Minets,Centre-Back,10/07/2006 (20),€75k,2006,75.0,45,36,29,33
+Belarus,Pershaya Liga,FK Osipovichi,2,Denis Ssorin,Centre-Back,07/10/2004 (21),€50k,2004,50.0,43,39,26,39
+Belarus,Pershaya Liga,FK Osipovichi,23,Andrey Kukhotskovolets,Centre-Back,06/01/2005 (21),€50k,2005,50.0,43,26,27,49
+Belarus,Pershaya Liga,FK Osipovichi,3,Vladislav Grekovich,Centre-Back,01/06/2005 (21),-,2005,85.0,46,35,41,39
+Belarus,Pershaya Liga,FK Osipovichi,18,Andrey Khadzhiev,Centre-Back,24/05/2006 (20),-,2006,63.0,44,38,23,44
+Belarus,Pershaya Liga,FK Osipovichi,31,Andrey Markevich,Centre-Back,30/04/2006 (20),-,2006,87.0,46,44,42,40
+Belarus,Pershaya Liga,FK Osipovichi,4,Maksim Zhordochkin,Right-Back,31/08/2004 (22),€50k,2004,50.0,43,55,35,40
+Belarus,Pershaya Liga,FK Osipovichi,11,Timofey Kovardaev,Defensive Midfield,13/02/2006 (20),€50k,2006,50.0,42,40,36,43
+Belarus,Pershaya Liga,FK Osipovichi,7,Maksim Azarov,Defensive Midfield,20/05/2001 (25),€25k,2001,25.0,40,27,39,37
+Belarus,Pershaya Liga,FK Osipovichi,6,Denis Pyshnik,Midfielder,08/05/1994 (32),-,1994,78.0,47,40,52,42
+Belarus,Pershaya Liga,FK Osipovichi,27,Ivan Alekseev,Central Midfield,29/06/2001 (25),€75k,2001,75.0,46,39,50,41
+Belarus,Pershaya Liga,FK Osipovichi,12,Aleksandr Grin,Central Midfield,24/06/2003 (23),€50k,2003,50.0,44,32,45,38
+Belarus,Pershaya Liga,FK Osipovichi,21,Evgeniy Elezarenko,Central Midfield,04/07/1993 (33),€50k,1993,50.0,45,32,49,38
+Belarus,Pershaya Liga,FK Osipovichi,29,Marat Vasilkevich,Central Midfield,06/02/2005 (21),€50k,2005,50.0,43,41,46,40
+Belarus,Pershaya Liga,FK Osipovichi,15,Oleg Petrovskiy,Central Midfield,15/01/2006 (20),€25k,2006,25.0,39,29,46,34
+Belarus,Pershaya Liga,FK Osipovichi,6,Gleb Mishin,Left Midfield,14/02/2007 (19),€75k,2007,75.0,44,45,37,35
+Belarus,Pershaya Liga,FK Osipovichi,22,Andrey Emeljanov,Left Midfield,15/10/1995 (30),€25k,1995,25.0,40,40,47,32
+Belarus,Pershaya Liga,FK Osipovichi,10,Dmitriy Denisenko,Attacking Midfield,23/02/2004 (22),€75k,2004,75.0,46,48,46,29
+Belarus,Pershaya Liga,FK Osipovichi,19,Artem Zimin,Attacking Midfield,24/03/2003 (23),€75k,2003,75.0,46,39,47,32
+Belarus,Pershaya Liga,FK Osipovichi,5,Aleksandr Minkevich,Attacking Midfield,22/09/2006 (20),-,2006,71.0,45,32,33,40
+Belarus,Pershaya Liga,FK Osipovichi,25,Stanislav Lomako,Left Winger,17/03/2002 (24),€50k,2002,50.0,44,53,45,40
+Belarus,Pershaya Liga,FK Osipovichi,17,Aleksandr Emeljanov,Right Winger,15/10/1995 (30),€25k,1995,25.0,40,34,46,31
+Belarus,Pershaya Liga,FK Osipovichi,8,Ilya Tishurov,Centre-Forward,27/10/2004 (21),€50k,2004,50.0,43,33,42,33
+Belarus,Pershaya Liga,FK Osipovichi,9,Daniil Kulikov,Centre-Forward,30/05/2007 (19),€25k,2007,25.0,38,32,32,26

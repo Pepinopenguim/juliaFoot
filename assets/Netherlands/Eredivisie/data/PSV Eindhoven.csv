@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Eredivisie,PSV Eindhoven,32,Matej Kovar,Goalkeeper,17/05/2000 (26),€8.00m,2000,8000.0,77,49,69,70
+Netherlands,Eredivisie,PSV Eindhoven,1,Nick Olij,Goalkeeper,01/08/1995 (31),€2.00m,1995,2000.0,68,57,52,71
+Netherlands,Eredivisie,PSV Eindhoven,51,Tijn Smolenaars,Goalkeeper,23/02/2005 (21),€200k,2005,200.0,51,38,43,46
+Netherlands,Eredivisie,PSV Eindhoven,41,Khadim Ngom,Goalkeeper,05/08/2005 (21),€50k,2005,50.0,43,20,34,44
+Netherlands,Eredivisie,PSV Eindhoven,2,Lutsharel Geertruida,Centre-Back,18/07/2000 (26),€20.00m,2000,20000.0,83,59,65,88
+Netherlands,Eredivisie,PSV Eindhoven,3,Yarek Gasiorowski,Centre-Back,12/01/2005 (21),€18.00m,2005,18000.0,81,60,61,85
+Netherlands,Eredivisie,PSV Eindhoven,6,Ryan Flamingo,Centre-Back,31/12/2002 (23),€14.00m,2002,14000.0,80,69,62,81
+Netherlands,Eredivisie,PSV Eindhoven,4,Armando Obispo,Centre-Back,05/03/1999 (27),€4.00m,1999,4000.0,72,53,64,78
+Netherlands,Eredivisie,PSV Eindhoven,39,Adamo Nagalo,Centre-Back,22/09/2002 (24),€2.80m,2002,2800.0,69,56,52,70
+Netherlands,Eredivisie,PSV Eindhoven,38,Fabian Merién,Centre-Back,26/09/2008 (17),€750k,2008,750.0,58,43,49,56
+Netherlands,Eredivisie,PSV Eindhoven,17,Mauro Júnior,Left-Back,06/05/1999 (27),€18.00m,1999,18000.0,83,81,75,67
+Netherlands,Eredivisie,PSV Eindhoven,18,Filip Kostic,Left-Back,01/11/1992 (33),€2.00m,1992,2000.0,68,64,67,64
+Netherlands,Eredivisie,PSV Eindhoven,8,Sergiño Dest,Right-Back,03/11/2000 (25),€18.00m,2000,18000.0,82,81,67,69
+Netherlands,Eredivisie,PSV Eindhoven,25,Kiliann Sildillia,Right-Back,16/05/2002 (24),€7.00m,2002,7000.0,76,62,66,65
+Netherlands,Eredivisie,PSV Eindhoven,22,Jerdy Schouten,Defensive Midfield,12/01/1997 (29),€20.00m,1997,20000.0,84,65,75,86
+Netherlands,Eredivisie,PSV Eindhoven,24,Kodai Sano,Defensive Midfield,25/09/2003 (22),€12.00m,2003,12000.0,79,67,82,84
+Netherlands,Eredivisie,PSV Eindhoven,10,Paul Wanner,Central Midfield,23/12/2005 (20),€22.00m,2005,22000.0,83,74,80,74
+Netherlands,Eredivisie,PSV Eindhoven,31,Noah Fernandez,Central Midfield,09/01/2008 (18),€4.00m,2008,4000.0,69,61,68,65
+Netherlands,Eredivisie,PSV Eindhoven,20,Guus Til,Attacking Midfield,22/12/1997 (28),€15.00m,1997,15000.0,82,60,80,64
+Netherlands,Eredivisie,PSV Eindhoven,21,Sven Mijnans,Attacking Midfield,09/03/2000 (26),€15.00m,2000,15000.0,81,76,76,68
+Netherlands,Eredivisie,PSV Eindhoven,35,Ayoni Santos,Attacking Midfield,18/07/2005 (21),€2.00m,2005,2000.0,66,57,68,49
+Netherlands,Eredivisie,PSV Eindhoven,7,Ruben van Bommel,Left Winger,03/08/2004 (22),€10.00m,2004,10000.0,78,85,76,68
+Netherlands,Eredivisie,PSV Eindhoven,37,Amir Bouhamdi,Left Winger,17/06/2008 (18),€150k,2008,150.0,48,42,51,36
+Netherlands,Eredivisie,PSV Eindhoven,27,Dennis Man,Right Winger,26/08/1998 (28),€15.00m,1998,15000.0,81,76,80,67
+Netherlands,Eredivisie,PSV Eindhoven,11,Sami Ouaissa,Right Winger,02/10/2004 (21),€8.00m,2004,8000.0,76,77,80,70
+Netherlands,Eredivisie,PSV Eindhoven,19,Esmir Bajraktarevic,Right Winger,10/03/2005 (21),€8.00m,2005,8000.0,76,86,74,52
+Netherlands,Eredivisie,PSV Eindhoven,5,Ivan Perisic,Right Winger,02/02/1989 (37),€1.20m,1989,1200.0,65,67,68,47
+Netherlands,Eredivisie,PSV Eindhoven,9,Ricardo Pepi,Centre-Forward,09/01/2003 (23),€30.00m,2003,30000.0,86,71,77,81
+Netherlands,Eredivisie,PSV Eindhoven,29,Sam Lammers,Centre-Forward,30/04/1997 (29),€4.00m,1997,4000.0,72,60,58,76
+Netherlands,Eredivisie,PSV Eindhoven,14,Alassane Pléa,Centre-Forward,10/03/1993 (33),€2.50m,1993,2500.0,70,54,58,63
+Netherlands,Eredivisie,PSV Eindhoven,23,Mikkel Bro Hansen,Centre-Forward,25/01/2009 (17),€800k,2009,800.0,59,50,55,64

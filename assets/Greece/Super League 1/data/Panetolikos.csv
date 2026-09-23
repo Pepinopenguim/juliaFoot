@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 1,Panetolikos,99,Yevgeniy Kucherenko,Goalkeeper,27/08/1999 (27),€400k,1999,400.0,57,46,46,63
+Greece,Super League 1,Panetolikos,23,Vasilios Xenopoulos,Goalkeeper,20/05/1998 (28),€300k,1998,300.0,55,43,54,42
+Greece,Super League 1,Panetolikos,1,Michalis Pardalos,Goalkeeper,02/03/2001 (25),€75k,2001,75.0,46,26,41,36
+Greece,Super League 1,Panetolikos,21,Efthymios Papazois,Goalkeeper,06/09/2007 (19),-,2007,79.0,45,44,35,48
+Greece,Super League 1,Panetolikos,2,Gustav Granath,Centre-Back,15/02/1997 (29),€400k,1997,400.0,57,47,42,62
+Greece,Super League 1,Panetolikos,49,Nikola Stajic,Centre-Back,08/09/2001 (25),€400k,2001,400.0,57,51,34,63
+Greece,Super League 1,Panetolikos,4,Elias Olsson,Centre-Back,23/04/2003 (23),€250k,2003,250.0,53,46,41,48
+Greece,Super League 1,Panetolikos,5,Athanasios Prodromitis,Centre-Back,29/02/2004 (22),€250k,2004,250.0,53,40,33,63
+Greece,Super League 1,Panetolikos,45,David Galiatsos,Centre-Back,01/02/2006 (20),€200k,2006,200.0,51,40,42,43
+Greece,Super League 1,Panetolikos,15,Christian Manrique,Left-Back,02/10/1998 (27),€450k,1998,450.0,58,56,51,48
+Greece,Super League 1,Panetolikos,65,Apostolos Apostolopoulos,Left-Back,11/12/2002 (23),€450k,2002,450.0,57,59,56,54
+Greece,Super League 1,Panetolikos,35,Charalampos Mavrias,Right-Back,21/02/1994 (32),€300k,1994,300.0,56,54,44,35
+Greece,Super League 1,Panetolikos,6,Marvelous Nakamba,Defensive Midfield,19/01/1994 (32),€700k,1994,700.0,61,50,65,53
+Greece,Super League 1,Panetolikos,8,Konstantinos Thymianis,Defensive Midfield,28/02/2001 (25),€450k,2001,450.0,57,45,46,54
+Greece,Super League 1,Panetolikos,25,Endri Goxhaj,Midfielder,30/06/2009 (17),-,2009,102.0,46,40,37,40
+Greece,Super League 1,Panetolikos,18,Giannis Satsias,Central Midfield,28/12/2002 (23),€500k,2002,500.0,58,43,54,38
+Greece,Super League 1,Panetolikos,28,Lazar Kojic,Central Midfield,11/12/1999 (26),€450k,1999,450.0,58,55,54,50
+Greece,Super League 1,Panetolikos,44,Novica Erakovic,Central Midfield,12/11/1999 (26),€400k,1999,400.0,57,51,57,43
+Greece,Super League 1,Panetolikos,16,Vasilios Rados,Central Midfield,26/05/2005 (21),€75k,2005,75.0,45,47,38,40
+Greece,Super League 1,Panetolikos,10,Amine Bassi,Attacking Midfield,27/11/1997 (28),€2.50m,1997,2500.0,69,57,73,53
+Greece,Super League 1,Panetolikos,19,Adriano Bregou,Attacking Midfield,09/04/2006 (20),€500k,2006,500.0,57,50,56,47
+Greece,Super League 1,Panetolikos,77,Vangelis Nikolaou,Attacking Midfield,03/06/2004 (22),€300k,2004,300.0,54,39,55,31
+Greece,Super League 1,Panetolikos,12,Moussa Djenepo,Left Winger,15/06/1998 (28),€900k,1998,900.0,62,66,64,52
+Greece,Super League 1,Panetolikos,22,Diego Esteban,Left Winger,07/04/2000 (26),€450k,2000,450.0,58,60,53,61
+Greece,Super League 1,Panetolikos,7,Lampros Smyrlis,Left Winger,12/07/2004 (22),€250k,2004,250.0,53,41,60,34
+Greece,Super League 1,Panetolikos,27,Christos Esketzis,Left Winger,18/08/2006 (20),-,2006,97.0,46,48,38,46
+Greece,Super League 1,Panetolikos,11,Salifou Soumah,Right Winger,03/10/2003 (22),€900k,2003,900.0,62,68,66,57
+Greece,Super League 1,Panetolikos,90,Mahala Opoku,Right Winger,13/07/2001 (25),€400k,2001,400.0,57,65,61,39
+Greece,Super League 1,Panetolikos,-,Youssouph Badji,Centre-Forward,20/12/2001 (24),€800k,2001,800.0,61,51,48,68
+Greece,Super League 1,Panetolikos,14,Kosta Aleksic,Centre-Forward,09/03/1998 (28),€450k,1998,450.0,58,46,50,55
+Greece,Super League 1,Panetolikos,9,Mateo Mejía,Centre-Forward,31/03/2003 (23),€400k,2003,400.0,56,48,54,65
+Greece,Super League 1,Panetolikos,26,Aristidis Albanis,Centre-Forward,01/06/2007 (19),-,2007,109.0,47,44,51,48

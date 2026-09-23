@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 2,FC Sochaux-Montbéliard,30,Alexandre Pierre,Goalkeeper,25/02/2001 (25),€500k,2001,500.0,58,47,43,55
+France,Ligue 2,FC Sochaux-Montbéliard,40,Mehdi Jeannin,Goalkeeper,20/04/1991 (35),€150k,1991,150.0,51,22,32,50
+France,Ligue 2,FC Sochaux-Montbéliard,26,Élie N'Gatta,Centre-Back,15/02/2006 (20),€1.00m,2006,1000.0,61,42,47,66
+France,Ligue 2,FC Sochaux-Montbéliard,3,Dalangunypole Gomis,Centre-Back,28/06/2004 (22),€700k,2004,700.0,60,42,48,67
+France,Ligue 2,FC Sochaux-Montbéliard,4,Arthur Vitelli,Centre-Back,04/06/2000 (26),€500k,2000,500.0,58,46,49,66
+France,Ligue 2,FC Sochaux-Montbéliard,97,Saad Agouzoul,Centre-Back,10/08/1997 (29),€300k,1997,300.0,55,46,41,67
+France,Ligue 2,FC Sochaux-Montbéliard,14,Mathieu Peybernes,Centre-Back,21/10/1990 (35),€150k,1990,150.0,52,33,38,52
+France,Ligue 2,FC Sochaux-Montbéliard,42,Dylan Tavares,Left-Back,30/08/1996 (30),€250k,1996,250.0,54,54,43,54
+France,Ligue 2,FC Sochaux-Montbéliard,17,Bendjaloud Youssouf,Right-Back,11/02/1994 (32),€200k,1994,200.0,53,53,45,45
+France,Ligue 2,FC Sochaux-Montbéliard,21,Bakary Diawara,Midfielder,25/01/2009 (17),€500k,2009,500.0,56,54,51,45
+France,Ligue 2,FC Sochaux-Montbéliard,23,Julien Masson,Defensive Midfield,18/06/1998 (28),€500k,1998,500.0,58,46,60,72
+France,Ligue 2,FC Sochaux-Montbéliard,8,Honoré Bayanginisa,Defensive Midfield,27/04/2005 (21),€200k,2005,200.0,51,33,48,41
+France,Ligue 2,FC Sochaux-Montbéliard,24,Yohan Demoncy,Central Midfield,07/04/1996 (30),€400k,1996,400.0,57,49,53,42
+France,Ligue 2,FC Sochaux-Montbéliard,15,Jonathan Mexique,Central Midfield,10/03/1995 (31),€250k,1995,250.0,54,49,50,45
+France,Ligue 2,FC Sochaux-Montbéliard,19,Victor Lobry,Attacking Midfield,16/06/1995 (31),€350k,1995,350.0,56,48,55,45
+France,Ligue 2,FC Sochaux-Montbéliard,7,Benjamin Gomel,Left Winger,14/05/1998 (28),€600k,1998,600.0,60,62,48,48
+France,Ligue 2,FC Sochaux-Montbéliard,10,Boubacar Fofana,Left Winger,07/09/1998 (28),€400k,1998,400.0,57,62,50,45
+France,Ligue 2,FC Sochaux-Montbéliard,77,Landry Nomel,Left Winger,03/09/1997 (29),€350k,1997,350.0,56,53,62,49
+France,Ligue 2,FC Sochaux-Montbéliard,11,Louicius Deedson,Right Winger,11/02/2001 (25),€1.20m,2001,1200.0,64,72,63,51
+France,Ligue 2,FC Sochaux-Montbéliard,47,Julien Vetro,Right Winger,23/02/2004 (22),€150k,2004,150.0,50,54,49,36
+France,Ligue 2,FC Sochaux-Montbéliard,5,Samy Baghdadi,Second Striker,11/07/1997 (29),€350k,1997,350.0,56,49,63,43
+France,Ligue 2,FC Sochaux-Montbéliard,9,Kapit Djoco,Centre-Forward,09/09/1995 (31),€400k,1995,400.0,57,48,49,47
+France,Ligue 2,FC Sochaux-Montbéliard,91,Mathis Clairicia,Centre-Forward,30/08/2002 (24),€400k,2002,400.0,57,43,45,61
+France,Ligue 2,FC Sochaux-Montbéliard,44,Noa Kotto Kotto Mouyema,Centre-Forward,05/01/2006 (20),€100k,2006,100.0,47,36,44,52
+France,Ligue 2,FC Sochaux-Montbéliard,-,Marie-Gaël Mukanya,Centre-Forward,20/02/2003 (23),-,2003,113.0,49,36,48,45
+France,Ligue 2,FC Sochaux-Montbéliard,29,Ethan Cortes,Centre-Forward,29/06/2007 (19),-,2007,64.0,43,31,43,42

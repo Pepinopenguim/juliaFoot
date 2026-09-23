@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Deportivo Alavés,1,Antonio Sivera,Goalkeeper,11/08/1996 (30),€6.00m,1996,6000.0,75,46,74,75
+Spain,LaLiga,Deportivo Alavés,13,Adrián Rodríguez,Goalkeeper,12/12/2000 (25),€200k,2000,200.0,52,41,47,59
+Spain,LaLiga,Deportivo Alavés,2,Nicolás Valentini,Centre-Back,06/04/2001 (25),€3.00m,2001,3000.0,70,58,55,87
+Spain,LaLiga,Deportivo Alavés,16,Ville Koski,Centre-Back,27/01/2002 (24),€1.50m,2002,1500.0,65,58,58,61
+Spain,LaLiga,Deportivo Alavés,5,Facundo Garcés,Centre-Back,05/09/1999 (27),-,1999,96.0,48,39,33,48
+Spain,LaLiga,Deportivo Alavés,3,Youssef Enríquez,Left-Back,07/10/2005 (20),€4.00m,2005,4000.0,71,72,68,60
+Spain,LaLiga,Deportivo Alavés,14,Nahuel Tenaglia,Right-Back,21/02/1996 (30),€3.00m,1996,3000.0,71,77,69,54
+Spain,LaLiga,Deportivo Alavés,17,Jonny Otto,Right-Back,03/03/1994 (32),€2.20m,1994,2200.0,69,71,64,55
+Spain,LaLiga,Deportivo Alavés,12,Hugo Novoa,Right-Back,24/01/2003 (23),€800k,2003,800.0,61,64,65,61
+Spain,LaLiga,Deportivo Alavés,8,Antonio Blanco,Defensive Midfield,23/07/2000 (26),€10.00m,2000,10000.0,78,66,76,76
+Spain,LaLiga,Deportivo Alavés,23,Carlos Protesoni,Defensive Midfield,30/03/1998 (28),€1.00m,1998,1000.0,63,57,61,74
+Spain,LaLiga,Deportivo Alavés,19,Pablo Ibáñez,Central Midfield,20/09/1998 (28),€4.00m,1998,4000.0,72,59,76,64
+Spain,LaLiga,Deportivo Alavés,10,Carles Aleñá,Central Midfield,05/01/1998 (28),€3.00m,1998,3000.0,70,56,70,58
+Spain,LaLiga,Deportivo Alavés,6,Ander Guevara,Central Midfield,07/07/1997 (29),€2.50m,1997,2500.0,69,62,65,64
+Spain,LaLiga,Deportivo Alavés,18,Mikel Rodriguez,Central Midfield,03/04/2002 (24),€700k,2002,700.0,60,49,62,50
+Spain,LaLiga,Deportivo Alavés,24,Selu Diallo,Central Midfield,01/10/2003 (22),€400k,2003,400.0,56,44,60,48
+Spain,LaLiga,Deportivo Alavés,4,Denis Suárez,Attacking Midfield,06/01/1994 (32),€1.00m,1994,1000.0,63,59,66,51
+Spain,LaLiga,Deportivo Alavés,21,Abde Rebbach,Left Winger,11/08/1998 (28),€2.50m,1998,2500.0,69,76,66,52
+Spain,LaLiga,Deportivo Alavés,22,Miguel Rodríguez,Right Winger,29/04/2003 (23),€4.50m,2003,4500.0,72,74,62,63
+Spain,LaLiga,Deportivo Alavés,7,Ángel Pérez,Right Winger,08/06/2002 (24),€3.00m,2002,3000.0,70,73,75,51
+Spain,LaLiga,Deportivo Alavés,11,Toni Martínez,Centre-Forward,30/06/1997 (29),€7.50m,1997,7500.0,77,60,75,73
+Spain,LaLiga,Deportivo Alavés,15,Lucas Boyé,Centre-Forward,28/02/1996 (30),€5.00m,1996,5000.0,74,70,62,78
+Spain,LaLiga,Deportivo Alavés,20,Aitor Mañas,Centre-Forward,05/01/2003 (23),€600k,2003,600.0,59,52,51,59
+Spain,LaLiga,Deportivo Alavés,9,Mariano Díaz,Centre-Forward,01/08/1993 (33),€300k,1993,300.0,56,49,43,48

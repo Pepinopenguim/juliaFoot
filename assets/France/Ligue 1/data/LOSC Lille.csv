@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 1,LOSC Lille,1,Berke Özer,Goalkeeper,25/05/2000 (26),€10.00m,2000,10000.0,78,51,65,65
+France,Ligue 1,LOSC Lille,12,Orlando Gill,Goalkeeper,11/06/2000 (26),€7.50m,2000,7500.0,76,52,58,67
+France,Ligue 1,LOSC Lille,3,Nathan Ngoy,Centre-Back,10/06/2003 (23),€25.00m,2003,25000.0,84,67,67,96
+France,Ligue 1,LOSC Lille,4,Alexsandro,Centre-Back,09/08/1999 (27),€15.00m,1999,15000.0,81,66,58,88
+France,Ligue 1,LOSC Lille,26,Isaac Cossier,Centre-Back,30/11/2006 (19),€2.50m,2006,2500.0,67,45,54,67
+France,Ligue 1,LOSC Lille,23,Tanguy Nianzou,Centre-Back,07/06/2002 (24),€1.20m,2002,1200.0,64,43,51,64
+France,Ligue 1,LOSC Lille,38,Maxima Goffi,Centre-Back,23/01/2008 (18),€1.00m,2008,1000.0,60,45,47,62
+France,Ligue 1,LOSC Lille,15,Romain Perraud,Left-Back,22/09/1997 (29),€7.00m,1997,7000.0,76,75,67,74
+France,Ligue 1,LOSC Lille,24,Calvin Verdonk,Left-Back,26/04/1997 (29),€2.50m,1997,2500.0,69,72,67,63
+France,Ligue 1,LOSC Lille,22,Tiago Santos,Right-Back,23/07/2002 (24),€10.00m,2002,10000.0,78,77,65,68
+France,Ligue 1,LOSC Lille,2,Loun Srdanovic,Right-Back,04/08/2006 (20),€1.20m,2006,1200.0,62,66,56,45
+France,Ligue 1,LOSC Lille,17,Ngal'ayel Mukau,Defensive Midfield,03/11/2004 (21),€15.00m,2004,15000.0,80,60,72,83
+France,Ligue 1,LOSC Lille,6,Nabil Bentaleb,Defensive Midfield,24/11/1994 (31),€4.50m,1994,4500.0,73,68,73,73
+France,Ligue 1,LOSC Lille,21,Benjamin André,Defensive Midfield,03/08/1990 (36),€3.00m,1990,3000.0,71,64,59,59
+France,Ligue 1,LOSC Lille,14,Maurits Kjærgaard,Central Midfield,26/06/2003 (23),€8.00m,2003,8000.0,76,65,76,70
+France,Ligue 1,LOSC Lille,10,Hákon Arnar Haraldsson,Attacking Midfield,10/04/2003 (23),€25.00m,2003,25000.0,84,68,87,59
+France,Ligue 1,LOSC Lille,11,Osame Sahraoui,Left Winger,11/06/2001 (25),€9.00m,2001,9000.0,78,75,66,62
+France,Ligue 1,LOSC Lille,19,Başar Önal,Left Winger,06/07/2004 (22),€7.00m,2004,7000.0,75,73,75,61
+France,Ligue 1,LOSC Lille,35,Soriba Diaoune,Left Winger,14/08/2007 (19),€4.00m,2007,4000.0,70,69,71,44
+France,Ligue 1,LOSC Lille,-,Tiago Morais,Left Winger,03/09/2003 (23),€1.80m,2003,1800.0,66,69,70,58
+France,Ligue 1,LOSC Lille,18,Dilane Bakwa,Right Winger,26/08/2002 (24),€28.00m,2002,28000.0,85,85,81,71
+France,Ligue 1,LOSC Lille,8,Ethan Mbappé,Right Winger,29/12/2006 (19),€8.00m,2006,8000.0,75,77,80,65
+France,Ligue 1,LOSC Lille,28,Gaëtan Perrin,Right Winger,07/06/1996 (30),€5.00m,1996,5000.0,74,72,73,54
+France,Ligue 1,LOSC Lille,18,Ayase Ueda,Centre-Forward,28/08/1998 (28),€20.00m,1998,20000.0,83,69,78,89
+France,Ligue 1,LOSC Lille,29,Hamza Igamane,Centre-Forward,02/11/2002 (23),€18.00m,2002,18000.0,82,67,66,91
+France,Ligue 1,LOSC Lille,9,Olivier Giroud,Centre-Forward,30/09/1986 (39),€900k,1986,900.0,63,49,63,56

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,US Orléans,1,Fei-Hong Faham,Goalkeeper,01/08/2001 (25),€300k,2001,300.0,55,44,36,50
+France,Ligue 3,US Orléans,40,Stéphan Moussima,Goalkeeper,24/04/1992 (34),-,1992,50.0,45,28,33,39
+France,Ligue 3,US Orléans,94,Matisse Morville,Goalkeeper,07/09/2005 (21),-,2005,109.0,48,28,37,38
+France,Ligue 3,US Orléans,27,Marius Lemaître,Centre-Back,27/11/2003 (22),€350k,2003,350.0,56,45,39,48
+France,Ligue 3,US Orléans,5,Mamadou Sylla,Centre-Back,28/06/1995 (31),€200k,1995,200.0,53,45,44,46
+France,Ligue 3,US Orléans,24,Ismaël Dramé,Centre-Back,27/05/2001 (25),€150k,2001,150.0,50,38,36,51
+France,Ligue 3,US Orléans,4,Enzo Balenga,Centre-Back,15/05/2003 (23),€25k,2003,25.0,40,30,30,34
+France,Ligue 3,US Orléans,17,Boubacar Diakhaby,Left-Back,26/04/2002 (24),€250k,2002,250.0,54,51,52,51
+France,Ligue 3,US Orléans,29,Johann Obiang,Left-Back,05/07/1993 (33),€150k,1993,150.0,51,47,45,40
+France,Ligue 3,US Orléans,3,Théo Ndicka,Left-Back,20/04/2000 (26),-,2000,127.0,50,43,45,43
+France,Ligue 3,US Orléans,12,Mathéo Guiheneuf,Right-Back,21/12/2006 (19),€250k,2006,250.0,52,48,51,54
+France,Ligue 3,US Orléans,23,Jad Koembo,Right-Back,21/01/2004 (22),€250k,2004,250.0,53,51,52,40
+France,Ligue 3,US Orléans,21,Lilian Raillot,Defensive Midfield,19/05/2004 (22),€300k,2004,300.0,54,45,47,59
+France,Ligue 3,US Orléans,14,Youness Aouladzian,Defensive Midfield,14/01/1998 (28),€150k,1998,150.0,51,41,47,48
+France,Ligue 3,US Orléans,6,Hugo Aubourg,Defensive Midfield,03/02/2003 (23),€100k,2003,100.0,48,38,59,50
+France,Ligue 3,US Orléans,8,Abou Ba,Defensive Midfield,29/07/1998 (28),€100k,1998,100.0,48,37,45,54
+France,Ligue 3,US Orléans,10,Guillaume Khous,Central Midfield,18/08/1992 (34),€150k,1992,150.0,51,47,52,48
+France,Ligue 3,US Orléans,7,Mamadou Diako,Attacking Midfield,27/10/2003 (22),€500k,2003,500.0,58,48,57,52
+France,Ligue 3,US Orléans,20,Belkacem Dali-Amar,Attacking Midfield,10/07/1998 (28),€200k,1998,200.0,53,47,60,41
+France,Ligue 3,US Orléans,11,Grégory Berthier,Attacking Midfield,11/11/1995 (30),€150k,1995,150.0,51,42,50,37
+France,Ligue 3,US Orléans,26,Adham Ribeiro,Attacking Midfield,26/09/2004 (21),€100k,2004,100.0,47,41,50,30
+France,Ligue 3,US Orléans,25,Idrissa Seydi,Centre-Forward,28/09/1998 (27),€350k,1998,350.0,56,44,52,56
+France,Ligue 3,US Orléans,9,Mondy Prunier,Centre-Forward,22/12/1999 (26),€300k,1999,300.0,55,48,49,52
+France,Ligue 3,US Orléans,19,Robin Legendre,Centre-Forward,03/04/2002 (24),€300k,2002,300.0,55,49,46,60

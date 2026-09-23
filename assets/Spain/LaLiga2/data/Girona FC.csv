@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,Girona FC,13,Paulo Gazzaniga,Goalkeeper,02/01/1992 (34),€1.80m,1992,1800.0,67,54,55,55
+Spain,LaLiga2,Girona FC,25,Vladyslav Krapyvtsov,Goalkeeper,25/06/2005 (21),€300k,2005,300.0,54,34,48,59
+Spain,LaLiga2,Girona FC,1,Sergi Puig,Goalkeeper,19/11/1998 (27),€50k,1998,50.0,44,31,37,48
+Spain,LaLiga2,Girona FC,2,Abdul Mumin,Centre-Back,06/06/1998 (28),€3.00m,1998,3000.0,70,51,53,75
+Spain,LaLiga2,Girona FC,16,Alejandro Francés,Centre-Back,01/08/2002 (24),€3.00m,2002,3000.0,70,58,63,81
+Spain,LaLiga2,Girona FC,5,David López,Centre-Back,09/10/1989 (36),€600k,1989,600.0,60,46,43,56
+Spain,LaLiga2,Girona FC,33,Mauro Furtado,Centre-Back,30/07/2008 (18),-,2008,86.0,45,29,30,45
+Spain,LaLiga2,Girona FC,38,Holmes Zamorano,Centre-Back,08/08/2009 (17),-,2009,75.0,44,33,38,32
+Spain,LaLiga2,Girona FC,11,Álex Moreno,Left-Back,08/06/1993 (33),€3.00m,1993,3000.0,71,66,65,70
+Spain,LaLiga2,Girona FC,4,Javier Boñar,Right-Back,03/06/2005 (21),€1.50m,2005,1500.0,64,65,56,67
+Spain,LaLiga2,Girona FC,3,Mateu Morey,Right-Back,02/03/2000 (26),€1.40m,2000,1400.0,65,71,66,64
+Spain,LaLiga2,Girona FC,8,Fran Beltrán,Central Midfield,03/02/1999 (27),€4.00m,1999,4000.0,72,55,81,57
+Spain,LaLiga2,Girona FC,30,Unai Hernández,Central Midfield,14/12/2004 (21),€2.20m,2004,2200.0,67,54,72,58
+Spain,LaLiga2,Girona FC,6,Donny van de Beek,Central Midfield,18/04/1997 (29),€1.80m,1997,1800.0,67,58,62,57
+Spain,LaLiga2,Girona FC,24,Izan González,Central Midfield,05/11/2004 (21),€1.00m,2004,1000.0,62,55,59,53
+Spain,LaLiga2,Girona FC,14,Iván Morante,Central Midfield,15/01/2001 (25),€900k,2001,900.0,62,61,69,55
+Spain,LaLiga2,Girona FC,29,Lass Kourouma,Central Midfield,30/03/2004 (22),€500k,2004,500.0,57,46,57,64
+Spain,LaLiga2,Girona FC,17,Bryan Gil,Left Winger,11/02/2001 (25),€8.00m,2001,8000.0,77,80,71,61
+Spain,LaLiga2,Girona FC,21,Jastin Garcia,Left Winger,15/01/2004 (22),€500k,2004,500.0,57,59,55,41
+Spain,LaLiga2,Girona FC,22,Yáser Asprilla,Right Winger,19/11/2003 (22),€14.00m,2003,14000.0,80,73,67,67
+Spain,LaLiga2,Girona FC,23,Carles Pérez,Right Winger,16/02/1998 (28),€1.80m,1998,1800.0,67,69,69,58
+Spain,LaLiga2,Girona FC,10,Portu,Right Winger,21/05/1992 (34),€1.20m,1992,1200.0,65,63,65,39
+Spain,LaLiga2,Girona FC,19,Vladyslav Vanat,Centre-Forward,04/01/2002 (24),€15.00m,2002,15000.0,81,66,78,82
+Spain,LaLiga2,Girona FC,9,Abel Ruiz,Centre-Forward,28/01/2000 (26),€2.00m,2000,2000.0,67,57,57,58
+Spain,LaLiga2,Girona FC,7,Cristhian Stuani,Centre-Forward,12/10/1986 (39),€700k,1986,700.0,62,43,60,60
+Spain,LaLiga2,Girona FC,15,Oleksandr Pyshchur,Centre-Forward,24/01/2005 (21),€350k,2005,350.0,55,42,48,52

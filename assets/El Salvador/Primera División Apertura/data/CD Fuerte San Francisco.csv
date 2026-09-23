@@ -1,0 +1,38 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,25,Tony Ismael,Goalkeeper,06/03/2003 (23),€100k,2003,100.0,48,33,41,55
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,22,Héctor Carvajal,Goalkeeper,18/04/1991 (35),€50k,1991,50.0,45,26,42,40
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,34,Jonathan García,Goalkeeper,06/02/2006 (20),-,2006,101.0,47,21,36,41
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,4,Walter Guevara,Centre-Back,13/11/1992 (33),€75k,1992,75.0,47,40,29,49
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,3,Edwin Córdova,Centre-Back,25/03/2001 (25),€50k,2001,50.0,44,38,30,37
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,13,Eduardo Chávez,Centre-Back,16/10/2004 (21),€50k,2004,50.0,43,34,43,49
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,32,Nelson Murcia,Centre-Back,21/05/2006 (20),€50k,2006,50.0,42,35,28,36
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,15,Giovanni Ávila,Centre-Back,21/03/2000 (26),€25k,2000,25.0,40,26,35,37
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,5,Vinicius Santana,Centre-Back,25/04/1999 (27),-,1999,77.0,47,21,35,48
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,19,Alexis Renderos,Left-Back,01/06/1998 (28),€125k,1998,125.0,50,43,47,40
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,17,Emerson Mancía,Left-Back,08/10/2000 (25),€100k,2000,100.0,48,52,49,42
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,12,Kevin Oviedo,Left-Back,18/05/1998 (28),€75k,1998,75.0,47,50,41,39
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,24,Junior Álvarez,Left-Back,26/06/2006 (20),-,2006,78.0,45,46,46,54
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,20,Juan Ángel Benítez,Right-Back,30/05/1998 (28),€100k,1998,100.0,48,56,46,34
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,2,Xavi Rivas,Right-Back,16/11/2000 (25),-,2000,88.0,47,48,43,36
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,6,Francisco Escobar,Defensive Midfield,05/07/1996 (30),€125k,1996,125.0,50,38,51,50
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,-,Ronald Torres,Midfielder,02/05/2009 (17),-,2009,87.0,45,40,41,43
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,28,Jonathan Matus,Midfielder,24/02/2006 (20),-,2006,109.0,47,44,36,35
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,29,Jeffrey Benítez,Midfielder,24/07/2005 (21),-,2005,70.0,45,44,40,45
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,30,Julio García,Midfielder,09/03/2005 (21),-,2005,115.0,48,41,52,35
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,31,Alejandro Guevara,Central Midfield,11/12/2006 (19),€75k,2006,75.0,45,36,49,35
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,14,Wilson Rugama,Central Midfield,19/01/1990 (36),€50k,1990,50.0,45,41,50,42
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,33,Adriel Sorto,Central Midfield,12/01/2006 (20),€25k,2006,25.0,39,38,42,39
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,8,Jordy Bonilla,Right Midfield,01/01/1996 (30),€100k,1996,100.0,48,41,49,42
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,27,Fernando Clavel,Left Midfield,28/09/1999 (26),€50k,1999,50.0,44,49,50,35
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,10,Ángel Caicedo,Attacking Midfield,19/08/1999 (27),€200k,1999,200.0,52,38,54,41
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,16,Michael Rodríguez,Attacking Midfield,27/01/2000 (26),€150k,2000,150.0,51,48,50,41
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,-,Yershon Flores,Attacking Midfield,(-),-,False,70.0,47,37,56,33
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,-,Allan Ocón,Left Winger,20/02/2002 (24),€50k,2002,50.0,44,49,51,36
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,7,Ronald Aparicio,Left Winger,12/09/2001 (25),€50k,2001,50.0,44,32,41,33
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,35,Antony Peña,Right Winger,20/09/2006 (20),€25k,2006,25.0,39,53,31,32
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,9,Joshua Gallardo,Centre-Forward,16/01/2003 (23),€275k,2003,275.0,54,56,52,56
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,26,Carlos Martínez,Centre-Forward,23/06/2003 (23),€200k,2003,200.0,52,44,52,47
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,21,Carlos Salazar,Centre-Forward,19/05/1996 (30),€150k,1996,150.0,51,44,48,44
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,23,Óscar Molina,Striker,08/04/1997 (29),€75k,1997,75.0,47,47,44,52
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,11,Jonathan Ramos,Striker,10/12/2002 (23),€25k,2002,25.0,40,31,40,29
+El Salvador,Primera División Apertura,CD Fuerte San Francisco,-,Anderson Salmerón,Striker,(-),-,False,23.0,41,38,40,39

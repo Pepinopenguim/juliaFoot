@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Ascenso,Deportes Copiapó,22,Nicolás Temperini,Goalkeeper,09/02/1995 (31),€300k,1995,300.0,55,38,45,59
+Chile,Liga de Ascenso,Deportes Copiapó,1,Richard Leyton,Goalkeeper,25/01/1987 (39),€25k,1987,25.0,41,25,36,25
+Chile,Liga de Ascenso,Deportes Copiapó,12,Benjamín Arce,Goalkeeper,18/08/2006 (20),-,2006,79.0,45,25,34,38
+Chile,Liga de Ascenso,Deportes Copiapó,17,Nozomi Kimura,Centre-Back,23/01/1997 (29),€200k,1997,200.0,53,37,34,49
+Chile,Liga de Ascenso,Deportes Copiapó,29,Salvador Sánchez,Centre-Back,31/07/1995 (31),€200k,1995,200.0,53,42,42,59
+Chile,Liga de Ascenso,Deportes Copiapó,3,Nicolás Suárez,Centre-Back,31/07/2005 (21),€150k,2005,150.0,49,32,34,51
+Chile,Liga de Ascenso,Deportes Copiapó,13,Diego Opazo,Centre-Back,02/02/1991 (35),€75k,1991,75.0,47,28,42,40
+Chile,Liga de Ascenso,Deportes Copiapó,5,Fabián Torres,Centre-Back,27/04/1989 (37),€50k,1989,50.0,45,33,28,40
+Chile,Liga de Ascenso,Deportes Copiapó,15,John Santander,Left-Back,15/05/1994 (32),€200k,1994,200.0,53,61,43,48
+Chile,Liga de Ascenso,Deportes Copiapó,4,Agustín Ortiz,Right-Back,30/01/1999 (27),€300k,1999,300.0,55,48,36,43
+Chile,Liga de Ascenso,Deportes Copiapó,20,Marcelo Filla,Right-Back,14/02/1998 (28),€250k,1998,250.0,54,42,48,45
+Chile,Liga de Ascenso,Deportes Copiapó,8,Axl Ríos,Defensive Midfield,11/07/1999 (27),€350k,1999,350.0,56,41,56,56
+Chile,Liga de Ascenso,Deportes Copiapó,26,Gastón Pérez,Defensive Midfield,19/10/1999 (26),€300k,1999,300.0,55,39,42,50
+Chile,Liga de Ascenso,Deportes Copiapó,6,Claudio Zamorano,Defensive Midfield,25/08/1998 (28),€275k,1998,275.0,55,39,47,57
+Chile,Liga de Ascenso,Deportes Copiapó,10,Iván Ledezma,Central Midfield,19/07/1995 (31),€325k,1995,325.0,56,42,56,55
+Chile,Liga de Ascenso,Deportes Copiapó,21,Enzo Fernández,Central Midfield,26/03/2002 (24),€250k,2002,250.0,54,50,42,53
+Chile,Liga de Ascenso,Deportes Copiapó,16,Sebastián Espinoza,Central Midfield,19/07/2004 (22),€150k,2004,150.0,50,38,52,45
+Chile,Liga de Ascenso,Deportes Copiapó,11,Jorge Ortiz,Attacking Midfield,23/01/2004 (22),€125k,2004,125.0,49,34,59,43
+Chile,Liga de Ascenso,Deportes Copiapó,18,John Valladares Moya,Left Winger,03/09/2003 (23),€200k,2003,200.0,52,54,52,39
+Chile,Liga de Ascenso,Deportes Copiapó,28,Francisco Espoz,Left Winger,24/02/2006 (20),€100k,2006,100.0,47,51,48,41
+Chile,Liga de Ascenso,Deportes Copiapó,19,Carlos Soza,Left Winger,19/09/1989 (37),€50k,1989,50.0,45,48,41,33
+Chile,Liga de Ascenso,Deportes Copiapó,31,Ignacio Fuenzalida,Right Winger,07/08/2002 (24),€175k,2002,175.0,51,62,45,38
+Chile,Liga de Ascenso,Deportes Copiapó,7,Carlos Ross,Right Winger,23/11/1990 (35),€125k,1990,125.0,50,50,52,34
+Chile,Liga de Ascenso,Deportes Copiapó,23,Maximiliano Rojas,Right Winger,08/08/2007 (19),€100k,2007,100.0,46,53,46,46
+Chile,Liga de Ascenso,Deportes Copiapó,14,Damián Sáez,Right Winger,29/08/2001 (25),€75k,2001,75.0,46,50,49,34
+Chile,Liga de Ascenso,Deportes Copiapó,9,Lautaro Palacios,Centre-Forward,29/05/1995 (31),€300k,1995,300.0,55,44,44,58
+Chile,Liga de Ascenso,Deportes Copiapó,27,Manuel López,Centre-Forward,30/11/1995 (30),€150k,1995,150.0,51,42,45,52
+Chile,Liga de Ascenso,Deportes Copiapó,24,Rodrigo Orellana,Centre-Forward,07/08/2004 (22),€75k,2004,75.0,46,38,33,35

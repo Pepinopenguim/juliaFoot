@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Apertura,UNAM Pumas,1,Keylor Navas,Goalkeeper,15/12/1986 (39),€750k,1986,750.0,62,46,45,57
+Mexico,Liga MX Apertura,UNAM Pumas,35,Pablo Lara,Goalkeeper,29/06/2005 (21),€450k,2005,450.0,56,34,49,54
+Mexico,Liga MX Apertura,UNAM Pumas,32,Miguel Paul,Goalkeeper,13/10/2003 (22),-,2003,89.0,47,39,40,50
+Mexico,Liga MX Apertura,UNAM Pumas,6,Nathan Silva,Centre-Back,06/05/1997 (29),€4.00m,1997,4000.0,72,49,59,68
+Mexico,Liga MX Apertura,UNAM Pumas,5,Rubén Duarte,Centre-Back,18/10/1995 (30),€2.30m,1995,2300.0,69,50,58,73
+Mexico,Liga MX Apertura,UNAM Pumas,34,Ángel Azuaje,Centre-Back,25/09/2004 (21),€800k,2004,800.0,61,55,49,78
+Mexico,Liga MX Apertura,UNAM Pumas,24,Tony Leone,Centre-Back,28/04/2004 (22),€350k,2004,350.0,55,41,38,55
+Mexico,Liga MX Apertura,UNAM Pumas,77,Álvaro Angulo,Left-Back,06/03/1997 (29),€2.80m,1997,2800.0,70,69,59,61
+Mexico,Liga MX Apertura,UNAM Pumas,12,Cristian Calderón,Left-Back,24/05/1997 (29),€1.50m,1997,1500.0,66,68,67,52
+Mexico,Liga MX Apertura,UNAM Pumas,7,Rodrigo López,Right-Back,12/11/2001 (24),€3.50m,2001,3500.0,71,65,68,56
+Mexico,Liga MX Apertura,UNAM Pumas,2,Pablo Bennevendo,Right-Back,03/01/2000 (26),€3.00m,2000,3000.0,70,69,66,51
+Mexico,Liga MX Apertura,UNAM Pumas,19,Jesús Rivas,Right-Back,29/10/2002 (23),€2.00m,2002,2000.0,67,76,50,53
+Mexico,Liga MX Apertura,UNAM Pumas,13,Pablo Monroy,Right-Back,22/07/2002 (24),€1.00m,2002,1000.0,62,56,59,46
+Mexico,Liga MX Apertura,UNAM Pumas,20,Santiago Trigos,Defensive Midfield,22/01/2002 (24),€1.20m,2002,1200.0,64,45,62,75
+Mexico,Liga MX Apertura,UNAM Pumas,18,Víctor Arteaga,Defensive Midfield,26/02/2004 (22),€500k,2004,500.0,57,58,53,55
+Mexico,Liga MX Apertura,UNAM Pumas,45,Pedro Vite,Central Midfield,09/03/2002 (24),€6.00m,2002,6000.0,75,63,69,65
+Mexico,Liga MX Apertura,UNAM Pumas,8,Adalberto Carrasquilla,Central Midfield,28/11/1998 (27),€4.00m,1998,4000.0,72,73,74,52
+Mexico,Liga MX Apertura,UNAM Pumas,17,Sebastián Córdova,Attacking Midfield,12/06/1997 (29),€3.00m,1997,3000.0,70,57,73,57
+Mexico,Liga MX Apertura,UNAM Pumas,15,Israel Luna,Attacking Midfield,23/03/2002 (24),€750k,2002,750.0,61,64,66,58
+Mexico,Liga MX Apertura,UNAM Pumas,26,Ángel Rico,Attacking Midfield,12/01/2005 (21),€600k,2005,600.0,58,52,60,48
+Mexico,Liga MX Apertura,UNAM Pumas,10,César Huerta,Left Winger,03/12/2000 (25),€3.50m,2000,3500.0,71,75,70,60
+Mexico,Liga MX Apertura,UNAM Pumas,14,Luciano Herrera,Left Winger,31/05/1996 (30),€1.00m,1996,1000.0,63,75,66,45
+Mexico,Liga MX Apertura,UNAM Pumas,21,Uriel Antuna,Right Winger,21/08/1997 (29),€2.80m,1997,2800.0,70,61,70,57
+Mexico,Liga MX Apertura,UNAM Pumas,22,Alan Medina,Right Winger,19/08/1997 (29),€1.50m,1997,1500.0,66,62,62,55
+Mexico,Liga MX Apertura,UNAM Pumas,31,Robert Morales,Centre-Forward,17/03/1999 (27),€5.50m,1999,5500.0,74,59,58,72
+Mexico,Liga MX Apertura,UNAM Pumas,23,Juninho,Centre-Forward,21/11/1996 (29),€4.00m,1996,4000.0,72,60,68,66
+Mexico,Liga MX Apertura,UNAM Pumas,11,José Juan Macías,Centre-Forward,22/09/1999 (27),€1.00m,1999,1000.0,63,50,55,61
+Mexico,Liga MX Apertura,UNAM Pumas,30,Santiago López,Centre-Forward,10/06/2005 (21),€75k,2005,75.0,45,37,46,46

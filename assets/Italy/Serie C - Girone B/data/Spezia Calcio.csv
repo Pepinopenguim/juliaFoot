@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone B,Spezia Calcio,1,Alessandro Micai,Goalkeeper,24/07/1993 (33),€200k,1993,200.0,53,27,42,47
+Italy,Serie C - Girone B,Spezia Calcio,22,Giuseppe Ciocci,Goalkeeper,24/01/2002 (24),€100k,2002,100.0,48,28,35,47
+Italy,Serie C - Girone B,Spezia Calcio,12,Tommaso Altemura,Goalkeeper,03/04/2009 (17),-,2009,86.0,45,27,36,44
+Italy,Serie C - Girone B,Spezia Calcio,37,Ales Mateju,Centre-Back,03/06/1996 (30),€500k,1996,500.0,59,55,41,61
+Italy,Serie C - Girone B,Spezia Calcio,55,Jonathan Spedalieri,Centre-Back,26/01/2002 (24),€325k,2002,325.0,55,48,50,59
+Italy,Serie C - Girone B,Spezia Calcio,65,Simone Giorgeschi,Centre-Back,28/06/2004 (22),€175k,2004,175.0,51,37,44,57
+Italy,Serie C - Girone B,Spezia Calcio,6,Riccardo Sganzerla,Centre-Back,31/07/2002 (24),€150k,2002,150.0,50,44,31,52
+Italy,Serie C - Girone B,Spezia Calcio,23,Sergio Kalaj,Centre-Back,28/01/2000 (26),€150k,2000,150.0,51,49,46,53
+Italy,Serie C - Girone B,Spezia Calcio,13,Motiejus Šapola,Centre-Back,19/04/2006 (20),€100k,2006,100.0,47,35,38,49
+Italy,Serie C - Girone B,Spezia Calcio,44,Mattia Benvenuto,Centre-Back,18/10/2005 (20),€75k,2005,75.0,45,35,34,37
+Italy,Serie C - Girone B,Spezia Calcio,72,Samuele Capolupo,Left-Back,08/04/2006 (20),€250k,2006,250.0,52,56,47,40
+Italy,Serie C - Girone B,Spezia Calcio,3,Damiano Cancellieri,Left-Back,28/03/2001 (25),€150k,2001,150.0,50,53,49,40
+Italy,Serie C - Girone B,Spezia Calcio,31,Jérémy Oyono,Right-Back,12/04/2001 (25),€250k,2001,250.0,54,54,45,51
+Italy,Serie C - Girone B,Spezia Calcio,14,Galo Capomaggio,Defensive Midfield,25/02/1997 (29),€450k,1997,450.0,58,42,50,60
+Italy,Serie C - Girone B,Spezia Calcio,5,Joselito,Defensive Midfield,09/02/2004 (22),€100k,2004,100.0,47,38,46,58
+Italy,Serie C - Girone B,Spezia Calcio,8,Aldo Florenzi,Central Midfield,02/04/2002 (24),€800k,2002,800.0,61,59,63,62
+Italy,Serie C - Girone B,Spezia Calcio,20,Simone Bastoni,Central Midfield,05/11/1996 (29),€500k,1996,500.0,59,39,54,57
+Italy,Serie C - Girone B,Spezia Calcio,10,Kaleb Jiménez,Central Midfield,18/10/2002 (23),€450k,2002,450.0,57,51,60,49
+Italy,Serie C - Girone B,Spezia Calcio,21,Pietro Candelari,Central Midfield,21/01/2005 (21),€450k,2005,450.0,56,42,54,51
+Italy,Serie C - Girone B,Spezia Calcio,70,Kevin Bright,Central Midfield,28/02/2003 (23),€325k,2003,325.0,55,41,58,51
+Italy,Serie C - Girone B,Spezia Calcio,24,Carmelo Limonelli,Attacking Midfield,24/02/2003 (23),€175k,2003,175.0,51,44,50,40
+Italy,Serie C - Girone B,Spezia Calcio,11,Alessandro Cardinali,Left Winger,02/03/2006 (20),€500k,2006,500.0,57,70,52,41
+Italy,Serie C - Girone B,Spezia Calcio,34,Kevin Cannavò,Left Winger,09/02/2000 (26),€450k,2000,450.0,58,65,60,50
+Italy,Serie C - Girone B,Spezia Calcio,77,Mert Durmush,Right Winger,25/10/2005 (20),€200k,2005,200.0,51,50,47,33
+Italy,Serie C - Girone B,Spezia Calcio,97,Denis Cazzadori,Second Striker,16/03/2004 (22),€375k,2004,375.0,56,61,53,44
+Italy,Serie C - Girone B,Spezia Calcio,28,Massimo Zilli,Centre-Forward,17/07/2002 (24),€750k,2002,750.0,61,73,60,51
+Italy,Serie C - Girone B,Spezia Calcio,7,Giuseppe Di Serio,Centre-Forward,20/07/2001 (25),€500k,2001,500.0,58,52,61,58
+Italy,Serie C - Girone B,Spezia Calcio,9,Simone Mazzocchi,Centre-Forward,17/08/1998 (28),€375k,1998,375.0,57,52,50,58
+Italy,Serie C - Girone B,Spezia Calcio,90,Riccardo Fontanarosa,Centre-Forward,24/07/2006 (20),€100k,2006,100.0,47,30,45,45

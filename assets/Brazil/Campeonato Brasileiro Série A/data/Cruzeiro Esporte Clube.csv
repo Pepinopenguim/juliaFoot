@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,41,Léo Aragão,Goalkeeper,19/04/2002 (24),€800k,2002,800.0,61,38,38,63
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,81,Otávio,Goalkeeper,27/12/2005 (20),€500k,2005,500.0,57,27,50,55
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,1,Cássio,Goalkeeper,06/06/1987 (39),€250k,1987,250.0,55,37,43,46
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,15,Fabrício Bruno,Centre-Back,12/02/1996 (30),€12.00m,1996,12000.0,80,66,71,85
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,34,Jonathan Jesus,Centre-Back,27/05/2004 (22),€8.00m,2004,8000.0,76,60,59,73
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,43,João Marcelo,Centre-Back,13/06/2000 (26),€3.00m,2000,3000.0,70,59,54,79
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,25,Lucas Villalba,Centre-Back,19/08/1994 (32),€1.70m,1994,1700.0,67,44,63,71
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,27,Gabriel Rojas,Left-Back,22/06/1997 (29),€4.00m,1997,4000.0,72,65,57,63
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,6,Matías Viña,Left-Back,09/11/1997 (28),€2.50m,1997,2500.0,69,59,71,52
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,12,William,Right-Back,03/04/1995 (31),€3.00m,1995,3000.0,71,59,52,58
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,2,Kauã Moraes,Right-Back,29/09/2006 (19),€2.00m,2006,2000.0,66,66,63,62
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,23,Fagner,Right-Back,11/06/1989 (37),€200k,1989,200.0,53,50,59,40
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,5,Zé Lucas,Defensive Midfield,23/03/2008 (18),€8.00m,2008,8000.0,74,56,70,70
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,29,Lucas Romero,Defensive Midfield,18/04/1994 (32),€2.50m,1994,2500.0,69,59,60,60
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,16,Lucas Silva,Defensive Midfield,16/02/1993 (33),€450k,1993,450.0,58,37,44,59
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,8,Gerson,Central Midfield,20/05/1997 (29),€18.00m,1997,18000.0,83,82,72,72
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,7,Matheus Henrique,Central Midfield,19/12/1997 (28),€4.50m,1997,4500.0,73,62,72,53
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,-,Fabrizio Peralta,Central Midfield,02/08/2002 (24),€800k,2002,800.0,61,53,66,62
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,10,Matheus Pereira,Attacking Midfield,05/05/1996 (30),€14.00m,1996,14000.0,81,64,91,58
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,38,Felipe Morais,Attacking Midfield,29/08/2008 (18),-,2008,96.0,45,40,40,31
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,17,Luis Sinisterra,Left Winger,17/06/1999 (27),€11.00m,1999,11000.0,79,83,83,58
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,20,Wesley,Left Winger,05/03/2005 (21),€4.00m,2005,4000.0,71,74,75,55
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,70,Kaique Kenji,Left Winger,29/01/2006 (20),€3.00m,2006,3000.0,68,70,57,52
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,94,Wanderson,Left Winger,07/10/1994 (31),€3.00m,1994,3000.0,71,76,74,59
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,9,Bruno Rodrigues,Left Winger,07/03/1997 (29),€1.20m,1997,1200.0,64,67,65,43
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,99,Keny Arroyo,Right Winger,14/02/2006 (20),€10.00m,2006,10000.0,77,71,69,58
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,77,Gabriel Pec,Right Winger,11/02/2001 (25),€7.00m,2001,7000.0,76,69,68,57
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,11,Marquinhos,Right Winger,07/04/2003 (23),€2.50m,2003,2500.0,68,78,63,56
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,67,João Costa,Right Winger,28/03/2005 (21),€2.50m,2005,2500.0,68,69,63,46
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,19,Kaio Jorge,Centre-Forward,24/01/2002 (24),€25.00m,2002,25000.0,85,68,78,83
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,97,Luciano Rodríguez,Centre-Forward,16/07/2003 (23),€9.00m,2003,9000.0,77,65,84,72
+Brazil,Campeonato Brasileiro Série A,Cruzeiro Esporte Clube,22,Néiser Villarreal,Centre-Forward,24/04/2005 (21),€4.00m,2005,4000.0,71,57,53,68

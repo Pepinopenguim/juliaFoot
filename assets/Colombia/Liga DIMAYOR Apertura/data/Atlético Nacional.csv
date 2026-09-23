@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,25,Luis Marquinez,Goalkeeper,10/04/2003 (23),€300k,2003,300.0,55,41,37,45
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,34,Franco Armani,Goalkeeper,16/10/1986 (39),€200k,1986,200.0,54,35,49,54
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,-,Andrés Reyes,Centre-Back,08/09/1999 (27),€800k,1999,800.0,61,57,54,61
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,3,Néider Parra,Centre-Back,30/04/2005 (21),€800k,2005,800.0,60,49,48,62
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,4,César Haydar,Centre-Back,31/03/2001 (25),€550k,2001,550.0,59,46,50,64
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,16,William Tesillo,Centre-Back,02/02/1990 (36),€200k,1990,200.0,53,44,46,42
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,33,Samuel Velásquez,Left-Back,29/05/2003 (23),€650k,2003,650.0,60,57,44,58
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,20,Milton Casco,Left-Back,11/04/1988 (38),€75k,1988,75.0,47,36,46,39
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,6,Andrés Felipe Román,Right-Back,05/10/1995 (30),€800k,1995,800.0,62,58,58,51
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,27,Yeicar Perlaza,Right-Back,24/01/2003 (23),€300k,2003,300.0,55,60,63,49
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,21,Jorman Campuzano,Defensive Midfield,30/04/1996 (30),€1.50m,1996,1500.0,66,51,67,64
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,8,Matheus Uribe,Defensive Midfield,21/03/1991 (35),€400k,1991,400.0,58,51,50,53
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,26,Elkin Rivero,Defensive Midfield,27/02/2006 (20),€250k,2006,250.0,52,43,46,47
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,80,Juan Zapata,Central Midfield,19/05/2000 (26),€900k,2000,900.0,62,53,63,49
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,-,Felipe Marín,Central Midfield,02/04/2007 (19),€200k,2007,200.0,50,28,50,43
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,19,Juan Rengifo,Attacking Midfield,02/04/2005 (21),€5.00m,2005,5000.0,72,72,78,49
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,-,Elías Cabrera,Attacking Midfield,25/02/2003 (23),€1.80m,2003,1800.0,66,67,73,54
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,23,James Rodríguez,Attacking Midfield,12/07/1991 (35),€1.50m,1991,1500.0,66,55,68,59
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,10,Edwin Cardona,Attacking Midfield,08/12/1992 (33),€450k,1992,450.0,58,46,52,46
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,29,Andrés Sarmiento,Left Winger,15/01/1998 (28),€800k,1998,800.0,61,54,56,44
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,30,Kevin Parra,Left Winger,22/02/2003 (23),€800k,2003,800.0,61,68,70,53
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,7,Marlos Moreno,Left Winger,20/09/1996 (30),€700k,1996,700.0,61,67,68,32
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,-,Ian Poveda,Right Winger,09/02/2000 (26),€1.20m,2000,1200.0,64,63,65,46
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,13,Nicolás Rodríguez,Right Winger,25/04/2004 (22),€900k,2004,900.0,61,63,44,52
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,17,Cristian Arango,Centre-Forward,09/03/1995 (31),€1.80m,1995,1800.0,67,52,57,62
+Colombia,Liga DIMAYOR Apertura,Atlético Nacional,9,Alfredo Morelos,Centre-Forward,21/06/1996 (30),€1.50m,1996,1500.0,66,47,53,67

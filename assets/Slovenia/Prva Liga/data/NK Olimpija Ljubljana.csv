@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovenia,Prva Liga,NK Olimpija Ljubljana,26,Matevz Vidovsek,Goalkeeper,30/10/1999 (26),€1.00m,1999,1000.0,63,42,47,62
+Slovenia,Prva Liga,NK Olimpija Ljubljana,22,Denis Pintol,Goalkeeper,07/02/2000 (26),€100k,2000,100.0,48,35,45,38
+Slovenia,Prva Liga,NK Olimpija Ljubljana,-,Luka Bele,Goalkeeper,01/01/2007 (19),-,2007,58.0,43,33,42,38
+Slovenia,Prva Liga,NK Olimpija Ljubljana,4,Veljko Jelenkovic,Centre-Back,05/06/2003 (23),€500k,2003,500.0,58,41,37,53
+Slovenia,Prva Liga,NK Olimpija Ljubljana,30,Jan Gorenc,Centre-Back,26/07/1999 (27),€300k,1999,300.0,55,35,51,52
+Slovenia,Prva Liga,NK Olimpija Ljubljana,23,Davit Kobouri,Centre-Back,24/01/1998 (28),€250k,1998,250.0,54,44,42,57
+Slovenia,Prva Liga,NK Olimpija Ljubljana,15,Marko Ristic,Centre-Back,01/11/2004 (21),€200k,2004,200.0,52,36,45,43
+Slovenia,Prva Liga,NK Olimpija Ljubljana,-,Artur Vinicius,Centre-Back,11/09/2007 (19),-,2007,70.0,44,31,23,56
+Slovenia,Prva Liga,NK Olimpija Ljubljana,54,Jan Jurgec,Centre-Back,13/03/2007 (19),-,2007,84.0,45,26,36,42
+Slovenia,Prva Liga,NK Olimpija Ljubljana,3,Jost Urbancic,Left-Back,12/04/2001 (25),€500k,2001,500.0,58,67,58,45
+Slovenia,Prva Liga,NK Olimpija Ljubljana,33,Jordi Govea,Left-Back,09/03/1999 (27),€100k,1999,100.0,48,52,44,41
+Slovenia,Prva Liga,NK Olimpija Ljubljana,28,Diga,Right-Back,30/03/1998 (28),€600k,1998,600.0,60,61,65,48
+Slovenia,Prva Liga,NK Olimpija Ljubljana,14,Kristjan Bendra,Right-Back,30/01/2006 (20),€300k,2006,300.0,53,49,48,45
+Slovenia,Prva Liga,NK Olimpija Ljubljana,34,Agustín Doffo,Defensive Midfield,25/05/1995 (31),€400k,1995,400.0,57,43,52,53
+Slovenia,Prva Liga,NK Olimpija Ljubljana,6,Luis Perea,Defensive Midfield,25/08/1997 (29),€250k,1997,250.0,54,38,41,51
+Slovenia,Prva Liga,NK Olimpija Ljubljana,90,Robert Miskovic,Central Midfield,20/10/1999 (26),€400k,1999,400.0,57,54,56,52
+Slovenia,Prva Liga,NK Olimpija Ljubljana,9,Dino Kojic,Attacking Midfield,04/04/2005 (21),€1.00m,2005,1000.0,62,44,73,54
+Slovenia,Prva Liga,NK Olimpija Ljubljana,8,Bruno Lourenço,Attacking Midfield,02/02/1998 (28),€400k,1998,400.0,57,52,63,45
+Slovenia,Prva Liga,NK Olimpija Ljubljana,58,Job Brecelj,Attacking Midfield,18/03/2007 (19),-,2007,98.0,46,49,39,35
+Slovenia,Prva Liga,NK Olimpija Ljubljana,-,Xande,Left Winger,24/04/2001 (25),€600k,2001,600.0,59,59,62,43
+Slovenia,Prva Liga,NK Olimpija Ljubljana,99,Antonio Marin,Left Winger,09/01/2001 (25),€500k,2001,500.0,58,60,51,49
+Slovenia,Prva Liga,NK Olimpija Ljubljana,20,Nemanja Motika,Left Winger,20/03/2003 (23),€400k,2003,400.0,56,60,49,45
+Slovenia,Prva Liga,NK Olimpija Ljubljana,18,Marko Brest,Left Winger,10/05/2002 (24),€300k,2002,300.0,55,64,54,45
+Slovenia,Prva Liga,NK Olimpija Ljubljana,10,Dimitar Mitrovski,Right Winger,28/01/1999 (27),€1.20m,1999,1200.0,64,66,59,49
+Slovenia,Prva Liga,NK Olimpija Ljubljana,79,Yayah Kallon,Right Winger,30/06/2001 (25),€400k,2001,400.0,57,59,53,49
+Slovenia,Prva Liga,NK Olimpija Ljubljana,19,Indrit Tuci,Centre-Forward,14/09/2000 (26),€600k,2000,600.0,59,49,44,55
+Slovenia,Prva Liga,NK Olimpija Ljubljana,17,Marvin Cuni,Centre-Forward,10/07/2001 (25),€500k,2001,500.0,58,54,44,63
+Slovenia,Prva Liga,NK Olimpija Ljubljana,24,Alex Tamm,Centre-Forward,24/07/2001 (25),€350k,2001,350.0,56,54,55,52
+Slovenia,Prva Liga,NK Olimpija Ljubljana,11,Federico Rose,Centre-Forward,07/08/2004 (22),€250k,2004,250.0,53,39,43,45

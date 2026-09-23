@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Portugal,Liga Portugal,Sporting CP,1,Rui Silva,Goalkeeper,07/02/1994 (32),€7.00m,1994,7000.0,77,52,66,80
+Portugal,Liga Portugal,Sporting CP,30,Kaique Pereira,Goalkeeper,16/04/2003 (23),€2.00m,2003,2000.0,67,49,61,63
+Portugal,Liga Portugal,Sporting CP,41,Diego Callai,Goalkeeper,18/07/2004 (22),€1.50m,2004,1500.0,65,38,48,53
+Portugal,Liga Portugal,Sporting CP,25,Gonçalo Inácio,Centre-Back,25/08/2001 (25),€40.00m,2001,40000.0,88,55,75,98
+Portugal,Liga Portugal,Sporting CP,6,Zeno Debast,Centre-Back,24/10/2003 (22),€28.00m,2003,28000.0,85,73,70,81
+Portugal,Liga Portugal,Sporting CP,72,Eduardo Quaresma,Centre-Back,02/03/2002 (24),€17.00m,2002,17000.0,82,58,61,78
+Portugal,Liga Portugal,Sporting CP,55,Ibrahima Ba,Centre-Back,26/05/2005 (21),€12.00m,2005,12000.0,78,59,60,79
+Portugal,Liga Portugal,Sporting CP,20,Maxi Araújo,Left-Back,15/02/2000 (26),€40.00m,2000,40000.0,88,84,70,68
+Portugal,Liga Portugal,Sporting CP,18,Moncef Zekri,Left-Back,20/09/2008 (18),€4.00m,2008,4000.0,69,76,61,53
+Portugal,Liga Portugal,Sporting CP,11,Nuno Santos,Left-Back,13/02/1995 (31),€3.00m,1995,3000.0,71,74,52,65
+Portugal,Liga Portugal,Sporting CP,50,Rodrigo Dias,Left-Back,12/07/2005 (21),€1.30m,2005,1300.0,63,65,48,55
+Portugal,Liga Portugal,Sporting CP,22,Iván Fresneda,Right-Back,28/09/2004 (21),€15.00m,2004,15000.0,80,76,83,75
+Portugal,Liga Portugal,Sporting CP,13,Georgios Vagiannidis,Right-Back,12/09/2001 (25),€8.00m,2001,8000.0,77,79,76,71
+Portugal,Liga Portugal,Sporting CP,70,Salvador Blopa,Right-Back,13/06/2007 (19),€2.50m,2007,2500.0,67,60,57,63
+Portugal,Liga Portugal,Sporting CP,5,Sergi Altimira,Defensive Midfield,25/08/2001 (25),€20.00m,2001,20000.0,83,65,82,93
+Portugal,Liga Portugal,Sporting CP,4,Silas Andersen,Defensive Midfield,13/06/2004 (22),€7.00m,2004,7000.0,75,48,75,73
+Portugal,Liga Portugal,Sporting CP,77,Issa Doumbia,Central Midfield,16/10/2003 (22),€20.00m,2003,20000.0,83,66,74,71
+Portugal,Liga Portugal,Sporting CP,8,João Simões,Central Midfield,06/01/2007 (19),€15.00m,2007,15000.0,79,62,75,70
+Portugal,Liga Portugal,Sporting CP,21,Pedro Lima,Central Midfield,27/03/2003 (23),€3.00m,2003,3000.0,70,52,74,57
+Portugal,Liga Portugal,Sporting CP,52,Sotiris Alexandropoulos,Central Midfield,26/11/2001 (24),€1.20m,2001,1200.0,64,51,66,56
+Portugal,Liga Portugal,Sporting CP,17,Rodrigo Zalazar,Attacking Midfield,12/08/1999 (27),€30.00m,1999,30000.0,86,76,80,64
+Portugal,Liga Portugal,Sporting CP,19,Nestory Irankunda,Left Winger,09/02/2006 (20),€10.00m,2006,10000.0,77,74,76,65
+Portugal,Liga Portugal,Sporting CP,58,Flávio Gonçalves,Left Winger,30/05/2007 (19),€2.20m,2007,2200.0,66,66,69,53
+Portugal,Liga Portugal,Sporting CP,28,Jesse Derry,Left Winger,30/06/2007 (19),€2.00m,2007,2000.0,65,72,53,46
+Portugal,Liga Portugal,Sporting CP,10,Geny Catamo,Right Winger,26/01/2001 (25),€25.00m,2001,25000.0,85,85,85,74
+Portugal,Liga Portugal,Sporting CP,31,Luís Guilherme,Right Winger,09/02/2006 (20),€12.00m,2006,12000.0,78,70,79,60
+Portugal,Liga Portugal,Sporting CP,97,Luis Suárez,Centre-Forward,02/12/1997 (28),€30.00m,1997,30000.0,86,79,74,84
+Portugal,Liga Portugal,Sporting CP,7,Fotis Ioannidis,Centre-Forward,10/01/2000 (26),€16.00m,2000,16000.0,82,74,73,82
+Portugal,Liga Portugal,Sporting CP,9,Rafael Nel,Centre-Forward,03/04/2005 (21),€4.00m,2005,4000.0,71,57,67,69

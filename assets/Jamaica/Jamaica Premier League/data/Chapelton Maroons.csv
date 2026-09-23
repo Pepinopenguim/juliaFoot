@@ -1,0 +1,45 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,André Davis,Goalkeeper,19/02/1994 (32),-,1994,68.0,46,31,32,48
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Marco Thompson,Goalkeeper,20/06/2006 (20),-,2006,127.0,48,33,46,40
+Jamaica,Jamaica Premier League,Chapelton Maroons,1,Riquelme Edwards,Goalkeeper,15/05/2006 (20),-,2006,128.0,48,30,34,48
+Jamaica,Jamaica Premier League,Chapelton Maroons,1,Juan López,Goalkeeper,05/08/2003 (23),-,2003,68.0,45,33,27,40
+Jamaica,Jamaica Premier League,Chapelton Maroons,32,Prince-Daniel Smith,Goalkeeper,14/08/2001 (25),-,2001,130.0,50,35,42,40
+Jamaica,Jamaica Premier League,Chapelton Maroons,40,Roje Williams,Goalkeeper,16/01/2001 (25),-,2001,57.0,45,32,38,41
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Jordon Britto,Defender,11/02/2002 (24),-,2002,95.0,48,34,40,49
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Thierry Mills,Defender,02/01/2005 (21),-,2005,109.0,48,43,44,53
+Jamaica,Jamaica Premier League,Chapelton Maroons,15,Demarion Harris,Defender,01/04/2006 (20),-,2006,70.0,44,31,29,35
+Jamaica,Jamaica Premier League,Chapelton Maroons,17,Carlton Brown,Defender,17/07/2006 (20),-,2006,115.0,47,26,40,42
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Josiah Trimmingham,Centre-Back,14/12/1996 (29),€100k,1996,100.0,48,40,37,52
+Jamaica,Jamaica Premier League,Chapelton Maroons,14,Osani Ricketts,Centre-Back,08/01/1993 (33),-,1993,121.0,50,40,41,49
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Kevin Graham,Centre-Back,10/07/1993 (33),-,1993,88.0,48,40,36,46
+Jamaica,Jamaica Premier League,Chapelton Maroons,5,Donhue Mitchell,Centre-Back,19/02/2004 (22),-,2004,61.0,44,35,35,48
+Jamaica,Jamaica Premier League,Chapelton Maroons,7,Ray Campbell,Centre-Back,19/08/1999 (27),-,1999,85.0,47,35,44,53
+Jamaica,Jamaica Premier League,Chapelton Maroons,9,Robino Gordon,Right-Back,14/11/2005 (20),-,2005,122.0,48,49,45,52
+Jamaica,Jamaica Premier League,Chapelton Maroons,23,Deandre Cunningham,Right-Back,18/03/2000 (26),-,2000,115.0,49,46,41,39
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Tevin Shaw,Defensive Midfield,24/02/1997 (29),-,1997,115.0,49,40,37,50
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Chavany Willis,Defensive Midfield,17/09/1997 (29),-,1997,106.0,49,38,47,42
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Leonard Rankine,Defensive Midfield,16/10/1996 (29),-,1996,128.0,50,34,52,50
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Dennis Lee,Midfielder,28/01/2001 (25),-,2001,127.0,49,44,49,43
+Jamaica,Jamaica Premier League,Chapelton Maroons,4,Dante Peralto,Midfielder,24/02/2006 (20),-,2006,100.0,47,52,46,47
+Jamaica,Jamaica Premier League,Chapelton Maroons,6,Marlon Cunningham,Midfielder,09/08/2006 (20),-,2006,56.0,43,31,33,42
+Jamaica,Jamaica Premier League,Chapelton Maroons,8,Damoi Whitfield,Midfielder,16/08/2004 (22),-,2004,75.0,46,46,45,43
+Jamaica,Jamaica Premier League,Chapelton Maroons,20,Tahjae McBean,Midfielder,29/11/2004 (21),-,2004,98.0,47,37,38,32
+Jamaica,Jamaica Premier League,Chapelton Maroons,21,Shemron Phillips,Midfielder,14/07/2004 (22),-,2004,93.0,47,42,42,38
+Jamaica,Jamaica Premier League,Chapelton Maroons,25,Javier Dunn,Midfielder,18/02/2006 (20),-,2006,121.0,48,44,41,33
+Jamaica,Jamaica Premier League,Chapelton Maroons,28,Zhaine Pinnock,Midfielder,19/11/2003 (22),-,2003,87.0,47,37,36,49
+Jamaica,Jamaica Premier League,Chapelton Maroons,33,Bliss Nelson,Midfielder,06/06/2006 (20),-,2006,67.0,44,36,47,43
+Jamaica,Jamaica Premier League,Chapelton Maroons,33,Julian Kennedy,Midfielder,23/06/2001 (25),-,2001,60.0,45,46,40,33
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Alex Paeckel Suazo,Central Midfield,01/06/2006 (20),-,2006,110.0,47,42,47,35
+Jamaica,Jamaica Premier League,Chapelton Maroons,12,Denzel McKenzie,Central Midfield,13/11/2006 (19),-,2006,126.0,48,44,52,50
+Jamaica,Jamaica Premier League,Chapelton Maroons,26,Nathaniel Howe,Central Midfield,11/04/2005 (21),-,2005,119.0,48,51,52,42
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Leonardo Jibbison,Left Midfield,14/01/1999 (27),-,1999,81.0,47,49,50,43
+Jamaica,Jamaica Premier League,Chapelton Maroons,17,Javel Ellis,Attacking Midfield,31/12/1999 (26),-,1999,58.0,45,36,41,45
+Jamaica,Jamaica Premier League,Chapelton Maroons,24,Tramain Graham,Left Winger,03/09/1997 (29),-,1997,60.0,45,46,43,38
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Trevis Byron,Right Winger,19/05/2001 (25),-,2001,65.0,45,46,41,34
+Jamaica,Jamaica Premier League,Chapelton Maroons,27,Marcos Pegoretti,Right Winger,09/02/2004 (22),-,2004,125.0,49,47,42,38
+Jamaica,Jamaica Premier League,Chapelton Maroons,29,Sean Leighton,Right Winger,17/09/2008 (18),-,2008,114.0,46,62,48,32
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Brian Brown,Centre-Forward,29/12/1992 (33),-,1992,101.0,49,30,43,49
+Jamaica,Jamaica Premier League,Chapelton Maroons,10,Jason Wright,Centre-Forward,26/12/1994 (31),-,1994,124.0,50,37,38,54
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Revaldio Carter,Striker,16/09/2005 (21),-,2005,92.0,47,46,50,46
+Jamaica,Jamaica Premier League,Chapelton Maroons,-,Albright Suh,Striker,21/01/2001 (25),-,2001,54.0,44,40,37,38
+Jamaica,Jamaica Premier League,Chapelton Maroons,18,Alwayne Danvers,Striker,01/09/1993 (33),-,1993,125.0,50,39,57,41

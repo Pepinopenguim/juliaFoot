@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Ykkösliiga,Järvenpään Palloseura,77,Besart Mustafa,Goalkeeper,02/01/1999 (27),€25k,1999,25.0,40,26,36,41
+Finland,Ykkösliiga,Järvenpään Palloseura,36,Topi Valtonen,Goalkeeper,10/03/1999 (27),€10k,1999,10.0,35,20,27,42
+Finland,Ykkösliiga,Järvenpään Palloseura,4,Jesse Nikki,Centre-Back,28/06/2003 (23),€25k,2003,25.0,40,37,28,40
+Finland,Ykkösliiga,Järvenpään Palloseura,41,Julius Salo,Centre-Back,30/05/2003 (23),€25k,2003,25.0,40,26,27,32
+Finland,Ykkösliiga,Järvenpään Palloseura,2,Niko Manner,Centre-Back,11/10/2001 (24),€10k,2001,10.0,35,34,24,29
+Finland,Ykkösliiga,Järvenpään Palloseura,5,Taavi Arminen,Centre-Back,23/01/2004 (22),€10k,2004,10.0,34,23,14,31
+Finland,Ykkösliiga,Järvenpään Palloseura,20,Henrik Ölander,Left-Back,29/10/1997 (28),€25k,1997,25.0,40,34,39,28
+Finland,Ykkösliiga,Järvenpään Palloseura,3,Peetu Haikonen,Right-Back,28/10/2005 (20),€25k,2005,25.0,39,40,45,28
+Finland,Ykkösliiga,Järvenpään Palloseura,13,Aleksi Sainio,Right-Back,09/08/1999 (27),€25k,1999,25.0,40,42,39,44
+Finland,Ykkösliiga,Järvenpään Palloseura,28,Jooa Moisanen,Defensive Midfield,03/07/2008 (18),-,2008,57.0,42,31,32,34
+Finland,Ykkösliiga,Järvenpään Palloseura,6,Omar Jama,Central Midfield,21/05/1998 (28),€50k,1998,50.0,44,43,51,39
+Finland,Ykkösliiga,Järvenpään Palloseura,14,Riku Selander,Central Midfield,22/11/1994 (31),€50k,1994,50.0,45,34,43,35
+Finland,Ykkösliiga,Järvenpään Palloseura,8,Reza Heidari,Central Midfield,18/04/1996 (30),€25k,1996,25.0,40,32,25,30
+Finland,Ykkösliiga,Järvenpään Palloseura,17,Veka Ketonen,Central Midfield,07/01/2005 (21),€10k,2005,10.0,34,37,33,24
+Finland,Ykkösliiga,Järvenpään Palloseura,11,Emil Pallas,Attacking Midfield,09/02/2001 (25),€50k,2001,50.0,44,36,54,28
+Finland,Ykkösliiga,Järvenpään Palloseura,10,Ville Ahola,Attacking Midfield,17/10/1999 (26),€25k,1999,25.0,40,48,47,33
+Finland,Ykkösliiga,Järvenpään Palloseura,19,Herkko Kuosa,Attacking Midfield,11/08/2000 (26),€25k,2000,25.0,40,41,45,34
+Finland,Ykkösliiga,Järvenpään Palloseura,22,Gabriel Taskos,Attacking Midfield,12/06/2008 (18),€10k,2008,10.0,33,32,26,30
+Finland,Ykkösliiga,Järvenpään Palloseura,15,Oscar Dahlfors,Left Winger,18/07/2004 (22),€25k,2004,25.0,39,41,39,26
+Finland,Ykkösliiga,Järvenpään Palloseura,21,Charles Katashira,Left Winger,01/01/2001 (25),€25k,2001,25.0,40,32,40,27
+Finland,Ykkösliiga,Järvenpään Palloseura,18,Jermu Virtanen,Left Winger,17/08/2006 (20),€10k,2006,10.0,34,34,25,24
+Finland,Ykkösliiga,Järvenpään Palloseura,27,Impton Söderlund,Centre-Forward,07/01/2000 (26),€25k,2000,25.0,40,36,35,41
+Finland,Ykkösliiga,Järvenpään Palloseura,9,Aleksi Ristola,Centre-Forward,06/11/1989 (36),€10k,1989,10.0,36,41,28,38
+Finland,Ykkösliiga,Järvenpään Palloseura,23,Hugo Hahl,Centre-Forward,03/02/2006 (20),€10k,2006,10.0,34,32,37,38
+Finland,Ykkösliiga,Järvenpään Palloseura,12,Miko Koskelainen,Centre-Forward,27/07/2005 (21),-,2005,63.0,44,39,41,37

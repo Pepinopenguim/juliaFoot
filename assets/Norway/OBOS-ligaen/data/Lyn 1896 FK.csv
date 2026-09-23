@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,OBOS-ligaen,Lyn 1896 FK,1,Alexander Pedersen,Goalkeeper,30/07/1995 (31),€150k,1995,150.0,51,31,42,56
+Norway,OBOS-ligaen,Lyn 1896 FK,25,Marcus Andersen,Goalkeeper,29/05/2001 (25),€100k,2001,100.0,48,28,47,56
+Norway,OBOS-ligaen,Lyn 1896 FK,92,Mats Trige,Goalkeeper,21/07/2002 (24),€75k,2002,75.0,46,31,32,37
+Norway,OBOS-ligaen,Lyn 1896 FK,23,Fredrik Sjåtil,Defender,10/03/2010 (16),-,2010,86.0,45,33,35,38
+Norway,OBOS-ligaen,Lyn 1896 FK,4,William Sell,Centre-Back,20/12/1998 (27),€200k,1998,200.0,53,35,45,56
+Norway,OBOS-ligaen,Lyn 1896 FK,6,Ådne Midtskogen,Centre-Back,29/06/1999 (27),€200k,1999,200.0,52,41,38,46
+Norway,OBOS-ligaen,Lyn 1896 FK,3,Edvard Race,Centre-Back,22/05/1997 (29),€150k,1997,150.0,51,42,28,65
+Norway,OBOS-ligaen,Lyn 1896 FK,29,Seydina Ousmane Gueye,Centre-Back,04/02/2007 (19),€50k,2007,50.0,42,27,36,45
+Norway,OBOS-ligaen,Lyn 1896 FK,18,Herman Solberg Nilsen,Left-Back,30/04/1999 (27),€250k,1999,250.0,54,54,55,46
+Norway,OBOS-ligaen,Lyn 1896 FK,27,Isaac Barnett,Left-Back,21/04/2006 (20),€50k,2006,50.0,42,41,41,43
+Norway,OBOS-ligaen,Lyn 1896 FK,55,Sander Amble Haugen,Right-Back,12/07/2000 (26),€200k,2000,200.0,52,55,51,38
+Norway,OBOS-ligaen,Lyn 1896 FK,-,Mathias Emilsen,Defensive Midfield,08/06/2003 (23),€200k,2003,200.0,52,36,58,57
+Norway,OBOS-ligaen,Lyn 1896 FK,22,William Kurtovic,Defensive Midfield,22/06/1996 (30),€200k,1996,200.0,53,27,58,52
+Norway,OBOS-ligaen,Lyn 1896 FK,20,William Toft Wæhler,Midfielder,03/06/2009 (17),€75k,2009,75.0,44,40,53,42
+Norway,OBOS-ligaen,Lyn 1896 FK,17,Johan Solstad-Nøis,Central Midfield,30/01/2008 (18),€400k,2008,400.0,54,59,62,55
+Norway,OBOS-ligaen,Lyn 1896 FK,7,Isaac Monglo,Central Midfield,14/11/2007 (18),€300k,2007,300.0,53,45,55,44
+Norway,OBOS-ligaen,Lyn 1896 FK,24,Didrik Fredriksen,Central Midfield,19/10/1998 (27),€225k,1998,225.0,53,45,62,36
+Norway,OBOS-ligaen,Lyn 1896 FK,19,Ole Kallevåg,Central Midfield,24/06/2001 (25),€150k,2001,150.0,50,34,45,44
+Norway,OBOS-ligaen,Lyn 1896 FK,21,Julius Skaug,Central Midfield,08/03/1998 (28),€125k,1998,125.0,50,44,60,42
+Norway,OBOS-ligaen,Lyn 1896 FK,10,Mathias Johansen,Left Winger,18/09/1995 (31),€200k,1995,200.0,53,59,43,39
+Norway,OBOS-ligaen,Lyn 1896 FK,9,Anders Bjørntvedt Olsen,Right Winger,20/09/1999 (27),€300k,1999,300.0,55,63,62,38
+Norway,OBOS-ligaen,Lyn 1896 FK,26,Artan Memedov,Right Winger,13/12/2004 (21),€225k,2004,225.0,52,50,43,45
+Norway,OBOS-ligaen,Lyn 1896 FK,11,Andreas Hellum,Centre-Forward,19/11/1997 (28),€350k,1997,350.0,56,48,40,69
+Norway,OBOS-ligaen,Lyn 1896 FK,30,Fallou Sock,Centre-Forward,02/02/2007 (19),€75k,2007,75.0,44,43,40,52

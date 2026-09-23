@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Elche CF,13,Alejandro Iturbe,Goalkeeper,02/09/2003 (23),€1.40m,2003,1400.0,65,43,45,54
+Spain,LaLiga,Elche CF,1,Matías Dituro,Goalkeeper,08/05/1987 (39),€100k,1987,100.0,49,35,40,45
+Spain,LaLiga,Elche CF,15,Kevin Lomónaco,Centre-Back,08/01/2002 (24),€8.00m,2002,8000.0,77,62,60,73
+Spain,LaLiga,Elche CF,23,Víctor Chust,Centre-Back,05/03/2000 (26),€3.50m,2000,3500.0,71,50,49,67
+Spain,LaLiga,Elche CF,26,Matia Barzic,Centre-Back,31/05/2004 (22),€1.00m,2004,1000.0,62,48,53,58
+Spain,LaLiga,Elche CF,4,Bambo Diaby,Centre-Back,17/12/1997 (28),€800k,1997,800.0,62,46,42,63
+Spain,LaLiga,Elche CF,6,Pedro Bigas,Centre-Back,15/05/1990 (36),€300k,1990,300.0,56,46,36,60
+Spain,LaLiga,Elche CF,3,Roy Revivo,Left-Back,22/05/2003 (23),€4.50m,2003,4500.0,72,73,73,74
+Spain,LaLiga,Elche CF,2,Buba Sangaré,Right-Back,06/08/2007 (19),€4.50m,2007,4500.0,71,61,66,65
+Spain,LaLiga,Elche CF,22,Rubén Sánchez,Right-Back,04/02/2001 (25),€1.80m,2001,1800.0,67,66,56,55
+Spain,LaLiga,Elche CF,8,Marc Aguado,Defensive Midfield,22/02/2000 (26),€3.50m,2000,3500.0,71,62,66,68
+Spain,LaLiga,Elche CF,5,Federico Redondo,Defensive Midfield,18/01/2003 (23),€2.50m,2003,2500.0,68,52,60,72
+Spain,LaLiga,Elche CF,16,Martim Neto,Central Midfield,14/01/2003 (23),€4.00m,2003,4000.0,72,61,70,57
+Spain,LaLiga,Elche CF,12,Gonzalo Villar,Central Midfield,23/03/1998 (28),€1.80m,1998,1800.0,67,53,59,49
+Spain,LaLiga,Elche CF,47,Javi Morcillo,Central Midfield,15/03/2006 (20),€500k,2006,500.0,57,58,61,44
+Spain,LaLiga,Elche CF,10,Facundo Buonanotte,Attacking Midfield,23/12/2004 (21),€12.00m,2004,12000.0,79,74,80,66
+Spain,LaLiga,Elche CF,18,Thomas Lemar,Attacking Midfield,12/11/1995 (30),€1.80m,1995,1800.0,67,57,68,63
+Spain,LaLiga,Elche CF,11,Germán Valera,Left Winger,16/03/2002 (24),€6.00m,2002,6000.0,75,61,69,69
+Spain,LaLiga,Elche CF,21,Lucas Cepeda,Left Winger,31/10/2002 (23),€2.50m,2002,2500.0,69,69,73,48
+Spain,LaLiga,Elche CF,20,Tete Morente,Left Winger,04/12/1996 (29),€1.80m,1996,1800.0,67,61,73,60
+Spain,LaLiga,Elche CF,7,Yago Santiago,Left Winger,15/04/2003 (23),€1.00m,2003,1000.0,62,63,54,54
+Spain,LaLiga,Elche CF,19,Grady Diangana,Right Winger,19/04/1998 (28),€2.00m,1998,2000.0,68,72,72,46
+Spain,LaLiga,Elche CF,17,Josan,Right Winger,03/12/1989 (36),€100k,1989,100.0,49,51,52,44
+Spain,LaLiga,Elche CF,32,Adam Boayar,Second Striker,13/10/2005 (20),€800k,2005,800.0,60,57,51,44
+Spain,LaLiga,Elche CF,29,Ali Houary,Second Striker,05/08/2005 (21),€300k,2005,300.0,54,54,56,49
+Spain,LaLiga,Elche CF,9,Ezequiel Ponce,Centre-Forward,29/03/1997 (29),€4.00m,1997,4000.0,72,72,67,70
+Spain,LaLiga,Elche CF,14,Fer Niño,Centre-Forward,24/10/2000 (25),€2.00m,2000,2000.0,67,59,54,53
+Spain,LaLiga,Elche CF,24,Abiel Osorio,Centre-Forward,13/06/2002 (24),€1.50m,2002,1500.0,65,54,49,55

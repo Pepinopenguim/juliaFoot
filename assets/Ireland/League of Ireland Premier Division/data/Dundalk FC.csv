@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,League of Ireland Premier Division,Dundalk FC,13,Conor Kearns,Goalkeeper,06/05/1998 (28),€175k,1998,175.0,52,39,39,67
+Ireland,League of Ireland Premier Division,Dundalk FC,1,Enda Minogue,Goalkeeper,12/01/2002 (24),€125k,2002,125.0,49,37,30,45
+Ireland,League of Ireland Premier Division,Dundalk FC,13,Peter Cherrie,Goalkeeper,01/10/1983 (42),-,1983,94.0,49,36,41,52
+Ireland,League of Ireland Premier Division,Dundalk FC,-,Leo Stritter,Goalkeeper,28/05/2003 (23),-,2003,90.0,47,38,34,55
+Ireland,League of Ireland Premier Division,Dundalk FC,20,Samuel Safaei,Goalkeeper,09/03/2005 (21),-,2005,87.0,46,35,41,51
+Ireland,League of Ireland Premier Division,Dundalk FC,-,Calum Woods,Defender,20/02/2009 (17),-,2009,91.0,45,32,49,44
+Ireland,League of Ireland Premier Division,Dundalk FC,19,Sean Spaight,Defender,25/01/2009 (17),-,2009,121.0,47,34,35,49
+Ireland,League of Ireland Premier Division,Dundalk FC,44,Tom Grivosti,Centre-Back,15/06/1999 (27),€200k,1999,200.0,52,36,40,58
+Ireland,League of Ireland Premier Division,Dundalk FC,4,Mayowa Animasahun,Centre-Back,08/08/2003 (23),€125k,2003,125.0,49,35,46,51
+Ireland,League of Ireland Premier Division,Dundalk FC,5,Harvey Warren,Centre-Back,11/04/2004 (22),€125k,2004,125.0,49,32,39,50
+Ireland,League of Ireland Premier Division,Dundalk FC,24,Rob Cornwall,Centre-Back,16/10/1994 (31),€100k,1994,100.0,49,50,37,53
+Ireland,League of Ireland Premier Division,Dundalk FC,16,Egor Vassenin,Centre-Back,24/10/2007 (18),-,2007,61.0,43,33,29,38
+Ireland,League of Ireland Premier Division,Dundalk FC,22,Tyreke Wilson,Left-Back,02/12/1999 (26),€175k,1999,175.0,52,54,50,50
+Ireland,League of Ireland Premier Division,Dundalk FC,3,Bobby Burns,Left-Back,07/10/1999 (26),€150k,1999,150.0,51,55,48,36
+Ireland,League of Ireland Premier Division,Dundalk FC,15,Trevor Clarke,Left-Back,26/03/1998 (28),€125k,1998,125.0,50,46,41,40
+Ireland,League of Ireland Premier Division,Dundalk FC,31,John Ross Wilson,Right-Back,13/12/1998 (27),€150k,1998,150.0,51,45,52,41
+Ireland,League of Ireland Premier Division,Dundalk FC,2,Conor O'Keeffe,Right-Back,19/09/1993 (33),€100k,1993,100.0,49,52,42,47
+Ireland,League of Ireland Premier Division,Dundalk FC,12,Luke Mulligan,Right-Back,13/11/2007 (18),-,2007,109.0,47,41,41,44
+Ireland,League of Ireland Premier Division,Dundalk FC,16,Ethan Hall,Right-Back,26/03/2006 (20),-,2006,94.0,46,48,39,39
+Ireland,League of Ireland Premier Division,Dundalk FC,25,Shay Casey,Defensive Midfield,27/01/2008 (18),-,2008,96.0,45,29,49,45
+Ireland,League of Ireland Premier Division,Dundalk FC,6,Aodh Dervin,Central Midfield,21/07/1999 (27),€125k,1999,125.0,50,35,49,56
+Ireland,League of Ireland Premier Division,Dundalk FC,8,Harry Groome,Central Midfield,09/11/2001 (24),€125k,2001,125.0,49,39,52,36
+Ireland,League of Ireland Premier Division,Dundalk FC,17,Shane Tracey,Central Midfield,04/04/2006 (20),€100k,2006,100.0,47,34,44,32
+Ireland,League of Ireland Premier Division,Dundalk FC,18,Keith Buckley,Central Midfield,17/06/1992 (34),€50k,1992,50.0,45,43,36,33
+Ireland,League of Ireland Premier Division,Dundalk FC,-,Cian Spaight,Central Midfield,15/04/2007 (19),-,2007,96.0,46,39,56,40
+Ireland,League of Ireland Premier Division,Dundalk FC,23,Aaron Keogh,Central Midfield,10/01/2008 (18),-,2008,90.0,45,40,46,48
+Ireland,League of Ireland Premier Division,Dundalk FC,27,Declan McDaid,Left Midfield,22/11/1995 (30),€125k,1995,125.0,50,52,56,36
+Ireland,League of Ireland Premier Division,Dundalk FC,7,Daryl Horgan,Left Midfield,10/08/1992 (34),€100k,1992,100.0,49,43,52,42
+Ireland,League of Ireland Premier Division,Dundalk FC,-,Conall Alfred,Left Midfield,(-),-,False,68.0,47,45,41,41
+Ireland,League of Ireland Premier Division,Dundalk FC,11,Ronan Teahan,Attacking Midfield,31/08/2004 (22),€125k,2004,125.0,49,33,53,37
+Ireland,League of Ireland Premier Division,Dundalk FC,14,Norman Garbett,Right Winger,27/02/2004 (22),-,2004,74.0,46,39,45,37
+Ireland,League of Ireland Premier Division,Dundalk FC,21,Danny Mullen,Centre-Forward,01/03/1995 (31),€200k,1995,200.0,53,47,40,48
+Ireland,League of Ireland Premier Division,Dundalk FC,10,Leo Gaxha,Centre-Forward,27/07/2002 (24),€100k,2002,100.0,48,41,49,44
+Ireland,League of Ireland Premier Division,Dundalk FC,9,Cian Dillon,Centre-Forward,04/04/2006 (20),-,2006,102.0,47,40,38,41
+Ireland,League of Ireland Premier Division,Dundalk FC,26,Max Ferguson,Centre-Forward,02/05/2008 (18),-,2008,90.0,45,49,37,43
+Ireland,League of Ireland Premier Division,Dundalk FC,27,Shaun Platt,Centre-Forward,01/01/2009 (17),-,2009,56.0,42,35,43,50

@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Luxembourg,BGL Ligue,FC UNA Strassen,67,Koray Özcan,Goalkeeper,01/02/1995 (31),€175k,1995,175.0,52,40,47,56
+Luxembourg,BGL Ligue,FC UNA Strassen,21,Jayden Kuhn,Goalkeeper,06/04/2009 (17),-,2009,60.0,43,37,34,50
+Luxembourg,BGL Ligue,FC UNA Strassen,22,Diogo Garrido,Goalkeeper,25/11/1999 (26),-,1999,87.0,47,28,43,57
+Luxembourg,BGL Ligue,FC UNA Strassen,99,Ivan Marques,Goalkeeper,10/11/2008 (17),-,2008,101.0,46,41,35,37
+Luxembourg,BGL Ligue,FC UNA Strassen,34,Tim Hall,Centre-Back,15/04/1997 (29),€175k,1997,175.0,52,32,35,51
+Luxembourg,BGL Ligue,FC UNA Strassen,5,Galaye Gueye,Centre-Back,11/05/2001 (25),-,2001,61.0,45,54,28,57
+Luxembourg,BGL Ligue,FC UNA Strassen,27,Lamine Touré,Centre-Back,21/07/2002 (24),-,2002,54.0,44,25,48,36
+Luxembourg,BGL Ligue,FC UNA Strassen,14,Alexandre Sacras,Left-Back,14/12/2000 (25),€125k,2000,125.0,49,53,34,48
+Luxembourg,BGL Ligue,FC UNA Strassen,39,Aniss El Hriti,Left-Back,28/07/1989 (37),€25k,1989,25.0,41,42,35,33
+Luxembourg,BGL Ligue,FC UNA Strassen,-,Yassine Dridi,Left-Back,04/01/2005 (21),-,2005,52.0,43,38,37,36
+Luxembourg,BGL Ligue,FC UNA Strassen,94,Daryl Myre,Left-Back,01/09/1999 (27),-,1999,112.0,49,46,42,39
+Luxembourg,BGL Ligue,FC UNA Strassen,3,Kino Delorge,Right-Back,05/01/1998 (28),€250k,1998,250.0,54,47,49,53
+Luxembourg,BGL Ligue,FC UNA Strassen,20,Alen Agovic,Right-Back,28/11/1997 (28),€125k,1997,125.0,50,46,54,40
+Luxembourg,BGL Ligue,FC UNA Strassen,23,Eric Brandenburger,Right-Back,08/09/1998 (28),€100k,1998,100.0,48,47,39,42
+Luxembourg,BGL Ligue,FC UNA Strassen,25,Lukas Sever,Right-Back,27/11/2006 (19),€75k,2006,75.0,45,42,36,46
+Luxembourg,BGL Ligue,FC UNA Strassen,18,David Dadashev,Defensive Midfield,15/05/1999 (27),€100k,1999,100.0,48,50,49,45
+Luxembourg,BGL Ligue,FC UNA Strassen,-,Adrian Ahmetxhekaj,Central Midfield,12/11/2000 (25),€150k,2000,150.0,51,45,56,40
+Luxembourg,BGL Ligue,FC UNA Strassen,6,Eldin Rastoder,Central Midfield,02/01/2003 (23),€150k,2003,150.0,50,41,52,39
+Luxembourg,BGL Ligue,FC UNA Strassen,17,João Teixeira,Central Midfield,07/05/1996 (30),€150k,1996,150.0,51,46,53,46
+Luxembourg,BGL Ligue,FC UNA Strassen,28,Valentin Steinmetz,Central Midfield,12/12/1997 (28),€75k,1997,75.0,47,52,55,45
+Luxembourg,BGL Ligue,FC UNA Strassen,-,Valentin Eysseric,Attacking Midfield,25/03/1992 (34),€275k,1992,275.0,55,48,57,45
+Luxembourg,BGL Ligue,FC UNA Strassen,11,Omar Natami,Attacking Midfield,15/12/1998 (27),€175k,1998,175.0,52,38,56,39
+Luxembourg,BGL Ligue,FC UNA Strassen,8,Jimmy Goncalves,Attacking Midfield,08/05/1996 (30),€150k,1996,150.0,51,43,49,44
+Luxembourg,BGL Ligue,FC UNA Strassen,-,Harisson Djonkep,Left Winger,04/08/2001 (25),-,2001,125.0,49,47,47,32
+Luxembourg,BGL Ligue,FC UNA Strassen,44,Babou Seye,Right Winger,18/09/2003 (23),-,2003,106.0,48,43,46,42
+Luxembourg,BGL Ligue,FC UNA Strassen,7,Matheus Souza,Centre-Forward,15/09/1993 (33),€250k,1993,250.0,54,44,51,56
+Luxembourg,BGL Ligue,FC UNA Strassen,90,Nicolas Perez,Centre-Forward,26/10/1990 (35),€75k,1990,75.0,47,40,52,47
+Luxembourg,BGL Ligue,FC UNA Strassen,-,Abel Teklehimanot,Centre-Forward,03/02/2008 (18),-,2008,59.0,43,32,33,47

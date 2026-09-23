@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,1,Ederson Cabezas,Goalkeeper,04/07/2000 (26),€250k,2000,250.0,54,36,47,52
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,12,Geovanni Banguera,Goalkeeper,15/12/1995 (30),€150k,1995,150.0,51,38,41,54
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,5,Nicolás Gil,Centre-Back,01/04/1997 (29),€500k,1997,500.0,59,49,47,60
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Joyce Ríos,Centre-Back,14/05/1998 (28),€400k,1998,400.0,57,54,41,59
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Julián Quiñónes,Centre-Back,05/11/1989 (36),€50k,1989,50.0,45,40,27,46
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,2,Fáiner Torijano,Centre-Back,31/08/1988 (38),€50k,1988,50.0,45,30,39,56
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Derik Osede,Centre-Back,21/02/1993 (33),€25k,1993,25.0,41,37,29,45
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,27,Hervin Goyes,Left-Back,02/06/2006 (20),€850k,2006,850.0,60,53,53,53
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,33,Mateo Garavito,Left-Back,24/10/2000 (25),€450k,2000,450.0,58,59,48,51
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,3,Santiago Jiménez,Right-Back,23/03/1998 (28),€250k,1998,250.0,54,59,49,45
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,8,Enrique Serje,Defensive Midfield,10/01/1996 (30),€300k,1996,300.0,55,56,57,50
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Franco Leys,Defensive Midfield,18/10/1993 (32),€125k,1993,125.0,50,44,37,45
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Brayan Sánchez,Defensive Midfield,11/03/2003 (23),€50k,2003,50.0,44,32,46,51
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,15,Harrinson Mancilla,Defensive Midfield,22/12/1991 (34),€50k,1991,50.0,45,45,40,42
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,30,David Guerrero,Midfielder,16/09/1996 (30),-,1996,88.0,48,41,48,41
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,23,Yéiler Góez,Central Midfield,01/11/1999 (26),€500k,1999,500.0,58,48,61,55
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,10,Diego Chávez,Central Midfield,24/09/1997 (28),€350k,1997,350.0,56,42,57,49
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Willian Ordóñez,Attacking Midfield,02/02/2004 (22),€50k,2004,50.0,43,48,41,30
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,22,Yeison Tolosa,Attacking Midfield,12/06/1999 (27),€50k,1999,50.0,44,33,44,39
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,16,Mayer Gil,Left Winger,07/09/2003 (23),€350k,2003,350.0,56,52,57,39
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,18,Joider Micolta,Left Winger,13/07/2002 (24),€200k,2002,200.0,52,61,41,40
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,John Méndez,Left Winger,04/09/2004 (22),€100k,2004,100.0,47,49,58,37
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,7,Jonathan Perlaza,Left Winger,07/04/2001 (25),€100k,2001,100.0,48,56,42,33
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Andrés Ibargüen,Left Winger,07/05/1992 (34),€50k,1992,50.0,45,44,39,34
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,32,Matías Pisano,Right Winger,13/12/1991 (34),€150k,1991,150.0,51,48,50,40
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,9,Patrick Preciado,Right Winger,10/04/2005 (21),€100k,2005,100.0,47,47,57,35
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Jeirye Caicedo,Right Winger,16/03/2004 (22),€75k,2004,75.0,46,44,47,35
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,29,Santiago Córdoba,Centre-Forward,15/05/1997 (29),€350k,1997,350.0,56,48,44,52
+Colombia,Liga Dimayor Finalización,Asociación Deportivo Pasto,-,Jorge Obregón,Centre-Forward,29/03/1997 (29),€300k,1997,300.0,55,48,58,50

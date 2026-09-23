@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Ykkönen,Vantaan Jalkapalloseura,1,Teemu Muurinen,Goalkeeper,22/05/1995 (31),-,1995,85,48,28,36,37
+Finland,Ykkönen,Vantaan Jalkapalloseura,16,Taavi Taalikka,Goalkeeper,25/01/2004 (22),-,2004,117,48,33,47,38
+Finland,Ykkönen,Vantaan Jalkapalloseura,23,Joel Tynkkynen,Goalkeeper,25/01/2006 (20),-,2006,93,46,36,35,41
+Finland,Ykkönen,Vantaan Jalkapalloseura,90,Erni Wikström,Goalkeeper,24/01/2007 (19),-,2007,121,47,42,34,49
+Finland,Ykkönen,Vantaan Jalkapalloseura,4,Miro Marin,Centre-Back,05/07/2002 (24),-,2002,100,48,40,41,43
+Finland,Ykkönen,Vantaan Jalkapalloseura,3,Tuomas Koponen,Centre-Back,08/03/2005 (21),-,2005,63,44,33,41,58
+Finland,Ykkönen,Vantaan Jalkapalloseura,5,Tarmo Klen,Centre-Back,05/05/2007 (19),-,2007,95,46,33,36,51
+Finland,Ykkönen,Vantaan Jalkapalloseura,25,Aku Ahla,Centre-Back,12/05/2010 (16),-,2010,50,42,29,29,37
+Finland,Ykkönen,Vantaan Jalkapalloseura,29,Kauri Koivunen,Left-Back,10/11/2005 (20),-,2005,54,43,36,36,39
+Finland,Ykkönen,Vantaan Jalkapalloseura,19,Valtteri Salo,Left-Back,22/02/2007 (19),-,2007,106,46,36,44,40
+Finland,Ykkönen,Vantaan Jalkapalloseura,6,Jean Mabinda,Right-Back,22/05/2000 (26),-,2000,66,46,43,48,43
+Finland,Ykkönen,Vantaan Jalkapalloseura,24,Urho Kumpulainen,Right-Back,14/03/2004 (22),-,2004,74,46,46,42,44
+Finland,Ykkönen,Vantaan Jalkapalloseura,-,Manu Ortiz Myllylahti,Right-Back,01/01/2009 (17),-,2009,116,47,48,45,51
+Finland,Ykkönen,Vantaan Jalkapalloseura,2,Rasmus Auramo,Right-Back,31/08/2005 (21),-,2005,94,47,46,32,39
+Finland,Ykkönen,Vantaan Jalkapalloseura,27,Lenni-Elias Aalto,Right-Back,(-),-,False,84,48,55,49,35
+Finland,Ykkönen,Vantaan Jalkapalloseura,14,Edim Uzun,Midfielder,11/01/2005 (21),-,2005,116,48,37,47,40
+Finland,Ykkönen,Vantaan Jalkapalloseura,21,Juuso Heinonen,Midfielder,17/05/1999 (27),-,1999,69,46,46,45,35
+Finland,Ykkönen,Vantaan Jalkapalloseura,60,Jesper Johansson,Midfielder,27/02/2007 (19),-,2007,58,43,46,38,33
+Finland,Ykkönen,Vantaan Jalkapalloseura,8,Ayyub Achenchab,Central Midfield,25/02/2001 (25),-,2001,73,46,36,39,44
+Finland,Ykkönen,Vantaan Jalkapalloseura,-,Weeti Wimmer,Central Midfield,08/11/2004 (21),-,2004,56,44,33,46,30
+Finland,Ykkönen,Vantaan Jalkapalloseura,17,Joni Merinen,Central Midfield,01/10/2002 (23),-,2002,133,50,37,61,49
+Finland,Ykkönen,Vantaan Jalkapalloseura,22,Oskari Blommendahl,Central Midfield,30/03/2005 (21),-,2005,105,47,47,52,37
+Finland,Ykkönen,Vantaan Jalkapalloseura,28,Oscar Crane,Central Midfield,28/12/2007 (18),-,2007,84,45,38,47,44
+Finland,Ykkönen,Vantaan Jalkapalloseura,15,Daniel Hvidberg,Attacking Midfield,17/06/2006 (20),-,2006,101,47,39,51,42
+Finland,Ykkönen,Vantaan Jalkapalloseura,11,Joose Rahja,Left Winger,25/02/2005 (21),-,2005,52,43,41,43,23
+Finland,Ykkönen,Vantaan Jalkapalloseura,20,Elias Hannula,Left Winger,21/05/2008 (18),-,2008,47,41,41,40,36
+Finland,Ykkönen,Vantaan Jalkapalloseura,10,Noah Kaijasilta,Right Winger,19/08/2001 (25),-,2001,70,46,46,38,36
+Finland,Ykkönen,Vantaan Jalkapalloseura,12,Sebastian Kamara,Right Winger,11/11/2002 (23),-,2002,110,48,41,41,37
+Finland,Ykkönen,Vantaan Jalkapalloseura,58,Oskari Ojala,Right Winger,01/01/2004 (22),-,2004,132,49,54,44,37
+Finland,Ykkönen,Vantaan Jalkapalloseura,97,Asaad Babiker,Centre-Forward,31/08/2003 (23),-,2003,118,49,40,48,46
+Finland,Ykkönen,Vantaan Jalkapalloseura,99,Justus Holopainen,Centre-Forward,17/06/2000 (26),-,2000,114,49,46,43,49
+Finland,Ykkönen,Vantaan Jalkapalloseura,9,Aaro Nyholm,Centre-Forward,15/04/2003 (23),-,2003,119,49,36,42,59
+Finland,Ykkönen,Vantaan Jalkapalloseura,45,Kingsley Kwasi Kwaw,Centre-Forward,16/03/2006 (20),-,2006,53,43,44,43,47
+Finland,Ykkönen,Vantaan Jalkapalloseura,77,Niklas Kangasmaa,Centre-Forward,01/04/2006 (20),-,2006,83,45,27,31,50

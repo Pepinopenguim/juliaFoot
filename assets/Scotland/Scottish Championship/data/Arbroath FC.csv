@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish Championship,Arbroath FC,21,Aidan McAdams,Goalkeeper,23/03/1999 (27),€50k,1999,50.0,44,34,39,47
+Scotland,Scottish Championship,Arbroath FC,21,Jordan Pettigrew,Goalkeeper,09/10/1999 (26),€10k,1999,10.0,35,35,32,35
+Scotland,Scottish Championship,Arbroath FC,26,Tom Beadling,Centre-Back,16/01/1996 (30),€100k,1996,100.0,48,35,22,55
+Scotland,Scottish Championship,Arbroath FC,16,Craig Watson,Centre-Back,13/02/1995 (31),€25k,1995,25.0,40,32,36,37
+Scotland,Scottish Championship,Arbroath FC,5,Thomas O'Brien,Centre-Back,07/08/1991 (35),€10k,1991,10.0,36,26,31,38
+Scotland,Scottish Championship,Arbroath FC,2,Stuart Morrison,Centre-Back,18/04/1999 (27),-,1999,80.0,47,32,45,39
+Scotland,Scottish Championship,Arbroath FC,22,Charlie Dewar,Centre-Back,12/03/2007 (19),-,2007,85.0,45,37,42,45
+Scotland,Scottish Championship,Arbroath FC,26,Sean Mackie,Left-Back,04/11/1998 (27),€75k,1998,75.0,47,43,35,41
+Scotland,Scottish Championship,Arbroath FC,3,Colin Hamilton,Left-Back,07/05/1992 (34),-,1992,51.0,45,48,43,41
+Scotland,Scottish Championship,Arbroath FC,4,Brody Paterson,Left-Back,24/04/2001 (25),-,2001,118.0,49,54,40,43
+Scotland,Scottish Championship,Arbroath FC,20,Scott Constable,Right-Back,22/08/2007 (19),€50k,2007,50.0,42,43,41,35
+Scotland,Scottish Championship,Arbroath FC,27,Kyle Magennis,Central Midfield,26/08/1998 (28),€350k,1998,350.0,56,45,54,49
+Scotland,Scottish Championship,Arbroath FC,23,Jude Bonnar,Central Midfield,17/11/2005 (20),€150k,2005,150.0,49,47,53,41
+Scotland,Scottish Championship,Arbroath FC,25,Jacob MacIntyre,Central Midfield,29/01/2006 (20),€100k,2006,100.0,47,47,49,40
+Scotland,Scottish Championship,Arbroath FC,7,David Gold,Central Midfield,01/01/1993 (33),€10k,1993,10.0,35,31,38,31
+Scotland,Scottish Championship,Arbroath FC,15,Scott McGill,Central Midfield,27/01/2002 (24),-,2002,67.0,45,36,54,38
+Scotland,Scottish Championship,Arbroath FC,12,Scott Stewart,Right Midfield,29/04/1996 (30),€25k,1996,25.0,40,44,33,37
+Scotland,Scottish Championship,Arbroath FC,11,Ryan Dow,Right Midfield,07/06/1991 (35),€10k,1991,10.0,36,41,39,23
+Scotland,Scottish Championship,Arbroath FC,20,Ryan Flynn,Right Midfield,04/09/1988 (38),€10k,1988,10.0,36,31,23,24
+Scotland,Scottish Championship,Arbroath FC,24,Rudi Molotnikov,Attacking Midfield,23/05/2006 (20),€400k,2006,400.0,55,49,47,44
+Scotland,Scottish Championship,Arbroath FC,14,Michael McKenna,Attacking Midfield,04/01/1991 (35),-,1991,111.0,50,45,52,37
+Scotland,Scottish Championship,Arbroath FC,19,Cormac Daly,Attacking Midfield,17/03/2007 (19),-,2007,122.0,47,42,44,39
+Scotland,Scottish Championship,Arbroath FC,9,Andy Winter,Centre-Forward,10/03/2002 (24),€125k,2002,125.0,49,38,46,50
+Scotland,Scottish Championship,Arbroath FC,10,Gavin Reilly,Centre-Forward,10/05/1993 (33),€10k,1993,10.0,35,20,30,40

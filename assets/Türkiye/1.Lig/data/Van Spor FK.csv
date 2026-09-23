@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,1.Lig,Van Spor FK,1,Alperen Uysal,Goalkeeper,01/01/1994 (32),€200k,1994,200.0,53,31,40,51
+Türkiye,1.Lig,Van Spor FK,22,Abdulsamed Damlu,Goalkeeper,25/07/1999 (27),€150k,1999,150.0,51,42,42,50
+Türkiye,1.Lig,Van Spor FK,33,Çınar Tuna Benzer,Goalkeeper,10/10/2007 (18),-,2007,104.0,46,25,42,44
+Türkiye,1.Lig,Van Spor FK,39,Muhammet Elyesa Çakmak,Goalkeeper,11/05/2006 (20),-,2006,84.0,46,36,44,57
+Türkiye,1.Lig,Van Spor FK,13,Naby Oularé,Centre-Back,06/08/2002 (24),€750k,2002,750.0,61,43,38,61
+Türkiye,1.Lig,Van Spor FK,2,Kadir Seven,Centre-Back,05/05/2003 (23),€350k,2003,350.0,56,44,52,60
+Türkiye,1.Lig,Van Spor FK,5,Sinan Osmanoğlu,Centre-Back,09/01/1990 (36),€50k,1990,50.0,45,38,30,51
+Türkiye,1.Lig,Van Spor FK,3,Şahan Aslan,Centre-Back,02/11/2009 (16),-,2009,114.0,46,34,36,48
+Türkiye,1.Lig,Van Spor FK,97,Engin Taş,Centre-Back,14/03/2008 (18),-,2008,126.0,47,33,33,48
+Türkiye,1.Lig,Van Spor FK,61,Faruk Can Genç,Left-Back,16/02/2000 (26),€200k,2000,200.0,52,54,38,45
+Türkiye,1.Lig,Van Spor FK,26,Emre Aytun,Left-Back,26/01/2000 (26),€175k,2000,175.0,52,52,49,39
+Türkiye,1.Lig,Van Spor FK,35,Batuhan İşçiler,Left-Back,10/03/1995 (31),€150k,1995,150.0,51,53,56,40
+Türkiye,1.Lig,Van Spor FK,53,Güvenç Usta,Left-Back,01/04/2004 (22),€125k,2004,125.0,49,48,35,40
+Türkiye,1.Lig,Van Spor FK,11,Mehmet Manış,Right-Back,11/04/2001 (25),€200k,2001,200.0,52,48,30,45
+Türkiye,1.Lig,Van Spor FK,77,Celal Hanalp,Right-Back,01/05/1996 (30),€200k,1996,200.0,53,53,45,55
+Türkiye,1.Lig,Van Spor FK,65,Medeni Bingöl,Right-Back,20/10/1992 (33),€100k,1992,100.0,49,40,40,40
+Türkiye,1.Lig,Van Spor FK,41,Mehmet Özcan,Defensive Midfield,10/08/1998 (28),€600k,1998,600.0,60,44,51,48
+Türkiye,1.Lig,Van Spor FK,58,Özkan Yiğiter,Defensive Midfield,07/01/2000 (26),€400k,2000,400.0,57,42,53,49
+Türkiye,1.Lig,Van Spor FK,57,Abdulsamet Kayman,Midfielder,01/08/2006 (20),-,2006,83.0,45,35,41,44
+Türkiye,1.Lig,Van Spor FK,19,Hikmet Çiftçi,Central Midfield,10/03/1998 (28),€550k,1998,550.0,59,45,62,52
+Türkiye,1.Lig,Van Spor FK,80,Soran Tümen,Central Midfield,10/08/2007 (19),-,2007,121.0,47,39,57,46
+Türkiye,1.Lig,Van Spor FK,27,Jurgen Bardhi,Attacking Midfield,01/11/1997 (28),€600k,1997,600.0,60,57,57,56
+Türkiye,1.Lig,Van Spor FK,10,Ozan Kökcü,Attacking Midfield,18/08/1998 (28),€375k,1998,375.0,57,45,68,44
+Türkiye,1.Lig,Van Spor FK,8,Jesse Khan,Attacking Midfield,08/04/2004 (22),€125k,2004,125.0,49,42,49,36
+Türkiye,1.Lig,Van Spor FK,6,Anıl Yıldırım,Attacking Midfield,15/09/2007 (19),€75k,2007,75.0,44,41,50,33
+Türkiye,1.Lig,Van Spor FK,15,Tenton Yenne,Left Winger,07/07/2000 (26),€600k,2000,600.0,59,67,55,45
+Türkiye,1.Lig,Van Spor FK,25,Furkan Özhan,Left Winger,14/10/2000 (25),€250k,2000,250.0,54,60,52,46
+Türkiye,1.Lig,Van Spor FK,-,Muhammed Çoksu,Left Winger,07/04/2007 (19),€100k,2007,100.0,46,46,43,25
+Türkiye,1.Lig,Van Spor FK,7,Ilias Alhaft,Right Winger,23/02/1997 (29),€450k,1997,450.0,58,64,59,46
+Türkiye,1.Lig,Van Spor FK,9,Alvaro de Oliveira,Centre-Forward,27/05/2001 (25),€1.20m,2001,1200.0,64,62,65,63
+Türkiye,1.Lig,Van Spor FK,30,Richairo Zivkovic,Centre-Forward,05/09/1996 (30),€700k,1996,700.0,61,53,62,55
+Türkiye,1.Lig,Van Spor FK,17,İlkan Sever,Centre-Forward,17/10/2004 (21),€225k,2004,225.0,52,41,50,50
+Türkiye,1.Lig,Van Spor FK,46,Mehmet Can Davarcıoğlu,Centre-Forward,12/03/2003 (23),-,2003,56.0,44,39,41,47
+Türkiye,1.Lig,Van Spor FK,91,Boran Yağızer,Centre-Forward,12/01/2007 (19),-,2007,93.0,46,43,42,44

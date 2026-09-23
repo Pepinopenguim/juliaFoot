@@ -1,0 +1,40 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Gudmund Kongshavn,Goalkeeper,23/01/1991 (35),-,1991,123,50,37,31,53
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Michael Andersen,Goalkeeper,01/04/1980 (46),-,1980,72,47,33,38,43
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Håkon Rismo,Goalkeeper,(-),-,False,36,43,24,40,53
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,33,Simen Edvardsen,Goalkeeper,15/06/1999 (27),-,1999,88,47,40,35,45
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Noor Abdi Hussein Ahmed,Defender,15/06/2001 (25),-,2001,71,46,40,32,47
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Theophile Iragi Chirongozi,Defender,26/11/2006 (19),-,2006,96,46,39,28,45
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,3,Jakob Berglund Jakobsen,Defender,02/06/2000 (26),-,2000,64,45,39,34,42
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,7,Jonas Andre Christian Alapnes,Defender,15/03/1995 (31),-,1995,113,49,42,29,56
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,13,Christian Arnesen,Defender,30/11/1988 (37),-,1988,85,48,28,28,52
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,18,Ole Andersland Riise,Defender,23/01/2005 (21),-,2005,116,48,43,43,53
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,24,Sivert Ludviksen,Defender,02/01/2001 (25),-,2001,64,45,36,31,43
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,96,Roni Gebregziabher Teclai,Defender,11/02/2004 (22),-,2004,88,47,30,36,45
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Tobias Vibe,Centre-Back,19/08/1990 (36),-,1990,78,48,38,47,47
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Henrik Åsali Hanssen,Centre-Back,09/07/2000 (26),-,2000,85,47,29,34,33
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Serxhio Lamaj,Left-Back,16/04/1999 (27),-,1999,79,47,41,44,37
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Lasse Lovin Bendiksen,Midfielder,03/02/2001 (25),-,2001,122,49,44,36,42
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Thomas Bjørgve,Midfielder,19/06/2003 (23),-,2003,119,49,36,50,44
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Mathias André Eide Nikolaisen,Midfielder,01/05/2001 (25),-,2001,82,47,51,41,32
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Eskil Leander Skoglund,Midfielder,26/09/2008 (17),-,2008,47,41,43,40,36
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,David-Andreas Løkke,Midfielder,10/04/2006 (20),-,2006,90,46,37,31,37
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,4,Olav Sørdahl Myklestad,Midfielder,26/01/2007 (19),-,2007,111,47,44,48,40
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,10,Niklas Johan Sörensen,Midfielder,02/04/2006 (20),-,2006,71,45,35,43,36
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,15,Jovan Radocaj,Midfielder,16/03/1996 (30),-,1996,101,49,45,65,40
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,22,Mathias Sandvik,Midfielder,27/07/2002 (24),-,2002,69,46,29,46,42
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,27,Boakai Beyan Kanneh,Midfielder,13/01/2002 (24),-,2002,124,49,41,47,38
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,28,Casper Larsen Bergland,Midfielder,01/07/2005 (21),-,2005,125,48,49,51,37
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,40,Martin Bernhard Lund,Midfielder,16/07/2006 (20),-,2006,109,47,52,43,49
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,44,Thomas Utne Nikolaisen,Midfielder,17/08/2000 (26),-,2000,66,46,37,46,46
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,8,Mathias Bendiksen,Attacking Midfield,25/10/1997 (28),-,1997,131,50,40,59,37
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,28,Constant Mbonimpa,Left Winger,28/03/2003 (23),-,2003,103,48,38,41,28
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,David Mathias Eilertsen,Striker,16/12/2004 (21),-,2004,82,46,32,37,41
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Kenneth Matthew Winther,Striker,05/01/2004 (22),-,2004,92,47,40,41,48
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Audun Berntsen Løvland,Striker,06/03/2003 (23),-,2003,126,49,38,48,38
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Joachim Sebulonsen,Striker,03/12/2003 (22),-,2003,108,48,44,47,34
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Sigurd Alterskjær Eriksen,Striker,(-),-,False,67,47,44,42,45
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,-,Ruslan Hranat,Striker,28/10/2004 (21),-,2004,52,44,30,44,39
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,7,Andre Nilsen,Striker,13/06/2005 (21),-,2005,127,48,36,39,39
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,9,Jonas Granheim Furøy,Striker,22/04/1994 (32),-,1994,93,48,43,52,60
+Norway,Norsk Tipping-Ligaen avdeling 5,Finnsnes IL,19,Michael Tobias Eide,Striker,27/09/2004 (21),-,2004,77,46,35,27,38

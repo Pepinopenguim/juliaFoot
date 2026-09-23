@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone H,FBC Gravina,12,Davide Bifulco,Goalkeeper,04/01/2006 (20),€50k,2006,50.0,42,21,34,38
+Italy,Serie D - Girone H,FBC Gravina,1,Mirko Castagnini,Goalkeeper,24/05/2007 (19),€25k,2007,25.0,38,20,35,30
+Italy,Serie D - Girone H,FBC Gravina,22,Gianmarco Gelati,Goalkeeper,28/06/2005 (21),-,2005,97.0,47,36,39,31
+Italy,Serie D - Girone H,FBC Gravina,5,Daniele Occhiuto,Centre-Back,30/01/2005 (21),€125k,2005,125.0,48,52,45,58
+Italy,Serie D - Girone H,FBC Gravina,80,Jacopo Russo,Centre-Back,02/06/2004 (22),€125k,2004,125.0,49,31,36,57
+Italy,Serie D - Girone H,FBC Gravina,26,Tommaso Gentile,Centre-Back,12/09/2000 (26),€100k,2000,100.0,48,20,32,46
+Italy,Serie D - Girone H,FBC Gravina,95,Domenico Dachille,Centre-Back,28/03/2005 (21),€50k,2005,50.0,43,27,35,44
+Italy,Serie D - Girone H,FBC Gravina,-,Léo Simoni,Centre-Back,21/03/2002 (24),-,2002,106.0,48,31,31,47
+Italy,Serie D - Girone H,FBC Gravina,13,Brian Ganchier,Centre-Back,24/02/1999 (27),-,1999,79.0,47,37,29,41
+Italy,Serie D - Girone H,FBC Gravina,56,Mario Campoli,Centre-Back,01/01/2009 (17),-,2009,68.0,43,26,35,48
+Italy,Serie D - Girone H,FBC Gravina,39,Ciro Barone,Left-Back,12/01/2007 (19),-,2007,127.0,48,46,53,33
+Italy,Serie D - Girone H,FBC Gravina,82,Gabriele Bucco,Right-Back,04/01/2007 (19),€100k,2007,100.0,46,41,48,29
+Italy,Serie D - Girone H,FBC Gravina,77,Alessio Carbone,Right-Back,09/07/2007 (19),€50k,2007,50.0,42,42,40,35
+Italy,Serie D - Girone H,FBC Gravina,-,Andrea Rota,Right-Back,20/02/2008 (18),-,2008,106.0,46,49,41,47
+Italy,Serie D - Girone H,FBC Gravina,10,Francesco Urso,Defensive Midfield,09/06/1994 (32),€50k,1994,50.0,45,42,40,39
+Italy,Serie D - Girone H,FBC Gravina,4,Saverio Di Curzio,Defensive Midfield,14/02/2008 (18),-,2008,97.0,45,36,52,40
+Italy,Serie D - Girone H,FBC Gravina,-,Caio Lopes,Central Midfield,12/09/2000 (26),€50k,2000,50.0,44,40,48,49
+Italy,Serie D - Girone H,FBC Gravina,6,Gianmarco Alba,Central Midfield,21/03/2001 (25),€50k,2001,50.0,44,43,43,40
+Italy,Serie D - Girone H,FBC Gravina,17,Bryan Mecca,Central Midfield,06/05/1999 (27),€50k,1999,50.0,44,34,43,40
+Italy,Serie D - Girone H,FBC Gravina,44,Felipe Perestrello Vaz,Central Midfield,29/09/2005 (20),€50k,2005,50.0,43,33,30,45
+Italy,Serie D - Girone H,FBC Gravina,86,Valerio Brutto,Central Midfield,15/07/2007 (19),€10k,2007,10.0,33,30,45,27
+Italy,Serie D - Girone H,FBC Gravina,18,Federico Sivilli,Central Midfield,03/01/2008 (18),-,2008,82.0,44,39,44,48
+Italy,Serie D - Girone H,FBC Gravina,21,Christian Machì,Central Midfield,03/05/2007 (19),-,2007,98.0,46,52,48,41
+Italy,Serie D - Girone H,FBC Gravina,63,Giuseppe Chiaradia,Left Midfield,22/09/1992 (34),€50k,1992,50.0,45,41,41,51
+Italy,Serie D - Girone H,FBC Gravina,16,Jayden Newberry,Attacking Midfield,09/08/2008 (18),-,2008,86.0,45,44,43,36
+Italy,Serie D - Girone H,FBC Gravina,14,Alessio Porzio,Left Winger,01/06/2005 (21),€100k,2005,100.0,47,52,45,34
+Italy,Serie D - Girone H,FBC Gravina,70,Mario Vilardi,Right Winger,15/09/2005 (21),€100k,2005,100.0,47,45,52,36
+Italy,Serie D - Girone H,FBC Gravina,7,Frenci Qeros,Right Winger,07/01/1999 (27),€50k,1999,50.0,44,52,44,38
+Italy,Serie D - Girone H,FBC Gravina,9,Domenico Santoro,Centre-Forward,06/03/1995 (31),€125k,1995,125.0,50,32,40,48
+Italy,Serie D - Girone H,FBC Gravina,28,Michele Scaringella,Centre-Forward,11/07/1995 (31),€75k,1995,75.0,47,36,46,43
+Italy,Serie D - Girone H,FBC Gravina,45,Filippo Bortolussi,Centre-Forward,24/09/2006 (19),€75k,2006,75.0,45,41,40,45
+Italy,Serie D - Girone H,FBC Gravina,11,Gabriel Rafele,Centre-Forward,08/06/2005 (21),€50k,2005,50.0,43,33,40,38

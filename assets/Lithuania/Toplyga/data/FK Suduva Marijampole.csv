@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Lithuania,Toplyga,FK Suduva Marijampole,31,Ignas Plūkas,Goalkeeper,08/12/1993 (32),€300k,1993,300.0,56,42,46,55
+Lithuania,Toplyga,FK Suduva Marijampole,12,Giedrius Zenkevičius,Goalkeeper,29/10/1997 (28),€150k,1997,150.0,51,42,43,42
+Lithuania,Toplyga,FK Suduva Marijampole,66,Rokas Pačėsa,Goalkeeper,20/06/2006 (20),-,2006,53.0,43,31,26,40
+Lithuania,Toplyga,FK Suduva Marijampole,-,Yegor Tsykalo,Centre-Back,07/09/2001 (25),€200k,2001,200.0,52,41,42,60
+Lithuania,Toplyga,FK Suduva Marijampole,23,Rati Grigalava,Centre-Back,22/06/2006 (20),€150k,2006,150.0,49,49,36,48
+Lithuania,Toplyga,FK Suduva Marijampole,15,Aleksandar Živanović,Centre-Back,08/04/1987 (39),€25k,1987,25.0,41,36,29,41
+Lithuania,Toplyga,FK Suduva Marijampole,5,Žygimantas Baltrūnas,Left-Back,11/03/2002 (24),€450k,2002,450.0,57,51,55,47
+Lithuania,Toplyga,FK Suduva Marijampole,4,Henry Uzochukwu,Right-Back,22/01/1999 (27),€350k,1999,350.0,56,57,44,49
+Lithuania,Toplyga,FK Suduva Marijampole,75,Ernestas Stočkūnas,Right-Back,26/04/1998 (28),€300k,1998,300.0,55,51,58,45
+Lithuania,Toplyga,FK Suduva Marijampole,29,Markas Beneta,Right-Back,08/07/1993 (33),€275k,1993,275.0,55,59,46,47
+Lithuania,Toplyga,FK Suduva Marijampole,80,Yevgen Yefremov,Right-Back,17/01/1994 (32),€75k,1994,75.0,47,41,31,47
+Lithuania,Toplyga,FK Suduva Marijampole,87,Dominykas Pudžemys,Right-Back,15/11/2006 (19),€25k,2006,25.0,39,41,29,32
+Lithuania,Toplyga,FK Suduva Marijampole,26,Domantas Antanavičius,Defensive Midfield,18/11/1998 (27),€400k,1998,400.0,57,46,54,54
+Lithuania,Toplyga,FK Suduva Marijampole,8,Steve Lawson,Defensive Midfield,08/08/1994 (32),€350k,1994,350.0,57,51,53,51
+Lithuania,Toplyga,FK Suduva Marijampole,46,Ignas Skamarakas,Midfielder,01/08/2006 (20),-,2006,68.0,44,37,50,38
+Lithuania,Toplyga,FK Suduva Marijampole,19,Frankline Tangiri,Right Midfield,11/12/2001 (24),€200k,2001,200.0,52,50,51,44
+Lithuania,Toplyga,FK Suduva Marijampole,18,Titas Milašius,Left Midfield,12/12/2000 (25),€100k,2000,100.0,48,47,42,31
+Lithuania,Toplyga,FK Suduva Marijampole,77,Pijus Bičkauskas,Left Midfield,15/11/2007 (18),€50k,2007,50.0,42,42,29,44
+Lithuania,Toplyga,FK Suduva Marijampole,7,Ibrahima Seck,Attacking Midfield,19/05/2004 (22),€450k,2004,450.0,57,54,50,46
+Lithuania,Toplyga,FK Suduva Marijampole,94,Sidy Sanokho,Attacking Midfield,08/05/1997 (29),€300k,1997,300.0,55,37,55,43
+Lithuania,Toplyga,FK Suduva Marijampole,6,Amadou Sabo,Attacking Midfield,30/05/2000 (26),€200k,2000,200.0,52,45,51,52
+Lithuania,Toplyga,FK Suduva Marijampole,10,Omran Haydary,Left Winger,13/01/1998 (28),€100k,1998,100.0,48,47,42,31
+Lithuania,Toplyga,FK Suduva Marijampole,21,Emmanuel Agbor,Left Winger,21/06/2003 (23),€25k,2003,25.0,40,45,33,35
+Lithuania,Toplyga,FK Suduva Marijampole,20,Yusuke Omori,Right Winger,03/05/2005 (21),€175k,2005,175.0,50,61,44,42
+Lithuania,Toplyga,FK Suduva Marijampole,11,Moutir Chajia,Right Winger,04/06/1998 (28),€100k,1998,100.0,48,65,47,43
+Lithuania,Toplyga,FK Suduva Marijampole,13,Meinardas Mikulėnas,Centre-Forward,09/07/2002 (24),€450k,2002,450.0,57,37,60,47
+Lithuania,Toplyga,FK Suduva Marijampole,14,Faustas Steponavičius,Centre-Forward,08/06/2004 (22),€450k,2004,450.0,57,47,52,62
+Lithuania,Toplyga,FK Suduva Marijampole,9,Lucky Tom,Centre-Forward,01/04/2006 (20),€250k,2006,250.0,52,56,53,54

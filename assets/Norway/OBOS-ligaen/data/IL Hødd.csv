@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,OBOS-ligaen,IL Hødd,1,Thomas Kinn,Goalkeeper,07/02/1999 (27),€250k,1999,250.0,54,43,43,52
+Norway,OBOS-ligaen,IL Hødd,25,Oscar Buur,Goalkeeper,29/10/2006 (19),€150k,2006,150.0,49,40,42,54
+Norway,OBOS-ligaen,IL Hødd,5,Mirza Mulac,Centre-Back,12/11/2005 (20),€300k,2005,300.0,54,41,43,52
+Norway,OBOS-ligaen,IL Hødd,3,Sondre Fosnæss Hanssen,Centre-Back,25/05/2001 (25),€200k,2001,200.0,52,36,41,46
+Norway,OBOS-ligaen,IL Hødd,4,Eirik Blikstad,Centre-Back,16/05/2004 (22),€150k,2004,150.0,50,43,31,49
+Norway,OBOS-ligaen,IL Hødd,17,Tage Johansen,Centre-Back,17/04/2003 (23),€100k,2003,100.0,48,33,49,58
+Norway,OBOS-ligaen,IL Hødd,-,Charles Ondo,Centre-Back,22/10/2003 (22),€75k,2003,75.0,46,38,43,46
+Norway,OBOS-ligaen,IL Hødd,14,Marcus Mikhail,Left-Back,02/08/2000 (26),€150k,2000,150.0,51,47,43,32
+Norway,OBOS-ligaen,IL Hødd,21,Åsmund Roppen,Left-Back,12/09/2006 (20),€150k,2006,150.0,49,47,43,37
+Norway,OBOS-ligaen,IL Hødd,24,Jesper Robertsen,Right-Back,23/03/2004 (22),€300k,2004,300.0,54,62,61,38
+Norway,OBOS-ligaen,IL Hødd,27,Gudmund Andresen,Right-Back,22/06/2006 (20),€25k,2006,25.0,39,47,40,34
+Norway,OBOS-ligaen,IL Hødd,7,Matthew Scarcella,Central Midfield,04/03/2004 (22),€250k,2004,250.0,53,40,54,43
+Norway,OBOS-ligaen,IL Hødd,6,Halvard Urnes,Central Midfield,18/07/2002 (24),€200k,2002,200.0,52,47,54,42
+Norway,OBOS-ligaen,IL Hødd,16,Mathias Kaarsbo,Central Midfield,13/02/2006 (20),€150k,2006,150.0,49,56,48,46
+Norway,OBOS-ligaen,IL Hødd,8,Torbjørn Kallevåg,Central Midfield,21/08/1993 (33),€100k,1993,100.0,49,45,61,35
+Norway,OBOS-ligaen,IL Hødd,23,Fredrik Dimmen Gjerde,Right Midfield,30/08/2003 (23),€50k,2003,50.0,44,47,45,31
+Norway,OBOS-ligaen,IL Hødd,19,Sebastian Biller,Left Winger,01/11/2006 (19),€400k,2006,400.0,55,64,60,35
+Norway,OBOS-ligaen,IL Hødd,22,Kasper Reme Abrahamsen,Left Winger,02/01/2005 (21),€100k,2005,100.0,47,46,41,33
+Norway,OBOS-ligaen,IL Hødd,15,Vegard Håheim-Elveseter,Left Winger,01/02/2004 (22),€50k,2004,50.0,43,40,31,33
+Norway,OBOS-ligaen,IL Hødd,29,Martin Håheim-Elveseter,Right Winger,29/12/2005 (20),€400k,2005,400.0,56,59,51,44
+Norway,OBOS-ligaen,IL Hødd,9,Cameron Streete,Centre-Forward,09/02/1999 (27),€400k,1999,400.0,57,41,52,65
+Norway,OBOS-ligaen,IL Hødd,20,Jon Berisha,Centre-Forward,21/01/2005 (21),€200k,2005,200.0,51,27,44,51
+Norway,OBOS-ligaen,IL Hødd,11,Manaf Rawufu,Centre-Forward,05/08/2005 (21),€100k,2005,100.0,47,33,44,37

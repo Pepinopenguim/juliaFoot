@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,22,Paul Reverson,Goalkeeper,20/06/2005 (21),€350k,2005,350.0,55,43,40,51
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,1,Ties Wieggers,Goalkeeper,13/12/2002 (23),€325k,2002,325.0,55,33,50,59
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,23,Rick Jonkers,Goalkeeper,25/02/2004 (22),-,2004,56.0,44,30,42,38
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,31,Sam Bouwman,Goalkeeper,14/12/2006 (19),-,2006,52.0,43,28,39,45
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,3,Rowan Besselink,Centre-Back,11/10/2004 (21),€400k,2004,400.0,56,42,41,64
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,14,Gijs Bolk,Centre-Back,06/01/2005 (21),€300k,2005,300.0,54,48,44,48
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,4,Joran Hardeman,Centre-Back,21/04/2002 (24),€250k,2002,250.0,54,46,44,56
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,15,Thomas Kok,Centre-Back,15/05/1998 (28),€200k,1998,200.0,53,41,43,51
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,34,Nic Hartgers,Centre-Back,21/02/2004 (22),-,2004,115.0,48,35,27,60
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,5,Levi Schoppema,Left-Back,27/05/2004 (22),€275k,2004,275.0,54,47,49,41
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,21,Kaya Symons,Left-Back,31/03/2005 (21),€275k,2005,275.0,53,49,38,43
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,16,Nolan Martens,Right-Back,07/07/2004 (22),€450k,2004,450.0,57,51,56,51
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,2,Jannes Wieckhoff,Right-Back,02/08/2000 (26),€350k,2000,350.0,56,63,66,43
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,25,Mark Pabai,Right-Back,30/09/2000 (25),€300k,2000,300.0,55,57,51,48
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,32,Tygo Grotenhuis,Right-Back,24/03/2005 (21),-,2005,87.0,46,49,55,38
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,8,Donny Warmerdam,Defensive Midfield,02/01/2002 (24),€350k,2002,350.0,56,43,47,55
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,38,Milan Smits,Defensive Midfield,13/11/2004 (21),€200k,2004,200.0,52,43,45,46
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,37,Cem Eroglu,Midfielder,06/07/2009 (17),-,2009,89.0,45,46,42,37
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,6,Clint Leemans,Central Midfield,15/09/1995 (31),€400k,1995,400.0,57,44,53,43
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,24,Jason Meerstadt,Central Midfield,10/07/2001 (25),€325k,2001,325.0,55,39,68,38
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,27,Nart Ahmeti-Grainca,Central Midfield,05/01/2006 (20),-,2006,65.0,44,37,38,43
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,10,Fedde de Jong,Attacking Midfield,13/06/2003 (23),€300k,2003,300.0,55,46,55,43
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,28,Jorn Triep,Attacking Midfield,28/03/2005 (21),€300k,2005,300.0,54,36,41,41
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,18,Denzel Eijken,Attacking Midfield,16/10/2003 (22),€25k,2003,25.0,40,42,36,31
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,20,Gabriele Finocchiaro,Left Winger,16/03/2006 (20),€200k,2006,200.0,51,55,47,36
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,11,Toivo Mero,Left Winger,07/10/2007 (18),€150k,2007,150.0,49,45,47,40
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,7,Bjorn van Zijl,Right Winger,09/07/2004 (22),€300k,2004,300.0,54,53,51,44
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,17,Nathan Kaninda,Right Winger,13/06/2004 (22),€250k,2004,250.0,53,55,60,43
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,9,Julian Kania,Centre-Forward,10/10/2001 (24),€400k,2001,400.0,57,46,53,63
+Netherlands,Keuken Kampioen Divisie,De Graafschap Doetinchem,40,Kyano Kwint,Centre-Forward,22/09/2006 (20),€275k,2006,275.0,53,48,53,54

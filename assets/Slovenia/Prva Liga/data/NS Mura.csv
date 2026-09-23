@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovenia,Prva Liga,NS Mura,1,Adnan Golubovic,Goalkeeper,22/07/1995 (31),€250k,1995,250.0,54,41,37,51
+Slovenia,Prva Liga,NS Mura,52,Matevz Dajcar,Goalkeeper,05/02/2002 (24),€150k,2002,150.0,50,37,44,43
+Slovenia,Prva Liga,NS Mura,33,Ziga Fermisek,Goalkeeper,20/03/2002 (24),€100k,2002,100.0,48,37,47,34
+Slovenia,Prva Liga,NS Mura,81,Nejc Antonic,Goalkeeper,07/03/2007 (19),-,2007,79.0,45,35,36,36
+Slovenia,Prva Liga,NS Mura,26,Borna Proleta,Centre-Back,26/11/2001 (24),€400k,2001,400.0,57,54,44,55
+Slovenia,Prva Liga,NS Mura,3,Aleksandar Zeljkovic,Centre-Back,04/07/1999 (27),€200k,1999,200.0,52,46,43,58
+Slovenia,Prva Liga,NS Mura,56,Matej Matic,Centre-Back,05/06/2004 (22),€200k,2004,200.0,52,32,43,55
+Slovenia,Prva Liga,NS Mura,4,Zan Flis,Centre-Back,30/07/1997 (29),€150k,1997,150.0,51,34,36,53
+Slovenia,Prva Liga,NS Mura,17,Kristjan Trdin,Centre-Back,01/03/2004 (22),€150k,2004,150.0,50,36,36,43
+Slovenia,Prva Liga,NS Mura,24,Lovro Kitin,Centre-Back,03/02/2007 (19),€100k,2007,100.0,46,44,36,63
+Slovenia,Prva Liga,NS Mura,20,Samo Seckar,Centre-Back,18/12/2007 (18),-,2007,54.0,42,29,27,44
+Slovenia,Prva Liga,NS Mura,21,Zan Petrovic,Left-Back,26/02/2007 (19),€400k,2007,400.0,55,49,45,47
+Slovenia,Prva Liga,NS Mura,77,Darius Oroian,Right-Back,01/08/2003 (23),€250k,2003,250.0,53,52,46,38
+Slovenia,Prva Liga,NS Mura,2,Faad Sana,Right-Back,15/04/2003 (23),€200k,2003,200.0,52,44,43,50
+Slovenia,Prva Liga,NS Mura,22,Nejc Ajhmajer,Right-Back,22/04/2003 (23),€200k,2003,200.0,52,49,43,42
+Slovenia,Prva Liga,NS Mura,-,Luka Svjetlanovic,Right-Back,05/03/2007 (19),-,2007,74.0,44,38,41,37
+Slovenia,Prva Liga,NS Mura,14,Alen Kozar,Defensive Midfield,07/04/1995 (31),€150k,1995,150.0,51,50,41,42
+Slovenia,Prva Liga,NS Mura,5,Ivan Borna Jelic Balta,Defensive Midfield,17/09/1992 (34),€50k,1992,50.0,45,39,42,38
+Slovenia,Prva Liga,NS Mura,88,Alen Korosec,Central Midfield,17/11/2001 (24),€400k,2001,400.0,57,53,57,59
+Slovenia,Prva Liga,NS Mura,10,Nino Kouter,Central Midfield,19/12/1993 (32),€200k,1993,200.0,53,55,53,52
+Slovenia,Prva Liga,NS Mura,-,Mai Kolbl,Central Midfield,16/03/2007 (19),-,2007,60.0,43,31,45,45
+Slovenia,Prva Liga,NS Mura,6,Florjan Jevsenak,Attacking Midfield,06/04/2005 (21),€300k,2005,300.0,54,52,64,39
+Slovenia,Prva Liga,NS Mura,18,Aljaz Zalaznik,Attacking Midfield,12/12/2005 (20),€150k,2005,150.0,49,44,38,36
+Slovenia,Prva Liga,NS Mura,8,Luka Bobicanec,Attacking Midfield,23/05/1993 (33),€100k,1993,100.0,49,49,47,41
+Slovenia,Prva Liga,NS Mura,49,Petar Pfeifer,Attacking Midfield,03/01/2007 (19),-,2007,51.0,42,39,40,32
+Slovenia,Prva Liga,NS Mura,7,Niko Kasalo,Left Winger,31/12/2005 (20),€250k,2005,250.0,53,44,42,41
+Slovenia,Prva Liga,NS Mura,47,Simun Butic,Right Winger,07/04/2006 (20),€300k,2006,300.0,53,56,53,37
+Slovenia,Prva Liga,NS Mura,-,Val Bislimaj,Right Winger,05/04/2007 (19),-,2007,74.0,44,47,39,38
+Slovenia,Prva Liga,NS Mura,15,Anej Roman Leljak,Right Winger,20/05/2006 (20),-,2006,108.0,47,48,57,37
+Slovenia,Prva Liga,NS Mura,71,Boris Dimitrov,Centre-Forward,29/03/2004 (22),€400k,2004,400.0,56,50,47,50
+Slovenia,Prva Liga,NS Mura,30,Kenan Kurtovic,Centre-Forward,18/01/2007 (19),€300k,2007,300.0,53,48,45,51
+Slovenia,Prva Liga,NS Mura,9,Marko Ascic,Centre-Forward,14/04/2007 (19),€100k,2007,100.0,46,20,36,55
+Slovenia,Prva Liga,NS Mura,99,Robert Caks,Centre-Forward,31/01/2001 (25),€50k,2001,50.0,44,33,35,46
+Slovenia,Prva Liga,NS Mura,-,Onur Yilmaz,Striker,01/01/2007 (19),-,2007,123.0,47,45,45,47

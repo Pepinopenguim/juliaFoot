@@ -1,0 +1,44 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,12,Michael Perelló,Goalkeeper,11/07/1998 (28),€75k,1998,75.0,47,37,37,55
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,1,Miguel Rodríguez,Goalkeeper,13/06/2003 (23),€25k,2003,25.0,40,22,33,35
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,1,Carlos Timoteo,Goalkeeper,04/08/2000 (26),-,2000,83.0,47,28,51,41
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,3,Santos Sambula,Defender,29/08/2004 (22),-,2004,59.0,44,32,40,43
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,24,Jeffri Flores,Defender,04/08/1994 (32),-,1994,55.0,45,35,34,39
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,-,Marvin Ávila,Defender,09/03/2002 (24),-,2002,113.0,49,38,37,43
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,-,Selvin Tinoco,Defender,14/02/1991 (35),-,1991,106.0,49,47,42,52
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,-,Luis Ararat,Defender,03/06/1998 (28),-,1998,55.0,45,38,34,45
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,26,Eduardo Peñaloza,Defender,26/09/1999 (26),-,1999,75.0,46,29,35,52
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,2,Anfronit Tatum,Centre-Back,02/06/2005 (21),€350k,2005,350.0,55,46,46,52
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,28,Marcos Martínez,Centre-Back,08/11/1995 (30),-,1995,124.0,50,30,42,43
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,32,Mathías Techera,Centre-Back,16/02/1992 (34),-,1992,108.0,49,48,37,53
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,16,Óscar Cabrera,Centre-Back,07/06/2002 (24),-,2002,79.0,46,38,35,41
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,14,José Fiallos,Left-Back,28/02/1996 (30),€125k,1996,125.0,50,45,47,37
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,4,David Herrera,Left-Back,15/01/2006 (20),€100k,2006,100.0,47,47,43,43
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,3,Adrián Ramírez,Right-Back,22/09/2000 (26),-,2000,60.0,45,46,40,39
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,7,Noé Enamorado,Right-Back,24/02/1996 (30),-,1996,99.0,48,49,53,40
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,20,Elkin Reyes,Right-Back,22/02/2005 (21),-,2005,53.0,43,43,39,36
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,-,Marvin Barrios,Right-Back,22/02/1994 (32),-,1994,105.0,49,49,46,33
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,-,Brayan Ramírez,Right-Back,16/06/1994 (32),-,1994,91.0,48,52,47,46
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,27,Sebastián Espinoza,Defensive Midfield,27/10/2003 (22),€75k,2003,75.0,46,34,42,43
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,10,Walter Chávez,Midfielder,05/03/1997 (29),-,1997,60.0,45,39,46,52
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,17,Moisés Oliva,Defensive Midfield,22/08/1999 (27),-,1999,77.0,47,29,54,41
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,18,Franklin Yañez,Defensive Midfield,30/11/1992 (33),-,1992,85.0,48,40,48,41
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,23,Isaí Martínez,Midfielder,09/02/2002 (24),-,2002,75.0,46,35,40,37
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,-,Edgar Palma,Midfielder,(-),-,False,75.0,48,41,37,40
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,5,Carlos López,Midfielder,05/12/1998 (27),-,1998,123.0,50,55,56,43
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,21,Gerson Cabrera,Midfielder,20/07/1991 (35),-,1991,63.0,46,38,48,43
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,33,Marc Cingueza,Midfielder,27/05/2001 (25),-,2001,102.0,48,52,43,40
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,10,Luis Meléndez,Central Midfield,26/01/2000 (26),€50k,2000,50.0,44,31,36,45
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,15,Erick Arias,Central Midfield,30/01/1998 (28),-,1998,71.0,46,41,43,39
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,17,Sendel Cruz,Right Midfield,13/12/1998 (27),-,1998,89.0,48,45,53,40
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,14,Xavi Torres,Left Midfield,28/01/2003 (23),-,2003,128.0,49,51,57,29
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,-,Yasser Santos,Left Winger,15/09/1995 (31),-,1995,79.0,47,57,38,31
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,30,Cesar Vásquez,Right Winger,28/08/1997 (29),-,1997,96.0,48,50,48,46
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,28,Diego Llorente,Centre-Forward,08/10/2001 (24),€250k,2001,250.0,54,49,50,58
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,11,Geovany Martínez,Centre-Forward,02/06/1996 (30),€50k,1996,50.0,44,46,49,42
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,29,Edil Mármol,Striker,14/03/2005 (21),€25k,2005,25.0,39,33,32,33
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,-,Marvin Maldonado,Centre-Forward,25/06/2003 (23),-,2003,109.0,48,32,44,50
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,9,Alexander Bodden,Centre-Forward,01/10/1994 (31),-,1994,84.0,48,36,40,47
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,13,João Leonardo,Centre-Forward,29/04/1994 (32),-,1994,64.0,46,33,41,46
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,26,Alejandro Raudales,Centre-Forward,19/03/2003 (23),-,2003,80.0,46,31,46,53
+Honduras,Liga Nacional Apertura,Club Atlético Independiente,8,Fernando Escoto,Striker,03/05/2007 (19),-,2007,65.0,44,41,36,32

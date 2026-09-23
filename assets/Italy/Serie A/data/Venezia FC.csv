@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,Venezia FC,1,Filip Stanković,Goalkeeper,25/02/2002 (24),€8.00m,2002,8000.0,77,48,60,74
+Italy,Serie A,Venezia FC,96,Lorenzo Montipò,Goalkeeper,20/02/1996 (30),€1.20m,1996,1200.0,64,45,51,56
+Italy,Serie A,Venezia FC,28,Alessio Pozzi,Goalkeeper,14/12/2000 (25),€400k,2000,400.0,57,40,44,55
+Italy,Serie A,Venezia FC,23,Matteo Grandi,Goalkeeper,12/10/1992 (33),€50k,1992,50.0,45,35,40,39
+Italy,Serie A,Venezia FC,17,Armel Bella-Kotchap,Centre-Back,11/12/2001 (24),€7.00m,2001,7000.0,76,62,56,88
+Italy,Serie A,Venezia FC,2,Matías Moreno,Centre-Back,24/09/2003 (22),€6.00m,2003,6000.0,74,55,68,65
+Italy,Serie A,Venezia FC,3,Joël Schingtienne,Centre-Back,14/08/2002 (24),€5.00m,2002,5000.0,73,57,61,73
+Italy,Serie A,Venezia FC,25,Redouane Halhal,Centre-Back,05/03/2003 (23),€5.00m,2003,5000.0,73,63,59,71
+Italy,Serie A,Venezia FC,33,Marin Šverko,Centre-Back,04/02/1998 (28),€1.50m,1998,1500.0,66,60,52,72
+Italy,Serie A,Venezia FC,95,Ale Gomes,Centre-Back,14/02/2008 (18),€1.50m,2008,1500.0,63,41,46,63
+Italy,Serie A,Venezia FC,4,Bartol Franjic,Centre-Back,14/01/2000 (26),€1.00m,2000,1000.0,63,49,46,69
+Italy,Serie A,Venezia FC,15,Juan Jesus,Centre-Back,10/06/1991 (35),€1.00m,1991,1000.0,64,50,53,61
+Italy,Serie A,Venezia FC,16,Rufai Mohammed,Centre-Back,15/03/2006 (20),€350k,2006,350.0,54,41,36,44
+Italy,Serie A,Venezia FC,70,Pasquale Mazzocchi,Right-Back,27/07/1995 (31),€1.50m,1995,1500.0,66,71,59,72
+Italy,Serie A,Venezia FC,6,Gianluca Busio,Defensive Midfield,28/05/2002 (24),€8.00m,2002,8000.0,77,63,75,70
+Italy,Serie A,Venezia FC,55,Simone Panada,Defensive Midfield,02/06/2002 (24),€800k,2002,800.0,61,48,60,64
+Italy,Serie A,Venezia FC,19,Simon Sohm,Central Midfield,11/04/2001 (25),€8.00m,2001,8000.0,77,62,76,68
+Italy,Serie A,Venezia FC,30,Matteo Dagasso,Central Midfield,01/04/2004 (22),€3.50m,2004,3500.0,70,57,67,59
+Italy,Serie A,Venezia FC,26,Toma Bašić,Central Midfield,25/11/1996 (29),€3.00m,1996,3000.0,71,61,69,68
+Italy,Serie A,Venezia FC,71,Kike Pérez,Central Midfield,14/02/1997 (29),€2.50m,1997,2500.0,69,64,74,50
+Italy,Serie A,Venezia FC,21,Thórir Jóhann Helgason,Central Midfield,28/09/2000 (25),€1.80m,2000,1800.0,67,54,71,55
+Italy,Serie A,Venezia FC,8,Lamine Fanne,Central Midfield,30/01/2004 (22),€1.60m,2004,1600.0,65,58,63,62
+Italy,Serie A,Venezia FC,32,Alfred Duncan,Central Midfield,10/03/1993 (33),€750k,1993,750.0,62,51,59,56
+Italy,Serie A,Venezia FC,18,Antoine Hainaut,Right Midfield,18/02/2002 (24),€4.00m,2002,4000.0,72,62,64,56
+Italy,Serie A,Venezia FC,14,Thierry Correia,Right Midfield,09/03/1999 (27),€2.50m,1999,2500.0,69,68,63,53
+Italy,Serie A,Venezia FC,20,Richie Sagrado,Right Midfield,30/01/2004 (22),€1.50m,2004,1500.0,65,49,56,52
+Italy,Serie A,Venezia FC,36,Lorenzo Berardi,Left Midfield,05/04/2006 (20),€800k,2006,800.0,60,60,63,52
+Italy,Serie A,Venezia FC,5,Ridgeciano Haps,Left Midfield,12/06/1993 (33),€700k,1993,700.0,61,55,63,50
+Italy,Serie A,Venezia FC,77,Toni Fernández,Attacking Midfield,15/07/2008 (18),€5.00m,2008,5000.0,71,65,70,59
+Italy,Serie A,Venezia FC,56,Kornel Lisman,Left Winger,20/02/2006 (20),€1.80m,2006,1800.0,65,69,66,58
+Italy,Serie A,Venezia FC,10,John Yeboah,Second Striker,23/06/2000 (26),€5.50m,2000,5500.0,74,80,73,58
+Italy,Serie A,Venezia FC,45,Akor Adams,Centre-Forward,29/01/2000 (26),€15.00m,2000,15000.0,81,65,62,88
+Italy,Serie A,Venezia FC,7,Albion Rrahmani,Centre-Forward,31/08/2000 (26),€7.00m,2000,7000.0,76,55,81,67
+Italy,Serie A,Venezia FC,9,Andrea Adorante,Centre-Forward,05/02/2000 (26),€4.50m,2000,4500.0,73,64,69,68
+Italy,Serie A,Venezia FC,29,Lion Lauberbach,Centre-Forward,15/02/1998 (28),€2.50m,1998,2500.0,69,48,67,69

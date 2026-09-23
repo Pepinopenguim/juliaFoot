@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,SuperLiga,FC Voluntari,31,Metod Jurhar,Goalkeeper,07/12/1997 (28),€500k,1997,500.0,59,40,51,66
+Romania,SuperLiga,FC Voluntari,14,Eduard Chioveanu,Goalkeeper,23/01/2005 (21),€75k,2005,75.0,45,29,48,44
+Romania,SuperLiga,FC Voluntari,5,Denis Haruț,Centre-Back,25/02/1999 (27),€400k,1999,400.0,57,49,35,60
+Romania,SuperLiga,FC Voluntari,4,Daniel Dumbravanu,Centre-Back,22/07/2001 (25),€200k,2001,200.0,52,39,35,54
+Romania,SuperLiga,FC Voluntari,27,Radu Crișan,Centre-Back,27/04/1996 (30),€200k,1996,200.0,53,44,53,58
+Romania,SuperLiga,FC Voluntari,6,Sava-Arangel Cestic,Centre-Back,19/02/2001 (25),€150k,2001,150.0,50,33,38,49
+Romania,SuperLiga,FC Voluntari,17,Andrei Pițian,Centre-Back,16/11/1995 (30),€100k,1995,100.0,49,35,41,46
+Romania,SuperLiga,FC Voluntari,30,Alexandru Șuteu,Left-Back,03/03/2004 (22),€350k,2004,350.0,55,48,54,47
+Romania,SuperLiga,FC Voluntari,25,David Kiki,Left-Back,25/11/1993 (32),€300k,1993,300.0,56,48,50,55
+Romania,SuperLiga,FC Voluntari,44,Mihael Onișa,Left-Back,15/03/2000 (26),€200k,2000,200.0,52,50,40,45
+Romania,SuperLiga,FC Voluntari,23,Matej Mamic,Right-Back,09/01/2002 (24),€400k,2002,400.0,57,51,51,47
+Romania,SuperLiga,FC Voluntari,20,Alexandru Gîț,Right-Back,09/10/1997 (28),€200k,1997,200.0,53,51,47,50
+Romania,SuperLiga,FC Voluntari,40,Lovro Cvek,Defensive Midfield,06/07/1995 (31),€400k,1995,400.0,57,43,60,61
+Romania,SuperLiga,FC Voluntari,28,Mario Ștefan,Central Midfield,13/06/2009 (17),-,2009,47.0,41,29,43,41
+Romania,SuperLiga,FC Voluntari,11,Remus Guțea,Left Winger,02/11/2006 (19),€400k,2006,400.0,55,58,52,47
+Romania,SuperLiga,FC Voluntari,8,Ion Gheorghe,Left Winger,08/10/1999 (26),€250k,1999,250.0,54,55,54,49
+Romania,SuperLiga,FC Voluntari,21,Robert Petculescu,Left Winger,12/02/2007 (19),€150k,2007,150.0,49,50,36,41
+Romania,SuperLiga,FC Voluntari,22,Nuno Rodrigues,Right Winger,30/11/1994 (31),€550k,1994,550.0,59,64,50,44
+Romania,SuperLiga,FC Voluntari,19,Marvin Schieb,Right Winger,27/07/1996 (30),€150k,1996,150.0,51,44,49,38
+Romania,SuperLiga,FC Voluntari,10,George Merloi,Right Winger,15/10/1999 (26),€75k,1999,75.0,46,39,50,36
+Romania,SuperLiga,FC Voluntari,29,Adi Chică-Roșă,Centre-Forward,08/09/1998 (28),€550k,1998,550.0,59,49,54,65
+Romania,SuperLiga,FC Voluntari,9,Matko Babic,Centre-Forward,28/07/1998 (28),€250k,1998,250.0,54,39,48,52
+Romania,SuperLiga,FC Voluntari,90,Mihai Roman,Centre-Forward,31/05/1992 (34),€50k,1992,50.0,45,42,39,49

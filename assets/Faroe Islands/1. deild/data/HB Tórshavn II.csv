@@ -1,0 +1,43 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Faroe Islands,1. deild,HB Tórshavn II,1,Tróndur Sjúrdarson,Goalkeeper,06/07/2008 (18),€10k,2008,10.0,33,31,25,35
+Faroe Islands,1. deild,HB Tórshavn II,-,Teitur Gestsson,Goalkeeper,19/08/1992 (34),-,1992,86.0,48,36,41,35
+Faroe Islands,1. deild,HB Tórshavn II,-,Jónas Petersen,Goalkeeper,25/07/2007 (19),-,2007,54.0,42,29,33,36
+Faroe Islands,1. deild,HB Tórshavn II,15,Poul Eliasen,Goalkeeper,10/08/2008 (18),-,2008,104.0,46,40,35,44
+Faroe Islands,1. deild,HB Tórshavn II,26,Paetur Jacobsen,Goalkeeper,31/07/2006 (20),-,2006,117.0,48,35,49,44
+Faroe Islands,1. deild,HB Tórshavn II,-,Pauli Magnussen,Defender,20/05/2002 (24),-,2002,88.0,47,38,35,40
+Faroe Islands,1. deild,HB Tórshavn II,-,Leif Ellingsgaard,Defender,21/09/2007 (19),-,2007,107.0,47,36,33,62
+Faroe Islands,1. deild,HB Tórshavn II,3,Jógvan í Lon,Defender,27/02/2008 (18),-,2008,49.0,41,31,40,39
+Faroe Islands,1. deild,HB Tórshavn II,4,Høgni Højsted,Defender,03/02/2004 (22),-,2004,68.0,45,36,35,46
+Faroe Islands,1. deild,HB Tórshavn II,7,Silas Joensen,Defender,14/03/2008 (18),-,2008,119.0,47,32,30,54
+Faroe Islands,1. deild,HB Tórshavn II,16,Magnus Carlsen,Defender,06/02/2006 (20),-,2006,111.0,47,47,50,39
+Faroe Islands,1. deild,HB Tórshavn II,21,John Vilhelm,Defender,07/09/2004 (22),-,2004,106.0,48,43,48,51
+Faroe Islands,1. deild,HB Tórshavn II,-,Regin Jacobsen,Centre-Back,01/01/2001 (25),-,2001,75.0,46,37,37,46
+Faroe Islands,1. deild,HB Tórshavn II,2,Erlendur Háfoss,Centre-Back,18/03/2006 (20),-,2006,115.0,47,33,44,47
+Faroe Islands,1. deild,HB Tórshavn II,-,Tórur Joensen,Left-Back,08/06/2002 (24),-,2002,115.0,49,50,42,48
+Faroe Islands,1. deild,HB Tórshavn II,4,Rói Fossabrúgv,Left-Back,05/04/2004 (22),-,2004,115.0,48,50,38,36
+Faroe Islands,1. deild,HB Tórshavn II,-,Hendrik Rubeksen,Right-Back,01/11/1983 (42),-,1983,30.0,42,45,36,33
+Faroe Islands,1. deild,HB Tórshavn II,-,Dánjal Leifsson,Right-Back,04/03/2002 (24),-,2002,104.0,48,40,35,39
+Faroe Islands,1. deild,HB Tórshavn II,-,Egil Horn,Right-Back,11/02/2002 (24),-,2002,91.0,47,54,39,42
+Faroe Islands,1. deild,HB Tórshavn II,8,Jógvan í Skála,Midfielder,15/04/2008 (18),€25k,2008,25.0,38,41,35,41
+Faroe Islands,1. deild,HB Tórshavn II,-,Tróndur Jensen,Defensive Midfield,06/02/1993 (33),-,1993,111.0,49,37,45,44
+Faroe Islands,1. deild,HB Tórshavn II,-,Pætur Tórstein Jørgensen,Midfielder,12/04/1988 (38),-,1988,75.0,47,46,53,39
+Faroe Islands,1. deild,HB Tórshavn II,-,Dánjal Poulsen,Midfielder,20/06/2002 (24),-,2002,68.0,46,42,50,41
+Faroe Islands,1. deild,HB Tórshavn II,-,Össur Mohr,Defensive Midfield,01/09/2002 (24),-,2002,131.0,50,58,39,51
+Faroe Islands,1. deild,HB Tórshavn II,-,Rógvi Persson,Midfielder,01/12/2005 (20),-,2005,86.0,46,41,41,40
+Faroe Islands,1. deild,HB Tórshavn II,8,Michel Tchuangwa,Midfielder,02/01/2005 (21),-,2005,70.0,45,32,49,37
+Faroe Islands,1. deild,HB Tórshavn II,22,Hugin Andreasen,Midfielder,17/08/2004 (22),-,2004,60.0,44,37,48,35
+Faroe Islands,1. deild,HB Tórshavn II,23,Suni Wardum,Midfielder,06/04/2002 (24),-,2002,113.0,49,49,51,49
+Faroe Islands,1. deild,HB Tórshavn II,10,Jónas Samuelsen,Central Midfield,28/11/2006 (19),-,2006,84.0,46,41,48,44
+Faroe Islands,1. deild,HB Tórshavn II,14,Paetur Kjaerbo,Central Midfield,04/03/2004 (22),-,2004,52.0,44,40,48,29
+Faroe Islands,1. deild,HB Tórshavn II,7,Dánjal Reginsson,Right Midfield,17/12/2001 (24),€25k,2001,25.0,40,38,42,22
+Faroe Islands,1. deild,HB Tórshavn II,-,Gilli Róason,Right Midfield,03/04/2002 (24),-,2002,77.0,46,44,51,32
+Faroe Islands,1. deild,HB Tórshavn II,12,Martin Dam,Left Midfield,30/03/1999 (27),-,1999,81.0,47,54,46,34
+Faroe Islands,1. deild,HB Tórshavn II,11,Lukas Giessing,Right Winger,09/05/2000 (26),€25k,2000,25.0,40,42,34,30
+Faroe Islands,1. deild,HB Tórshavn II,5,Teitur Berg,Right Winger,31/07/2003 (23),-,2003,59.0,45,48,38,47
+Faroe Islands,1. deild,HB Tórshavn II,13,Martin í Stórustovu,Right Winger,15/07/2003 (23),-,2003,104.0,48,52,42,44
+Faroe Islands,1. deild,HB Tórshavn II,-,Jógvan Nolsöe,Centre-Forward,20/05/1992 (34),-,1992,77.0,47,41,53,44
+Faroe Islands,1. deild,HB Tórshavn II,11,Rani Sørensen,Centre-Forward,22/04/2004 (22),-,2004,130.0,49,32,49,44
+Faroe Islands,1. deild,HB Tórshavn II,-,Bjørgfinnur Winther,Centre-Forward,23/03/1993 (33),-,1993,94.0,48,37,56,50
+Faroe Islands,1. deild,HB Tórshavn II,-,Eliesar Clementsen,Striker,28/12/2001 (24),-,2001,82.0,47,41,46,43
+Faroe Islands,1. deild,HB Tórshavn II,-,Jens Andrias Dam,Centre-Forward,06/10/2006 (19),-,2006,99.0,47,39,37,45
+Faroe Islands,1. deild,HB Tórshavn II,9,Edvard Falkenberg,Striker,27/11/2009 (16),-,2009,112.0,46,28,45,44

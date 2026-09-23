@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,Östersunds FK,12,Rasmus Forsell,Goalkeeper,20/04/2002 (24),€300k,2002,300.0,55,32,48,60
+Sweden,Superettan,Östersunds FK,1,Melker Uppenberg,Goalkeeper,22/03/2002 (24),€150k,2002,150.0,50,35,36,49
+Sweden,Superettan,Östersunds FK,30,Tyree Griffiths,Goalkeeper,15/08/2002 (24),€50k,2002,50.0,44,29,41,44
+Sweden,Superettan,Östersunds FK,77,Arnold Origi,Goalkeeper,15/11/1983 (42),€10k,1983,10.0,36,23,37,30
+Sweden,Superettan,Östersunds FK,14,Sunday Anyanwu,Centre-Back,28/08/2000 (26),€400k,2000,400.0,57,43,45,47
+Sweden,Superettan,Östersunds FK,4,Jonathan Westerberg,Centre-Back,05/01/2002 (24),€50k,2002,50.0,44,29,39,35
+Sweden,Superettan,Östersunds FK,28,Yannick Adjoumani,Left-Back,29/12/2002 (23),€600k,2002,600.0,59,52,58,44
+Sweden,Superettan,Östersunds FK,3,Hugo Azzi,Left-Back,23/12/2003 (22),€300k,2003,300.0,55,60,55,44
+Sweden,Superettan,Östersunds FK,19,Dennis Widgren,Left-Back,28/03/1994 (32),€275k,1994,275.0,55,49,45,47
+Sweden,Superettan,Östersunds FK,5,Abodi Qasem,Right-Back,29/07/2006 (20),€100k,2006,100.0,47,51,48,38
+Sweden,Superettan,Östersunds FK,6,José Masllorens,Defensive Midfield,07/05/2001 (25),€300k,2001,300.0,55,50,46,47
+Sweden,Superettan,Östersunds FK,15,Donald Molls,Defensive Midfield,14/07/1998 (28),€50k,1998,50.0,44,40,42,53
+Sweden,Superettan,Östersunds FK,2,Elliot Caarls,Midfielder,30/06/2007 (19),-,2007,118.0,47,41,38,48
+Sweden,Superettan,Östersunds FK,10,Simon Marklund,Central Midfield,14/09/1999 (27),€700k,1999,700.0,60,46,64,48
+Sweden,Superettan,Östersunds FK,16,Amar Begic,Central Midfield,07/08/2000 (26),€300k,2000,300.0,55,47,54,46
+Sweden,Superettan,Östersunds FK,8,Emil Özkan,Central Midfield,11/08/2003 (23),€275k,2003,275.0,54,42,48,41
+Sweden,Superettan,Östersunds FK,21,Luka Bozickovic,Central Midfield,02/09/2003 (23),€175k,2003,175.0,51,44,45,45
+Sweden,Superettan,Östersunds FK,27,Daniel Miljanovic,Right Midfield,11/04/2001 (25),€275k,2001,275.0,54,55,55,48
+Sweden,Superettan,Östersunds FK,17,Curtis Edwards,Attacking Midfield,12/01/1994 (32),€75k,1994,75.0,47,35,44,48
+Sweden,Superettan,Östersunds FK,7,Gustav Odenlind,Left Winger,13/06/2004 (22),-,2004,84.0,46,50,46,30
+Sweden,Superettan,Östersunds FK,9,Abel Stensrud,Centre-Forward,23/05/2002 (24),€250k,2002,250.0,54,37,48,57
+Sweden,Superettan,Östersunds FK,22,Jabir Abdihakim Ali,Centre-Forward,20/02/1999 (27),€175k,1999,175.0,52,36,45,56
+Sweden,Superettan,Östersunds FK,18,Mario Palomino Delgado,Centre-Forward,09/05/2006 (20),€75k,2006,75.0,45,34,27,37

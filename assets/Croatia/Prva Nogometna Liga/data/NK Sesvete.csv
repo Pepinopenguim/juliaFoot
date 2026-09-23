@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Karlo Ziger,Goalkeeper,11/05/2001 (25),€350k,2001,350.0,56,53,47,52
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Borna Cik,Goalkeeper,01/01/2006 (20),€10k,2006,10.0,34,20,18,35
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Raul Bezeljak,Goalkeeper,08/08/2006 (20),€10k,2006,10.0,34,36,34,41
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Toni Suskovic,Goalkeeper,21/12/1994 (31),-,1994,116.0,50,30,47,51
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Luka Pervan,Goalkeeper,08/11/2001 (24),-,2001,61.0,45,31,38,39
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Tino Agic,Centre-Back,30/04/2002 (24),€200k,2002,200.0,52,41,48,61
+Croatia,Prva Nogometna Liga,NK Sesvete,4,Jeremiah Oluwaseyi Olaleke,Centre-Back,20/02/2006 (20),€175k,2006,175.0,50,38,43,47
+Croatia,Prva Nogometna Liga,NK Sesvete,6,Marko Gasparac,Centre-Back,19/12/2000 (25),€75k,2000,75.0,46,35,32,49
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Matija Ruskovacki,Centre-Back,24/05/2005 (21),-,2005,73.0,45,30,36,45
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Ante Utrobicic,Left-Back,12/07/2006 (20),€400k,2006,400.0,55,52,52,41
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Vilim Kruslin,Left-Back,20/06/2004 (22),€100k,2004,100.0,47,34,52,38
+Croatia,Prva Nogometna Liga,NK Sesvete,23,Toni Gorupec,Right-Back,04/07/1993 (33),€100k,1993,100.0,49,51,46,45
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Petar Zvonimir Kostelac,Right-Back,17/03/2008 (18),€50k,2008,50.0,42,44,35,31
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Kristijan Gojani,Right-Back,15/12/2007 (18),-,2007,63.0,43,47,37,30
+Croatia,Prva Nogometna Liga,NK Sesvete,8,Moses Zambrang Barnabas,Defensive Midfield,06/05/2003 (23),€350k,2003,350.0,56,43,51,57
+Croatia,Prva Nogometna Liga,NK Sesvete,15,Petar Antolkovic,Defensive Midfield,07/05/2005 (21),€300k,2005,300.0,54,42,57,59
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Domagoj Djurkovic,Defensive Midfield,29/08/2002 (24),€250k,2002,250.0,54,38,48,53
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Niko Tkalcevic,Midfielder,13/10/2005 (20),-,2005,129.0,49,55,46,44
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Jakov Butkovic,Midfielder,09/06/2007 (19),-,2007,79.0,45,42,49,44
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Dominik Ravlic,Attacking Midfield,08/07/2003 (23),€200k,2003,200.0,52,41,55,38
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Riad Masala,Attacking Midfield,04/01/2004 (22),€150k,2004,150.0,50,43,47,36
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Roko Brajkovic,Attacking Midfield,13/07/2003 (23),€100k,2003,100.0,48,28,51,39
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Anes Huskic,Attacking Midfield,05/03/2007 (19),€50k,2007,50.0,42,41,39,34
+Croatia,Prva Nogometna Liga,NK Sesvete,21,Vito Jakovljevic,Left Winger,18/09/2009 (17),€100k,2009,100.0,46,45,44,34
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Matija Kanceljak,Left Winger,16/08/2000 (26),-,2000,105.0,48,53,55,44
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Ilan Pejic,Right Winger,27/03/2001 (25),€200k,2001,200.0,52,42,53,40
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Hyoung-bin Son,Right Winger,07/11/2001 (24),-,2001,126.0,49,57,45,36
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Bartol Kardum,Centre-Forward,18/07/2006 (20),€700k,2006,700.0,59,51,55,59
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Samid Akanni,Centre-Forward,19/07/2003 (23),€175k,2003,175.0,51,43,48,48
+Croatia,Prva Nogometna Liga,NK Sesvete,17,Antonio Cacic,Centre-Forward,08/11/2006 (19),€50k,2006,50.0,42,28,33,36
+Croatia,Prva Nogometna Liga,NK Sesvete,29,Amad Keita,Striker,22/07/2006 (20),€50k,2006,50.0,42,43,45,42
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Julian Bytyci,Centre-Forward,20/08/2007 (19),-,2007,98.0,46,34,56,51
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Luka Olic,Centre-Forward,29/08/2004 (22),-,2004,79.0,46,32,36,45
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Filip Severec,Centre-Forward,05/07/2006 (20),-,2006,106.0,47,37,39,50
+Croatia,Prva Nogometna Liga,NK Sesvete,-,Matej Parlov,Striker,19/07/2007 (19),-,2007,52.0,42,35,52,46

@@ -1,0 +1,43 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,33,Mateo Valencia,Goalkeeper,10/01/2004 (22),€100k,2004,100.0,47,31,42,44
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,12,Daniel Mosquera,Goalkeeper,(-),€50k,False,50.0,45,29,38,42
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,1,Kevin Hinestroza,Goalkeeper,21/11/2004 (21),-,2004,92.0,47,28,31,49
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Samuel Flórez,Defender,04/01/2003 (23),€150k,2003,150.0,50,44,38,42
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,2,Jhon Suaza,Centre-Back,11/07/2002 (24),€200k,2002,200.0,52,38,32,54
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Juan Guerrero,Centre-Back,17/03/2004 (22),€25k,2004,25.0,39,23,30,32
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Juan Moreno,Centre-Back,26/10/1997 (28),-,1997,98.0,48,37,35,51
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Alexis Quiñónes,Centre-Back,08/08/2004 (22),-,2004,131.0,49,34,36,51
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,32,Sebastián Quiñones,Centre-Back,08/01/2006 (20),-,2006,114.0,47,33,41,51
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,20,Onel Acosta,Left-Back,17/01/2000 (26),€150k,2000,150.0,51,46,51,58
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,David Contreras,Left-Back,13/01/2003 (23),€25k,2003,25.0,40,43,46,37
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Robinson García,Left-Back,(-),-,False,41.0,44,35,39,40
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,5,Edwin Cabezas,Right-Back,27/04/2005 (21),€150k,2005,150.0,49,57,46,39
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Cristian Uribe,Right-Back,07/10/2007 (18),-,2007,50.0,42,42,29,34
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,22,Edison Mosquera Ibargüen,Right-Back,15/03/2007 (19),-,2007,88.0,45,42,38,48
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Iván Camacho,Defensive Midfield,10/03/2004 (22),€100k,2004,100.0,47,43,45,40
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,6,Juan David Hoyos,Defensive Midfield,21/08/2004 (22),€100k,2004,100.0,47,40,47,42
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,14,Kaleth Zavala,Midfielder,(-),€50k,False,50.0,45,35,34,41
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Alexis Banquez,Defensive Midfield,22/01/2004 (22),€25k,2004,25.0,39,31,37,37
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,16,Oveja,Defensive Midfield,12/04/1999 (27),€10k,1999,10.0,35,37,31,35
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Agustín Cano,Central Midfield,08/06/2001 (25),€50k,2001,50.0,44,40,45,45
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Carlos Zambrano,Central Midfield,07/04/2005 (21),-,2005,86.0,46,31,53,32
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Brandon Quiñónez,Central Midfield,14/07/2005 (21),-,2005,99.0,47,42,43,44
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,William Dávila,Attacking Midfield,01/06/2001 (25),€100k,2001,100.0,48,40,48,40
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Jesús Quintero,Attacking Midfield,25/07/2006 (20),-,2006,118.0,48,41,45,35
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,11,Yeiler Valencia,Left Winger,28/05/2004 (22),€75k,2004,75.0,46,46,49,39
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Brayan Castro,Right Winger,16/01/2002 (24),€150k,2002,150.0,50,44,47,35
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Santiago Carvajal,Right Winger,15/07/2000 (26),€25k,2000,25.0,40,33,28,25
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,27,Jhojan Amaya,Centre-Forward,01/04/2006 (20),€250k,2006,250.0,52,47,47,54
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Kleiton Cuéllar,Striker,26/02/2004 (22),€100k,2004,100.0,47,39,48,44
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,8,Carlos Gomez,Striker,04/11/2004 (21),€75k,2004,75.0,46,37,42,37
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,18,Leonel Obregón,Striker,15/04/2005 (21),€75k,2005,75.0,45,41,47,48
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,19,Jhon Cortés,Striker,01/03/2004 (22),€75k,2004,75.0,46,35,45,40
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Jorge Mendoza,Centre-Forward,17/02/2003 (23),€50k,2003,50.0,44,36,32,46
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,29,Leider Montaño,Centre-Forward,11/04/2004 (22),€50k,2004,50.0,43,29,41,42
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Favián Torres,Striker,15/04/2004 (22),€25k,2004,25.0,39,29,37,36
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Carlos Rios,Centre-Forward,26/04/2006 (20),€25k,2006,25.0,39,35,27,42
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,10,Jose Cundumi,Striker,18/09/2004 (22),€25k,2004,25.0,39,31,39,42
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Jairo Estupiñán,Centre-Forward,25/04/2005 (21),-,2005,99.0,47,40,38,42
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Jackson Jaramillo,Centre-Forward,17/07/2004 (22),-,2004,99.0,47,35,56,46
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Yan Vega,Striker,27/01/2005 (21),-,2005,87.0,46,45,44,47
+Colombia,Torneo DIMAYOR II,Real Cundinamarca,-,Luis Barrios,Striker,(-),-,False,36.0,43,38,48,35

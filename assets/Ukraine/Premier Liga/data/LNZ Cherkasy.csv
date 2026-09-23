@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ukraine,Premier Liga,LNZ Cherkasy,1,Dmytro Ledviy,Goalkeeper,26/08/2003 (23),€500k,2003,500.0,58,43,53,53
+Ukraine,Premier Liga,LNZ Cherkasy,12,Oleksiy Palamarchuk,Goalkeeper,22/07/1991 (35),€200k,1991,200.0,53,36,37,63
+Ukraine,Premier Liga,LNZ Cherkasy,72,Kirill Samoylenko,Goalkeeper,29/05/2001 (25),€100k,2001,100.0,48,31,42,47
+Ukraine,Premier Liga,LNZ Cherkasy,29,Roman Didyk,Centre-Back,02/12/2002 (23),€1.50m,2002,1500.0,65,47,51,68
+Ukraine,Premier Liga,LNZ Cherkasy,25,Oleg Gorin,Centre-Back,02/02/2000 (26),€1.00m,2000,1000.0,63,45,57,64
+Ukraine,Premier Liga,LNZ Cherkasy,34,Nazariy Muravskyi,Centre-Back,03/02/2000 (26),€1.00m,2000,1000.0,63,59,54,62
+Ukraine,Premier Liga,LNZ Cherkasy,4,Ajdi Dajko,Centre-Back,28/10/2002 (23),€600k,2002,600.0,59,39,36,61
+Ukraine,Premier Liga,LNZ Cherkasy,92,Bogdan Slyubyk,Centre-Back,11/02/2004 (22),€600k,2004,600.0,59,53,46,70
+Ukraine,Premier Liga,LNZ Cherkasy,14,Oleksandr Drambayev,Left-Back,21/04/2001 (25),€1.20m,2001,1200.0,64,62,62,54
+Ukraine,Premier Liga,LNZ Cherkasy,93,Vitaliy Roman,Left-Back,14/04/2003 (23),€500k,2003,500.0,58,54,42,55
+Ukraine,Premier Liga,LNZ Cherkasy,75,Andriy Kitela,Right-Back,13/12/2004 (21),€500k,2004,500.0,57,60,46,45
+Ukraine,Premier Liga,LNZ Cherkasy,5,Shota Nonikashvili,Defensive Midfield,10/01/2001 (25),€700k,2001,700.0,60,57,66,58
+Ukraine,Premier Liga,LNZ Cherkasy,8,Adam Yakubu,Defensive Midfield,01/02/2005 (21),€700k,2005,700.0,59,32,57,55
+Ukraine,Premier Liga,LNZ Cherkasy,16,Artur Ryabov,Central Midfield,20/08/2000 (26),€1.20m,2000,1200.0,64,55,69,57
+Ukraine,Premier Liga,LNZ Cherkasy,17,Denys Kuzyk,Right Midfield,18/09/2002 (24),€2.00m,2002,2000.0,67,58,51,54
+Ukraine,Premier Liga,LNZ Cherkasy,11,Gennadiy Pasich,Left Midfield,13/07/1993 (33),€300k,1993,300.0,56,49,58,47
+Ukraine,Premier Liga,LNZ Cherkasy,9,Yegor Tverdokhlib,Attacking Midfield,17/12/2000 (25),€1.20m,2000,1200.0,64,55,65,45
+Ukraine,Premier Liga,LNZ Cherkasy,10,Muharrem Jashari,Attacking Midfield,21/02/1998 (28),€1.00m,1998,1000.0,63,55,66,59
+Ukraine,Premier Liga,LNZ Cherkasy,19,Yevgeniy Pastukh,Attacking Midfield,19/03/2004 (22),€900k,2004,900.0,61,54,64,45
+Ukraine,Premier Liga,LNZ Cherkasy,30,Talles Brener,Attacking Midfield,12/05/1998 (28),€500k,1998,500.0,58,51,57,45
+Ukraine,Premier Liga,LNZ Cherkasy,77,Tedi Cara,Left Winger,15/04/2000 (26),€800k,2000,800.0,61,66,60,42
+Ukraine,Premier Liga,LNZ Cherkasy,37,Papa Ndiaga Yade,Left Winger,05/01/2000 (26),€400k,2000,400.0,57,59,65,48
+Ukraine,Premier Liga,LNZ Cherkasy,7,Artur Mykytyshyn,Right Winger,14/07/2003 (23),€700k,2003,700.0,60,57,59,41
+Ukraine,Premier Liga,LNZ Cherkasy,90,Mark Assinor,Centre-Forward,13/07/2000 (26),€1.20m,2000,1200.0,64,50,59,67
+Ukraine,Premier Liga,LNZ Cherkasy,99,Cody David,Centre-Forward,14/11/2000 (25),€700k,2000,700.0,60,44,48,61

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Armenian First League,BKMA Yerevan II,16,Artur Petrosyan,Goalkeeper,02/02/2008 (18),€25k,2008,25.0,38,20,37,38
+Armenia,Armenian First League,BKMA Yerevan II,12,Artyom Davidov,Goalkeeper,02/09/2007 (19),€10k,2007,10.0,33,31,22,37
+Armenia,Armenian First League,BKMA Yerevan II,73,Arsen Mirabyan,Goalkeeper,27/02/2009 (17),-,2009,57.0,42,24,29,41
+Armenia,Armenian First League,BKMA Yerevan II,26,Aram Barkhudaryan,Defender,02/08/2007 (19),€10k,2007,10.0,33,20,25,34
+Armenia,Armenian First League,BKMA Yerevan II,25,Tigran Ohanyan,Defender,08/04/2009 (17),-,2009,76.0,44,36,23,45
+Armenia,Armenian First League,BKMA Yerevan II,41,Zhirayr Grigoryan,Defender,11/08/2009 (17),-,2009,117.0,47,37,43,50
+Armenia,Armenian First League,BKMA Yerevan II,54,Erik Shakaryan,Defender,(-),-,False,94.0,49,49,39,52
+Armenia,Armenian First League,BKMA Yerevan II,4,Sergey Harutyunyan,Centre-Back,25/05/2007 (19),€25k,2007,25.0,38,34,24,33
+Armenia,Armenian First League,BKMA Yerevan II,32,Khosrov Ghazaryan,Centre-Back,11/03/2007 (19),€25k,2007,25.0,38,34,28,32
+Armenia,Armenian First League,BKMA Yerevan II,46,Hovhannes Voskanyan,Centre-Back,04/01/2006 (20),€10k,2006,10.0,34,28,26,32
+Armenia,Armenian First League,BKMA Yerevan II,46,Edgar Poghosyan,Left-Back,18/06/2008 (18),€10k,2008,10.0,33,30,29,33
+Armenia,Armenian First League,BKMA Yerevan II,18,Arman Arakelyan,Defensive Midfield,10/07/2006 (20),€25k,2006,25.0,39,27,30,33
+Armenia,Armenian First League,BKMA Yerevan II,36,Albert Martoyan,Defensive Midfield,31/07/2006 (20),€25k,2006,25.0,39,34,36,38
+Armenia,Armenian First League,BKMA Yerevan II,40,Artak Galstyan,Midfielder,12/08/2007 (19),€10k,2007,10.0,33,22,32,24
+Armenia,Armenian First League,BKMA Yerevan II,27,Karapet Alaverdyan,Midfielder,(-),-,False,65.0,47,39,51,33
+Armenia,Armenian First League,BKMA Yerevan II,30,Kiril Yedigaryan,Midfielder,27/06/2009 (17),-,2009,50.0,42,53,41,34
+Armenia,Armenian First League,BKMA Yerevan II,33,Erik Vuvunikyan,Midfielder,04/02/2010 (16),-,2010,112.0,46,48,42,37
+Armenia,Armenian First League,BKMA Yerevan II,53,Vahe Sargsyan,Midfielder,(-),-,False,70.0,47,42,44,37
+Armenia,Armenian First League,BKMA Yerevan II,56,Sanasar Gevorgyan,Midfielder,(-),-,False,73.0,47,41,48,41
+Armenia,Armenian First League,BKMA Yerevan II,28,Gagik Hovhanesyan,Central Midfield,02/12/2007 (18),€25k,2007,25.0,38,36,46,23
+Armenia,Armenian First League,BKMA Yerevan II,37,Aram Azaryan,Right Midfield,12/06/2007 (19),€10k,2007,10.0,33,32,37,20
+Armenia,Armenian First League,BKMA Yerevan II,43,Artur Manukyan,Attacking Midfield,07/09/2006 (20),€50k,2006,50.0,42,32,43,54
+Armenia,Armenian First League,BKMA Yerevan II,45,Gagik Meloyan,Right Winger,23/03/2007 (19),€25k,2007,25.0,38,37,34,34
+Armenia,Armenian First League,BKMA Yerevan II,24,David Baroyan,Striker,(-),-,False,64.0,47,40,38,44
+Armenia,Armenian First League,BKMA Yerevan II,48,Gor Grigoryan,Striker,(-),-,False,82.0,48,50,44,46

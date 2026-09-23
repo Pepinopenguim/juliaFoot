@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Switzerland,Super League,FC Basel 1893,1,Jonas Omlin,Goalkeeper,10/01/1994 (32),€800k,1994,800.0,62,45,48,65
+Switzerland,Super League,FC Basel 1893,13,Mirko Salvi,Goalkeeper,14/02/1994 (32),€100k,1994,100.0,49,36,43,43
+Switzerland,Super League,FC Basel 1893,48,Bennett Hoch,Goalkeeper,14/11/2007 (18),-,2007,83.0,45,30,50,43
+Switzerland,Super League,FC Basel 1893,49,Renato,Goalkeeper,18/04/2008 (18),-,2008,60.0,43,34,40,45
+Switzerland,Super League,FC Basel 1893,24,Flavius Daniliuc,Centre-Back,27/04/2001 (25),€5.00m,2001,5000.0,73,54,59,73
+Switzerland,Super League,FC Basel 1893,55,Akpe Victory,Centre-Back,19/07/2006 (20),€4.00m,2006,4000.0,70,52,56,69
+Switzerland,Super League,FC Basel 1893,4,Becir Omeragic,Centre-Back,20/01/2002 (24),€2.50m,2002,2500.0,69,53,49,64
+Switzerland,Super League,FC Basel 1893,3,Nicolas Vouilloz,Centre-Back,11/05/2001 (25),€1.00m,2001,1000.0,63,41,64,71
+Switzerland,Super League,FC Basel 1893,25,Coleen Louis,Left-Back,30/06/2005 (21),€500k,2005,500.0,57,67,42,57
+Switzerland,Super League,FC Basel 1893,29,Moussa Cissé,Left-Back,29/04/2003 (23),€500k,2003,500.0,58,56,58,42
+Switzerland,Super League,FC Basel 1893,6,Keigo Tsunemoto,Right-Back,21/10/1998 (27),€2.50m,1998,2500.0,69,78,60,62
+Switzerland,Super League,FC Basel 1893,27,Kevin Rüegg,Right-Back,05/08/1998 (28),€800k,1998,800.0,61,55,41,53
+Switzerland,Super League,FC Basel 1893,22,Clément Michelin,Right-Back,11/05/1997 (29),€600k,1997,600.0,60,57,54,47
+Switzerland,Super League,FC Basel 1893,14,Andrej Bacanin,Defensive Midfield,07/03/2007 (19),€2.50m,2007,2500.0,67,59,62,66
+Switzerland,Super League,FC Basel 1893,5,Metinho,Central Midfield,23/04/2003 (23),€8.00m,2003,8000.0,76,59,71,71
+Switzerland,Super League,FC Basel 1893,26,Gabriel Sigua,Central Midfield,30/06/2005 (21),€2.50m,2005,2500.0,68,63,64,51
+Switzerland,Super League,FC Basel 1893,44,Jonas Harder,Central Midfield,30/09/2005 (20),€2.00m,2005,2000.0,66,59,71,54
+Switzerland,Super League,FC Basel 1893,8,Ludwig Malachowski Thorell,Central Midfield,25/02/2005 (21),€1.50m,2005,1500.0,64,56,62,65
+Switzerland,Super League,FC Basel 1893,10,Xherdan Shaqiri,Attacking Midfield,10/10/1991 (34),€1.20m,1991,1200.0,65,52,65,49
+Switzerland,Super League,FC Basel 1893,-,Adriano Onyegbule,Attacking Midfield,23/06/2006 (20),€100k,2006,100.0,47,42,42,40
+Switzerland,Super League,FC Basel 1893,7,Philip Otele,Left Winger,15/04/1999 (27),€4.00m,1999,4000.0,72,71,74,53
+Switzerland,Super League,FC Basel 1893,11,Kazeem Olaigbe,Left Winger,02/01/2003 (23),€4.00m,2003,4000.0,72,67,66,59
+Switzerland,Super League,FC Basel 1893,18,Asane Sow,Left Winger,02/05/2006 (20),€4.00m,2006,4000.0,70,72,70,52
+Switzerland,Super League,FC Basel 1893,17,Aaron Malouda,Right Winger,30/11/2005 (20),€900k,2005,900.0,61,64,64,48
+Switzerland,Super League,FC Basel 1893,37,Giacomo Koloto,Centre-Forward,31/01/2008 (18),€3.00m,2008,3000.0,67,45,54,61
+Switzerland,Super League,FC Basel 1893,9,Zan Celar,Centre-Forward,14/03/1999 (27),€2.00m,1999,2000.0,67,58,66,65
+Switzerland,Super League,FC Basel 1893,46,Kaio Eduardo,Centre-Forward,29/04/2005 (21),€300k,2005,300.0,54,48,38,46

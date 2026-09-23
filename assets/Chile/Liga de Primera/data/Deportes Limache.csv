@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,Deportes Limache,1,Matías Bórquez,Goalkeeper,19/08/1998 (28),€400k,1998,400.0,57,40,58,53
+Chile,Liga de Primera,Deportes Limache,23,César,Goalkeeper,27/01/1992 (34),€75k,1992,75.0,47,38,35,50
+Chile,Liga de Primera,Deportes Limache,17,Claudio González,Goalkeeper,26/04/1990 (36),€50k,1990,50.0,45,31,44,44
+Chile,Liga de Primera,Deportes Limache,12,Martin Smith,Goalkeeper,21/04/2009 (17),-,2009,51.0,42,23,36,33
+Chile,Liga de Primera,Deportes Limache,5,Axel Alfonzo,Centre-Back,07/05/2004 (22),€700k,2004,700.0,60,49,45,60
+Chile,Liga de Primera,Deportes Limache,2,Augusto Aguirre,Centre-Back,02/08/1999 (27),€650k,1999,650.0,60,44,56,72
+Chile,Liga de Primera,Deportes Limache,24,Alfonso Parot,Centre-Back,15/10/1989 (36),€100k,1989,100.0,49,41,26,55
+Chile,Liga de Primera,Deportes Limache,3,Benjamín Molina,Centre-Back,06/01/2006 (20),-,2006,105.0,47,39,42,44
+Chile,Liga de Primera,Deportes Limache,4,Marcelo Flores,Left-Back,10/12/2001 (24),€350k,2001,350.0,56,53,47,50
+Chile,Liga de Primera,Deportes Limache,11,Javier Rojas,Left-Back,25/08/2005 (21),€200k,2005,200.0,51,44,46,45
+Chile,Liga de Primera,Deportes Limache,23,Yerko González,Right-Back,20/08/2001 (25),€450k,2001,450.0,57,60,56,46
+Chile,Liga de Primera,Deportes Limache,33,Dylan Escobar,Right-Back,02/12/2000 (25),€450k,2000,450.0,58,60,54,42
+Chile,Liga de Primera,Deportes Limache,7,Carlos Morales,Right-Back,21/07/2000 (26),€250k,2000,250.0,54,57,53,45
+Chile,Liga de Primera,Deportes Limache,25,Misael Llantén,Defensive Midfield,07/02/1999 (27),€400k,1999,400.0,57,44,53,54
+Chile,Liga de Primera,Deportes Limache,27,Ramón Martínez,Defensive Midfield,04/01/1996 (30),€300k,1996,300.0,55,52,48,47
+Chile,Liga de Primera,Deportes Limache,27,Tiago Hernández,Defensive Midfield,11/05/2002 (24),€300k,2002,300.0,55,37,47,50
+Chile,Liga de Primera,Deportes Limache,6,César Fuentes,Defensive Midfield,12/04/1993 (33),€200k,1993,200.0,53,43,49,61
+Chile,Liga de Primera,Deportes Limache,14,Hugo Martínez,Central Midfield,27/04/2000 (26),€500k,2000,500.0,58,50,52,52
+Chile,Liga de Primera,Deportes Limache,21,Flavio Moya,Central Midfield,30/12/2005 (20),€450k,2005,450.0,56,49,60,56
+Chile,Liga de Primera,Deportes Limache,10,Leonardo Valencia,Attacking Midfield,25/04/1991 (35),€250k,1991,250.0,55,39,51,38
+Chile,Liga de Primera,Deportes Limache,32,Vicente Cárcamo,Attacking Midfield,17/07/2005 (21),€25k,2005,25.0,39,31,41,28
+Chile,Liga de Primera,Deportes Limache,16,Jean Meneses,Left Winger,16/03/1993 (33),€1.20m,1993,1200.0,65,61,68,50
+Chile,Liga de Primera,Deportes Limache,19,Daniel Castro,Left Winger,27/04/1994 (32),€700k,1994,700.0,61,68,60,44
+Chile,Liga de Primera,Deportes Limache,15,Vicente Álvarez,Right Winger,14/12/2006 (19),€600k,2006,600.0,58,57,63,48
+Chile,Liga de Primera,Deportes Limache,26,Marcos Arturia,Centre-Forward,08/02/1998 (28),€150k,1998,150.0,51,49,47,47
+Chile,Liga de Primera,Deportes Limache,9,Gonzalo Sosa,Centre-Forward,04/01/1989 (37),€100k,1989,100.0,49,46,47,48

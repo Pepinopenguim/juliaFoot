@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,2. Liga,SKN St. Pölten,1,Christopher Knett,Goalkeeper,01/08/1990 (36),€125k,1990,125.0,50,39,43,44
+Austria,2. Liga,SKN St. Pölten,32,Marcel Kurz,Goalkeeper,15/03/2007 (19),€125k,2007,125.0,47,28,37,35
+Austria,2. Liga,SKN St. Pölten,24,Erik Baranyai-Ulvestad,Goalkeeper,20/04/2005 (21),-,2005,105.0,47,40,35,46
+Austria,2. Liga,SKN St. Pölten,15,Sondre Skogen,Centre-Back,13/08/2000 (26),€300k,2000,300.0,55,50,47,62
+Austria,2. Liga,SKN St. Pölten,5,Lukas Buchegger,Centre-Back,02/06/2003 (23),€250k,2003,250.0,53,42,47,55
+Austria,2. Liga,SKN St. Pölten,4,Niklas Szerencsi,Centre-Back,08/06/2000 (26),€175k,2000,175.0,52,39,46,40
+Austria,2. Liga,SKN St. Pölten,6,Alexandar Borkovic,Centre-Back,11/06/1999 (27),€150k,1999,150.0,51,45,44,45
+Austria,2. Liga,SKN St. Pölten,20,Julian Halmich,Left-Back,06/03/2008 (18),€150k,2008,150.0,48,53,49,37
+Austria,2. Liga,SKN St. Pölten,30,Yanis Traun,Left-Back,05/02/2007 (19),-,2007,58.0,43,50,38,41
+Austria,2. Liga,SKN St. Pölten,18,Timo Altersberger,Right-Back,11/10/2000 (25),€175k,2000,175.0,52,49,43,37
+Austria,2. Liga,SKN St. Pölten,8,Christoph Messerer,Defensive Midfield,10/11/2001 (24),€250k,2001,250.0,54,30,50,51
+Austria,2. Liga,SKN St. Pölten,10,Marc Stendera,Central Midfield,10/12/1995 (30),€350k,1995,350.0,56,45,54,59
+Austria,2. Liga,SKN St. Pölten,34,Leomend Krasniqi,Central Midfield,17/06/2000 (26),€275k,2000,275.0,54,42,59,41
+Austria,2. Liga,SKN St. Pölten,7,Winfred Amoah,Right Midfield,18/05/2000 (26),€300k,2000,300.0,55,46,47,44
+Austria,2. Liga,SKN St. Pölten,22,El Hadj Mané,Left Midfield,06/08/2001 (25),€200k,2001,200.0,52,49,54,34
+Austria,2. Liga,SKN St. Pölten,19,Patrizio Rupp,Attacking Midfield,24/01/2008 (18),€100k,2008,100.0,46,33,48,52
+Austria,2. Liga,SKN St. Pölten,27,Marek Kolodziejczyk,Attacking Midfield,27/01/2009 (17),€100k,2009,100.0,46,32,43,34
+Austria,2. Liga,SKN St. Pölten,14,Dorian-Peter Kasparek,Attacking Midfield,09/11/2006 (19),€75k,2006,75.0,45,46,51,43
+Austria,2. Liga,SKN St. Pölten,9,Jonathan Amon,Left Winger,30/04/1999 (27),€400k,1999,400.0,57,56,51,36
+Austria,2. Liga,SKN St. Pölten,77,Jannik Wanner,Left Winger,20/12/1999 (26),€200k,1999,200.0,52,52,46,36
+Austria,2. Liga,SKN St. Pölten,33,Valentin Ferstl,Right Winger,09/04/2008 (18),€250k,2008,250.0,51,47,30,40
+Austria,2. Liga,SKN St. Pölten,11,Lukas Gabbichler,Centre-Forward,12/05/1998 (28),€300k,1998,300.0,55,41,59,51
+Austria,2. Liga,SKN St. Pölten,45,Gabriel Jesus David,Centre-Forward,02/01/2007 (19),€200k,2007,200.0,50,45,42,39
+Austria,2. Liga,SKN St. Pölten,28,Luis Hartwig,Centre-Forward,23/11/2002 (23),€125k,2002,125.0,49,39,37,58
+Austria,2. Liga,SKN St. Pölten,21,David Schweinberger,Striker,06/10/2008 (17),-,2008,120.0,47,37,48,39

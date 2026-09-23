@@ -1,0 +1,42 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Honduras,Liga Nacional Apertura,Platense FC,1,Merlin Bonilla,Goalkeeper,01/01/1999 (27),€100k,1999,100.0,48,27,42,53
+Honduras,Liga Nacional Apertura,Platense FC,28,Sandro Cárcamo,Goalkeeper,02/07/1983 (43),€10k,1983,10.0,36,24,32,31
+Honduras,Liga Nacional Apertura,Platense FC,28,Manuel Loaiza,Goalkeeper,06/04/1995 (31),-,1995,113.0,49,33,45,43
+Honduras,Liga Nacional Apertura,Platense FC,24,Mario Moncada,Defender,29/07/1998 (28),€25k,1998,25.0,40,34,28,45
+Honduras,Liga Nacional Apertura,Platense FC,11,José Osorio,Defender,24/01/2004 (22),-,2004,83.0,46,37,39,50
+Honduras,Liga Nacional Apertura,Platense FC,20,Kevin Funes,Defender,20/04/2007 (19),-,2007,124.0,47,30,44,51
+Honduras,Liga Nacional Apertura,Platense FC,3,Elías Garcia,Centre-Back,14/04/1996 (30),€150k,1996,150.0,51,42,36,47
+Honduras,Liga Nacional Apertura,Platense FC,21,Brandon Santos,Centre-Back,05/08/1994 (32),€100k,1994,100.0,49,36,31,58
+Honduras,Liga Nacional Apertura,Platense FC,2,Jesús Mena,Centre-Back,20/03/1991 (35),€25k,1991,25.0,41,32,28,43
+Honduras,Liga Nacional Apertura,Platense FC,19,José López,Centre-Back,13/01/1994 (32),€10k,1994,10.0,35,27,20,30
+Honduras,Liga Nacional Apertura,Platense FC,22,Cristian Gutiérrez,Left-Back,27/02/1997 (29),€100k,1997,100.0,48,49,39,45
+Honduras,Liga Nacional Apertura,Platense FC,8,Jeferson Palacios,Left-Back,01/01/2004 (22),-,2004,69.0,45,41,32,31
+Honduras,Liga Nacional Apertura,Platense FC,6,André Orellana,Right-Back,11/03/2002 (24),€50k,2002,50.0,44,46,29,33
+Honduras,Liga Nacional Apertura,Platense FC,4,Robel Bernárdez,Right-Back,14/05/1997 (29),-,1997,120.0,50,47,49,44
+Honduras,Liga Nacional Apertura,Platense FC,27,Anthony García,Right-Back,14/09/1999 (27),-,1999,103.0,48,52,32,42
+Honduras,Liga Nacional Apertura,Platense FC,29,Jeyser Funes,Right-Back,24/01/2004 (22),-,2004,121.0,49,51,44,36
+Honduras,Liga Nacional Apertura,Platense FC,-,Nahuel Amarilla,Defensive Midfield,22/05/1996 (30),€75k,1996,75.0,47,41,39,37
+Honduras,Liga Nacional Apertura,Platense FC,-,Yeiron Arzú,Defensive Midfield,11/03/2009 (17),€50k,2009,50.0,42,33,37,35
+Honduras,Liga Nacional Apertura,Platense FC,6,Jeferson Castillo,Defensive Midfield,14/06/2005 (21),€10k,2005,10.0,34,25,33,34
+Honduras,Liga Nacional Apertura,Platense FC,17,Everest Correa,Midfielder,25/12/2002 (23),€10k,2002,10.0,35,36,28,41
+Honduras,Liga Nacional Apertura,Platense FC,-,Piero Gárate,Defensive Midfield,24/05/1992 (34),-,1992,119.0,50,33,61,41
+Honduras,Liga Nacional Apertura,Platense FC,4,Edwin Álvarez,Midfielder,27/05/1997 (29),-,1997,92.0,48,38,37,42
+Honduras,Liga Nacional Apertura,Platense FC,23,Manuel Salinas,Central Midfield,16/02/1995 (31),€100k,1995,100.0,49,44,46,51
+Honduras,Liga Nacional Apertura,Platense FC,11,Ilce Barahona,Central Midfield,27/09/1998 (27),€25k,1998,25.0,40,32,33,32
+Honduras,Liga Nacional Apertura,Platense FC,25,Juan Rodríguez,Central Midfield,03/03/2003 (23),€10k,2003,10.0,35,39,38,31
+Honduras,Liga Nacional Apertura,Platense FC,-,Luis Pacheco,Central Midfield,20/03/1992 (34),-,1992,77.0,47,42,51,34
+Honduras,Liga Nacional Apertura,Platense FC,16,Avner Portillo,Right Midfield,16/04/2001 (25),€75k,2001,75.0,46,47,37,33
+Honduras,Liga Nacional Apertura,Platense FC,22,Alexander Aguilar,Left Midfield,23/07/1987 (39),€10k,1987,10.0,36,37,26,41
+Honduras,Liga Nacional Apertura,Platense FC,7,Rembrandt Flores,Attacking Midfield,12/05/1997 (29),€75k,1997,75.0,47,33,43,42
+Honduras,Liga Nacional Apertura,Platense FC,26,Carlos Castellanos,Attacking Midfield,27/08/1997 (29),€25k,1997,25.0,40,26,45,30
+Honduras,Liga Nacional Apertura,Platense FC,33,Alexander Álvarez,Attacking Midfield,29/06/2008 (18),€25k,2008,25.0,38,40,45,20
+Honduras,Liga Nacional Apertura,Platense FC,30,Edwin Solano,Left Winger,25/01/1996 (30),€150k,1996,150.0,51,56,59,48
+Honduras,Liga Nacional Apertura,Platense FC,31,Angelo Norales,Left Winger,30/10/2007 (18),€100k,2007,100.0,46,49,49,36
+Honduras,Liga Nacional Apertura,Platense FC,34,Yeison Arriola,Right Winger,08/01/2008 (18),€150k,2008,150.0,48,44,46,48
+Honduras,Liga Nacional Apertura,Platense FC,8,Osman Rodriguez,Right Winger,05/08/1998 (28),€10k,1998,10.0,35,41,36,24
+Honduras,Liga Nacional Apertura,Platense FC,26,Jeffrey Brooks,Right Winger,17/06/1995 (31),-,1995,100.0,49,42,41,32
+Honduras,Liga Nacional Apertura,Platense FC,14,Eduardo Urbina,Centre-Forward,24/06/2004 (22),€150k,2004,150.0,50,42,48,61
+Honduras,Liga Nacional Apertura,Platense FC,12,Maynor Arzú,Centre-Forward,16/11/2003 (22),€75k,2003,75.0,46,52,39,48
+Honduras,Liga Nacional Apertura,Platense FC,12,Georgie Welcome,Centre-Forward,09/03/1985 (41),€50k,1985,50.0,45,34,35,52
+Honduras,Liga Nacional Apertura,Platense FC,29,Cesar Canales,Centre-Forward,25/09/1997 (28),€50k,1997,50.0,44,37,28,49
+Honduras,Liga Nacional Apertura,Platense FC,9,Erling Gutiérrez,Centre-Forward,25/06/1995 (31),-,1995,87.0,48,41,46,47

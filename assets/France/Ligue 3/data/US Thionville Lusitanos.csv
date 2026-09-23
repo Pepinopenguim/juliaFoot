@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,US Thionville Lusitanos,40,Wilfried Bedfian,Goalkeeper,09/07/2001 (25),€200k,2001,200.0,52,36,47,49
+France,Ligue 3,US Thionville Lusitanos,-,Lyes Hoël,Goalkeeper,12/04/2007 (19),-,2007,120.0,47,27,39,40
+France,Ligue 3,US Thionville Lusitanos,16,Antonin Parisot,Goalkeeper,28/07/2001 (25),-,2001,95.0,48,23,37,48
+France,Ligue 3,US Thionville Lusitanos,6,Muamer Aljic,Centre-Back,19/06/2000 (26),€250k,2000,250.0,54,41,47,49
+France,Ligue 3,US Thionville Lusitanos,23,Samir Bouzar,Centre-Back,16/08/1999 (27),€200k,1999,200.0,52,32,27,47
+France,Ligue 3,US Thionville Lusitanos,27,Marly Rampont,Centre-Back,05/11/2000 (25),€75k,2000,75.0,46,32,39,53
+France,Ligue 3,US Thionville Lusitanos,15,Cachito Wanduka,Centre-Back,21/02/1992 (34),€50k,1992,50.0,45,38,39,57
+France,Ligue 3,US Thionville Lusitanos,20,Bourama Diarra,Left-Back,15/01/2000 (26),€250k,2000,250.0,54,55,58,54
+France,Ligue 3,US Thionville Lusitanos,3,Victor Siat,Left-Back,22/03/2006 (20),-,2006,72.0,45,41,42,40
+France,Ligue 3,US Thionville Lusitanos,17,David Luvualu,Right-Back,19/10/1996 (29),-,1996,122.0,50,50,39,44
+France,Ligue 3,US Thionville Lusitanos,5,Joseph Atangana,Defensive Midfield,26/02/2003 (23),€250k,2003,250.0,53,47,61,48
+France,Ligue 3,US Thionville Lusitanos,26,Enzo Montet,Defensive Midfield,10/05/2003 (23),€250k,2003,250.0,53,41,48,55
+France,Ligue 3,US Thionville Lusitanos,25,Jérémy Lauratet,Defensive Midfield,25/06/1992 (34),-,1992,65.0,46,48,36,45
+France,Ligue 3,US Thionville Lusitanos,8,Samed Kılıç,Central Midfield,28/01/1996 (30),-,1996,80.0,47,43,47,31
+France,Ligue 3,US Thionville Lusitanos,12,Fadel Gobitaka,Right Midfield,16/01/1998 (28),€200k,1998,200.0,53,46,54,52
+France,Ligue 3,US Thionville Lusitanos,11,Gauthier Laurens,Right Midfield,28/07/2000 (26),€50k,2000,50.0,44,35,39,40
+France,Ligue 3,US Thionville Lusitanos,22,Jalil Moustaid,Attacking Midfield,29/06/2001 (25),€100k,2001,100.0,48,37,50,34
+France,Ligue 3,US Thionville Lusitanos,7,Kylian Tubio,Right Winger,18/04/2002 (24),€200k,2002,200.0,52,50,43,41
+France,Ligue 3,US Thionville Lusitanos,10,Bryan Labissiere,Second Striker,11/02/1997 (29),€100k,1997,100.0,48,56,50,37
+France,Ligue 3,US Thionville Lusitanos,9,Karim Bouhmidi,Centre-Forward,26/05/1998 (28),€200k,1998,200.0,53,41,42,53
+France,Ligue 3,US Thionville Lusitanos,14,Simon Kalambayi,Centre-Forward,20/02/2005 (21),€100k,2005,100.0,47,31,40,50
+France,Ligue 3,US Thionville Lusitanos,21,Alexis Gouletquer,Centre-Forward,13/07/1999 (27),€50k,1999,50.0,44,37,40,49

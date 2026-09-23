@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Serbia,Super liga Srbije,FK Radnik Surdulica,99,Stefan Randjelovic,Goalkeeper,27/01/1999 (27),€500k,1999,500.0,58,31,50,58
+Serbia,Super liga Srbije,FK Radnik Surdulica,1,Filip Samurovic,Goalkeeper,23/09/2002 (23),€50k,2002,50.0,44,27,40,46
+Serbia,Super liga Srbije,FK Radnik Surdulica,23,Lazar Radojicic,Goalkeeper,18/09/2003 (23),€50k,2003,50.0,44,31,43,42
+Serbia,Super liga Srbije,FK Radnik Surdulica,-,Milan Stamenkovic,Goalkeeper,09/02/2007 (19),-,2007,91.0,46,34,29,49
+Serbia,Super liga Srbije,FK Radnik Surdulica,37,Sadick Abubakar,Centre-Back,02/02/1998 (28),€500k,1998,500.0,58,54,45,53
+Serbia,Super liga Srbije,FK Radnik Surdulica,6,David Stojanovic,Centre-Back,14/02/2002 (24),€350k,2002,350.0,56,42,46,56
+Serbia,Super liga Srbije,FK Radnik Surdulica,45,Rafael Pontelo,Centre-Back,22/01/2003 (23),€100k,2003,100.0,48,33,40,46
+Serbia,Super liga Srbije,FK Radnik Surdulica,15,Veljko Bogdanovic,Centre-Back,04/10/2002 (23),€25k,2002,25.0,40,34,23,41
+Serbia,Super liga Srbije,FK Radnik Surdulica,34,Niksa Blagojevic,Centre-Back,29/05/2008 (18),-,2008,94.0,45,39,44,40
+Serbia,Super liga Srbije,FK Radnik Surdulica,2,Tijan Sonha,Left-Back,31/07/2001 (25),€300k,2001,300.0,55,55,54,31
+Serbia,Super liga Srbije,FK Radnik Surdulica,21,Uros Filipovic,Left-Back,01/08/2006 (20),€300k,2006,300.0,53,62,48,44
+Serbia,Super liga Srbije,FK Radnik Surdulica,14,Uros Ilic,Left-Back,15/01/2006 (20),€250k,2006,250.0,52,54,48,47
+Serbia,Super liga Srbije,FK Radnik Surdulica,22,Uros Lazic,Right-Back,15/03/2003 (23),€400k,2003,400.0,56,56,40,52
+Serbia,Super liga Srbije,FK Radnik Surdulica,5,Milos Popovic,Defensive Midfield,05/04/2004 (22),€650k,2004,650.0,59,48,56,62
+Serbia,Super liga Srbije,FK Radnik Surdulica,28,Aleksandar Pejovic,Defensive Midfield,28/12/1990 (35),€300k,1990,300.0,56,41,36,54
+Serbia,Super liga Srbije,FK Radnik Surdulica,18,Filip Zunic,Central Midfield,16/05/2002 (24),€500k,2002,500.0,58,60,55,55
+Serbia,Super liga Srbije,FK Radnik Surdulica,30,Martin Novakovic,Central Midfield,05/01/2001 (25),€350k,2001,350.0,56,48,53,52
+Serbia,Super liga Srbije,FK Radnik Surdulica,10,Ryonosuke Ohori,Central Midfield,10/01/2001 (25),€300k,2001,300.0,55,45,59,58
+Serbia,Super liga Srbije,FK Radnik Surdulica,3,Luka Zoric,Central Midfield,02/08/1998 (28),€100k,1998,100.0,48,48,50,47
+Serbia,Super liga Srbije,FK Radnik Surdulica,25,Teo Lakic,Attacking Midfield,10/04/2008 (18),€250k,2008,250.0,51,42,49,45
+Serbia,Super liga Srbije,FK Radnik Surdulica,7,Darko Stojanovic,Attacking Midfield,03/09/2003 (23),€100k,2003,100.0,48,41,53,34
+Serbia,Super liga Srbije,FK Radnik Surdulica,17,Nikola Pavlovic,Attacking Midfield,03/07/2009 (17),-,2009,49.0,41,39,44,29
+Serbia,Super liga Srbije,FK Radnik Surdulica,88,Djordje Jovanovic,Left Winger,17/08/2001 (25),€700k,2001,700.0,60,56,50,55
+Serbia,Super liga Srbije,FK Radnik Surdulica,55,Martin Djangarovski,Left Winger,11/06/2009 (17),€200k,2009,200.0,50,52,48,35
+Serbia,Super liga Srbije,FK Radnik Surdulica,11,Tom Kljun,Left Winger,29/01/2004 (22),€150k,2004,150.0,50,53,43,36
+Serbia,Super liga Srbije,FK Radnik Surdulica,20,Luka Jovanovic,Right Winger,10/01/2008 (18),€500k,2008,500.0,56,65,60,39
+Serbia,Super liga Srbije,FK Radnik Surdulica,47,Emmanuel Quarshie,Right Winger,29/04/2007 (19),€450k,2007,450.0,55,59,49,38
+Serbia,Super liga Srbije,FK Radnik Surdulica,27,Milos Spasic,Right Winger,29/07/1997 (29),€250k,1997,250.0,54,49,62,30
+Serbia,Super liga Srbije,FK Radnik Surdulica,9,Vukasin Bogdanovic,Centre-Forward,04/10/2002 (23),€900k,2002,900.0,62,50,49,63
+Serbia,Super liga Srbije,FK Radnik Surdulica,92,Ayouba Kosiah,Centre-Forward,22/07/2001 (25),€200k,2001,200.0,52,38,45,56
+Serbia,Super liga Srbije,FK Radnik Surdulica,49,Darije Markocevic,Centre-Forward,05/09/2006 (20),€150k,2006,150.0,49,42,49,42

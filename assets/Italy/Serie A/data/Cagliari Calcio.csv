@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,Cagliari Calcio,1,Elia Caprile,Goalkeeper,25/08/2001 (25),€12.00m,2001,12000.0,80,52,63,86
+Italy,Serie A,Cagliari Calcio,12,Alen Sherri,Goalkeeper,15/12/1997 (28),€800k,1997,800.0,62,56,43,61
+Italy,Serie A,Cagliari Calcio,23,Boris Radunović,Goalkeeper,26/05/1996 (30),€500k,1996,500.0,59,43,54,62
+Italy,Serie A,Cagliari Calcio,15,Juan Rodríguez,Centre-Back,30/05/2005 (21),€14.00m,2005,14000.0,79,63,64,77
+Italy,Serie A,Cagliari Calcio,22,Raphael Kofler,Centre-Back,26/04/2005 (21),€5.50m,2005,5500.0,73,53,58,83
+Italy,Serie A,Cagliari Calcio,2,Zé Pedro,Centre-Back,06/06/1997 (29),€3.00m,1997,3000.0,70,47,47,75
+Italy,Serie A,Cagliari Calcio,26,Yerry Mina,Centre-Back,23/09/1994 (31),€2.50m,1994,2500.0,69,53,51,67
+Italy,Serie A,Cagliari Calcio,33,Adam Obert,Left-Back,23/08/2002 (24),€9.00m,2002,9000.0,77,70,63,60
+Italy,Serie A,Cagliari Calcio,3,Riyad Idrissi,Left-Back,13/06/2005 (21),€4.00m,2005,4000.0,71,73,65,52
+Italy,Serie A,Cagliari Calcio,24,Giuseppe Aurelio,Left-Back,22/03/2000 (26),€800k,2000,800.0,61,64,59,56
+Italy,Serie A,Cagliari Calcio,36,Nicola Grandu,Left-Back,15/07/2006 (20),€300k,2006,300.0,53,44,45,46
+Italy,Serie A,Cagliari Calcio,28,Yukinari Sugawara,Right-Back,28/06/2000 (26),€5.50m,2000,5500.0,74,72,65,72
+Italy,Serie A,Cagliari Calcio,4,Alessandro Romano,Defensive Midfield,17/06/2006 (20),€15.00m,2006,15000.0,79,61,79,79
+Italy,Serie A,Cagliari Calcio,6,Harry Winks,Defensive Midfield,02/02/1996 (30),€2.50m,1996,2500.0,69,47,52,64
+Italy,Serie A,Cagliari Calcio,8,Michel Adopo,Central Midfield,19/07/2000 (26),€8.50m,2000,8500.0,77,60,73,69
+Italy,Serie A,Cagliari Calcio,10,Jacopo Fazzini,Central Midfield,16/03/2003 (23),€8.50m,2003,8500.0,77,62,80,65
+Italy,Serie A,Cagliari Calcio,27,Joseph Liteta,Central Midfield,22/02/2006 (20),€3.50m,2006,3500.0,69,62,72,54
+Italy,Serie A,Cagliari Calcio,14,Alessandro Deiola,Central Midfield,01/08/1995 (31),€1.50m,1995,1500.0,66,49,67,49
+Italy,Serie A,Cagliari Calcio,21,Roberto Gagliardini,Central Midfield,07/04/1994 (32),€1.30m,1994,1300.0,65,64,70,56
+Italy,Serie A,Cagliari Calcio,30,Demi Akarakiri,Central Midfield,29/09/2007 (18),€450k,2007,450.0,55,50,44,43
+Italy,Serie A,Cagliari Calcio,32,Ivan Sulev,Central Midfield,11/09/2006 (20),€200k,2006,200.0,51,38,53,38
+Italy,Serie A,Cagliari Calcio,70,Daniel Maldini,Attacking Midfield,11/10/2001 (24),€9.00m,2001,9000.0,78,60,79,69
+Italy,Serie A,Cagliari Calcio,79,Yanis Massolin,Attacking Midfield,20/09/2002 (24),€4.50m,2002,4500.0,73,54,84,56
+Italy,Serie A,Cagliari Calcio,39,Alieu Fadera,Left Winger,03/11/2001 (24),€4.50m,2001,4500.0,73,74,74,53
+Italy,Serie A,Cagliari Calcio,17,Mattia Felici,Left Winger,17/04/2001 (25),€2.50m,2001,2500.0,69,73,60,47
+Italy,Serie A,Cagliari Calcio,20,Riccardo Ciervo,Left Winger,01/04/2002 (24),€2.00m,2002,2000.0,67,75,65,45
+Italy,Serie A,Cagliari Calcio,31,Paul Mendy,Centre-Forward,13/01/2007 (19),€12.00m,2007,12000.0,77,59,67,78
+Italy,Serie A,Cagliari Calcio,9,Kevin Carlos,Centre-Forward,10/04/2001 (25),€3.50m,2001,3500.0,71,61,65,68
+Italy,Serie A,Cagliari Calcio,18,M'Bala Nzola,Centre-Forward,18/08/1996 (30),€2.50m,1996,2500.0,69,59,62,61
+Italy,Serie A,Cagliari Calcio,19,Yael Trepy,Centre-Forward,20/05/2006 (20),€2.00m,2006,2000.0,66,50,59,70

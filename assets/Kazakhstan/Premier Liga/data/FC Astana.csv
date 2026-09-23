@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Kazakhstan,Premier Liga,FC Astana,74,Mukhammedzhan Seysen,Goalkeeper,14/02/1999 (27),€300k,1999,300.0,55,34,44,55
+Kazakhstan,Premier Liga,FC Astana,93,Josip Condric,Goalkeeper,27/08/1993 (33),€300k,1993,300.0,56,40,42,53
+Kazakhstan,Premier Liga,FC Astana,99,Danila Karpikov,Goalkeeper,15/10/2003 (22),€25k,2003,25.0,40,39,40,41
+Kazakhstan,Premier Liga,FC Astana,3,Branimir Kalaica,Centre-Back,01/06/1998 (28),€900k,1998,900.0,62,55,54,75
+Kazakhstan,Premier Liga,FC Astana,6,Alibek Kasym,Centre-Back,27/05/1998 (28),€850k,1998,850.0,62,48,41,73
+Kazakhstan,Premier Liga,FC Astana,5,Kipras Kažukolovas,Centre-Back,20/11/2000 (25),€600k,2000,600.0,59,31,52,54
+Kazakhstan,Premier Liga,FC Astana,45,Ivan Miladinovic,Centre-Back,14/08/1994 (32),€500k,1994,500.0,59,49,36,55
+Kazakhstan,Premier Liga,FC Astana,4,Sanzhar Anuarov,Centre-Back,16/02/2005 (21),€200k,2005,200.0,51,39,26,55
+Kazakhstan,Premier Liga,FC Astana,11,Yan Vorogovskiy,Left-Back,07/08/1996 (30),€600k,1996,600.0,60,56,56,52
+Kazakhstan,Premier Liga,FC Astana,77,Dmitriy Shomko,Left-Back,19/03/1990 (36),€75k,1990,75.0,47,44,46,36
+Kazakhstan,Premier Liga,FC Astana,2,Karlo Bartolec,Right-Back,20/04/1995 (31),€500k,1995,500.0,59,55,50,50
+Kazakhstan,Premier Liga,FC Astana,15,Abzal Beysebekov,Right-Back,30/11/1992 (33),€175k,1992,175.0,52,53,56,38
+Kazakhstan,Premier Liga,FC Astana,91,Aytuar Token,Right-Back,03/09/2006 (20),€50k,2006,50.0,42,47,41,36
+Kazakhstan,Premier Liga,FC Astana,52,Timur Tokenov,Right-Back,24/04/2005 (21),-,2005,100.0,47,33,45,48
+Kazakhstan,Premier Liga,FC Astana,8,Ivan Basic,Central Midfield,30/04/2002 (24),€1.50m,2002,1500.0,65,53,77,55
+Kazakhstan,Premier Liga,FC Astana,7,Dinmukhamed Karaman,Central Midfield,26/06/2000 (26),€450k,2000,450.0,58,40,54,62
+Kazakhstan,Premier Liga,FC Astana,21,Alexander Merkel,Central Midfield,22/02/1992 (34),€400k,1992,400.0,58,49,57,46
+Kazakhstan,Premier Liga,FC Astana,82,Ruslan Valikhan,Central Midfield,26/01/2008 (18),-,2008,71.0,44,38,46,29
+Kazakhstan,Premier Liga,FC Astana,9,Bauyrzhan Islamkhan,Attacking Midfield,23/02/1993 (33),€225k,1993,225.0,54,53,55,45
+Kazakhstan,Premier Liga,FC Astana,47,Maksat Abraev,Left Winger,13/02/2008 (18),€1.00m,2008,1000.0,60,64,60,46
+Kazakhstan,Premier Liga,FC Astana,72,Stanislav Basmanov,Left Winger,24/06/2001 (25),€250k,2001,250.0,54,53,54,39
+Kazakhstan,Premier Liga,FC Astana,57,Akhmetali Kaltanov,Left Winger,19/04/2006 (20),€75k,2006,75.0,45,34,41,35
+Kazakhstan,Premier Liga,FC Astana,10,Marin Tomasov,Right Winger,31/08/1987 (39),€275k,1987,275.0,56,73,54,43
+Kazakhstan,Premier Liga,FC Astana,17,Damir Marat,Right Winger,05/11/2000 (25),€250k,2000,250.0,54,57,59,46
+Kazakhstan,Premier Liga,FC Astana,81,Ramazan Karimov,Centre-Forward,05/07/1999 (27),€350k,1999,350.0,56,44,60,58
+Kazakhstan,Premier Liga,FC Astana,29,Nikola Buric,Centre-Forward,01/10/1996 (29),€150k,1996,150.0,51,42,39,56
+Kazakhstan,Premier Liga,FC Astana,20,Nnamdi Ahanonu,Centre-Forward,22/02/2002 (24),€100k,2002,100.0,48,41,37,42

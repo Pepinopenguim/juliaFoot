@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,1,Mathías Bernatene,Goalkeeper,24/07/2000 (26),€450k,2000,450.0,58,44,46,58
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,25,Martín Campaña,Goalkeeper,29/05/1989 (37),€100k,1989,100.0,49,48,45,60
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,23,Enzo Castillo,Centre-Back,23/12/2000 (25),€500k,2000,500.0,58,32,38,59
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,3,Santiago Strasorier,Centre-Back,07/06/2000 (26),€400k,2000,400.0,57,44,42,60
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,15,Santiago Laquidaín,Centre-Back,28/07/2001 (25),€300k,2001,300.0,55,49,42,55
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,27,Diego Romero,Left-Back,02/03/2000 (26),€600k,2000,600.0,59,57,49,46
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,18,Agustín Cayetano,Left-Back,09/08/1999 (27),€350k,1999,350.0,56,52,61,51
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,34,Kevin Lewis,Left-Back,08/01/1999 (27),€300k,1999,300.0,55,57,48,50
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,4,Facundo Perdomo,Right-Back,21/08/1999 (27),€650k,1999,650.0,60,52,50,53
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,24,Rafael Haller,Right-Back,17/08/2000 (26),€300k,2000,300.0,55,52,53,49
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,14,Jean Rosso,Right-Back,07/04/1997 (29),€250k,1997,250.0,54,50,52,47
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,6,Santiago Milano,Defensive Midfield,12/02/2003 (23),€125k,2003,125.0,49,37,41,45
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,5,Nicolás Garayalde,Central Midfield,21/07/1999 (27),€550k,1999,550.0,59,60,56,47
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,29,Ezequiel Olivera,Central Midfield,20/12/2003 (22),€300k,2003,300.0,55,44,46,44
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,8,Matías Mir,Right Midfield,26/05/2003 (23),€250k,2003,250.0,53,51,45,53
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,16,Lucas Acosta,Attacking Midfield,26/01/2002 (24),€350k,2002,350.0,56,41,57,49
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,26,Thiago Brizuela,Attacking Midfield,26/02/2009 (17),€300k,2009,300.0,52,53,55,38
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,17,Gonzalo de Mello,Attacking Midfield,07/04/2005 (21),€125k,2005,125.0,48,42,57,29
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,7,Federico Martínez,Left Winger,28/02/1996 (30),€600k,1996,600.0,60,54,56,54
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,10,Ramiro Degregorio,Right Winger,06/02/2003 (23),€300k,2003,300.0,55,61,57,51
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,22,Diego Zabala,Right Winger,19/09/1991 (35),€150k,1991,150.0,51,58,52,42
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,9,Renzo Machado,Centre-Forward,21/09/2005 (21),€900k,2005,900.0,61,41,54,56
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,31,Facundo Barceló,Centre-Forward,31/03/1993 (33),€250k,1993,250.0,54,50,43,52
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,11,Rubén Bentancourt,Centre-Forward,02/03/1993 (33),€175k,1993,175.0,52,39,54,53
+Uruguay,Liga AUF Apertura,Liverpool FC Montevideo,32,Felipe Barrenechea,Centre-Forward,23/06/2007 (19),-,2007,108.0,47,35,42,35

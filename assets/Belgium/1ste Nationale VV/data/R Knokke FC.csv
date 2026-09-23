@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belgium,1ste Nationale VV,R Knokke FC,1,Lars Knipping,Goalkeeper,15/01/1992 (34),-,1992,63.0,46,39,43,47
+Belgium,1ste Nationale VV,R Knokke FC,66,Wout Meese,Goalkeeper,11/04/2005 (21),-,2005,79.0,46,32,40,38
+Belgium,1ste Nationale VV,R Knokke FC,-,Yorbe Bortier,Goalkeeper,29/11/2008 (17),-,2008,96.0,45,38,48,45
+Belgium,1ste Nationale VV,R Knokke FC,84,Christvie Dienena,Defender,22/12/2006 (19),-,2006,118.0,48,43,32,46
+Belgium,1ste Nationale VV,R Knokke FC,4,Simon Francis,Centre-Back,26/04/2005 (21),€125k,2005,125.0,48,44,26,47
+Belgium,1ste Nationale VV,R Knokke FC,-,Zef Damman,Centre-Back,22/03/2007 (19),-,2007,105.0,46,35,44,48
+Belgium,1ste Nationale VV,R Knokke FC,2,Ruben Vanraefelghem,Centre-Back,07/02/1993 (33),-,1993,95.0,48,38,41,47
+Belgium,1ste Nationale VV,R Knokke FC,78,Tresor Matanda,Centre-Back,29/02/2004 (22),-,2004,123.0,49,34,29,57
+Belgium,1ste Nationale VV,R Knokke FC,5,Benoit Olivier,Left-Back,11/11/2003 (22),-,2003,117.0,49,52,42,46
+Belgium,1ste Nationale VV,R Knokke FC,45,Noah De Ridder,Right-Back,08/10/2003 (22),€100k,2003,100.0,48,43,38,36
+Belgium,1ste Nationale VV,R Knokke FC,14,Bruce Deuwel,Right-Back,14/11/2005 (20),-,2005,69.0,45,51,48,48
+Belgium,1ste Nationale VV,R Knokke FC,24,Ardit Bala,Right-Back,30/08/2006 (20),-,2006,57.0,43,53,28,40
+Belgium,1ste Nationale VV,R Knokke FC,8,Ono Vanackere,Defensive Midfield,10/03/2003 (23),-,2003,131.0,49,38,48,51
+Belgium,1ste Nationale VV,R Knokke FC,10,Lilian Vergeylen,Central Midfield,25/05/2006 (20),-,2006,80.0,45,34,38,46
+Belgium,1ste Nationale VV,R Knokke FC,19,Justin Pieters,Central Midfield,10/02/1997 (29),-,1997,112.0,49,41,47,47
+Belgium,1ste Nationale VV,R Knokke FC,21,Alan Mbega,Central Midfield,26/09/2006 (19),-,2006,98.0,46,45,51,39
+Belgium,1ste Nationale VV,R Knokke FC,29,Théo Mununga,Attacking Midfield,23/01/2007 (19),€100k,2007,100.0,46,34,42,38
+Belgium,1ste Nationale VV,R Knokke FC,11,Mauro Trari,Left Winger,10/03/2000 (26),-,2000,106.0,48,50,47,40
+Belgium,1ste Nationale VV,R Knokke FC,7,Luca Foubert,Centre-Forward,25/04/2004 (22),€150k,2004,150.0,50,41,48,43
+Belgium,1ste Nationale VV,R Knokke FC,9,Fousseni Ouro-Sama,Centre-Forward,22/12/2003 (22),-,2003,78.0,46,40,43,36
+Belgium,1ste Nationale VV,R Knokke FC,42,Aske Sampers,Centre-Forward,20/05/2001 (25),-,2001,128.0,50,43,45,53
+Belgium,1ste Nationale VV,R Knokke FC,18,Ike Vanleenhove,Centre-Forward,18/07/2008 (18),-,2008,61.0,43,32,43,42
+Belgium,1ste Nationale VV,R Knokke FC,20,Jef Colman,Striker,10/09/1999 (27),-,1999,59.0,45,32,38,46

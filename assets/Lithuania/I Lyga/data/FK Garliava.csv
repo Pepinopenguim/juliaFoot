@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Lithuania,I Lyga,FK Garliava,1,Dominykas Valeckas,Goalkeeper,04/08/2003 (23),-,2003,96.0,48,31,43,49
+Lithuania,I Lyga,FK Garliava,12,Martynas Ražanauskas,Goalkeeper,25/11/2005 (20),-,2005,114.0,48,42,44,35
+Lithuania,I Lyga,FK Garliava,5,Tomas Rakasius,Centre-Back,28/01/1998 (28),-,1998,73.0,46,34,41,48
+Lithuania,I Lyga,FK Garliava,2,Maksym Lukashevych,Centre-Back,09/05/2008 (18),-,2008,94.0,45,38,30,38
+Lithuania,I Lyga,FK Garliava,3,Lukas Pilionis,Centre-Back,29/07/1993 (33),-,1993,69.0,47,37,43,44
+Lithuania,I Lyga,FK Garliava,4,Motiejus Simonaitis,Centre-Back,24/03/2005 (21),-,2005,87.0,46,38,37,49
+Lithuania,I Lyga,FK Garliava,17,Džiugas Čečkauskas,Centre-Back,04/10/2005 (20),-,2005,90.0,46,29,37,49
+Lithuania,I Lyga,FK Garliava,11,Lukas Odincovas,Left-Back,20/09/2000 (26),-,2000,53.0,44,46,41,39
+Lithuania,I Lyga,FK Garliava,7,Maksym Sadovyi,Midfielder,(-),-,False,94.0,49,46,53,28
+Lithuania,I Lyga,FK Garliava,14,Mantas Bogdanovas,Midfielder,(-),-,False,96.0,49,40,52,40
+Lithuania,I Lyga,FK Garliava,16,Gustas Vaičiulis,Midfielder,(-),-,False,73.0,47,47,44,43
+Lithuania,I Lyga,FK Garliava,19,Matas Kvedarauskas,Midfielder,(-),-,False,67.0,47,44,47,45
+Lithuania,I Lyga,FK Garliava,23,Majus Sicinskis,Midfielder,(-),-,False,61.0,46,38,49,39
+Lithuania,I Lyga,FK Garliava,30,Kajus Valukonis,Defensive Midfield,15/04/2008 (18),-,2008,100.0,46,41,46,48
+Lithuania,I Lyga,FK Garliava,9,Airimas Pilipavičius,Central Midfield,06/08/2006 (20),-,2006,110.0,47,34,46,38
+Lithuania,I Lyga,FK Garliava,6,Simas Gedžiūnas,Central Midfield,02/12/2000 (25),-,2000,61.0,45,37,44,36
+Lithuania,I Lyga,FK Garliava,25,Ignas Ambrazevičius,Central Midfield,18/10/2006 (19),-,2006,123.0,48,34,44,39
+Lithuania,I Lyga,FK Garliava,77,Pijus Sudakovas,Central Midfield,25/02/2004 (22),-,2004,76.0,46,35,43,35
+Lithuania,I Lyga,FK Garliava,13,Smith Dohemeto,Right Midfield,04/05/2000 (26),-,2000,57.0,45,38,50,47
+Lithuania,I Lyga,FK Garliava,8,Nojus Akinis,Left Midfield,15/03/2004 (22),-,2004,86.0,46,46,37,53
+Lithuania,I Lyga,FK Garliava,31,Justas Paštukas,Left Winger,16/07/2005 (21),€50k,2005,50.0,43,35,43,33
+Lithuania,I Lyga,FK Garliava,26,Chang-hun Song,Right Winger,27/03/2002 (24),-,2002,64.0,45,58,38,33
+Lithuania,I Lyga,FK Garliava,-,Caio Da Cruz,Centre-Forward,13/03/2002 (24),-,2002,55.0,44,33,35,49
+Lithuania,I Lyga,FK Garliava,10,Ernestas Zdanovič,Striker,06/01/2007 (19),-,2007,50.0,42,36,39,44
+Lithuania,I Lyga,FK Garliava,18,Titas Pranauskas,Striker,09/09/2005 (21),-,2005,51.0,43,33,41,38

@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bolivia,División Profesional,CA Nacional Potosí,23,Pedro Galindo,Goalkeeper,13/04/1995 (31),€200k,1995,200.0,53,35,45,58
+Bolivia,División Profesional,CA Nacional Potosí,1,Elder Arauz,Goalkeeper,23/04/1990 (36),€25k,1990,25.0,41,27,43,29
+Bolivia,División Profesional,CA Nacional Potosí,31,Jorge Mejía,Goalkeeper,24/03/2002 (24),-,2002,125.0,49,34,50,45
+Bolivia,División Profesional,CA Nacional Potosí,-,Sebastián Álvarez,Centre-Back,29/08/2001 (25),€450k,2001,450.0,57,30,44,51
+Bolivia,División Profesional,CA Nacional Potosí,33,Luis Demiquel,Centre-Back,15/01/2000 (26),€400k,2000,400.0,57,42,45,51
+Bolivia,División Profesional,CA Nacional Potosí,2,Rodrigo Ávila,Centre-Back,03/03/1995 (31),€75k,1995,75.0,47,34,29,49
+Bolivia,División Profesional,CA Nacional Potosí,3,Nelson Amarilla,Centre-Back,20/07/1987 (39),€25k,1987,25.0,41,20,30,49
+Bolivia,División Profesional,CA Nacional Potosí,25,Juan Orellana,Left-Back,02/02/1998 (28),€325k,1998,325.0,56,61,47,47
+Bolivia,División Profesional,CA Nacional Potosí,21,Óscar Baldomar,Right-Back,16/02/1996 (30),€325k,1996,325.0,56,58,44,39
+Bolivia,División Profesional,CA Nacional Potosí,26,Kevin Quiroz,Right-Back,07/01/2005 (21),€125k,2005,125.0,48,56,40,34
+Bolivia,División Profesional,CA Nacional Potosí,34,Kevin Bailaba,Right-Back,04/07/2007 (19),€50k,2007,50.0,42,43,42,35
+Bolivia,División Profesional,CA Nacional Potosí,18,Pedro Azogue,Defensive Midfield,06/12/1994 (31),€225k,1994,225.0,54,29,48,49
+Bolivia,División Profesional,CA Nacional Potosí,15,Jhojan Arce,Central Midfield,07/01/2006 (20),€400k,2006,400.0,55,44,61,56
+Bolivia,División Profesional,CA Nacional Potosí,-,Mirko Tomianovic,Central Midfield,01/10/2001 (24),€275k,2001,275.0,54,33,52,45
+Bolivia,División Profesional,CA Nacional Potosí,22,Diego Hoyos,Central Midfield,29/09/1992 (33),€175k,1992,175.0,52,48,54,46
+Bolivia,División Profesional,CA Nacional Potosí,8,Luis Pavia,Right Midfield,13/06/1999 (27),€250k,1999,250.0,54,46,54,40
+Bolivia,División Profesional,CA Nacional Potosí,30,Yesit Martinez,Right Midfield,31/01/2002 (24),€150k,2002,150.0,50,50,47,49
+Bolivia,División Profesional,CA Nacional Potosí,4,Asaf Patzi,Left Midfield,14/09/2004 (22),€150k,2004,150.0,50,43,34,29
+Bolivia,División Profesional,CA Nacional Potosí,77,Erick Cano,Left Midfield,15/03/1999 (27),€125k,1999,125.0,50,45,50,38
+Bolivia,División Profesional,CA Nacional Potosí,-,Juan Batista,Attacking Midfield,26/09/2001 (24),€75k,2001,75.0,46,41,43,31
+Bolivia,División Profesional,CA Nacional Potosí,27,Carlos Abastoflor,Left Winger,09/04/2002 (24),€225k,2002,225.0,53,59,53,32
+Bolivia,División Profesional,CA Nacional Potosí,16,Andres Torrico,Right Winger,10/08/2004 (22),€550k,2004,550.0,58,60,48,45
+Bolivia,División Profesional,CA Nacional Potosí,7,Maicon Solís,Right Winger,11/05/1994 (32),€300k,1994,300.0,56,48,62,40
+Bolivia,División Profesional,CA Nacional Potosí,28,Schneider Peña,Right Winger,26/03/2004 (22),€250k,2004,250.0,53,58,63,39
+Bolivia,División Profesional,CA Nacional Potosí,17,Alfredo García,Right Winger,07/03/2002 (24),€150k,2002,150.0,50,52,46,40
+Bolivia,División Profesional,CA Nacional Potosí,10,Maximiliano Núñez,Right Winger,17/09/1986 (40),€25k,1986,25.0,41,38,31,32
+Bolivia,División Profesional,CA Nacional Potosí,19,Willan Álvarez,Centre-Forward,15/09/1995 (31),€325k,1995,325.0,56,47,46,60
+Bolivia,División Profesional,CA Nacional Potosí,-,Weslen Junior,Centre-Forward,12/11/1999 (26),€300k,1999,300.0,55,47,48,66
+Bolivia,División Profesional,CA Nacional Potosí,99,Damián Villalba,Centre-Forward,03/05/1991 (35),€75k,1991,75.0,47,37,38,36
+Bolivia,División Profesional,CA Nacional Potosí,9,Tommy Tobar,Centre-Forward,21/11/1986 (39),€25k,1986,25.0,41,31,35,41

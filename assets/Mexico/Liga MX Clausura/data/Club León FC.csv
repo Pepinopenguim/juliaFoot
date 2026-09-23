@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Clausura,Club León FC,23,Óscar García,Goalkeeper,02/07/2003 (23),€4.00m,2003,4000.0,72,43,65,68
+Mexico,Liga MX Clausura,Club León FC,12,Julio González,Goalkeeper,23/04/1991 (35),€450k,1991,450.0,58,42,50,61
+Mexico,Liga MX Clausura,Club León FC,14,Jhohan Romaña,Centre-Back,13/09/1998 (28),€6.00m,1998,6000.0,75,60,58,67
+Mexico,Liga MX Clausura,Club León FC,2,Valentín Gauthier,Centre-Back,08/08/2003 (23),€1.50m,2003,1500.0,65,57,59,56
+Mexico,Liga MX Clausura,Club León FC,3,Juan Guevara,Centre-Back,26/06/2001 (25),€1.20m,2001,1200.0,64,52,42,69
+Mexico,Liga MX Clausura,Club León FC,5,Sebastián Vegas,Centre-Back,04/12/1996 (29),€1.00m,1996,1000.0,63,49,49,66
+Mexico,Liga MX Clausura,Club León FC,25,Paul Bellón,Centre-Back,04/06/1997 (29),€1.00m,1997,1000.0,63,47,61,69
+Mexico,Liga MX Clausura,Club León FC,26,Salvador Reyes,Left-Back,04/05/1998 (28),€1.50m,1998,1500.0,66,58,54,53
+Mexico,Liga MX Clausura,Club León FC,33,Abraham Villegas,Left-Back,17/12/2002 (23),€100k,2002,100.0,48,48,43,46
+Mexico,Liga MX Clausura,Club León FC,7,Iván Moreno,Right-Back,17/01/1998 (28),€1.80m,1998,1800.0,67,56,61,56
+Mexico,Liga MX Clausura,Club León FC,4,Bryan Colula,Right-Back,06/04/1996 (30),€1.00m,1996,1000.0,63,63,56,50
+Mexico,Liga MX Clausura,Club León FC,28,David Ramírez,Right-Back,14/12/1995 (30),€800k,1995,800.0,62,61,52,52
+Mexico,Liga MX Clausura,Club León FC,-,Santiago Colombatto,Defensive Midfield,17/01/1997 (29),€2.50m,1997,2500.0,69,57,50,75
+Mexico,Liga MX Clausura,Club León FC,20,Rodrigo Echeverría,Defensive Midfield,07/04/1995 (31),€2.50m,1995,2500.0,69,54,70,71
+Mexico,Liga MX Clausura,Club León FC,29,José Rodríguez,Defensive Midfield,17/06/1996 (30),€800k,1996,800.0,62,46,52,60
+Mexico,Liga MX Clausura,Club León FC,15,Sebastián Fierro,Defensive Midfield,17/08/2001 (25),€650k,2001,650.0,60,44,61,55
+Mexico,Liga MX Clausura,Club León FC,6,Fernando Beltrán,Central Midfield,08/05/1998 (28),€2.50m,1998,2500.0,69,62,72,63
+Mexico,Liga MX Clausura,Club León FC,30,Ángel Estrada,Central Midfield,20/01/2003 (23),€800k,2003,800.0,61,44,49,50
+Mexico,Liga MX Clausura,Club León FC,35,Luis Valadez,Attacking Midfield,04/02/2004 (22),-,2004,89.0,47,24,52,44
+Mexico,Liga MX Clausura,Club León FC,11,Ismael Díaz,Left Winger,12/05/1997 (29),€1.80m,1997,1800.0,67,65,65,57
+Mexico,Liga MX Clausura,Club León FC,13,Daniel Arcila,Left Winger,16/05/2002 (24),€1.20m,2002,1200.0,64,65,60,44
+Mexico,Liga MX Clausura,Club León FC,8,Juan Domínguez,Right Winger,30/10/1998 (27),€2.50m,1998,2500.0,69,74,75,50
+Mexico,Liga MX Clausura,Club León FC,18,Edgar Guerra,Right Winger,09/03/2001 (25),€2.00m,2001,2000.0,67,71,66,50
+Mexico,Liga MX Clausura,Club León FC,16,Jordi Cortizo,Right Winger,30/06/1996 (30),€1.50m,1996,1500.0,66,67,59,47
+Mexico,Liga MX Clausura,Club León FC,27,Díber Cambindo,Centre-Forward,17/02/1996 (30),€4.50m,1996,4500.0,73,67,62,68
+Mexico,Liga MX Clausura,Club León FC,19,Alfonso Alvarado,Centre-Forward,15/03/2000 (26),€1.80m,2000,1800.0,67,50,55,65
+Mexico,Liga MX Clausura,Club León FC,21,Santiago Londoño,Centre-Forward,29/02/2008 (18),€700k,2008,700.0,58,52,43,52

@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Pershaya Liga,FK Molodechno,1,Danila Tretyak,Goalkeeper,20/03/2004 (22),€100k,2004,100.0,47,28,32,43
+Belarus,Pershaya Liga,FK Molodechno,33,Oleg Diva,Goalkeeper,06/09/2005 (21),-,2005,130.0,49,43,41,47
+Belarus,Pershaya Liga,FK Molodechno,71,Daniil Kasperovich,Goalkeeper,25/06/2008 (18),-,2008,49.0,41,35,22,40
+Belarus,Pershaya Liga,FK Molodechno,24,Karen Vartanyan,Defender,11/05/2007 (19),-,2007,82.0,45,43,36,57
+Belarus,Pershaya Liga,FK Molodechno,21,Matvey Sokolovskiy,Centre-Back,16/01/2006 (20),€100k,2006,100.0,47,27,36,46
+Belarus,Pershaya Liga,FK Molodechno,14,Ilya Koval,Centre-Back,06/01/1998 (28),€50k,1998,50.0,44,33,35,46
+Belarus,Pershaya Liga,FK Molodechno,5,Vladislav Rusakov,Centre-Back,04/04/2007 (19),€25k,2007,25.0,38,39,28,34
+Belarus,Pershaya Liga,FK Molodechno,12,Denis Gruzhevskiy,Left-Back,10/03/2000 (26),€75k,2000,75.0,46,41,40,50
+Belarus,Pershaya Liga,FK Molodechno,11,Aleksandr Voronovich,Left-Back,23/12/2005 (20),€25k,2005,25.0,39,38,44,31
+Belarus,Pershaya Liga,FK Molodechno,15,Andrey Alshanik,Right-Back,03/05/1999 (27),€100k,1999,100.0,48,46,52,42
+Belarus,Pershaya Liga,FK Molodechno,17,Vladislav Belashevich,Right-Back,04/02/2001 (25),€75k,2001,75.0,46,37,41,40
+Belarus,Pershaya Liga,FK Molodechno,18,Aleksey Petrusevich,Right-Back,28/06/1996 (30),-,1996,95.0,48,47,34,42
+Belarus,Pershaya Liga,FK Molodechno,8,Dmitriy Velisevich,Defensive Midfield,09/02/1995 (31),€75k,1995,75.0,47,37,44,39
+Belarus,Pershaya Liga,FK Molodechno,19,Aleksandr Bakinovskiy,Defensive Midfield,25/12/2002 (23),€75k,2002,75.0,46,36,41,33
+Belarus,Pershaya Liga,FK Molodechno,22,Stanislav Atrashkevich,Central Midfield,22/10/2002 (23),€75k,2002,75.0,46,39,43,45
+Belarus,Pershaya Liga,FK Molodechno,10,Dmitriy Volkovets,Central Midfield,11/10/2006 (19),€50k,2006,50.0,42,36,44,36
+Belarus,Pershaya Liga,FK Molodechno,29,Timur Dubovik,Right Midfield,19/05/2005 (21),€50k,2005,50.0,43,37,39,28
+Belarus,Pershaya Liga,FK Molodechno,55,Egor Imeryakov,Left Midfield,11/10/2002 (23),€75k,2002,75.0,46,52,39,38
+Belarus,Pershaya Liga,FK Molodechno,7,Bogdan Levchenko,Left Midfield,01/08/2007 (19),€50k,2007,50.0,42,37,34,37
+Belarus,Pershaya Liga,FK Molodechno,77,Arseniy Yushkevich,Attacking Midfield,09/05/2007 (19),€25k,2007,25.0,38,35,37,31
+Belarus,Pershaya Liga,FK Molodechno,78,Fedor Solovey,Attacking Midfield,25/05/2003 (23),-,2003,96.0,48,42,42,30
+Belarus,Pershaya Liga,FK Molodechno,23,Aleksandr Kotlyarov,Right Winger,30/01/1993 (33),€50k,1993,50.0,45,53,40,40
+Belarus,Pershaya Liga,FK Molodechno,49,Ivan Chernykh,Right Winger,19/01/2004 (22),€50k,2004,50.0,43,46,40,39
+Belarus,Pershaya Liga,FK Molodechno,37,Aleksandr Shlenkin,Centre-Forward,12/10/2000 (25),€125k,2000,125.0,49,35,46,43
+Belarus,Pershaya Liga,FK Molodechno,20,Pavel Klenye,Centre-Forward,28/04/1999 (27),€50k,1999,50.0,44,52,42,51
+Belarus,Pershaya Liga,FK Molodechno,9,Egor Shmarov,Centre-Forward,31/03/2003 (23),€25k,2003,25.0,40,39,38,32
+Belarus,Pershaya Liga,FK Molodechno,91,Timur Mamedov,Centre-Forward,14/08/2005 (21),-,2005,58.0,44,34,49,46

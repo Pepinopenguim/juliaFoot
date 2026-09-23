@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,1,Alex Alves,Goalkeeper,08/11/1986 (39),€100k,1986,100.0,49,31,42,47
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,12,Júnior Oliveira,Goalkeeper,02/01/1990 (36),-,1990,53.0,45,42,45,51
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,22,Léo Lang,Goalkeeper,05/08/1998 (28),-,1998,53.0,44,31,34,43
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,35,Jemerson,Centre-Back,24/08/1992 (34),€500k,1992,500.0,59,48,45,59
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,97,Augusto,Centre-Back,16/04/1997 (29),€500k,1997,500.0,59,40,50,55
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,90,Luizão,Centre-Back,08/03/2002 (24),€400k,2002,400.0,57,40,38,56
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,3,Hélder Maciel,Centre-Back,24/05/1990 (36),€75k,1990,75.0,47,39,35,55
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,5,Matheus Salustiano,Centre-Back,19/04/1993 (33),€75k,1993,75.0,47,30,38,48
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,25,Wellington,Centre-Back,05/06/2001 (25),-,2001,91.0,47,38,36,60
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,-,Caio Garcez,Centre-Back,06/07/2004 (22),-,2004,75.0,46,30,40,51
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,6,Pará,Left-Back,23/08/1995 (31),€300k,1995,300.0,55,51,48,53
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,33,Mário Sérgio,Left-Back,26/04/1994 (32),€150k,1994,150.0,51,44,44,37
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,16,Jota,Left-Back,27/04/2005 (21),-,2005,128.0,49,40,49,34
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,2,Rodrigo Ferreira,Right-Back,29/03/1995 (31),€400k,1995,400.0,57,60,40,40
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,21,Hugo Sanches,Right-Back,09/07/1994 (32),-,1994,84.0,48,47,43,42
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,14,Lucas Lima,Defensive Midfield,04/07/2000 (26),€500k,2000,500.0,58,41,52,49
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,17,Romisson,Defensive Midfield,09/09/1996 (30),€500k,1996,500.0,59,52,40,66
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,32,Rodrigo Andrade,Defensive Midfield,03/02/1997 (29),€500k,1997,500.0,59,44,51,55
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,8,Foguinho,Defensive Midfield,15/06/1992 (34),€200k,1992,200.0,53,34,52,50
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,77,Marcão,Defensive Midfield,14/01/1991 (35),€50k,1991,50.0,45,31,46,47
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,36,Galdino,Defensive Midfield,31/07/2005 (21),-,2005,116.0,48,33,55,44
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,26,Dudu Miraíma,Central Midfield,15/06/2000 (26),€300k,2000,300.0,55,45,55,48
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,31,Lucas Fernandes,Attacking Midfield,20/09/1997 (29),€800k,1997,800.0,62,62,57,42
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,42,Hyoran,Attacking Midfield,25/05/1993 (33),€500k,1993,500.0,59,50,60,47
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,30,Breno Melo,Attacking Midfield,27/04/2005 (21),-,2005,131.0,49,38,39,41
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,29,Pedrinho,Left Winger,10/11/1999 (26),€600k,1999,600.0,59,63,57,48
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,11,Pedro Vitor,Left Winger,20/03/1998 (28),€500k,1998,500.0,58,63,58,43
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,27,Echaporã,Left Winger,17/02/2000 (26),€100k,2000,100.0,48,49,51,47
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,37,Daniel Davi,Left Winger,15/06/2005 (21),-,2005,82.0,46,45,49,34
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,10,Fabrício Daniel,Right Winger,23/07/1997 (29),€600k,1997,600.0,60,66,57,41
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,9,Felipe Garcia,Right Winger,06/11/1990 (35),€75k,1990,75.0,47,60,55,33
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,98,Léo Jabá,Right Winger,02/08/1998 (28),-,1998,132.0,50,55,42,42
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,7,Lucas Rian,Second Striker,03/06/2000 (26),€200k,2000,200.0,52,51,51,46
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,89,Daniel Amorim,Centre-Forward,15/09/1989 (37),-,1989,96.0,49,46,46,42
+Brazil,Campeonato Brasileiro Série B,São Bernardo FC,70,Lucas Reis,Centre-Forward,14/06/2001 (25),-,2001,77.0,46,37,29,40

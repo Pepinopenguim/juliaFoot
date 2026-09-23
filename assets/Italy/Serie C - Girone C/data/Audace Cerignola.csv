@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone C,Audace Cerignola,22,Antonino Viola,Goalkeeper,14/07/2003 (23),€275k,2003,275.0,54,32,44,49
+Italy,Serie C - Girone C,Audace Cerignola,-,Alfonso Rizzuto,Goalkeeper,07/07/2004 (22),€125k,2004,125.0,49,39,38,45
+Italy,Serie C - Girone C,Audace Cerignola,12,Giuseppe Fares,Goalkeeper,18/02/2003 (23),€25k,2003,25.0,40,28,33,33
+Italy,Serie C - Girone C,Audace Cerignola,1,Andrea Vailati,Goalkeeper,04/08/2007 (19),€10k,2007,10.0,33,19,35,29
+Italy,Serie C - Girone C,Audace Cerignola,2,Adi Kurti,Centre-Back,17/01/2006 (20),€250k,2006,250.0,52,37,29,51
+Italy,Serie C - Girone C,Audace Cerignola,44,Kevin Miranda,Centre-Back,10/03/2003 (23),€200k,2003,200.0,52,37,40,53
+Italy,Serie C - Girone C,Audace Cerignola,55,Martin Cocorocchio,Centre-Back,13/07/2001 (25),€150k,2001,150.0,50,40,34,46
+Italy,Serie C - Girone C,Audace Cerignola,23,Andrea Gasbarro,Centre-Back,07/01/1995 (31),€100k,1995,100.0,49,35,37,52
+Italy,Serie C - Girone C,Audace Cerignola,5,Luca Martinelli,Centre-Back,20/12/1988 (37),€75k,1988,75.0,47,41,37,47
+Italy,Serie C - Girone C,Audace Cerignola,21,Matías Casarosa,Centre-Back,21/08/2007 (19),-,2007,101.0,46,32,42,42
+Italy,Serie C - Girone C,Audace Cerignola,86,Ruggero Labranca,Centre-Back,31/12/2006 (19),-,2006,98.0,46,39,46,52
+Italy,Serie C - Girone C,Audace Cerignola,3,Francesco Sena,Left-Back,19/05/2004 (22),€175k,2004,175.0,51,56,59,53
+Italy,Serie C - Girone C,Audace Cerignola,99,Claudio Parlato,Right-Back,04/02/2005 (21),€450k,2005,450.0,56,66,54,42
+Italy,Serie C - Girone C,Audace Cerignola,37,Alessandro Silvestro,Right-Back,27/08/2002 (24),€100k,2002,100.0,48,49,50,44
+Italy,Serie C - Girone C,Audace Cerignola,18,Cristian Guaragna,Midfielder,19/05/2007 (19),€75k,2007,75.0,44,31,44,44
+Italy,Serie C - Girone C,Audace Cerignola,4,Gaetano Vitale,Central Midfield,04/08/2001 (25),€250k,2001,250.0,54,37,62,40
+Italy,Serie C - Girone C,Audace Cerignola,58,Carmine Cretella,Central Midfield,30/08/2002 (24),€200k,2002,200.0,52,52,56,42
+Italy,Serie C - Girone C,Audace Cerignola,8,Oscar Moreso,Central Midfield,08/10/2004 (21),€150k,2004,150.0,50,51,52,44
+Italy,Serie C - Girone C,Audace Cerignola,73,Marco Meli,Central Midfield,02/02/2000 (26),€150k,2000,150.0,51,36,56,41
+Italy,Serie C - Girone C,Audace Cerignola,17,Francesco Amiranda,Central Midfield,21/07/2007 (19),€100k,2007,100.0,46,29,43,41
+Italy,Serie C - Girone C,Audace Cerignola,80,Giacomo Seminari,Central Midfield,15/01/2006 (20),€100k,2006,100.0,47,39,44,41
+Italy,Serie C - Girone C,Audace Cerignola,68,Matiss Sellaf,Central Midfield,21/07/2005 (21),€75k,2005,75.0,45,39,45,40
+Italy,Serie C - Girone C,Audace Cerignola,19,Antonio Iorio,Central Midfield,27/02/2006 (20),-,2006,57.0,43,41,40,32
+Italy,Serie C - Girone C,Audace Cerignola,27,Antonio Boccadamo,Right Midfield,24/07/1999 (27),€300k,1999,300.0,55,53,59,46
+Italy,Serie C - Girone C,Audace Cerignola,24,Alessandro Romano,Right Midfield,21/04/2005 (21),€50k,2005,50.0,43,37,38,44
+Italy,Serie C - Girone C,Audace Cerignola,45,Alessandro Cilenti,Attacking Midfield,17/06/2007 (19),-,2007,84.0,45,48,50,47
+Italy,Serie C - Girone C,Audace Cerignola,7,Alessandro Vinciguerra,Left Winger,18/08/2005 (21),€400k,2005,400.0,56,54,50,51
+Italy,Serie C - Girone C,Audace Cerignola,-,Giovanni Volpe,Left Winger,13/07/2002 (24),€225k,2002,225.0,53,50,49,35
+Italy,Serie C - Girone C,Audace Cerignola,77,Manuel Pinotti,Left Winger,29/10/2006 (19),€100k,2006,100.0,47,43,44,35
+Italy,Serie C - Girone C,Audace Cerignola,20,Michelangelo Nanula,Left Winger,20/07/2008 (18),-,2008,122.0,47,51,43,26
+Italy,Serie C - Girone C,Audace Cerignola,10,Ludovico D'Orazio,Second Striker,19/02/2000 (26),€250k,2000,250.0,54,58,52,41
+Italy,Serie C - Girone C,Audace Cerignola,9,Diego Gambale,Centre-Forward,09/11/1998 (27),€375k,1998,375.0,57,50,45,54
+Italy,Serie C - Girone C,Audace Cerignola,33,Mario Perlingieri,Centre-Forward,14/11/2005 (20),€300k,2005,300.0,54,42,29,45
+Italy,Serie C - Girone C,Audace Cerignola,14,Cristian Padula,Centre-Forward,12/08/2004 (22),€200k,2004,200.0,52,35,48,54

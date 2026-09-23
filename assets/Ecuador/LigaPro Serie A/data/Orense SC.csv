@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,Orense SC,12,Rolando Silva,Goalkeeper,15/06/1995 (31),€800k,1995,800.0,62,37,57,61
+Ecuador,LigaPro Serie A,Orense SC,22,Jordy Ortiz,Goalkeeper,03/06/2003 (23),€50k,2003,50.0,44,37,38,45
+Ecuador,LigaPro Serie A,Orense SC,6,Stefano Callegari,Centre-Back,06/01/1997 (29),€350k,1997,350.0,56,41,47,54
+Ecuador,LigaPro Serie A,Orense SC,45,Óscar Quiñónez,Centre-Back,19/02/2001 (25),€350k,2001,350.0,56,48,51,52
+Ecuador,LigaPro Serie A,Orense SC,3,Sixto Mina,Centre-Back,30/10/1999 (26),€300k,1999,300.0,55,47,41,46
+Ecuador,LigaPro Serie A,Orense SC,5,Alan Lorenzo,Centre-Back,27/07/1998 (28),€200k,1998,200.0,53,37,38,57
+Ecuador,LigaPro Serie A,Orense SC,2,Bryan Quiñónez,Centre-Back,17/07/2003 (23),€100k,2003,100.0,48,36,37,57
+Ecuador,LigaPro Serie A,Orense SC,24,Gabriel Achilier,Centre-Back,24/03/1985 (41),€50k,1985,50.0,45,38,32,28
+Ecuador,LigaPro Serie A,Orense SC,77,Bryan Viñán,Left-Back,20/06/2000 (26),€500k,2000,500.0,58,51,51,63
+Ecuador,LigaPro Serie A,Orense SC,15,Beder Caicedo,Left-Back,13/05/1992 (34),€250k,1992,250.0,55,51,46,50
+Ecuador,LigaPro Serie A,Orense SC,4,Steeven Quiñónez,Right-Back,19/02/2001 (25),€300k,2001,300.0,55,51,58,43
+Ecuador,LigaPro Serie A,Orense SC,31,Pedro Velasco,Right-Back,29/06/1993 (33),€300k,1993,300.0,56,54,54,42
+Ecuador,LigaPro Serie A,Orense SC,25,Renny Jaramillo,Defensive Midfield,12/06/1998 (28),€600k,1998,600.0,60,52,54,48
+Ecuador,LigaPro Serie A,Orense SC,14,Erick Plúas,Defensive Midfield,20/03/2002 (24),€400k,2002,400.0,57,45,55,60
+Ecuador,LigaPro Serie A,Orense SC,26,Nixon Molina,Defensive Midfield,26/03/1993 (33),€350k,1993,350.0,57,60,49,52
+Ecuador,LigaPro Serie A,Orense SC,74,Carlos Barrio,Defensive Midfield,12/09/2001 (25),€100k,2001,100.0,48,40,48,45
+Ecuador,LigaPro Serie A,Orense SC,33,David Quintero,Defensive Midfield,04/12/2003 (22),€50k,2003,50.0,44,30,43,37
+Ecuador,LigaPro Serie A,Orense SC,51,Cristhian Ortiz,Defensive Midfield,05/01/2008 (18),€50k,2008,50.0,42,28,44,51
+Ecuador,LigaPro Serie A,Orense SC,21,Gonzalo Rostagno,Central Midfield,12/11/2001 (24),€150k,2001,150.0,50,32,39,41
+Ecuador,LigaPro Serie A,Orense SC,30,Valentín Burgoa,Attacking Midfield,16/08/2000 (26),€600k,2000,600.0,59,47,60,44
+Ecuador,LigaPro Serie A,Orense SC,54,Erick Zambrano,Left Winger,14/11/2007 (18),€800k,2007,800.0,59,59,50,38
+Ecuador,LigaPro Serie A,Orense SC,13,Ángel Mena,Right Winger,21/01/1988 (38),€175k,1988,175.0,53,57,52,33
+Ecuador,LigaPro Serie A,Orense SC,88,Jhon Valencia,Right Winger,04/04/2002 (24),€100k,2002,100.0,48,42,42,37
+Ecuador,LigaPro Serie A,Orense SC,11,Agustín Herrera,Centre-Forward,08/01/1998 (28),€1.20m,1998,1200.0,64,53,52,72
+Ecuador,LigaPro Serie A,Orense SC,19,Michael Bermúdez,Centre-Forward,13/01/2006 (20),€750k,2006,750.0,59,48,60,63
+Ecuador,LigaPro Serie A,Orense SC,10,Miguel Parrales,Centre-Forward,26/12/1995 (30),€600k,1995,600.0,60,58,56,66
+Ecuador,LigaPro Serie A,Orense SC,53,Luis Miguel Garcés,Striker,08/12/2006 (19),€25k,2006,25.0,39,37,38,40

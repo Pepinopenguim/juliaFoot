@@ -1,0 +1,47 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Torneo DIMAYOR II,Bogotá FC,29,Alejandro Aguilar,Goalkeeper,24/07/2004 (22),€250k,2004,250.0,53,29,45,48
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Brayan Benítez,Goalkeeper,08/05/2003 (23),€150k,2003,150.0,50,35,38,45
+Colombia,Torneo DIMAYOR II,Bogotá FC,12,Walberto Agamez,Goalkeeper,21/05/2003 (23),€10k,2003,10.0,35,28,27,33
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Alejandro Restrepo,Defender,24/01/2005 (21),€100k,2005,100.0,47,36,47,41
+Colombia,Torneo DIMAYOR II,Bogotá FC,19,Santiago Ruiz,Defender,03/11/2004 (21),€100k,2004,100.0,47,50,46,54
+Colombia,Torneo DIMAYOR II,Bogotá FC,2,Jhorman Solis,Defender,17/02/2003 (23),€25k,2003,25.0,40,31,34,38
+Colombia,Torneo DIMAYOR II,Bogotá FC,77,Alex Pérez,Defender,01/03/2004 (22),€25k,2004,25.0,39,26,33,47
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Juan Benavides,Defender,21/11/2006 (19),€10k,2006,10.0,34,18,21,39
+Colombia,Torneo DIMAYOR II,Bogotá FC,16,Cristian Zamora,Defender,31/07/2002 (24),€10k,2002,10.0,35,19,21,42
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Diego Montien,Defender,05/01/2001 (25),-,2001,64.0,45,34,32,46
+Colombia,Torneo DIMAYOR II,Bogotá FC,22,Luis Valencia,Defender,11/06/2006 (20),-,2006,102.0,47,38,40,48
+Colombia,Torneo DIMAYOR II,Bogotá FC,23,Málcom Palacios,Centre-Back,08/02/2004 (22),€250k,2004,250.0,53,35,49,54
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Humberto Ramos,Centre-Back,29/10/2003 (22),€125k,2003,125.0,49,34,33,46
+Colombia,Torneo DIMAYOR II,Bogotá FC,14,Anderson Acevedo,Centre-Back,25/04/2007 (19),-,2007,108.0,47,43,36,39
+Colombia,Torneo DIMAYOR II,Bogotá FC,20,Wiler Garzón,Centre-Back,06/08/2006 (20),-,2006,111.0,47,57,37,46
+Colombia,Torneo DIMAYOR II,Bogotá FC,48,Ismael Benavidez,Centre-Back,21/01/1999 (27),-,1999,118.0,49,36,53,45
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Juan Camilo Moreno,Left-Back,13/12/2001 (24),€150k,2001,150.0,50,44,41,53
+Colombia,Torneo DIMAYOR II,Bogotá FC,46,Julián Bernal,Left-Back,08/02/2002 (24),€50k,2002,50.0,44,37,44,25
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Mauricio Medina,Right-Back,09/04/2005 (21),€50k,2005,50.0,43,44,37,40
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Kevin Gomez,Right-Back,22/02/2003 (23),€50k,2003,50.0,44,48,43,42
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Brayan Cuero,Right-Back,02/08/2004 (22),€50k,2004,50.0,43,37,30,28
+Colombia,Torneo DIMAYOR II,Bogotá FC,11,Daniel Viáfara,Right-Back,23/05/2003 (23),€25k,2003,25.0,40,36,38,27
+Colombia,Torneo DIMAYOR II,Bogotá FC,32,Kevin Castro,Defensive Midfield,01/02/1999 (27),€200k,1999,200.0,52,45,38,50
+Colombia,Torneo DIMAYOR II,Bogotá FC,16,Freilin Moreno,Defensive Midfield,06/04/2005 (21),€150k,2005,150.0,49,42,44,54
+Colombia,Torneo DIMAYOR II,Bogotá FC,3,Sergio Díaz,Midfielder,13/05/2005 (21),€100k,2005,100.0,47,35,40,43
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Jafe Pérez,Defensive Midfield,30/01/2005 (21),€50k,2005,50.0,43,32,38,43
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Jeyson Velasco,Defensive Midfield,01/02/2004 (22),€25k,2004,25.0,39,29,35,49
+Colombia,Torneo DIMAYOR II,Bogotá FC,20,Ronaldo Tavera,Defensive Midfield,31/07/1995 (31),€25k,1995,25.0,40,31,34,40
+Colombia,Torneo DIMAYOR II,Bogotá FC,49,Julián Moreno,Defensive Midfield,25/06/2004 (22),€25k,2004,25.0,39,18,24,39
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Jair Velasco,Midfielder,12/03/2005 (21),€10k,2005,10.0,34,38,29,30
+Colombia,Torneo DIMAYOR II,Bogotá FC,7,Yan Marmolejo,Midfielder,17/10/2006 (19),-,2006,117.0,48,32,49,44
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Juan Sánchez,Central Midfield,21/01/2003 (23),€150k,2003,150.0,50,47,63,50
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Carlos Rodallega,Central Midfield,02/07/2007 (19),-,2007,69.0,44,25,37,39
+Colombia,Torneo DIMAYOR II,Bogotá FC,39,Keiner Estacio,Central Midfield,22/01/2006 (20),-,2006,61.0,44,41,37,38
+Colombia,Torneo DIMAYOR II,Bogotá FC,23,Christian Huérfano,Attacking Midfield,15/12/1995 (30),€100k,1995,100.0,49,45,45,45
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Luis Cueto,Attacking Midfield,17/10/2005 (20),€25k,2005,25.0,39,41,31,34
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Juan Martínez,Left Winger,06/04/2002 (24),€50k,2002,50.0,44,42,49,40
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Ray Vanegas,Left Winger,12/03/1993 (33),-,1993,119.0,50,47,49,36
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Davinson Estupiñán,Left Winger,17/02/2006 (20),-,2006,56.0,43,47,28,21
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Harold Sandoval Lasso,Right Winger,05/08/2001 (25),€150k,2001,150.0,50,35,45,39
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Kevin Aladesanmi,Centre-Forward,12/11/1998 (27),€125k,1998,125.0,50,46,40,53
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Anderson Gutiérrez,Centre-Forward,05/02/2000 (26),€10k,2000,10.0,35,23,37,34
+Colombia,Torneo DIMAYOR II,Bogotá FC,30,David Barbosa,Centre-Forward,31/07/2000 (26),€10k,2000,10.0,35,36,31,37
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Sebastián Sanchez,Striker,11/11/2004 (21),-,2004,82.0,46,42,45,37
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Samuel Perea,Centre-Forward,10/06/2007 (19),-,2007,100.0,46,39,45,40
+Colombia,Torneo DIMAYOR II,Bogotá FC,-,Nezareth Segura,Centre-Forward,11/06/2007 (19),-,2007,87.0,45,30,36,43

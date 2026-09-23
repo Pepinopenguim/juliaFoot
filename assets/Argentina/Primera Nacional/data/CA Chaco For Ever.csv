@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,CA Chaco For Ever,-,Nicolás Caprio,Goalkeeper,26/05/1989 (37),€10k,1989,10.0,36,22,28,31
+Argentina,Primera Nacional,CA Chaco For Ever,-,Gastón Canuto,Goalkeeper,28/07/1988 (38),€10k,1988,10.0,36,13,29,32
+Argentina,Primera Nacional,CA Chaco For Ever,-,Leonel Garcete,Goalkeeper,12/05/1999 (27),-,1999,91.0,48,31,39,53
+Argentina,Primera Nacional,CA Chaco For Ever,-,Mathías Silvera,Centre-Back,20/03/1999 (27),€275k,1999,275.0,54,46,39,64
+Argentina,Primera Nacional,CA Chaco For Ever,-,David Valdez,Centre-Back,06/04/1993 (33),€75k,1993,75.0,47,29,41,46
+Argentina,Primera Nacional,CA Chaco For Ever,-,Federico Moreno,Centre-Back,23/02/2001 (25),€25k,2001,25.0,40,33,29,44
+Argentina,Primera Nacional,CA Chaco For Ever,-,Lucas Mihovilcevich,Centre-Back,30/01/2004 (22),€25k,2004,25.0,39,30,33,49
+Argentina,Primera Nacional,CA Chaco For Ever,-,Tiago Chamorro,Centre-Back,28/06/2005 (21),€25k,2005,25.0,39,35,24,42
+Argentina,Primera Nacional,CA Chaco For Ever,-,Ricardo Garay,Centre-Back,07/03/1997 (29),€10k,1997,10.0,35,26,32,30
+Argentina,Primera Nacional,CA Chaco For Ever,-,Jorge Zules Caicedo,Centre-Back,14/02/1991 (35),€10k,1991,10.0,36,29,32,31
+Argentina,Primera Nacional,CA Chaco For Ever,-,Agustín Ojeda,Left-Back,23/07/2001 (25),€125k,2001,125.0,49,47,42,42
+Argentina,Primera Nacional,CA Chaco For Ever,-,Lucas Pruzzo,Left-Back,06/07/1994 (32),€50k,1994,50.0,45,53,42,38
+Argentina,Primera Nacional,CA Chaco For Ever,-,Alan Luque,Right-Back,20/02/1999 (27),€150k,1999,150.0,51,46,38,35
+Argentina,Primera Nacional,CA Chaco For Ever,-,Joaquín Jara,Right-Back,16/02/2003 (23),€10k,2003,10.0,35,34,30,27
+Argentina,Primera Nacional,CA Chaco For Ever,-,Brian Nievas,Defensive Midfield,28/04/1998 (28),€125k,1998,125.0,50,52,45,52
+Argentina,Primera Nacional,CA Chaco For Ever,-,Juan Carrizo,Defensive Midfield,29/11/2000 (25),€100k,2000,100.0,48,34,52,43
+Argentina,Primera Nacional,CA Chaco For Ever,-,Santiago Valenzuela,Central Midfield,23/09/2001 (25),€100k,2001,100.0,48,36,43,40
+Argentina,Primera Nacional,CA Chaco For Ever,-,Bahiano Garcia,Central Midfield,10/12/2000 (25),€25k,2000,25.0,40,37,33,38
+Argentina,Primera Nacional,CA Chaco For Ever,-,Brian Guerra,Right Midfield,08/02/1996 (30),€75k,1996,75.0,47,42,44,26
+Argentina,Primera Nacional,CA Chaco For Ever,-,Andrés Lioi,Right Midfield,07/03/1997 (29),€50k,1997,50.0,44,43,36,30
+Argentina,Primera Nacional,CA Chaco For Ever,-,Enzo Gaggi,Right Midfield,14/01/1998 (28),-,1998,94.0,48,37,49,37
+Argentina,Primera Nacional,CA Chaco For Ever,-,Gonzalo Melgarejo,Left Midfield,25/04/2001 (25),€50k,2001,50.0,44,34,39,36
+Argentina,Primera Nacional,CA Chaco For Ever,-,Leandro Fernández,Left Winger,23/01/1995 (31),-,1995,71.0,47,46,46,32
+Argentina,Primera Nacional,CA Chaco For Ever,-,Juan Cruz Cerrudo,Right Winger,20/01/2004 (22),€75k,2004,75.0,46,40,38,29
+Argentina,Primera Nacional,CA Chaco For Ever,-,Mauricio Tévez,Right Winger,31/07/1996 (30),€25k,1996,25.0,40,37,33,33
+Argentina,Primera Nacional,CA Chaco For Ever,-,Matías Romero,Centre-Forward,06/06/1994 (32),€200k,1994,200.0,53,45,47,54
+Argentina,Primera Nacional,CA Chaco For Ever,-,Ezequiel Pacheco,Centre-Forward,16/12/2002 (23),€125k,2002,125.0,49,40,46,50
+Argentina,Primera Nacional,CA Chaco For Ever,-,Mateo Díaz Chaves,Centre-Forward,18/09/2003 (23),€25k,2003,25.0,40,43,46,37

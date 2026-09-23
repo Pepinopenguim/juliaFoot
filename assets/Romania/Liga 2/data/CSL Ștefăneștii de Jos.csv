@@ -1,0 +1,41 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Bogdan Ungureanu,Goalkeeper,01/04/2007 (19),€400k,2007,400.0,55,29,38,58
+Romania,Liga 2,CSL Ștefăneștii de Jos,1,Haralambie Mociu,Goalkeeper,02/08/2001 (25),€75k,2001,75.0,46,33,45,44
+Romania,Liga 2,CSL Ștefăneștii de Jos,99,Alessandro Lăpădat,Goalkeeper,13/03/2005 (21),€10k,2005,10.0,34,21,24,38
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Alexandru Apenciucesei,Goalkeeper,16/02/2000 (26),-,2000,107.0,49,36,27,47
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Christian Coman,Goalkeeper,05/04/2005 (21),-,2005,83.0,46,34,35,51
+Romania,Liga 2,CSL Ștefăneștii de Jos,3,Juan Pătraşcu,Centre-Back,15/04/2004 (22),€100k,2004,100.0,47,32,43,43
+Romania,Liga 2,CSL Ștefăneștii de Jos,21,Adrian Nicolae,Centre-Back,19/07/2003 (23),€75k,2003,75.0,46,26,38,42
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Ștefan Ioniță,Centre-Back,03/02/2007 (19),€10k,2007,10.0,33,22,25,41
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Mohamed Bakayoko,Centre-Back,06/10/2006 (19),€10k,2006,10.0,34,26,23,41
+Romania,Liga 2,CSL Ștefăneștii de Jos,4,Krisztián Dobozi,Centre-Back,29/11/2004 (21),€10k,2004,10.0,34,11,27,38
+Romania,Liga 2,CSL Ștefăneștii de Jos,96,Ionel Ciortan,Centre-Back,19/06/1996 (30),€10k,1996,10.0,35,26,25,31
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Ştefan Senciuc,Right-Back,02/04/2007 (19),€300k,2007,300.0,53,51,44,44
+Romania,Liga 2,CSL Ștefăneștii de Jos,2,Darius Grosu,Right-Back,07/06/2002 (24),€100k,2002,100.0,48,53,39,39
+Romania,Liga 2,CSL Ștefăneștii de Jos,11,Roberto Mălăele,Central Midfield,29/03/2003 (23),€100k,2003,100.0,48,36,52,47
+Romania,Liga 2,CSL Ștefăneștii de Jos,23,Samuel Zimța,Central Midfield,23/05/2000 (26),€75k,2000,75.0,46,40,39,40
+Romania,Liga 2,CSL Ștefăneștii de Jos,15,Adriano Manole,Central Midfield,28/07/2007 (19),€25k,2007,25.0,38,36,29,22
+Romania,Liga 2,CSL Ștefăneștii de Jos,10,Ştefan Gheorghe,Central Midfield,16/02/2001 (25),€10k,2001,10.0,35,35,32,36
+Romania,Liga 2,CSL Ștefăneștii de Jos,26,Ștefan Stavrositu,Central Midfield,16/09/2004 (22),€10k,2004,10.0,34,32,38,34
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,George Apostol,Central Midfield,09/06/1992 (34),-,1992,51.0,45,38,42,44
+Romania,Liga 2,CSL Ștefăneștii de Jos,7,Marius Dumitru,Right Midfield,03/10/2002 (23),€50k,2002,50.0,44,55,42,42
+Romania,Liga 2,CSL Ștefăneștii de Jos,16,Andrei Bivolaru,Right Midfield,07/08/2006 (20),€10k,2006,10.0,34,24,35,19
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Andrei Șucu,Attacking Midfield,26/12/2008 (17),€50k,2008,50.0,42,37,49,28
+Romania,Liga 2,CSL Ștefăneștii de Jos,97,David Pătru,Attacking Midfield,29/03/2008 (18),€50k,2008,50.0,42,41,51,40
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Andrei Niculcea,Attacking Midfield,18/02/2009 (17),€25k,2009,25.0,38,36,27,27
+Romania,Liga 2,CSL Ștefăneștii de Jos,77,Ianys Man,Attacking Midfield,26/08/2008 (18),€25k,2008,25.0,38,38,36,28
+Romania,Liga 2,CSL Ștefăneștii de Jos,22,Valentin Niculae,Attacking Midfield,08/12/1998 (27),-,1998,131.0,50,42,55,46
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Claudiu Bumbănac,Attacking Midfield,27/04/2006 (20),-,2006,116.0,47,40,41,47
+Romania,Liga 2,CSL Ștefăneștii de Jos,20,Gabriel Plumbuitu,Left Winger,14/02/2004 (22),€50k,2004,50.0,43,47,38,40
+Romania,Liga 2,CSL Ștefăneștii de Jos,31,Andrei Florescu,Left Winger,30/05/2002 (24),€50k,2002,50.0,44,49,32,38
+Romania,Liga 2,CSL Ștefăneștii de Jos,98,Remus Bobocea,Left Winger,11/01/2006 (20),€50k,2006,50.0,42,50,36,38
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Mădălin Gheorghe,Left Winger,11/09/1990 (36),€10k,1990,10.0,36,42,44,27
+Romania,Liga 2,CSL Ștefăneștii de Jos,14,Alexandru Gheorghe,Right Winger,12/10/2002 (23),€175k,2002,175.0,51,40,45,44
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Mihai Grosu,Right Winger,21/01/2010 (16),-,2010,88.0,45,44,48,22
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Alexandru Zaharia,Right Winger,01/07/1999 (27),-,1999,98.0,48,50,39,44
+Romania,Liga 2,CSL Ștefăneștii de Jos,9,Sergiu Șerban,Centre-Forward,14/01/2004 (22),€50k,2004,50.0,43,45,43,46
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Andrei Spînu,Centre-Forward,09/01/2002 (24),-,2002,59.0,45,36,36,53
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Ionuț Tudorache,Centre-Forward,12/09/2000 (26),-,2000,95.0,48,34,38,39
+Romania,Liga 2,CSL Ștefăneștii de Jos,-,Denis Matarau,Centre-Forward,25/08/2011 (15),-,2011,48.0,41,39,39,39
+Romania,Liga 2,CSL Ștefăneștii de Jos,13,Ianis Neagu-Gafencu,Centre-Forward,10/01/2008 (18),-,2008,117.0,47,32,49,50
+Romania,Liga 2,CSL Ștefăneștii de Jos,19,Cristian Grancea,Centre-Forward,23/10/2008 (17),-,2008,52.0,42,37,34,39

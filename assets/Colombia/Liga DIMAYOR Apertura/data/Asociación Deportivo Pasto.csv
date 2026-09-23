@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,1,Ederson Cabezas,Goalkeeper,04/07/2000 (26),€250k,2000,250.0,54,36,46,54
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,12,Geovanni Banguera,Goalkeeper,15/12/1995 (30),€150k,1995,150.0,51,30,42,60
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,5,Nicolás Gil,Centre-Back,01/04/1997 (29),€500k,1997,500.0,59,41,44,48
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Joyce Ríos,Centre-Back,14/05/1998 (28),€400k,1998,400.0,57,41,37,55
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Julián Quiñónes,Centre-Back,05/11/1989 (36),€50k,1989,50.0,45,32,32,43
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,2,Fáiner Torijano,Centre-Back,31/08/1988 (38),€50k,1988,50.0,45,33,27,51
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Derik Osede,Centre-Back,21/02/1993 (33),€25k,1993,25.0,41,37,43,43
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,27,Hervin Goyes,Left-Back,02/06/2006 (20),€850k,2006,850.0,60,66,54,49
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,33,Mateo Garavito,Left-Back,24/10/2000 (25),€450k,2000,450.0,58,50,54,50
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,3,Santiago Jiménez,Right-Back,23/03/1998 (28),€250k,1998,250.0,54,51,43,43
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,8,Enrique Serje,Defensive Midfield,10/01/1996 (30),€300k,1996,300.0,55,49,52,55
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Franco Leys,Defensive Midfield,18/10/1993 (32),€125k,1993,125.0,50,43,46,41
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Brayan Sánchez,Defensive Midfield,11/03/2003 (23),€50k,2003,50.0,44,44,42,43
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,15,Harrinson Mancilla,Defensive Midfield,22/12/1991 (34),€50k,1991,50.0,45,39,42,47
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,30,David Guerrero,Midfielder,16/09/1996 (30),-,1996,122.0,50,40,46,46
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,23,Yéiler Góez,Central Midfield,01/11/1999 (26),€500k,1999,500.0,58,44,51,47
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,10,Diego Chávez,Central Midfield,24/09/1997 (28),€350k,1997,350.0,56,51,47,46
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Willian Ordóñez,Attacking Midfield,02/02/2004 (22),€50k,2004,50.0,43,46,45,33
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,22,Yeison Tolosa,Attacking Midfield,12/06/1999 (27),€50k,1999,50.0,44,35,40,41
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,16,Mayer Gil,Left Winger,07/09/2003 (23),€350k,2003,350.0,56,57,47,44
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,18,Joider Micolta,Left Winger,13/07/2002 (24),€200k,2002,200.0,52,46,54,43
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,John Méndez,Left Winger,04/09/2004 (22),€100k,2004,100.0,47,49,49,38
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,7,Jonathan Perlaza,Left Winger,07/04/2001 (25),€100k,2001,100.0,48,59,48,30
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Andrés Ibargüen,Left Winger,07/05/1992 (34),€50k,1992,50.0,45,51,38,37
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,32,Matías Pisano,Right Winger,13/12/1991 (34),€150k,1991,150.0,51,41,45,45
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,9,Patrick Preciado,Right Winger,10/04/2005 (21),€100k,2005,100.0,47,51,38,31
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Jeirye Caicedo,Right Winger,16/03/2004 (22),€75k,2004,75.0,46,46,47,27
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,29,Santiago Córdoba,Centre-Forward,15/05/1997 (29),€350k,1997,350.0,56,55,56,61
+Colombia,Liga DIMAYOR Apertura,Asociación Deportivo Pasto,-,Jorge Obregón,Centre-Forward,29/03/1997 (29),€300k,1997,300.0,55,39,56,64

@@ -1,0 +1,40 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,28,José García,Goalkeeper,28/02/2000 (26),-,2000,132.0,50,32,44,51
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,32,José Paz,Goalkeeper,25/02/2002 (24),-,2002,79.0,46,36,34,39
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,1,Víctor Moreira,Goalkeeper,25/05/1994 (32),-,1994,131.0,50,27,53,49
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Kevin Johnson,Defender,11/09/1995 (31),-,1995,128.0,50,37,41,57
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,6,Franklin Murillo,Defender,(-),-,False,98.0,49,44,42,47
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,69,Jimmy López,Defender,05/04/1997 (29),-,1997,102.0,49,44,38,56
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Selvin Licona,Centre-Back,07/01/2001 (25),-,2001,95.0,48,33,46,50
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,2,Leonardo Juárez,Centre-Back,13/11/1999 (26),-,1999,86.0,47,26,37,52
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,3,Erick Rizo,Centre-Back,07/03/1991 (35),-,1991,74.0,47,33,29,46
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,25,Elian Amador,Centre-Back,25/10/2007 (18),-,2007,126.0,48,38,37,46
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,29,Edgar Sabillón,Centre-Back,18/11/2000 (25),-,2000,66.0,46,37,32,42
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,15,Jeferson Padilla,Defensive Midfield,03/09/1997 (29),€175k,1997,175.0,52,44,57,55
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Micher Antúnez,Defensive Midfield,23/06/1993 (33),-,1993,85.0,48,38,40,40
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,6,Reinieri Mayorquín,Defensive Midfield,13/07/1989 (37),-,1989,50.0,45,37,41,36
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,23,Mario Ventura,Midfielder,25/04/1987 (39),-,1987,107.0,50,48,58,44
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Cristhian Sierra,Midfielder,(-),-,False,49.0,45,31,54,37
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,8,Jared Velasquez,Midfielder,17/02/2003 (23),-,2003,107.0,48,51,54,36
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,10,Dagoberto Durón,Midfielder,07/04/1997 (29),-,1997,124.0,50,41,59,46
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,33,Leonel Valladares,Midfielder,29/02/2004 (22),-,2004,130.0,49,39,44,47
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,20,Pedro González,Central Midfield,13/02/2002 (24),-,2002,132.0,50,52,49,37
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,30,Cristian Cálix,Right Midfield,09/09/1999 (27),€50k,1999,50.0,44,45,55,44
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,11,Steven Bermúdez,Attacking Midfield,01/04/1995 (31),-,1995,100.0,49,46,47,38
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,14,Edwin Munguía,Left Winger,04/05/2006 (20),€50k,2006,50.0,42,33,33,24
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Éder Méndez,Left Winger,01/02/1997 (29),-,1997,74.0,47,55,45,37
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,17,Arnold Ávila,Left Winger,07/05/1992 (34),-,1992,68.0,47,49,35,44
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Brayan Castillo,Right Winger,05/06/1998 (28),-,1998,133.0,50,57,39,40
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,12,Maikel García,Right Winger,11/04/1999 (27),-,1999,119.0,49,49,41,34
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,13,Óscar Rosales,Centre-Forward,29/11/1997 (28),€150k,1997,150.0,51,46,47,58
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,9,Frelys López,Centre-Forward,01/03/1995 (31),-,1995,127.0,50,36,55,55
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,16,Brayan Núñez,Centre-Forward,05/10/1998 (27),-,1998,76.0,47,32,43,50
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,18,Nahuel Luna,Centre-Forward,14/02/1996 (30),-,1996,101.0,49,44,49,46
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,22,Kemsie Abbott,Centre-Forward,30/09/1992 (33),-,1992,50.0,45,36,32,45
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,24,Raúl Benítez,Striker,14/01/1993 (33),-,1993,90.0,48,49,38,42
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Didier Viveros,Striker,12/05/1994 (32),-,1994,60.0,46,41,35,35
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Brayan Rosales,Centre-Forward,(-),-,False,101.0,49,40,43,54
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,-,Mateo Ezequiel Garcia,Striker,01/01/2003 (23),-,2003,128.0,49,35,35,39
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,7,Jarry Duarte,Striker,26/12/1996 (29),-,1996,101.0,49,37,53,43
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,19,José Gutiérrez,Striker,06/12/2007 (18),-,2007,90.0,45,40,38,36
+Honduras,Liga Nacional Apertura,CD Estrella Roja de Araulí,23,Edilson Gómez,Centre-Forward,23/07/2000 (26),-,2000,98.0,48,42,42,44

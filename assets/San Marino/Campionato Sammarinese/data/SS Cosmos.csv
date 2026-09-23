@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+San Marino,Campionato Sammarinese,SS Cosmos,27,Alessandro Semprini,Goalkeeper,29/01/1994 (32),€50k,1994,50.0,45,31,40,42
+San Marino,Campionato Sammarinese,SS Cosmos,15,Luca Donini,Goalkeeper,13/01/1989 (37),-,1989,91.0,49,33,38,48
+San Marino,Campionato Sammarinese,SS Cosmos,22,Teo Romairone,Goalkeeper,13/09/2006 (20),-,2006,50.0,42,32,24,37
+San Marino,Campionato Sammarinese,SS Cosmos,5,Gabriele Varrella,Centre-Back,17/12/1994 (31),€50k,1994,50.0,45,29,38,48
+San Marino,Campionato Sammarinese,SS Cosmos,26,Gastón Rodrigo Robba,Centre-Back,23/05/1994 (32),€25k,1994,25.0,40,32,34,42
+San Marino,Campionato Sammarinese,SS Cosmos,6,Giacomo Matteoni,Centre-Back,11/04/2002 (24),-,2002,102.0,48,30,33,58
+San Marino,Campionato Sammarinese,SS Cosmos,24,Mirko Palazzi,Left-Back,21/03/1987 (39),€10k,1987,10.0,36,36,19,38
+San Marino,Campionato Sammarinese,SS Cosmos,32,Luca Bottoni,Right-Back,12/08/1996 (30),€75k,1996,75.0,47,46,39,44
+San Marino,Campionato Sammarinese,SS Cosmos,3,Francesco Rossi,Right-Back,02/02/2005 (21),€50k,2005,50.0,43,47,31,37
+San Marino,Campionato Sammarinese,SS Cosmos,23,Francesco Zaghini,Right-Back,10/10/1999 (26),-,1999,121.0,49,44,39,41
+San Marino,Campionato Sammarinese,SS Cosmos,55,Tommaso Di Rienzo,Midfielder,27/09/2007 (18),-,2007,52.0,42,23,38,29
+San Marino,Campionato Sammarinese,SS Cosmos,4,Lorenzo Braschi,Central Midfield,23/08/1994 (32),€50k,1994,50.0,45,33,45,29
+San Marino,Campionato Sammarinese,SS Cosmos,7,Davide Lisi,Central Midfield,16/07/2001 (25),€25k,2001,25.0,40,36,38,36
+San Marino,Campionato Sammarinese,SS Cosmos,14,David Tomassini,Central Midfield,14/03/2000 (26),€10k,2000,10.0,35,24,32,30
+San Marino,Campionato Sammarinese,SS Cosmos,21,Tommaso Domini,Central Midfield,18/08/1989 (37),€10k,1989,10.0,36,25,41,26
+San Marino,Campionato Sammarinese,SS Cosmos,28,Luca Grandicelli,Central Midfield,16/01/1998 (28),-,1998,63.0,46,39,45,38
+San Marino,Campionato Sammarinese,SS Cosmos,2,Nicola D'Addario,Right Midfield,21/12/2003 (22),-,2003,67.0,45,37,38,32
+San Marino,Campionato Sammarinese,SS Cosmos,9,Nicola Sartini,Left Winger,04/07/1999 (27),€75k,1999,75.0,46,49,38,36
+San Marino,Campionato Sammarinese,SS Cosmos,11,Richard Ulloa,Left Winger,29/01/2002 (24),-,2002,91.0,47,57,45,43
+San Marino,Campionato Sammarinese,SS Cosmos,8,Vittorio Tonini,Left Winger,14/03/2002 (24),-,2002,58.0,45,40,42,23
+San Marino,Campionato Sammarinese,SS Cosmos,80,Roberto Guidotti,Centre-Forward,03/04/2003 (23),€50k,2003,50.0,44,47,38,36
+San Marino,Campionato Sammarinese,SS Cosmos,10,Leon Cremonini,Centre-Forward,08/11/2002 (23),-,2002,63.0,45,29,41,52
+San Marino,Campionato Sammarinese,SS Cosmos,99,Alessandro Rattini,Centre-Forward,26/12/2005 (20),-,2005,52.0,43,25,43,42
+San Marino,Campionato Sammarinese,SS Cosmos,17,Carlo Scognamiglio,Striker,26/12/2000 (25),-,2000,60.0,45,44,41,35

@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Armenian First League,Olympia Erewan,12,Rafael Manasyan,Goalkeeper,22/05/2003 (23),€25k,2003,25.0,40,26,35,38
+Armenia,Armenian First League,Olympia Erewan,78,Arsen Chatoyan,Goalkeeper,12/04/2006 (20),€25k,2006,25.0,39,34,31,28
+Armenia,Armenian First League,Olympia Erewan,1,Hovhannes Sukiasyan,Goalkeeper,12/09/2005 (21),€10k,2005,10.0,34,21,30,31
+Armenia,Armenian First League,Olympia Erewan,2,Eiichi Tamura,Defender,17/10/2003 (22),€10k,2003,10.0,35,29,30,36
+Armenia,Armenian First League,Olympia Erewan,29,Andrew Lourenco Pozca,Defender,(-),€10k,False,10.0,36,32,37,29
+Armenia,Armenian First League,Olympia Erewan,4,Erik Smbatyan,Centre-Back,10/02/2003 (23),€75k,2003,75.0,46,26,38,42
+Armenia,Armenian First League,Olympia Erewan,3,Alen Poghosyan,Centre-Back,04/09/2003 (23),€50k,2003,50.0,44,37,37,46
+Armenia,Armenian First League,Olympia Erewan,5,Norayr Nikoghosyan,Centre-Back,09/03/2002 (24),€50k,2002,50.0,44,37,34,38
+Armenia,Armenian First League,Olympia Erewan,15,Stepan Sahradyan,Centre-Back,13/03/2002 (24),€10k,2002,10.0,35,23,25,38
+Armenia,Armenian First League,Olympia Erewan,21,Guilherme Jesus,Centre-Back,12/07/2005 (21),€10k,2005,10.0,34,26,28,31
+Armenia,Armenian First League,Olympia Erewan,33,Vardan Azizyan,Centre-Back,07/06/2004 (22),€10k,2004,10.0,34,29,19,33
+Armenia,Armenian First League,Olympia Erewan,23,Petros Manukyan,Left-Back,08/05/2001 (25),€10k,2001,10.0,35,30,36,32
+Armenia,Armenian First League,Olympia Erewan,18,Erik Papikyan,Right-Back,13/08/2004 (22),€10k,2004,10.0,34,38,26,35
+Armenia,Armenian First League,Olympia Erewan,44,Artur Talasyan,Right-Back,01/04/2005 (21),€10k,2005,10.0,34,32,27,40
+Armenia,Armenian First League,Olympia Erewan,22,Karen Galstyan,Defensive Midfield,18/06/2003 (23),€25k,2003,25.0,40,35,45,45
+Armenia,Armenian First League,Olympia Erewan,8,Sebastian Bonilla,Midfielder,(-),€10k,False,10.0,36,36,28,28
+Armenia,Armenian First League,Olympia Erewan,13,Ashot Voskanyan,Defensive Midfield,15/08/2008 (18),€10k,2008,10.0,33,18,31,29
+Armenia,Armenian First League,Olympia Erewan,99,Davit Mkrtchyan,Defensive Midfield,27/02/2005 (21),€10k,2005,10.0,34,28,33,25
+Armenia,Armenian First League,Olympia Erewan,6,Hamlet Aleksanyan,Central Midfield,03/09/2006 (20),€25k,2006,25.0,39,35,44,42
+Armenia,Armenian First League,Olympia Erewan,8,Aram Beganyan,Central Midfield,05/04/2005 (21),-,2005,62.0,44,44,38,27
+Armenia,Armenian First League,Olympia Erewan,10,Vrezh Mkrtchyan,Right Midfield,19/09/2004 (22),€25k,2004,25.0,39,45,30,38
+Armenia,Armenian First League,Olympia Erewan,80,Edgar Aslanyan,Right Midfield,24/11/2005 (20),€10k,2005,10.0,34,31,21,34
+Armenia,Armenian First League,Olympia Erewan,71,Narek Aleksanyan,Right Winger,24/11/2007 (18),€25k,2007,25.0,38,36,52,32
+Armenia,Armenian First League,Olympia Erewan,27,Narek Epremyan,Right Winger,10/09/2002 (24),€10k,2002,10.0,35,44,29,21
+Armenia,Armenian First League,Olympia Erewan,98,Denilson,Centre-Forward,29/07/2000 (26),€75k,2000,75.0,46,44,45,44
+Armenia,Armenian First League,Olympia Erewan,7,Gabriel,Striker,18/03/2003 (23),€25k,2003,25.0,40,41,48,30
+Armenia,Armenian First League,Olympia Erewan,19,Leanderson,Striker,05/07/2005 (21),€25k,2005,25.0,39,36,38,36
+Armenia,Armenian First League,Olympia Erewan,9,Erik Asatryan,Striker,22/08/2007 (19),€10k,2007,10.0,33,25,24,27
+Armenia,Armenian First League,Olympia Erewan,11,Sargis Gasparyan,Centre-Forward,20/08/2008 (18),€10k,2008,10.0,33,22,37,35

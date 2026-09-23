@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,Süper Lig,Basaksehir FK,16,Muhammed Şengezer,Goalkeeper,05/01/1997 (29),€3.50m,1997,3500.0,71,48,68,71
+Türkiye,Süper Lig,Basaksehir FK,98,Deniz Dilmen,Goalkeeper,05/06/2005 (21),€1.20m,2005,1200.0,63,43,47,58
+Türkiye,Süper Lig,Basaksehir FK,1,Volkan Babacan,Goalkeeper,11/08/1988 (38),€50k,1988,50.0,45,40,35,42
+Türkiye,Süper Lig,Basaksehir FK,-,Luca Stancic,Goalkeeper,20/01/2007 (19),-,2007,110.0,47,41,36,52
+Türkiye,Süper Lig,Basaksehir FK,80,Ege Öztürk,Goalkeeper,04/12/2007 (18),-,2007,124.0,47,33,36,54
+Türkiye,Süper Lig,Basaksehir FK,3,Jerome Opoku,Centre-Back,14/10/1998 (27),€7.00m,1998,7000.0,76,52,51,84
+Türkiye,Süper Lig,Basaksehir FK,23,Emin Bayram,Centre-Back,02/04/2003 (23),€4.00m,2003,4000.0,72,61,61,76
+Türkiye,Süper Lig,Basaksehir FK,15,Hamza Güreler,Centre-Back,10/04/2006 (20),€1.80m,2006,1800.0,65,49,47,62
+Türkiye,Süper Lig,Basaksehir FK,27,Ousseynou Ba,Centre-Back,11/11/1995 (30),€1.20m,1995,1200.0,64,46,47,59
+Türkiye,Süper Lig,Basaksehir FK,-,Efe Arda Koyuncu,Centre-Back,08/07/2005 (21),-,2005,92.0,47,41,29,47
+Türkiye,Süper Lig,Basaksehir FK,-,Albert Gomez,Centre-Back,28/07/2006 (20),-,2006,103.0,47,35,45,65
+Türkiye,Süper Lig,Basaksehir FK,21,Christopher Operi,Left-Back,29/04/1997 (29),€4.00m,1997,4000.0,72,68,48,58
+Türkiye,Süper Lig,Basaksehir FK,38,Saba Kharebashvili,Left-Back,03/09/2008 (18),€2.50m,2008,2500.0,66,68,63,66
+Türkiye,Süper Lig,Basaksehir FK,33,Michal Karbownik,Left-Back,13/03/2001 (25),€1.80m,2001,1800.0,67,55,61,51
+Türkiye,Süper Lig,Basaksehir FK,6,Onur Bulut,Right-Back,16/04/1994 (32),€600k,1994,600.0,60,47,54,60
+Türkiye,Süper Lig,Basaksehir FK,42,Ömer Ali Şahiner,Right-Back,02/01/1992 (34),€200k,1992,200.0,53,55,46,51
+Türkiye,Süper Lig,Basaksehir FK,18,Jakub Kaluzinski,Defensive Midfield,31/10/2002 (23),€2.50m,2002,2500.0,69,52,52,69
+Türkiye,Süper Lig,Basaksehir FK,4,Onur Ergün,Defensive Midfield,15/11/1992 (33),€150k,1992,150.0,51,30,45,45
+Türkiye,Süper Lig,Basaksehir FK,20,Umut Güneş,Central Midfield,16/03/2000 (26),€3.00m,2000,3000.0,70,64,66,64
+Türkiye,Süper Lig,Basaksehir FK,8,Olivier Kemen,Central Midfield,20/07/1996 (30),€2.50m,1996,2500.0,69,63,68,54
+Türkiye,Süper Lig,Basaksehir FK,19,Berkay Özcan,Central Midfield,15/02/1998 (28),€1.20m,1998,1200.0,64,60,66,52
+Türkiye,Süper Lig,Basaksehir FK,77,Ivan Brnic,Left Winger,23/08/2001 (25),€2.00m,2001,2000.0,67,69,67,52
+Türkiye,Süper Lig,Basaksehir FK,11,Abbosbek Fayzullaev,Right Winger,03/10/2003 (22),€7.00m,2003,7000.0,76,72,65,70
+Türkiye,Süper Lig,Basaksehir FK,70,Andreas Skov Olsen,Right Winger,29/12/1999 (26),€6.00m,1999,6000.0,75,74,74,71
+Türkiye,Süper Lig,Basaksehir FK,7,Yusuf Sarı,Right Winger,20/11/1998 (27),€4.00m,1998,4000.0,72,66,78,61
+Türkiye,Süper Lig,Basaksehir FK,10,Edin Visca,Right Winger,17/02/1990 (36),€100k,1990,100.0,49,48,39,43
+Türkiye,Süper Lig,Basaksehir FK,14,Eldor Shomurodov,Centre-Forward,29/06/1995 (31),€7.00m,1995,7000.0,76,64,69,71
+Türkiye,Süper Lig,Basaksehir FK,91,Bertuğ Yıldırım,Centre-Forward,12/07/2002 (24),€7.00m,2002,7000.0,76,57,68,78
+Türkiye,Süper Lig,Basaksehir FK,9,Davie Selke,Centre-Forward,20/01/1995 (31),€2.80m,1995,2800.0,70,56,52,69
+Türkiye,Süper Lig,Basaksehir FK,17,Umut Bozok,Centre-Forward,19/09/1996 (30),€1.50m,1996,1500.0,66,49,60,62
+Türkiye,Süper Lig,Basaksehir FK,-,Batuhan Çelik,Centre-Forward,12/01/2005 (21),€900k,2005,900.0,61,42,52,68

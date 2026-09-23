@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Wales,Cymru Premier,The New Saints,1,Nathan Shepperd,Goalkeeper,10/09/2000 (26),€75k,2000,75.0,46,32,40,50
+Wales,Cymru Premier,The New Saints,30,Jack Edwards,Goalkeeper,04/08/2005 (21),€50k,2005,50.0,43,34,29,42
+Wales,Cymru Premier,The New Saints,44,George Jenkins,Goalkeeper,21/11/2008 (17),-,2008,110.0,46,33,40,57
+Wales,Cymru Premier,The New Saints,16,Dynel Simeu,Centre-Back,13/03/2002 (24),€150k,2002,150.0,50,29,32,56
+Wales,Cymru Premier,The New Saints,22,Danny Davies,Centre-Back,28/06/1995 (31),€150k,1995,150.0,51,48,34,54
+Wales,Cymru Premier,The New Saints,6,Jack Bodenham,Centre-Back,29/09/1999 (26),€100k,1999,100.0,48,32,41,47
+Wales,Cymru Premier,The New Saints,12,Harvey Godsmark-Ford,Centre-Back,25/09/2003 (22),€50k,2003,50.0,44,43,34,40
+Wales,Cymru Premier,The New Saints,40,Ellis McCue,Centre-Back,18/06/2008 (18),-,2008,89.0,45,26,41,40
+Wales,Cymru Premier,The New Saints,23,Zach Nolan,Left-Back,27/08/2005 (21),€75k,2005,75.0,45,48,39,28
+Wales,Cymru Premier,The New Saints,42,Rui Clarke-Phillips,Left-Back,(-),-,False,42.0,44,42,47,52
+Wales,Cymru Premier,The New Saints,4,Dominic Corness,Defensive Midfield,05/05/2003 (23),€150k,2003,150.0,50,34,48,63
+Wales,Cymru Premier,The New Saints,14,Daniel Williams,Central Midfield,19/04/2001 (25),€150k,2001,150.0,50,50,44,36
+Wales,Cymru Premier,The New Saints,19,Ben Clark,Central Midfield,14/10/2000 (25),€125k,2000,125.0,49,45,44,48
+Wales,Cymru Premier,The New Saints,21,Leo Smith,Central Midfield,15/05/1998 (28),€125k,1998,125.0,50,39,50,48
+Wales,Cymru Premier,The New Saints,10,Daniel Redmond,Central Midfield,02/03/1991 (35),€100k,1991,100.0,49,42,55,39
+Wales,Cymru Premier,The New Saints,18,Rory Holden,Central Midfield,23/08/1997 (29),€100k,1997,100.0,48,42,50,40
+Wales,Cymru Premier,The New Saints,15,Eoin Farrell,Central Midfield,27/03/2002 (24),€75k,2002,75.0,46,36,45,36
+Wales,Cymru Premier,The New Saints,20,Rhys Hughes,Attacking Midfield,21/09/2001 (25),€200k,2001,200.0,52,27,47,49
+Wales,Cymru Premier,The New Saints,34,Josh Lock,Attacking Midfield,19/12/2003 (22),€75k,2003,75.0,46,39,43,40
+Wales,Cymru Premier,The New Saints,8,Ryan Brobbel,Left Winger,05/03/1993 (33),€150k,1993,150.0,51,64,55,42
+Wales,Cymru Premier,The New Saints,17,Jordan Williams,Left Winger,13/12/1992 (33),€100k,1992,100.0,49,50,51,37
+Wales,Cymru Premier,The New Saints,37,Isaac Jefferies,Left Winger,06/05/2005 (21),€75k,2005,75.0,45,58,38,36
+Wales,Cymru Premier,The New Saints,11,Adam Wilson,Right Winger,10/04/2000 (26),€125k,2000,125.0,49,46,50,40
+Wales,Cymru Premier,The New Saints,9,Brad Young,Centre-Forward,06/01/2003 (23),€100k,2003,100.0,48,31,37,51
+Wales,Cymru Premier,The New Saints,28,Ben Wilson,Centre-Forward,05/12/2001 (24),€75k,2001,75.0,46,34,41,41

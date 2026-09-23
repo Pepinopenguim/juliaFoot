@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Bundesliga,Borussia Dortmund,1,Gregor Kobel,Goalkeeper,06/12/1997 (28),€40.00m,1997,40000.0,89,52,68,79
+Germany,Bundesliga,Borussia Dortmund,33,Alexander Meyer,Goalkeeper,13/04/1991 (35),€500k,1991,500.0,59,32,38,59
+Germany,Bundesliga,Borussia Dortmund,30,Patrick Drewes,Goalkeeper,04/02/1993 (33),€300k,1993,300.0,56,43,49,59
+Germany,Bundesliga,Borussia Dortmund,31,Silas Ostrzinski,Goalkeeper,19/11/2003 (22),€200k,2003,200.0,52,31,52,44
+Germany,Bundesliga,Borussia Dortmund,4,Nico Schlotterbeck,Centre-Back,01/12/1999 (26),€55.00m,1999,55000.0,91,75,71,86
+Germany,Bundesliga,Borussia Dortmund,22,Joane Gadou,Centre-Back,17/01/2007 (19),€20.00m,2007,20000.0,81,64,71,79
+Germany,Bundesliga,Borussia Dortmund,3,Waldemar Anton,Centre-Back,20/07/1996 (30),€18.00m,1996,18000.0,83,63,68,84
+Germany,Bundesliga,Borussia Dortmund,49,Luca Reggiani,Centre-Back,09/01/2008 (18),€10.00m,2008,10000.0,76,59,56,76
+Germany,Bundesliga,Borussia Dortmund,5,Ramy Bensebaini,Centre-Back,16/04/1995 (31),€7.00m,1995,7000.0,76,59,63,76
+Germany,Bundesliga,Borussia Dortmund,23,Emre Can,Centre-Back,12/01/1994 (32),€3.00m,1994,3000.0,71,53,52,79
+Germany,Bundesliga,Borussia Dortmund,39,Filippo Mane,Centre-Back,08/03/2005 (21),€2.50m,2005,2500.0,68,59,52,68
+Germany,Bundesliga,Borussia Dortmund,24,Daniel Svensson,Left-Back,12/02/2002 (24),€22.00m,2002,22000.0,84,79,67,75
+Germany,Bundesliga,Borussia Dortmund,36,Kauã Prates,Left-Back,12/08/2008 (18),€10.00m,2008,10000.0,76,71,68,70
+Germany,Bundesliga,Borussia Dortmund,26,Julian Ryerson,Right-Back,17/11/1997 (28),€25.00m,1997,25000.0,85,86,75,66
+Germany,Bundesliga,Borussia Dortmund,48,Mussa Kaba,Defensive Midfield,17/11/2008 (17),€200k,2008,200.0,50,37,51,41
+Germany,Bundesliga,Borussia Dortmund,8,Felix Nmecha,Central Midfield,10/10/2000 (25),€55.00m,2000,55000.0,90,81,89,70
+Germany,Bundesliga,Borussia Dortmund,7,Jobe Bellingham,Central Midfield,23/09/2005 (20),€40.00m,2005,40000.0,87,78,79,77
+Germany,Bundesliga,Borussia Dortmund,25,Joey Veerman,Central Midfield,19/11/1998 (27),€25.00m,1998,25000.0,85,74,84,73
+Germany,Bundesliga,Borussia Dortmund,17,Carney Chukwuemeka,Central Midfield,20/10/2003 (22),€20.00m,2003,20000.0,83,80,81,68
+Germany,Bundesliga,Borussia Dortmund,20,Marcel Sabitzer,Central Midfield,17/03/1994 (32),€6.00m,1994,6000.0,75,70,66,64
+Germany,Bundesliga,Borussia Dortmund,44,Enzo dos Santos,Central Midfield,28/01/2009 (17),€250k,2009,250.0,51,33,59,48
+Germany,Bundesliga,Borussia Dortmund,18,Ethan Nwaneri,Attacking Midfield,21/03/2007 (19),€35.00m,2007,35000.0,85,69,91,75
+Germany,Bundesliga,Borussia Dortmund,19,Konstantinos Karetsas,Attacking Midfield,19/11/2007 (18),€35.00m,2007,35000.0,85,72,84,74
+Germany,Bundesliga,Borussia Dortmund,45,Giannis Konstantelias,Attacking Midfield,05/03/2003 (23),€22.00m,2003,22000.0,84,80,76,70
+Germany,Bundesliga,Borussia Dortmund,28,Justin Lerma,Attacking Midfield,05/05/2008 (18),€3.20m,2008,3200.0,68,58,66,53
+Germany,Bundesliga,Borussia Dortmund,41,Mathis Albert,Left Winger,21/05/2009 (17),€300k,2009,300.0,52,44,45,41
+Germany,Bundesliga,Borussia Dortmund,40,Samuele Inácio,Second Striker,02/04/2008 (18),€15.00m,2008,15000.0,78,73,81,66
+Germany,Bundesliga,Borussia Dortmund,14,Maximilian Beier,Centre-Forward,17/10/2002 (23),€40.00m,2002,40000.0,88,63,80,83
+Germany,Bundesliga,Borussia Dortmund,9,Serhou Guirassy,Centre-Forward,12/03/1996 (30),€32.00m,1996,32000.0,87,64,65,84
+Germany,Bundesliga,Borussia Dortmund,21,Fábio Silva,Centre-Forward,19/07/2002 (24),€22.00m,2002,22000.0,84,70,74,90

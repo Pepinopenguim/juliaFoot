@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Clausura,Atlas Guadalajara,12,Camilo Vargas,Goalkeeper,09/03/1989 (37),€450k,1989,450.0,59,47,47,55
+Mexico,Liga MX Clausura,Atlas Guadalajara,22,Antonio Sánchez,Goalkeeper,22/01/2000 (26),€400k,2000,400.0,57,40,43,48
+Mexico,Liga MX Clausura,Atlas Guadalajara,44,Juan José Purata,Centre-Back,09/01/1998 (28),€3.50m,1998,3500.0,71,46,52,70
+Mexico,Liga MX Clausura,Atlas Guadalajara,19,Adonis Frías,Centre-Back,17/03/1998 (28),€3.00m,1998,3000.0,70,60,55,77
+Mexico,Liga MX Clausura,Atlas Guadalajara,13,Gaddi Aguirre,Centre-Back,31/03/1996 (30),€900k,1996,900.0,62,47,46,63
+Mexico,Liga MX Clausura,Atlas Guadalajara,28,Manuel Capasso,Centre-Back,19/04/1996 (30),€600k,1996,600.0,60,48,51,61
+Mexico,Liga MX Clausura,Atlas Guadalajara,4,Adrián Mora,Centre-Back,15/08/1997 (29),€550k,1997,550.0,59,47,38,54
+Mexico,Liga MX Clausura,Atlas Guadalajara,17,Rivaldo Lozano,Left-Back,05/10/1998 (27),€1.20m,1998,1200.0,64,60,55,61
+Mexico,Liga MX Clausura,Atlas Guadalajara,5,Jorge Rodríguez,Left-Back,03/09/2001 (25),€800k,2001,800.0,61,60,56,49
+Mexico,Liga MX Clausura,Atlas Guadalajara,16,Milton Valenzuela,Left-Back,13/08/1998 (28),€550k,1998,550.0,59,58,50,39
+Mexico,Liga MX Clausura,Atlas Guadalajara,3,Jorge Sánchez,Right-Back,10/12/1997 (28),€2.00m,1997,2000.0,68,66,67,61
+Mexico,Liga MX Clausura,Atlas Guadalajara,27,Víctor Ríos,Defensive Midfield,11/02/2004 (22),€2.00m,2004,2000.0,67,55,68,69
+Mexico,Liga MX Clausura,Atlas Guadalajara,15,Paulo Ramírez,Defensive Midfield,16/10/2002 (23),€1.50m,2002,1500.0,65,49,62,67
+Mexico,Liga MX Clausura,Atlas Guadalajara,6,Édgar Zaldívar,Defensive Midfield,17/10/1996 (29),€800k,1996,800.0,62,43,64,56
+Mexico,Liga MX Clausura,Atlas Guadalajara,26,Aldo Rocha,Defensive Midfield,06/11/1992 (33),€750k,1992,750.0,62,47,58,61
+Mexico,Liga MX Clausura,Atlas Guadalajara,18,Elías Montiel,Central Midfield,07/10/2005 (20),€6.00m,2005,6000.0,74,62,65,71
+Mexico,Liga MX Clausura,Atlas Guadalajara,10,Luís Esteves,Attacking Midfield,09/04/1998 (28),€6.00m,1998,6000.0,75,61,73,43
+Mexico,Liga MX Clausura,Atlas Guadalajara,58,Arturo González,Attacking Midfield,05/09/1994 (32),€2.00m,1994,2000.0,68,56,62,57
+Mexico,Liga MX Clausura,Atlas Guadalajara,21,Kevin Zenón,Left Winger,30/07/2001 (25),€5.00m,2001,5000.0,73,68,67,59
+Mexico,Liga MX Clausura,Atlas Guadalajara,23,Sergio Hernández,Left Winger,02/05/2004 (22),€1.50m,2004,1500.0,65,67,55,46
+Mexico,Liga MX Clausura,Atlas Guadalajara,11,Duk,Right Winger,16/02/2000 (26),€2.00m,2000,2000.0,67,70,73,45
+Mexico,Liga MX Clausura,Atlas Guadalajara,251,Luis Gamboa,Right Winger,25/10/2008 (17),€500k,2008,500.0,56,50,55,35
+Mexico,Liga MX Clausura,Atlas Guadalajara,9,Florián Monzón,Centre-Forward,03/01/2001 (25),€2.50m,2001,2500.0,69,62,53,64
+Mexico,Liga MX Clausura,Atlas Guadalajara,8,Ryan Mmaee,Centre-Forward,01/11/1997 (28),€2.20m,1997,2200.0,68,53,58,72

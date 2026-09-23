@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Portugal,Liga Portugal,CD Santa Clara,1,Lucas França,Goalkeeper,19/01/1996 (30),€600k,1996,600.0,60,38,49,52
+Portugal,Liga Portugal,CD Santa Clara,12,Neneca,Goalkeeper,27/08/2003 (23),€400k,2003,400.0,56,44,55,57
+Portugal,Liga Portugal,CD Santa Clara,-,MT,Centre-Back,01/03/2001 (25),€3.50m,2001,3500.0,71,54,66,68
+Portugal,Liga Portugal,CD Santa Clara,21,Emanuel Moreira,Centre-Back,23/03/2003 (23),€700k,2003,700.0,60,38,31,54
+Portugal,Liga Portugal,CD Santa Clara,3,Henrique Silva,Centre-Back,17/10/2005 (20),€500k,2005,500.0,57,49,45,58
+Portugal,Liga Portugal,CD Santa Clara,4,Pedro Pacheco,Centre-Back,27/01/1997 (29),€400k,1997,400.0,57,34,35,59
+Portugal,Liga Portugal,CD Santa Clara,19,Ythallo,Centre-Back,22/07/2004 (22),€300k,2004,300.0,54,43,47,63
+Portugal,Liga Portugal,CD Santa Clara,5,Guilherme Romão,Left-Back,07/10/1997 (28),€400k,1997,400.0,57,52,43,51
+Portugal,Liga Portugal,CD Santa Clara,42,Lucas Soares,Right-Back,04/05/1998 (28),€1.50m,1998,1500.0,66,64,66,56
+Portugal,Liga Portugal,CD Santa Clara,6,Pedro Ferreira,Defensive Midfield,05/01/1998 (28),€3.00m,1998,3000.0,70,54,67,56
+Portugal,Liga Portugal,CD Santa Clara,41,Dani Borges,Defensive Midfield,06/04/2003 (23),€700k,2003,700.0,60,39,57,58
+Portugal,Liga Portugal,CD Santa Clara,8,Djé,Central Midfield,02/06/2003 (23),€800k,2003,800.0,61,56,64,55
+Portugal,Liga Portugal,CD Santa Clara,20,Tiago Ribeiro,Central Midfield,14/03/2002 (24),€600k,2002,600.0,59,41,60,50
+Portugal,Liga Portugal,CD Santa Clara,22,Vitinho,Central Midfield,18/02/2004 (22),€500k,2004,500.0,57,48,62,54
+Portugal,Liga Portugal,CD Santa Clara,85,Kamika,Left Midfield,04/06/2004 (22),-,2004,113.0,48,45,48,38
+Portugal,Liga Portugal,CD Santa Clara,17,Vasconcelos,Attacking Midfield,26/02/2005 (21),€1.50m,2005,1500.0,64,57,70,53
+Portugal,Liga Portugal,CD Santa Clara,25,Fredy,Attacking Midfield,25/05/2006 (20),-,2006,88.0,46,37,41,42
+Portugal,Liga Portugal,CD Santa Clara,18,Afonso Duarte,Left Winger,05/09/2005 (21),-,2005,55.0,43,38,50,25
+Portugal,Liga Portugal,CD Santa Clara,99,Sorriso,Left Winger,15/04/2006 (20),-,2006,113.0,47,42,38,39
+Portugal,Liga Portugal,CD Santa Clara,70,Vinícius Lopes,Right Winger,07/05/1999 (27),€2.50m,1999,2500.0,69,72,71,65
+Portugal,Liga Portugal,CD Santa Clara,10,Brenner,Right Winger,02/01/2002 (24),€1.30m,2002,1300.0,64,65,66,46
+Portugal,Liga Portugal,CD Santa Clara,11,Welinton Torrão,Right Winger,30/06/1999 (27),€400k,1999,400.0,57,49,57,36
+Portugal,Liga Portugal,CD Santa Clara,9,Gonçalo Paciência,Centre-Forward,01/08/1994 (32),€700k,1994,700.0,61,55,51,56
+Portugal,Liga Portugal,CD Santa Clara,7,Fernando,Centre-Forward,12/04/2005 (21),€400k,2005,400.0,56,53,45,64
+Portugal,Liga Portugal,CD Santa Clara,73,Léo Jacó,Centre-Forward,06/04/2005 (21),€400k,2005,400.0,56,46,50,52

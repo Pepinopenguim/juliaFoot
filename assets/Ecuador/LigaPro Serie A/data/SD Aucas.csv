@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,SD Aucas,13,Hamilton Piedra,Goalkeeper,20/02/1993 (33),€375k,1993,375.0,57,39,48,55
+Ecuador,LigaPro Serie A,SD Aucas,1,Iván Chaves,Goalkeeper,25/11/1999 (26),€100k,1999,100.0,48,39,39,44
+Ecuador,LigaPro Serie A,SD Aucas,12,Jefferson Cabezas,Goalkeeper,23/12/2004 (21),-,2004,74.0,46,33,33,38
+Ecuador,LigaPro Serie A,SD Aucas,4,Mateo Burdisso,Centre-Back,22/01/2002 (24),€600k,2002,600.0,59,45,51,64
+Ecuador,LigaPro Serie A,SD Aucas,2,Santiago Morales,Centre-Back,27/08/2001 (25),€400k,2001,400.0,57,46,40,59
+Ecuador,LigaPro Serie A,SD Aucas,63,Ariel García,Centre-Back,08/02/2000 (26),€400k,2000,400.0,57,40,41,53
+Ecuador,LigaPro Serie A,SD Aucas,31,Byron Carabalí,Centre-Back,22/04/2003 (23),€125k,2003,125.0,49,43,38,54
+Ecuador,LigaPro Serie A,SD Aucas,37,Alex Zova,Right-Back,24/07/2006 (20),€1.00m,2006,1000.0,61,55,48,55
+Ecuador,LigaPro Serie A,SD Aucas,16,Luis Gustavino,Right-Back,09/05/1999 (27),€800k,1999,800.0,61,56,58,53
+Ecuador,LigaPro Serie A,SD Aucas,18,Andrés Mena,Defensive Midfield,07/09/2000 (26),€1.00m,2000,1000.0,63,53,65,60
+Ecuador,LigaPro Serie A,SD Aucas,34,Michael Carcelén,Defensive Midfield,13/04/1997 (29),€800k,1997,800.0,62,54,49,60
+Ecuador,LigaPro Serie A,SD Aucas,6,Agostino Spina,Defensive Midfield,31/10/2001 (24),€600k,2001,600.0,59,42,62,64
+Ecuador,LigaPro Serie A,SD Aucas,5,Thiago Serpa,Defensive Midfield,24/07/1999 (27),€150k,1999,150.0,51,42,43,58
+Ecuador,LigaPro Serie A,SD Aucas,14,Stiven Tapiero,Defensive Midfield,28/07/1991 (35),€125k,1991,125.0,50,47,37,46
+Ecuador,LigaPro Serie A,SD Aucas,21,Piero Guzmán,Attacking Midfield,14/06/2003 (23),€1.00m,2003,1000.0,62,54,71,42
+Ecuador,LigaPro Serie A,SD Aucas,29,Luis Arroyo,Attacking Midfield,08/04/1996 (30),€300k,1996,300.0,55,42,58,49
+Ecuador,LigaPro Serie A,SD Aucas,28,Robiño Quiñónez,Left Winger,29/11/2003 (22),€1.00m,2003,1000.0,62,75,62,46
+Ecuador,LigaPro Serie A,SD Aucas,30,Brian Oyola,Left Winger,15/06/1996 (30),€650k,1996,650.0,60,69,62,49
+Ecuador,LigaPro Serie A,SD Aucas,10,Ayrton Preciado,Left Winger,17/07/1994 (32),€250k,1994,250.0,54,49,58,40
+Ecuador,LigaPro Serie A,SD Aucas,11,Alexander Bolaños,Left Winger,23/05/1994 (32),€100k,1994,100.0,49,47,52,35
+Ecuador,LigaPro Serie A,SD Aucas,57,Maverick Vera,Right Winger,16/04/2007 (19),€150k,2007,150.0,49,52,40,40
+Ecuador,LigaPro Serie A,SD Aucas,20,Diego Espinosa,Right Winger,24/01/2003 (23),€25k,2003,25.0,40,44,43,21
+Ecuador,LigaPro Serie A,SD Aucas,9,Rafael Monti,Centre-Forward,08/12/1999 (26),€600k,1999,600.0,59,47,52,53
+Ecuador,LigaPro Serie A,SD Aucas,17,Cristhoper Zambrano,Centre-Forward,05/07/2004 (22),€250k,2004,250.0,53,48,49,55
+Ecuador,LigaPro Serie A,SD Aucas,7,José Miguel Andrade,Centre-Forward,14/01/1993 (33),€100k,1993,100.0,49,33,51,49

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish Premiership,Dundee United FC,1,Jack Walton,Goalkeeper,23/04/1998 (28),€500k,1998,500.0,58,35,50,50
+Scotland,Scottish Premiership,Dundee United FC,30,Jordan Amissah,Goalkeeper,02/08/2001 (25),€150k,2001,150.0,50,33,42,57
+Scotland,Scottish Premiership,Dundee United FC,6,Ross Graham,Centre-Back,20/02/2001 (25),€700k,2001,700.0,60,50,47,62
+Scotland,Scottish Premiership,Dundee United FC,18,Michael Forbes,Centre-Back,29/04/2004 (22),€450k,2004,450.0,57,47,44,55
+Scotland,Scottish Premiership,Dundee United FC,4,Iurie Iovu,Centre-Back,06/07/2002 (24),€400k,2002,400.0,57,44,46,52
+Scotland,Scottish Premiership,Dundee United FC,3,Bert Esselink,Centre-Back,16/08/1999 (27),€350k,1999,350.0,56,46,47,58
+Scotland,Scottish Premiership,Dundee United FC,11,Will Ferry,Left-Back,07/12/2000 (25),€1.20m,2000,1200.0,64,64,54,49
+Scotland,Scottish Premiership,Dundee United FC,19,Kevin Ciubotaru,Left-Back,02/02/2004 (22),€600k,2004,600.0,59,66,53,50
+Scotland,Scottish Premiership,Dundee United FC,23,Joshua Rawlins,Right-Back,23/04/2004 (22),€450k,2004,450.0,57,45,43,54
+Scotland,Scottish Premiership,Dundee United FC,22,Dario Naamo,Right-Back,14/05/2005 (21),€300k,2005,300.0,54,53,45,41
+Scotland,Scottish Premiership,Dundee United FC,16,Lyall Cameron,Central Midfield,10/10/2002 (23),€1.20m,2002,1200.0,64,51,69,56
+Scotland,Scottish Premiership,Dundee United FC,14,Zidane Iqbal,Central Midfield,27/04/2003 (23),€1.00m,2003,1000.0,62,53,65,50
+Scotland,Scottish Premiership,Dundee United FC,10,Dylan Tait,Central Midfield,01/12/2001 (24),€800k,2001,800.0,61,50,60,56
+Scotland,Scottish Premiership,Dundee United FC,8,Panutche Camara,Central Midfield,28/02/1997 (29),€300k,1997,300.0,55,46,59,48
+Scotland,Scottish Premiership,Dundee United FC,26,Abdoulaye Yoro,Central Midfield,12/12/2006 (19),€300k,2006,300.0,53,52,53,43
+Scotland,Scottish Premiership,Dundee United FC,12,Emmanuel Agyei,Central Midfield,03/11/2004 (21),€250k,2004,250.0,53,47,56,45
+Scotland,Scottish Premiership,Dundee United FC,20,Neil Farrugia,Left Midfield,19/05/1999 (27),€125k,1999,125.0,50,50,46,37
+Scotland,Scottish Premiership,Dundee United FC,21,Jesse Randall,Left Winger,19/08/2002 (24),€900k,2002,900.0,62,63,57,39
+Scotland,Scottish Premiership,Dundee United FC,77,Daniel Bennie,Left Winger,13/04/2006 (20),€400k,2006,400.0,55,54,56,35
+Scotland,Scottish Premiership,Dundee United FC,7,Mehdi Merghem,Right Winger,19/07/1997 (29),€400k,1997,400.0,57,67,48,45
+Scotland,Scottish Premiership,Dundee United FC,29,Miller Thomson,Right Winger,20/07/2004 (22),€150k,2004,150.0,50,50,45,34
+Scotland,Scottish Premiership,Dundee United FC,9,Zachary Sapsford,Centre-Forward,16/08/2002 (24),€800k,2002,800.0,61,46,53,51
+Scotland,Scottish Premiership,Dundee United FC,15,Lachlan Rose,Centre-Forward,10/05/1999 (27),€550k,1999,550.0,59,51,53,49
+Scotland,Scottish Premiership,Dundee United FC,93,Idjessi Metsoko,Centre-Forward,14/03/2002 (24),€350k,2002,350.0,56,37,52,65

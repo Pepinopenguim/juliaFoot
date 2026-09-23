@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone B,Club Milano,22,Simone Stucchi,Goalkeeper,13/08/2000 (26),€50k,2000,50.0,44,31,35,47
+Italy,Serie D - Girone B,Club Milano,1,Matteo Spada,Goalkeeper,24/03/2003 (23),-,2003,71.0,46,35,39,49
+Italy,Serie D - Girone B,Club Milano,19,Christian Travaglini,Centre-Back,07/01/2000 (26),€125k,2000,125.0,49,35,30,45
+Italy,Serie D - Girone B,Club Milano,23,Denis Prendi,Centre-Back,06/08/2006 (20),€125k,2006,125.0,48,33,39,41
+Italy,Serie D - Girone B,Club Milano,6,Lorenzo Ferrante,Centre-Back,20/11/1997 (28),€75k,1997,75.0,47,38,36,41
+Italy,Serie D - Girone B,Club Milano,3,Niccolò Scrivanti,Centre-Back,09/07/2005 (21),€10k,2005,10.0,34,30,22,36
+Italy,Serie D - Girone B,Club Milano,17,Emanuele Maurizii,Left-Back,02/02/2001 (25),€75k,2001,75.0,46,40,33,31
+Italy,Serie D - Girone B,Club Milano,33,Federico Carrer,Left-Back,09/07/2007 (19),-,2007,111.0,47,41,39,42
+Italy,Serie D - Girone B,Club Milano,2,Arturo Conti,Right-Back,04/03/2007 (19),-,2007,76.0,44,44,46,37
+Italy,Serie D - Girone B,Club Milano,8,Alessandro Sabino Russo,Defensive Midfield,13/01/2006 (20),€75k,2006,75.0,45,37,50,37
+Italy,Serie D - Girone B,Club Milano,4,Christian Acella,Defensive Midfield,07/07/2002 (24),€50k,2002,50.0,44,50,35,45
+Italy,Serie D - Girone B,Club Milano,-,Davide Ferri,Central Midfield,19/09/2002 (24),€225k,2002,225.0,53,45,59,50
+Italy,Serie D - Girone B,Club Milano,94,Mamadou Balde,Central Midfield,15/09/2005 (21),€100k,2005,100.0,47,41,44,39
+Italy,Serie D - Girone B,Club Milano,65,Daniele Dell'Acqua,Central Midfield,22/02/2004 (22),€75k,2004,75.0,46,35,48,28
+Italy,Serie D - Girone B,Club Milano,5,Samuele Rosa,Central Midfield,27/03/2003 (23),€50k,2003,50.0,44,28,44,32
+Italy,Serie D - Girone B,Club Milano,25,Mathéssendé Baud Banaga,Central Midfield,10/09/2006 (20),€50k,2006,50.0,42,43,44,39
+Italy,Serie D - Girone B,Club Milano,7,Matteo Comberiati,Left Midfield,19/10/2003 (22),-,2003,96.0,48,44,45,41
+Italy,Serie D - Girone B,Club Milano,21,Mattia Tommaso Marchetti,Attacking Midfield,21/02/2006 (20),€75k,2006,75.0,45,34,48,32
+Italy,Serie D - Girone B,Club Milano,9,Luca Mariotti,Left Winger,03/10/2003 (22),€150k,2003,150.0,50,57,56,38
+Italy,Serie D - Girone B,Club Milano,92,Thomas Diego Altomonte,Left Winger,29/12/2006 (19),€25k,2006,25.0,39,38,29,27
+Italy,Serie D - Girone B,Club Milano,26,Federico Arena,Right Winger,28/05/2007 (19),€75k,2007,75.0,44,47,38,37
+Italy,Serie D - Girone B,Club Milano,11,Carmelo Muzio,Second Striker,09/02/2003 (23),€100k,2003,100.0,48,47,43,44
+Italy,Serie D - Girone B,Club Milano,10,Petar Rankovic,Second Striker,06/04/2000 (26),€50k,2000,50.0,44,37,36,42
+Italy,Serie D - Girone B,Club Milano,90,Gabriele Vedovati,Centre-Forward,17/07/2005 (21),€100k,2005,100.0,47,60,46,52
+Italy,Serie D - Girone B,Club Milano,92,Thierry Henry,Centre-Forward,19/11/2003 (22),€100k,2003,100.0,48,36,41,51
+Italy,Serie D - Girone B,Club Milano,99,Giuseppe Battimelli,Centre-Forward,15/02/2005 (21),€50k,2005,50.0,43,27,31,36

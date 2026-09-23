@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone A,Union Brescia,43,Gioele Zacchi,Goalkeeper,10/07/2003 (23),€600k,2003,600.0,59,36,38,56
+Italy,Serie C - Girone A,Union Brescia,66,Stefano Gori,Goalkeeper,09/03/1996 (30),€375k,1996,375.0,57,46,51,49
+Italy,Serie C - Girone A,Union Brescia,1,Luca Liverani,Goalkeeper,02/06/1989 (37),€75k,1989,75.0,47,38,30,43
+Italy,Serie C - Girone A,Union Brescia,3,Alberto Rizzo,Centre-Back,25/04/1997 (29),€375k,1997,375.0,57,43,44,54
+Italy,Serie C - Girone A,Union Brescia,28,Luigi Silvestri,Centre-Back,22/01/1993 (33),€350k,1993,350.0,57,44,44,57
+Italy,Serie C - Girone A,Union Brescia,4,Frederik Sørensen,Centre-Back,14/04/1992 (34),€150k,1992,150.0,51,43,38,58
+Italy,Serie C - Girone A,Union Brescia,95,Samuele Sina,Centre-Back,14/02/2007 (19),€150k,2007,150.0,49,28,35,48
+Italy,Serie C - Girone A,Union Brescia,5,Nicola Pasini,Centre-Back,10/04/1991 (35),€125k,1991,125.0,50,40,38,43
+Italy,Serie C - Girone A,Union Brescia,8,Davide Balestrero,Central Midfield,06/10/1995 (30),€400k,1995,400.0,57,49,46,58
+Italy,Serie C - Girone A,Union Brescia,26,Marco Frigerio,Central Midfield,16/07/2001 (25),€400k,2001,400.0,57,49,56,35
+Italy,Serie C - Girone A,Union Brescia,14,Alessandro Mallamo,Central Midfield,22/03/1999 (27),€325k,1999,325.0,56,51,50,65
+Italy,Serie C - Girone A,Union Brescia,20,Mattia Zennaro,Central Midfield,03/08/2000 (26),€325k,2000,325.0,55,49,56,44
+Italy,Serie C - Girone A,Union Brescia,6,Alessandro Mercati,Central Midfield,12/05/2002 (24),€250k,2002,250.0,54,46,47,46
+Italy,Serie C - Girone A,Union Brescia,15,Tiago Casasola,Right Midfield,11/08/1995 (31),€600k,1995,600.0,60,49,54,63
+Italy,Serie C - Girone A,Union Brescia,82,Loris Armati,Right Midfield,05/04/2004 (22),€200k,2004,200.0,52,48,44,37
+Italy,Serie C - Girone A,Union Brescia,44,Davide Guglielmotti,Right Midfield,24/03/1994 (32),€125k,1994,125.0,50,45,57,37
+Italy,Serie C - Girone A,Union Brescia,18,Vincent De Maria,Left Midfield,24/11/1999 (26),€350k,1999,350.0,56,47,52,39
+Italy,Serie C - Girone A,Union Brescia,24,Brayan Boci,Left Midfield,24/07/2003 (23),€250k,2003,250.0,53,53,41,38
+Italy,Serie C - Girone A,Union Brescia,25,Andrea Rizzo Pinna,Attacking Midfield,13/01/2000 (26),€500k,2000,500.0,58,41,59,34
+Italy,Serie C - Girone A,Union Brescia,27,Alessandro Lamesta,Attacking Midfield,29/12/1996 (29),€275k,1996,275.0,55,38,62,40
+Italy,Serie C - Girone A,Union Brescia,17,Manuel Marras,Attacking Midfield,09/07/1993 (33),€225k,1993,225.0,54,49,56,48
+Italy,Serie C - Girone A,Union Brescia,72,Filippo Armanini,Attacking Midfield,08/03/2007 (19),-,2007,126.0,48,35,65,35
+Italy,Serie C - Girone A,Union Brescia,7,Davide Di Molfetta,Second Striker,23/06/1996 (30),€275k,1996,275.0,55,40,57,41
+Italy,Serie C - Girone A,Union Brescia,9,Valerio Crespi,Centre-Forward,04/08/2004 (22),€400k,2004,400.0,56,46,52,51
+Italy,Serie C - Girone A,Union Brescia,30,Jacopo Pellegrini,Centre-Forward,12/09/2000 (26),€400k,2000,400.0,57,46,50,60
+Italy,Serie C - Girone A,Union Brescia,91,Alberto Spagnoli,Centre-Forward,02/10/1994 (31),€300k,1994,300.0,56,43,50,63

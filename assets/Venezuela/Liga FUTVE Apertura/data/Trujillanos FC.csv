@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,12,Osnel García,Goalkeeper,05/08/2004 (22),€250k,2004,250.0,53,43,28,46
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,-,Gabriel Atamañuk,Goalkeeper,09/04/1996 (30),€10k,1996,10.0,35,21,27,41
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,1,Víctor López,Goalkeeper,09/02/1992 (34),-,1992,55.0,45,42,35,47
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,45,German Bracho,Goalkeeper,(-),-,False,73.0,47,29,41,47
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,1,Brayan Morales,Centre-Back,25/09/2002 (23),€250k,2002,250.0,54,47,46,56
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,15,Darvis Rodríguez,Centre-Back,01/07/1994 (32),€125k,1994,125.0,50,40,38,57
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,4,Ezequiel Gnemmi,Centre-Back,11/08/1999 (27),€100k,1999,100.0,48,31,45,46
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,21,Julio da Silva,Left-Back,06/06/2001 (25),€75k,2001,75.0,46,34,42,42
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,33,Mayker González,Left-Back,06/06/1988 (38),€25k,1988,25.0,41,36,31,31
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,30,José Luis Granados,Left-Back,22/10/1986 (39),€10k,1986,10.0,36,35,37,28
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,40,Josué Vivas,Right-Back,27/04/2004 (22),€100k,2004,100.0,47,47,43,40
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,6,Jhonny González,Right-Back,15/09/1995 (31),€50k,1995,50.0,44,41,40,48
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,88,Manuel Granados,Right-Back,16/02/1989 (37),€10k,1989,10.0,36,37,23,29
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,22,Kevin González,Defensive Midfield,21/08/1998 (28),€225k,1998,225.0,53,37,46,47
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,1,Jair Andara,Defensive Midfield,07/04/2001 (25),-,2001,103.0,48,45,48,48
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,11,Leomar Mosquera,Central Midfield,18/05/2001 (25),€325k,2001,325.0,55,38,64,54
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,5,Axel Abet,Central Midfield,13/03/1998 (28),€150k,1998,150.0,51,43,56,43
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,14,Nicolás Femia,Central Midfield,08/08/1996 (30),€75k,1996,75.0,47,37,39,49
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,27,Gerson Valecillos,Central Midfield,(-),-,False,27.0,42,35,39,32
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,10,Enderson Abreu,Attacking Midfield,02/10/2000 (25),€300k,2000,300.0,55,50,65,35
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,8,Jorge Echeverría,Attacking Midfield,13/02/2000 (26),€50k,2000,50.0,44,37,47,34
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,-,Giordani Parra,Attacking Midfield,08/04/2003 (23),-,2003,71.0,46,32,55,41
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,36,Joantony Carmona,Left Winger,27/05/2001 (25),€75k,2001,75.0,46,48,48,35
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,90,David Linarez,Right Winger,02/04/2005 (21),€350k,2005,350.0,55,57,52,37
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,26,Agustín Araujo,Right Winger,07/06/1999 (27),€200k,1999,200.0,52,45,43,29
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,35,Diego Nakache,Right Winger,23/02/1996 (30),€50k,1996,50.0,44,49,48,24
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,23,Junior Paredes,Centre-Forward,01/01/2001 (25),€400k,2001,400.0,57,46,45,58
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,9,Franklin González,Centre-Forward,16/12/1996 (29),€350k,1996,350.0,56,50,47,62
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,18,José Rivas Gamboa,Centre-Forward,01/09/1998 (28),€250k,1998,250.0,54,41,49,54
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,24,Carlos Gil,Centre-Forward,12/03/2005 (21),€200k,2005,200.0,51,34,55,58
+Venezuela,Liga FUTVE Apertura,Trujillanos FC,7,Christian Santos,Centre-Forward,24/03/1988 (38),€10k,1988,10.0,36,29,25,35

@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Clausura,CF América,1,Luis Malagón,Goalkeeper,02/03/1997 (29),€5.50m,1997,5500.0,75,60,63,73
+Mexico,Liga MX Clausura,CF América,21,Fernando Tapia,Goalkeeper,17/06/2001 (25),€1.50m,2001,1500.0,65,51,62,61
+Mexico,Liga MX Clausura,CF América,30,Rodolfo Cota,Goalkeeper,03/07/1987 (39),€200k,1987,200.0,54,33,50,55
+Mexico,Liga MX Clausura,CF América,31,César Lugo,Goalkeeper,15/05/2003 (23),-,2003,83.0,47,31,42,48
+Mexico,Liga MX Clausura,CF América,15,Santiago Ramos Mingo,Centre-Back,21/11/2001 (24),€12.00m,2001,12000.0,80,62,64,76
+Mexico,Liga MX Clausura,CF América,14,Santiago Bueno,Centre-Back,09/11/1998 (27),€10.00m,1998,10000.0,79,62,70,75
+Mexico,Liga MX Clausura,CF América,3,Israel Reyes,Centre-Back,23/05/2000 (26),€6.50m,2000,6500.0,75,59,65,76
+Mexico,Liga MX Clausura,CF América,29,Ramón Juárez,Centre-Back,09/05/2001 (25),€4.50m,2001,4500.0,73,50,62,66
+Mexico,Liga MX Clausura,CF América,32,Miguel Vázquez,Centre-Back,07/02/2004 (22),€1.50m,2004,1500.0,65,55,60,57
+Mexico,Liga MX Clausura,CF América,24,Franco Rossano,Left-Back,27/07/2005 (21),€2.00m,2005,2000.0,66,63,54,47
+Mexico,Liga MX Clausura,CF América,26,Cristián Borja,Left-Back,18/02/1993 (33),€1.50m,1993,1500.0,66,69,56,57
+Mexico,Liga MX Clausura,CF América,34,Dagoberto Espinoza,Right-Back,17/04/2004 (22),€3.00m,2004,3000.0,69,75,65,68
+Mexico,Liga MX Clausura,CF América,5,Kevin Álvarez,Right-Back,15/01/1999 (27),€2.00m,1999,2000.0,67,64,71,55
+Mexico,Liga MX Clausura,CF América,2,Emilio Lara,Right-Back,18/05/2002 (24),€1.80m,2002,1800.0,66,62,51,57
+Mexico,Liga MX Clausura,CF América,13,Alan Cervantes,Defensive Midfield,17/01/1998 (28),€4.50m,1998,4500.0,73,49,68,72
+Mexico,Liga MX Clausura,CF América,6,Edwin Cerrillo,Defensive Midfield,03/10/2000 (25),€3.50m,2000,3500.0,71,59,62,70
+Mexico,Liga MX Clausura,CF América,217,Ícaro da Conceição,Defensive Midfield,23/05/2007 (19),-,2007,86.0,45,32,39,46
+Mexico,Liga MX Clausura,CF América,28,Érick Sánchez,Central Midfield,27/09/1999 (26),€6.00m,1999,6000.0,75,73,73,57
+Mexico,Liga MX Clausura,CF América,8,Carlos Álvarez,Attacking Midfield,06/08/2003 (23),€15.00m,2003,15000.0,81,58,81,73
+Mexico,Liga MX Clausura,CF América,23,Raphael Veiga,Attacking Midfield,19/06/1995 (31),€7.00m,1995,7000.0,76,70,83,68
+Mexico,Liga MX Clausura,CF América,20,Alexis Gutiérrez,Attacking Midfield,26/02/2000 (26),€4.00m,2000,4000.0,72,64,83,52
+Mexico,Liga MX Clausura,CF América,186,Diego Arriaga,Attacking Midfield,30/04/2004 (22),-,2004,55.0,44,30,37,36
+Mexico,Liga MX Clausura,CF América,7,Brian Rodríguez,Left Winger,20/05/2000 (26),€8.00m,2000,8000.0,77,82,78,61
+Mexico,Liga MX Clausura,CF América,22,Óscar Perea,Left Winger,27/09/2005 (20),€1.50m,2005,1500.0,64,60,58,44
+Mexico,Liga MX Clausura,CF América,10,Álex Zendejas,Right Winger,07/02/1998 (28),€10.00m,1998,10000.0,79,82,72,59
+Mexico,Liga MX Clausura,CF América,12,Isaías Violante,Right Winger,20/10/2003 (22),€6.00m,2003,6000.0,74,74,84,53
+Mexico,Liga MX Clausura,CF América,9,Henry Martin,Centre-Forward,18/11/1992 (33),€2.00m,1992,2000.0,68,56,66,76
+Mexico,Liga MX Clausura,CF América,-,José Raúl Zúñiga,Centre-Forward,13/07/1994 (32),€1.80m,1994,1800.0,67,55,58,65
+Mexico,Liga MX Clausura,CF América,93,Miguel Borja,Centre-Forward,26/01/1993 (33),€1.80m,1993,1800.0,67,53,63,71
+Mexico,Liga MX Clausura,CF América,189,Alejandro Cárdenas,Centre-Forward,28/07/2006 (20),-,2006,71.0,45,27,34,51

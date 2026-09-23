@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Apertura,Deportivo Guadalajara,1,Raúl Rangel,Goalkeeper,25/02/2000 (26),€8.00m,2000,8000.0,77,62,56,74
+Mexico,Liga MX Apertura,Deportivo Guadalajara,13,Óscar Whalley,Goalkeeper,29/03/1994 (32),€325k,1994,325.0,56,37,57,56
+Mexico,Liga MX Apertura,Deportivo Guadalajara,31,Sebastián Liceaga,Goalkeeper,11/04/2007 (19),€200k,2007,200.0,50,28,47,40
+Mexico,Liga MX Apertura,Deportivo Guadalajara,3,Diego Campillo,Centre-Back,19/10/2001 (24),€5.50m,2001,5500.0,74,61,59,67
+Mexico,Liga MX Apertura,Deportivo Guadalajara,2,José Castillo,Centre-Back,02/12/2001 (24),€4.00m,2001,4000.0,72,57,52,74
+Mexico,Liga MX Apertura,Deportivo Guadalajara,23,Daniel Aguirre,Centre-Back,28/07/1999 (27),€3.00m,1999,3000.0,70,59,59,67
+Mexico,Liga MX Apertura,Deportivo Guadalajara,16,Luis Gabriel Rey,Centre-Back,14/09/2002 (24),€2.00m,2002,2000.0,67,57,54,59
+Mexico,Liga MX Apertura,Deportivo Guadalajara,4,Miguel Tapias,Centre-Back,09/01/1997 (29),€1.50m,1997,1500.0,66,57,51,78
+Mexico,Liga MX Apertura,Deportivo Guadalajara,5,Bryan González,Left-Back,10/04/2003 (23),€7.50m,2003,7500.0,76,68,67,66
+Mexico,Liga MX Apertura,Deportivo Guadalajara,37,Richard Ledezma,Right-Back,06/09/2000 (26),€6.00m,2000,6000.0,75,80,71,63
+Mexico,Liga MX Apertura,Deportivo Guadalajara,24,Miguel Gómez,Right-Back,29/09/2002 (23),€1.20m,2002,1200.0,64,69,66,51
+Mexico,Liga MX Apertura,Deportivo Guadalajara,6,Omar Govea,Defensive Midfield,18/01/1996 (30),€1.80m,1996,1800.0,67,51,50,64
+Mexico,Liga MX Apertura,Deportivo Guadalajara,28,Fernando González,Defensive Midfield,27/01/1994 (32),€1.00m,1994,1000.0,63,51,61,59
+Mexico,Liga MX Apertura,Deportivo Guadalajara,7,Luis Romo,Central Midfield,05/06/1995 (31),€3.00m,1995,3000.0,71,55,79,63
+Mexico,Liga MX Apertura,Deportivo Guadalajara,11,Brian Gutiérrez,Attacking Midfield,17/06/2003 (23),€8.00m,2003,8000.0,76,67,75,61
+Mexico,Liga MX Apertura,Deportivo Guadalajara,10,Efraín Álvarez,Attacking Midfield,19/06/2002 (24),€6.50m,2002,6500.0,75,61,80,55
+Mexico,Liga MX Apertura,Deportivo Guadalajara,19,Kevin Castañeda,Attacking Midfield,28/10/1999 (26),€6.00m,1999,6000.0,75,69,74,61
+Mexico,Liga MX Apertura,Deportivo Guadalajara,30,Santiago Sandoval,Attacking Midfield,07/08/2007 (19),€3.50m,2007,3500.0,69,63,74,57
+Mexico,Liga MX Apertura,Deportivo Guadalajara,33,Jordán Carrillo,Left Winger,30/11/2001 (24),€8.00m,2001,8000.0,77,81,77,58
+Mexico,Liga MX Apertura,Deportivo Guadalajara,18,Jonathan Pérez,Left Winger,18/01/2003 (23),€800k,2003,800.0,61,63,56,50
+Mexico,Liga MX Apertura,Deportivo Guadalajara,25,Roberto Alvarado,Right Winger,07/09/1998 (28),€10.00m,1998,10000.0,79,86,86,55
+Mexico,Liga MX Apertura,Deportivo Guadalajara,14,Hugo Camberos,Right Winger,21/01/2007 (19),€3.00m,2007,3000.0,68,75,70,48
+Mexico,Liga MX Apertura,Deportivo Guadalajara,17,Ricardo Marín,Centre-Forward,18/03/1998 (28),€2.00m,1998,2000.0,68,61,65,72
+Mexico,Liga MX Apertura,Deportivo Guadalajara,9,Ángel Sepúlveda,Centre-Forward,15/02/1991 (35),€500k,1991,500.0,59,49,48,66

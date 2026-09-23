@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,1,Juan Gómez,Goalkeeper,07/05/2006 (20),-,2006,57.0,43,38,41,37
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,27,Samuel Baptista,Goalkeeper,08/03/1998 (28),-,1998,67.0,46,37,40,43
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,2,Juan Gerald,Defender,25/08/2005 (21),€10k,2005,10.0,34,37,30,37
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,4,Javier Góndola,Centre-Back,26/05/1991 (35),€25k,1991,25.0,41,26,34,44
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,24,Reinaldo Brathwaite,Centre-Back,12/03/2003 (23),-,2003,77.0,46,43,33,33
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,3,Johan López,Centre-Back,09/03/2001 (25),-,2001,93.0,48,31,40,55
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,25,Josué Reluz,Left-Back,30/08/2001 (25),€175k,2001,175.0,51,57,51,43
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,15,Alexandro Licona,Right-Back,18/02/2004 (22),-,2004,66.0,45,38,33,36
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,5,David Hunt,Defensive Midfield,16/06/2006 (20),€50k,2006,50.0,42,26,43,38
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,14,Juan Martínez,Midfielder,10/05/2003 (23),€50k,2003,50.0,44,33,42,33
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,17,Josué Núñez,Midfielder,19/08/2002 (24),-,2002,101.0,48,52,39,46
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,21,Amrafel Gallardo,Central Midfield,03/05/2006 (20),€100k,2006,100.0,47,36,49,34
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,10,Yeyson Vásquez,Central Midfield,02/11/2001 (24),€75k,2001,75.0,46,43,50,40
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,6,Diomar Guevara,Central Midfield,12/07/2005 (21),-,2005,117.0,48,38,48,26
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,11,Maikell Díaz,Left Midfield,16/02/2000 (26),€100k,2000,100.0,48,47,45,25
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,20,José González,Left Midfield,05/05/1991 (35),€50k,1991,50.0,45,47,39,43
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,60,Éric Moreno,Attacking Midfield,28/03/2006 (20),€100k,2006,100.0,47,39,41,36
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,7,Mario Carmona,Attacking Midfield,21/06/1990 (36),€50k,1990,50.0,45,43,33,32
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,16,Wesley Lashley,Attacking Midfield,25/08/2005 (21),€25k,2005,25.0,39,47,42,30
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,19,Jameel Lynch,Left Winger,05/10/2000 (25),€150k,2000,150.0,51,58,44,43
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,9,Jonathan Ceceña,Right Winger,01/03/1999 (27),€75k,1999,75.0,46,47,41,29
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,12,Juvan De la Espada,Striker,05/01/2001 (25),-,2001,95.0,48,41,48,39
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,18,Rigoberto Lindo,Centre-Forward,14/04/2005 (21),-,2005,96.0,47,27,36,51
+Panama,Liga Panameña de Fútbol Apertura,Unión Coclé FC,23,Juan Muñoz,Centre-Forward,26/07/2005 (21),-,2005,86.0,46,40,45,48

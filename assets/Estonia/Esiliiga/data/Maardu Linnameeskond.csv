@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Estonia,Esiliiga,Maardu Linnameeskond,1,Vitali Teles,Goalkeeper,17/10/1983 (42),-,1983,54,46,22,34,39
+Estonia,Esiliiga,Maardu Linnameeskond,35,Dmitri Pjatajev,Goalkeeper,29/01/2004 (22),-,2004,121,49,37,48,43
+Estonia,Esiliiga,Maardu Linnameeskond,98,Artjom Jakovlev,Goalkeeper,28/08/1998 (28),-,1998,110,49,45,33,47
+Estonia,Esiliiga,Maardu Linnameeskond,4,Klymentiy Boldyrev,Centre-Back,20/03/1992 (34),-,1992,80,48,44,36,47
+Estonia,Esiliiga,Maardu Linnameeskond,23,Maksim Tserezov,Centre-Back,26/03/2001 (25),-,2001,75,46,30,41,42
+Estonia,Esiliiga,Maardu Linnameeskond,30,Vladislav Tsurilkin,Centre-Back,30/05/1989 (37),-,1989,116,50,37,43,48
+Estonia,Esiliiga,Maardu Linnameeskond,20,Jean Marie Wadjonre Amadou,Centre-Back,15/08/1992 (34),-,1992,76,47,25,36,50
+Estonia,Esiliiga,Maardu Linnameeskond,15,Andrei Grigorjev,Left-Back,23/11/1998 (27),-,1998,56,45,42,38,39
+Estonia,Esiliiga,Maardu Linnameeskond,2,Aleksandr Volodin,Right-Back,29/03/1988 (38),-,1988,80,48,42,51,40
+Estonia,Esiliiga,Maardu Linnameeskond,19,Aleksandr Kulinits,Right-Back,24/05/1992 (34),-,1992,116,50,40,49,46
+Estonia,Esiliiga,Maardu Linnameeskond,22,Danil Pankov,Right-Back,04/11/2002 (23),-,2002,107,48,43,56,39
+Estonia,Esiliiga,Maardu Linnameeskond,5,Anton Volossatov,Defensive Midfield,11/03/2005 (21),-,2005,83,46,41,41,54
+Estonia,Esiliiga,Maardu Linnameeskond,27,Deniss Tjapkin,Defensive Midfield,30/01/1991 (35),-,1991,88,48,31,36,43
+Estonia,Esiliiga,Maardu Linnameeskond,44,Romeo Aan,Defensive Midfield,20/01/2005 (21),-,2005,100,47,23,45,48
+Estonia,Esiliiga,Maardu Linnameeskond,34,Vladimir Malinin,Central Midfield,12/02/1992 (34),-,1992,78,47,40,49,44
+Estonia,Esiliiga,Maardu Linnameeskond,77,Stanislav Tsombaljuk,Central Midfield,25/11/2002 (23),-,2002,58,45,45,41,46
+Estonia,Esiliiga,Maardu Linnameeskond,12,Artjom Volkov,Central Midfield,21/09/1999 (27),-,1999,65,46,47,37,42
+Estonia,Esiliiga,Maardu Linnameeskond,14,Mihhail Jumankin,Central Midfield,09/11/2006 (19),-,2006,50,42,36,35,32
+Estonia,Esiliiga,Maardu Linnameeskond,18,Vadim Salabai,Right Midfield,16/04/1992 (34),-,1992,71,47,45,53,38
+Estonia,Esiliiga,Maardu Linnameeskond,24,Anton Kapustin,Right Midfield,07/04/2001 (25),-,2001,57,45,48,39,37
+Estonia,Esiliiga,Maardu Linnameeskond,8,Albert Taar,Attacking Midfield,15/01/1990 (36),-,1990,48,45,37,50,32
+Estonia,Esiliiga,Maardu Linnameeskond,17,Yaroslav Panchenko,Attacking Midfield,15/05/2003 (23),-,2003,88,47,45,40,39
+Estonia,Esiliiga,Maardu Linnameeskond,71,Arseni Kovaltsuk,Left Winger,07/01/2001 (25),-,2001,61,45,48,47,38
+Estonia,Esiliiga,Maardu Linnameeskond,21,Nikita Naydis,Left Winger,07/08/2006 (20),-,2006,81,45,41,44,38
+Estonia,Esiliiga,Maardu Linnameeskond,13,Danil Lebedev,Right Winger,09/03/1999 (27),-,1999,118,49,53,52,39
+Estonia,Esiliiga,Maardu Linnameeskond,10,Aleksandr Volkov,Centre-Forward,11/10/1994 (31),-,1994,84,48,43,49,48
+Estonia,Esiliiga,Maardu Linnameeskond,11,Manucho,Centre-Forward,03/10/1990 (35),-,1990,58,46,44,44,47
+Estonia,Esiliiga,Maardu Linnameeskond,9,Bogdan Mirosnitsenko,Centre-Forward,14/09/2007 (19),-,2007,122,47,42,43,41

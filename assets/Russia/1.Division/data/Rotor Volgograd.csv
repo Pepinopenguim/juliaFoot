@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,Rotor Volgograd,13,Nikita Chagrov,Goalkeeper,24/04/1995 (31),€700k,1995,700.0,61,43,51,60
+Russia,1.Division,Rotor Volgograd,1,Vladimir Sugrobov,Goalkeeper,10/09/1996 (30),€125k,1996,125.0,50,34,42,38
+Russia,1.Division,Rotor Volgograd,20,Ivan Litvenok,Goalkeeper,20/07/2002 (24),€25k,2002,25.0,40,29,32,43
+Russia,1.Division,Rotor Volgograd,17,Nikolay Pokidyshev,Centre-Back,17/06/1997 (29),€700k,1997,700.0,61,54,57,65
+Russia,1.Division,Rotor Volgograd,15,Egor Danilkin,Centre-Back,01/08/1995 (31),€500k,1995,500.0,59,42,43,57
+Russia,1.Division,Rotor Volgograd,25,Émerson,Centre-Back,07/10/1995 (30),€500k,1995,500.0,59,45,51,62
+Russia,1.Division,Rotor Volgograd,24,Aleksandr Kleshchenko,Centre-Back,02/11/1995 (30),€300k,1995,300.0,55,49,46,60
+Russia,1.Division,Rotor Volgograd,26,Ruslan Baytukov,Centre-Back,24/05/1997 (29),€300k,1997,300.0,55,46,39,49
+Russia,1.Division,Rotor Volgograd,16,Nikolay Poyarkov,Left-Back,16/10/1999 (26),€200k,1999,200.0,52,49,46,42
+Russia,1.Division,Rotor Volgograd,23,Maksim Khramtsov,Left-Back,04/02/2002 (24),€200k,2002,200.0,52,47,36,44
+Russia,1.Division,Rotor Volgograd,4,Georgiy Yudintsev,Right-Back,21/06/2001 (25),€300k,2001,300.0,55,47,44,41
+Russia,1.Division,Rotor Volgograd,29,Andrey Khityaev,Right-Back,23/08/2000 (26),€200k,2000,200.0,52,56,45,41
+Russia,1.Division,Rotor Volgograd,5,Aleksandr Troshechkin,Defensive Midfield,23/04/1996 (30),€600k,1996,600.0,60,33,49,65
+Russia,1.Division,Rotor Volgograd,21,Pavel Gorelov,Defensive Midfield,22/01/2003 (23),€500k,2003,500.0,58,35,61,59
+Russia,1.Division,Rotor Volgograd,8,Timur Ayupov,Defensive Midfield,26/07/1993 (33),€400k,1993,400.0,57,42,52,57
+Russia,1.Division,Rotor Volgograd,6,Mikhail Umnikov,Defensive Midfield,22/01/2006 (20),€300k,2006,300.0,53,48,39,46
+Russia,1.Division,Rotor Volgograd,19,Nikita Plotnikov,Defensive Midfield,23/06/2003 (23),€225k,2003,225.0,53,39,50,50
+Russia,1.Division,Rotor Volgograd,22,Alan Tsaraev,Central Midfield,01/06/1999 (27),€450k,1999,450.0,58,55,55,56
+Russia,1.Division,Rotor Volgograd,39,Mikhail Tsipushtanov,Right Midfield,12/05/2005 (21),€25k,2005,25.0,39,32,46,32
+Russia,1.Division,Rotor Volgograd,10,Artem Simonyan,Attacking Midfield,20/02/1995 (31),€300k,1995,300.0,55,44,58,44
+Russia,1.Division,Rotor Volgograd,18,Ilya Rodionov,Attacking Midfield,01/02/2004 (22),€300k,2004,300.0,54,55,56,39
+Russia,1.Division,Rotor Volgograd,2,Irakliy Manelov,Right Winger,19/09/2002 (24),€500k,2002,500.0,58,48,54,40
+Russia,1.Division,Rotor Volgograd,12,Atsamaz Revazov,Right Winger,15/04/2005 (21),€300k,2005,300.0,54,54,40,43
+Russia,1.Division,Rotor Volgograd,11,Abu-Said Eldarushev,Centre-Forward,17/10/2001 (24),€700k,2001,700.0,60,46,57,52
+Russia,1.Division,Rotor Volgograd,9,Said Aliev,Centre-Forward,03/12/1998 (27),€600k,1998,600.0,60,49,53,48
+Russia,1.Division,Rotor Volgograd,28,Aleksandr Khubulov,Centre-Forward,28/10/2005 (20),€400k,2005,400.0,56,45,50,61
+Russia,1.Division,Rotor Volgograd,7,Aleksandr Khokhlachev,Centre-Forward,08/05/1997 (29),€225k,1997,225.0,53,55,54,51

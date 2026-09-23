@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga West,Rot-Weiß Oberhausen,1,Nicolas Glaus,Goalkeeper,10/05/2002 (24),€200k,2002,200.0,52,39,42,49
+Germany,Regionalliga West,Rot-Weiß Oberhausen,28,Ryan Valentine,Goalkeeper,22/01/2004 (22),€10k,2004,10.0,34,22,17,41
+Germany,Regionalliga West,Rot-Weiß Oberhausen,30,Jannis Knoblauch,Goalkeeper,19/01/2007 (19),€10k,2007,10.0,33,20,21,34
+Germany,Regionalliga West,Rot-Weiß Oberhausen,14,Nico Klaß,Centre-Back,03/04/1997 (29),€125k,1997,125.0,50,35,44,51
+Germany,Regionalliga West,Rot-Weiß Oberhausen,4,Justus Henke,Centre-Back,05/06/2001 (25),€100k,2001,100.0,48,51,25,50
+Germany,Regionalliga West,Rot-Weiß Oberhausen,5,Tim Böhmer,Centre-Back,09/01/2002 (24),€75k,2002,75.0,46,41,31,48
+Germany,Regionalliga West,Rot-Weiß Oberhausen,24,Simon Ludwig,Centre-Back,22/07/2003 (23),€75k,2003,75.0,46,42,46,44
+Germany,Regionalliga West,Rot-Weiß Oberhausen,3,Pierre Fassnacht,Left-Back,26/01/1996 (30),€75k,1996,75.0,47,46,50,52
+Germany,Regionalliga West,Rot-Weiß Oberhausen,29,Michel Niemeyer,Left-Back,19/11/1995 (30),€75k,1995,75.0,47,52,49,37
+Germany,Regionalliga West,Rot-Weiß Oberhausen,18,Hasan Onur,Left-Back,10/02/2007 (19),€10k,2007,10.0,33,23,30,18
+Germany,Regionalliga West,Rot-Weiß Oberhausen,13,Kerem Yalcin,Defensive Midfield,02/12/2004 (21),€150k,2004,150.0,50,50,47,47
+Germany,Regionalliga West,Rot-Weiß Oberhausen,16,Max Meyer,Central Midfield,18/09/1995 (31),€800k,1995,800.0,62,55,74,54
+Germany,Regionalliga West,Rot-Weiß Oberhausen,10,Luca Schlax,Central Midfield,23/04/2000 (26),€150k,2000,150.0,51,44,51,43
+Germany,Regionalliga West,Rot-Weiß Oberhausen,6,Yannik Möker,Central Midfield,27/07/1999 (27),€100k,1999,100.0,48,31,49,26
+Germany,Regionalliga West,Rot-Weiß Oberhausen,8,Alexander Mühling,Central Midfield,05/09/1992 (34),€100k,1992,100.0,49,39,48,45
+Germany,Regionalliga West,Rot-Weiß Oberhausen,22,Lucas Halangk,Right Midfield,22/09/2003 (23),€125k,2003,125.0,49,40,47,40
+Germany,Regionalliga West,Rot-Weiß Oberhausen,23,Nils Winter,Right Midfield,13/12/1993 (32),€100k,1993,100.0,49,51,40,63
+Germany,Regionalliga West,Rot-Weiß Oberhausen,20,Yassir Atty,Right Midfield,10/04/2003 (23),€50k,2003,50.0,44,41,42,41
+Germany,Regionalliga West,Rot-Weiß Oberhausen,17,Joel Vega Zambrano,Attacking Midfield,10/09/2004 (22),€150k,2004,150.0,50,43,49,43
+Germany,Regionalliga West,Rot-Weiß Oberhausen,7,Arda Süne,Attacking Midfield,14/06/2005 (21),€50k,2005,50.0,43,37,43,39
+Germany,Regionalliga West,Rot-Weiß Oberhausen,26,Cankoray Mutlu,Attacking Midfield,03/04/2006 (20),€25k,2006,25.0,39,30,51,37
+Germany,Regionalliga West,Rot-Weiß Oberhausen,27,Sergio Terranova,Attacking Midfield,10/03/2007 (19),-,2007,88.0,45,30,49,32
+Germany,Regionalliga West,Rot-Weiß Oberhausen,11,Burinyuy Nyuydine,Left Winger,25/12/2000 (25),€75k,2000,75.0,46,55,51,33
+Germany,Regionalliga West,Rot-Weiß Oberhausen,19,Denis Donkor,Right Winger,20/12/2002 (23),€150k,2002,150.0,50,38,48,45
+Germany,Regionalliga West,Rot-Weiß Oberhausen,21,Travis de Jong,Centre-Forward,24/04/2005 (21),€150k,2005,150.0,49,42,51,53
+Germany,Regionalliga West,Rot-Weiß Oberhausen,9,Timur Kesim,Centre-Forward,20/09/2003 (23),€125k,2003,125.0,49,42,42,47

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,CA Osasuna,1,Sergio Herrera,Goalkeeper,05/06/1993 (33),€2.80m,1993,2800.0,70,44,68,76
+Spain,LaLiga,CA Osasuna,13,Aitor Fernández,Goalkeeper,03/05/1991 (35),€500k,1991,500.0,59,47,46,67
+Spain,LaLiga,CA Osasuna,22,Enzo Boyomo,Centre-Back,07/10/2001 (24),€15.00m,2001,15000.0,81,55,60,88
+Spain,LaLiga,CA Osasuna,5,Jorge Herrando,Centre-Back,28/02/2001 (25),€3.50m,2001,3500.0,71,59,57,73
+Spain,LaLiga,CA Osasuna,24,Alejandro Catena,Centre-Back,28/10/1994 (31),€2.60m,1994,2600.0,70,52,57,62
+Spain,LaLiga,CA Osasuna,48,Rockson Yeboah,Centre-Back,02/08/2004 (22),€300k,2004,300.0,54,45,42,56
+Spain,LaLiga,CA Osasuna,23,Abel Bretones,Left-Back,21/08/2000 (26),€3.50m,2000,3500.0,71,63,60,61
+Spain,LaLiga,CA Osasuna,15,Diego Rico,Left-Back,23/02/1993 (33),€1.00m,1993,1000.0,63,64,58,49
+Spain,LaLiga,CA Osasuna,19,Valentin Rosier,Right-Back,19/08/1996 (30),€3.00m,1996,3000.0,71,69,65,65
+Spain,LaLiga,CA Osasuna,27,Iñigo Arguibide,Right-Back,19/04/2005 (21),€800k,2005,800.0,60,62,57,49
+Spain,LaLiga,CA Osasuna,6,Lucas Torró,Defensive Midfield,19/07/1994 (32),€2.50m,1994,2500.0,69,59,60,78
+Spain,LaLiga,CA Osasuna,8,Iker Muñoz,Defensive Midfield,05/09/2002 (24),€2.00m,2002,2000.0,67,66,71,66
+Spain,LaLiga,CA Osasuna,7,Jon Moncayola,Central Midfield,13/05/1998 (28),€7.00m,1998,7000.0,76,64,84,68
+Spain,LaLiga,CA Osasuna,29,Asier Osambela,Central Midfield,30/10/2004 (21),€1.00m,2004,1000.0,62,56,55,54
+Spain,LaLiga,CA Osasuna,26,Mauro Echegoyen,Central Midfield,03/03/2005 (21),€200k,2005,200.0,51,41,49,44
+Spain,LaLiga,CA Osasuna,10,Aimar Oroz,Attacking Midfield,27/11/2001 (24),€7.50m,2001,7500.0,76,67,76,55
+Spain,LaLiga,CA Osasuna,16,Moi Gómez,Attacking Midfield,23/06/1994 (32),€1.50m,1994,1500.0,66,65,68,52
+Spain,LaLiga,CA Osasuna,18,Raúl Moro,Left Winger,05/12/2002 (23),€3.50m,2002,3500.0,71,74,70,50
+Spain,LaLiga,CA Osasuna,20,Romain Del Castillo,Right Winger,29/03/1996 (30),€7.00m,1996,7000.0,76,77,75,60
+Spain,LaLiga,CA Osasuna,21,Jonathan Dubasin,Right Winger,02/02/2000 (26),€4.00m,2000,4000.0,72,78,59,55
+Spain,LaLiga,CA Osasuna,14,Rubén García,Right Winger,14/07/1993 (33),€1.60m,1993,1600.0,67,72,62,50
+Spain,LaLiga,CA Osasuna,11,Kike Barja,Right Winger,01/04/1997 (29),€1.50m,1997,1500.0,66,66,65,57
+Spain,LaLiga,CA Osasuna,9,Raúl García,Centre-Forward,03/11/2000 (25),€3.00m,2000,3000.0,70,51,63,69
+Spain,LaLiga,CA Osasuna,17,Ante Budimir,Centre-Forward,22/07/1991 (35),€2.80m,1991,2800.0,71,68,63,84

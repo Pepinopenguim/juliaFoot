@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone A,Calcio Desenzano,1,Stefano Minelli,Goalkeeper,05/03/1994 (32),€100k,1994,100.0,49,42,42,50
+Italy,Serie C - Girone A,Calcio Desenzano,-,Alberto Rizzi,Goalkeeper,31/05/2008 (18),-,2008,72.0,44,26,39,47
+Italy,Serie C - Girone A,Calcio Desenzano,12,Filippo Bastianoni,Goalkeeper,19/09/2008 (18),-,2008,101.0,46,35,44,44
+Italy,Serie C - Girone A,Calcio Desenzano,22,Marco Cassin,Goalkeeper,07/04/2008 (18),-,2008,53.0,42,41,33,44
+Italy,Serie C - Girone A,Calcio Desenzano,19,Alessandro Pilati,Centre-Back,26/03/2000 (26),€200k,2000,200.0,52,35,38,63
+Italy,Serie C - Girone A,Calcio Desenzano,6,Tommaso Panelli,Centre-Back,06/06/1994 (32),€175k,1994,175.0,52,36,35,55
+Italy,Serie C - Girone A,Calcio Desenzano,93,Pietro Reggiori,Centre-Back,07/06/2005 (21),€175k,2005,175.0,50,35,44,55
+Italy,Serie C - Girone A,Calcio Desenzano,49,Leon Baldi,Centre-Back,21/02/2003 (23),€100k,2003,100.0,48,31,36,40
+Italy,Serie C - Girone A,Calcio Desenzano,2,Lorenzo Milani,Left-Back,22/05/2001 (25),€150k,2001,150.0,50,51,53,41
+Italy,Serie C - Girone A,Calcio Desenzano,20,Denis Andreis,Left-Back,07/06/2006 (20),€125k,2006,125.0,48,47,36,38
+Italy,Serie C - Girone A,Calcio Desenzano,3,Lorenzo Giorgi,Left-Back,18/03/2006 (20),€50k,2006,50.0,42,43,41,34
+Italy,Serie C - Girone A,Calcio Desenzano,70,Mattia Parlato,Right-Back,12/04/2005 (21),€175k,2005,175.0,50,45,40,40
+Italy,Serie C - Girone A,Calcio Desenzano,23,Filippo Bono,Right-Back,01/02/2008 (18),-,2008,54.0,42,45,39,42
+Italy,Serie C - Girone A,Calcio Desenzano,21,Edoardo Bovolon,Defensive Midfield,05/06/1998 (28),€125k,1998,125.0,50,33,52,46
+Italy,Serie C - Girone A,Calcio Desenzano,15,Alberto De Francesco,Central Midfield,12/10/1994 (31),€225k,1994,225.0,54,41,67,53
+Italy,Serie C - Girone A,Calcio Desenzano,7,Marco Moscati,Central Midfield,01/11/1992 (33),€175k,1992,175.0,52,42,60,45
+Italy,Serie C - Girone A,Calcio Desenzano,43,Luca Lupano,Central Midfield,20/05/2006 (20),€150k,2006,150.0,49,31,57,43
+Italy,Serie C - Girone A,Calcio Desenzano,77,Filippo Liberati,Central Midfield,17/06/2003 (23),€75k,2003,75.0,46,40,42,37
+Italy,Serie C - Girone A,Calcio Desenzano,4,Francesco Antonelli,Central Midfield,22/07/1999 (27),€50k,1999,50.0,44,39,45,42
+Italy,Serie C - Girone A,Calcio Desenzano,8,Stefano Tomaselli,Central Midfield,30/08/2005 (21),€10k,2005,10.0,34,32,35,24
+Italy,Serie C - Girone A,Calcio Desenzano,10,Vincenzo Millico,Left Winger,12/08/2000 (26),€175k,2000,175.0,52,58,54,43
+Italy,Serie C - Girone A,Calcio Desenzano,30,Andrea Procaccio,Left Winger,12/01/1996 (30),€100k,1996,100.0,48,52,59,28
+Italy,Serie C - Girone A,Calcio Desenzano,24,Kevin Biondi,Right Winger,10/02/1999 (27),€150k,1999,150.0,51,51,53,29
+Italy,Serie C - Girone A,Calcio Desenzano,11,Nicolas Boiga,Right Winger,01/10/2002 (23),€100k,2002,100.0,48,61,43,34
+Italy,Serie C - Girone A,Calcio Desenzano,9,Claudio Santini,Second Striker,12/02/1992 (34),€100k,1992,100.0,49,44,48,29
+Italy,Serie C - Girone A,Calcio Desenzano,34,Leonardo Ubaldi,Centre-Forward,09/07/1999 (27),€150k,1999,150.0,51,38,29,52
+Italy,Serie C - Girone A,Calcio Desenzano,17,Saverio D'Onofrio,Centre-Forward,13/02/2007 (19),€50k,2007,50.0,42,30,46,35

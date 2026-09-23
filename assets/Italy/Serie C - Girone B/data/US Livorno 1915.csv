@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone B,US Livorno 1915,91,Miguel Ángel Martínez,Goalkeeper,16/02/1995 (31),€250k,1995,250.0,54,42,40,59
+Italy,Serie C - Girone B,US Livorno 1915,22,Danko Ciobanu,Goalkeeper,06/12/2005 (20),€50k,2005,50.0,43,31,33,36
+Italy,Serie C - Girone B,US Livorno 1915,1,Filippo Tani,Goalkeeper,23/07/2005 (21),€25k,2005,25.0,39,27,27,39
+Italy,Serie C - Girone B,US Livorno 1915,4,Matteo Bachini,Centre-Back,24/05/1995 (31),€150k,1995,150.0,51,40,43,51
+Italy,Serie C - Girone B,US Livorno 1915,34,Frédéric Veseli,Centre-Back,20/11/1992 (33),€150k,1992,150.0,51,41,48,53
+Italy,Serie C - Girone B,US Livorno 1915,53,Tommaso Pittino,Centre-Back,14/01/2005 (21),€125k,2005,125.0,48,41,38,52
+Italy,Serie C - Girone B,US Livorno 1915,6,Koffi Djidji,Centre-Back,30/11/1992 (33),-,1992,110.0,49,44,43,54
+Italy,Serie C - Girone B,US Livorno 1915,28,Alessio Rizza,Left-Back,07/03/2003 (23),€225k,2003,225.0,53,58,42,38
+Italy,Serie C - Girone B,US Livorno 1915,54,Nicola Falasco,Left-Back,05/10/1993 (32),€100k,1993,100.0,49,54,40,41
+Italy,Serie C - Girone B,US Livorno 1915,19,Samuele Regazzetti,Right-Back,16/07/2004 (22),€200k,2004,200.0,52,46,43,40
+Italy,Serie C - Girone B,US Livorno 1915,2,Davide Gentile,Right-Back,19/12/2003 (22),€100k,2003,100.0,48,45,50,37
+Italy,Serie C - Girone B,US Livorno 1915,3,Francesco Menarini,Defensive Midfield,17/06/1997 (29),€300k,1997,300.0,55,47,48,51
+Italy,Serie C - Girone B,US Livorno 1915,32,Nicolas Haas,Central Midfield,23/01/1996 (30),€400k,1996,400.0,57,44,54,51
+Italy,Serie C - Girone B,US Livorno 1915,17,Tommaso Arrigoni,Central Midfield,26/02/1994 (32),€150k,1994,150.0,51,44,52,44
+Italy,Serie C - Girone B,US Livorno 1915,90,Luca Alberto Calabrò,Central Midfield,19/05/2006 (20),€150k,2006,150.0,49,31,47,51
+Italy,Serie C - Girone B,US Livorno 1915,5,Andrea Bacciardi,Central Midfield,04/03/2006 (20),€100k,2006,100.0,47,43,45,52
+Italy,Serie C - Girone B,US Livorno 1915,44,Luca Bonassi,Central Midfield,21/07/2004 (22),€100k,2004,100.0,47,40,50,42
+Italy,Serie C - Girone B,US Livorno 1915,24,Chaihane Badoro,Central Midfield,13/03/2008 (18),-,2008,56.0,42,30,36,36
+Italy,Serie C - Girone B,US Livorno 1915,77,Jesus Christ Mawete,Right Midfield,15/04/2005 (21),€50k,2005,50.0,43,42,35,28
+Italy,Serie C - Girone B,US Livorno 1915,11,Lorenzo Malagrida,Left Midfield,24/10/2003 (22),€200k,2003,200.0,52,58,37,36
+Italy,Serie C - Girone B,US Livorno 1915,7,Mattia Aramu,Attacking Midfield,14/05/1995 (31),€400k,1995,400.0,57,43,54,44
+Italy,Serie C - Girone B,US Livorno 1915,8,Diego Peralta,Attacking Midfield,27/09/1996 (29),€150k,1996,150.0,51,43,46,31
+Italy,Serie C - Girone B,US Livorno 1915,18,Gregorio Morachioli,Left Winger,27/02/2000 (26),€250k,2000,250.0,54,43,42,39
+Italy,Serie C - Girone B,US Livorno 1915,21,Manuele Malotti,Right Winger,24/04/1997 (29),€275k,1997,275.0,55,44,48,44
+Italy,Serie C - Girone B,US Livorno 1915,23,Jacopo Marinari,Right Winger,03/06/2005 (21),€50k,2005,50.0,43,41,40,30
+Italy,Serie C - Girone B,US Livorno 1915,9,Giacomo Gabbiani,Centre-Forward,19/06/2006 (20),€500k,2006,500.0,57,47,57,56
+Italy,Serie C - Girone B,US Livorno 1915,14,Tommaso Mancini,Centre-Forward,23/07/2004 (22),€200k,2004,200.0,52,42,49,55
+Italy,Serie C - Girone B,US Livorno 1915,13,Samuel Di Carmine,Centre-Forward,29/09/1988 (37),€175k,1988,175.0,53,44,40,56

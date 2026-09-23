@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,Premier Liga,FC Orenburg,1,Bogdan Ovsyannikov,Goalkeeper,05/01/1999 (27),€900k,1999,900.0,62,45,54,57
+Russia,Premier Liga,FC Orenburg,35,Aleksandr Degtev,Goalkeeper,27/04/2005 (21),€800k,2005,800.0,60,41,50,54
+Russia,Premier Liga,FC Orenburg,88,Maksim Rudakov,Goalkeeper,22/01/1996 (30),€250k,1996,250.0,54,39,43,38
+Russia,Premier Liga,FC Orenburg,44,João Silva,Centre-Back,14/01/1999 (27),€1.50m,1999,1500.0,66,59,65,60
+Russia,Premier Liga,FC Orenburg,4,Danila Khotulev,Centre-Back,01/10/2002 (23),€900k,2002,900.0,62,53,44,66
+Russia,Premier Liga,FC Orenburg,26,Emil Tsenov,Centre-Back,26/04/2002 (24),€800k,2002,800.0,61,49,39,69
+Russia,Premier Liga,FC Orenburg,6,Jhon Alex Palacios,Centre-Back,02/10/1999 (26),€750k,1999,750.0,61,42,52,65
+Russia,Premier Liga,FC Orenburg,5,Aleksey Tataev,Centre-Back,08/10/1998 (27),€700k,1998,700.0,61,52,49,62
+Russia,Premier Liga,FC Orenburg,38,Artem Kasimov,Centre-Back,17/04/2003 (23),€700k,2003,700.0,60,51,54,56
+Russia,Premier Liga,FC Orenburg,59,Maksim Syshchenko,Centre-Back,24/06/2004 (22),€150k,2004,150.0,50,43,28,43
+Russia,Premier Liga,FC Orenburg,3,Danila Vedernikov,Left-Back,06/06/2001 (25),€750k,2001,750.0,61,58,56,52
+Russia,Premier Liga,FC Orenburg,24,Maxime Sivis,Right-Back,01/04/1998 (28),€700k,1998,700.0,61,59,50,51
+Russia,Premier Liga,FC Orenburg,22,Anton Lukashov,Right-Back,16/09/2004 (22),€450k,2004,450.0,57,50,49,47
+Russia,Premier Liga,FC Orenburg,2,Stanislav Poroykov,Right-Back,24/04/2004 (22),€300k,2004,300.0,54,47,46,51
+Russia,Premier Liga,FC Orenburg,18,Dmitriy Vasiljev,Defensive Midfield,16/06/2004 (22),€900k,2004,900.0,61,49,52,64
+Russia,Premier Liga,FC Orenburg,57,Evgeniy Bolotov,Defensive Midfield,04/06/2001 (25),€800k,2001,800.0,61,43,59,57
+Russia,Premier Liga,FC Orenburg,14,Robert Mejía,Defensive Midfield,06/10/2000 (25),€700k,2000,700.0,60,46,60,59
+Russia,Premier Liga,FC Orenburg,65,Ivan Ivashchenko,Defensive Midfield,31/10/2007 (18),€200k,2007,200.0,50,38,54,51
+Russia,Premier Liga,FC Orenburg,80,Mikhail Pykhcheev,Defensive Midfield,01/07/2006 (20),-,2006,84.0,46,43,49,43
+Russia,Premier Liga,FC Orenburg,78,Ruslan Kul,Central Midfield,22/02/2000 (26),€400k,2000,400.0,57,47,47,56
+Russia,Premier Liga,FC Orenburg,63,Omar Minatulaev,Central Midfield,04/01/2006 (20),€100k,2006,100.0,47,35,50,40
+Russia,Premier Liga,FC Orenburg,20,Dmitriy Rybchinskiy,Right Midfield,19/08/1998 (28),€700k,1998,700.0,61,52,51,49
+Russia,Premier Liga,FC Orenburg,8,Damián Puebla,Attacking Midfield,15/09/2002 (24),€2.00m,2002,2000.0,67,55,76,49
+Russia,Premier Liga,FC Orenburg,27,Renat Golybin,Attacking Midfield,30/08/2005 (21),€400k,2005,400.0,56,42,50,38
+Russia,Premier Liga,FC Orenburg,11,Egor Nazarenko,Attacking Midfield,03/08/2005 (21),€350k,2005,350.0,55,53,52,38
+Russia,Premier Liga,FC Orenburg,94,Aleksey Baranovskiy,Attacking Midfield,25/01/2005 (21),€225k,2005,225.0,52,37,51,42
+Russia,Premier Liga,FC Orenburg,77,Andrey Kasadzhikov,Left Winger,02/10/2007 (18),€400k,2007,400.0,55,62,54,43
+Russia,Premier Liga,FC Orenburg,16,Jordhy Thompson,Right Winger,10/08/2004 (22),€1.50m,2004,1500.0,65,64,60,53
+Russia,Premier Liga,FC Orenburg,7,Jersson González,Right Winger,15/09/2001 (25),€800k,2001,800.0,61,54,46,44
+Russia,Premier Liga,FC Orenburg,21,Benjamín Bosch,Right Winger,15/06/2005 (21),€25k,2005,25.0,39,38,35,22
+Russia,Premier Liga,FC Orenburg,9,Maksim Saveljev,Centre-Forward,22/01/2002 (24),€700k,2002,700.0,60,57,54,59
+Russia,Premier Liga,FC Orenburg,19,Alexandre Jesus,Centre-Forward,16/09/2001 (25),€700k,2001,700.0,60,44,52,64
+Russia,Premier Liga,FC Orenburg,30,Gedeon Guzina,Centre-Forward,26/12/1993 (32),€350k,1993,350.0,57,48,47,53

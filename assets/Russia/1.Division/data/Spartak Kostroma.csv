@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,Spartak Kostroma,68,Mikhail Gaydash,Goalkeeper,22/07/2003 (23),€350k,2003,350.0,56,30,55,60
+Russia,1.Division,Spartak Kostroma,50,Egor Shamov,Goalkeeper,02/06/1994 (32),€300k,1994,300.0,56,40,51,46
+Russia,1.Division,Spartak Kostroma,15,Denis Terekhov,Goalkeeper,15/08/2004 (22),€50k,2004,50.0,43,45,31,44
+Russia,1.Division,Spartak Kostroma,5,Denis Zhilmostnykh,Centre-Back,22/02/1999 (27),€550k,1999,550.0,59,41,38,63
+Russia,1.Division,Spartak Kostroma,2,Nikolay Tarasov,Centre-Back,25/02/1998 (28),€450k,1998,450.0,58,50,41,53
+Russia,1.Division,Spartak Kostroma,4,Nikita Supranovich,Centre-Back,27/02/2001 (25),€400k,2001,400.0,57,48,43,50
+Russia,1.Division,Spartak Kostroma,21,Marko Bugarin,Centre-Back,16/08/1999 (27),€400k,1999,400.0,57,42,34,54
+Russia,1.Division,Spartak Kostroma,3,Sergey Bugriev,Centre-Back,16/03/1998 (28),€200k,1998,200.0,53,42,34,50
+Russia,1.Division,Spartak Kostroma,6,Nader Mohammadi,Centre-Back,15/07/1997 (29),€200k,1997,200.0,53,37,36,51
+Russia,1.Division,Spartak Kostroma,7,Kirill Malyarov,Left-Back,07/03/1997 (29),€500k,1997,500.0,59,66,53,49
+Russia,1.Division,Spartak Kostroma,96,Amir Mokhammad,Left-Back,23/02/1996 (30),€400k,1996,400.0,57,62,52,47
+Russia,1.Division,Spartak Kostroma,47,Aleksandr Tarasov,Left-Back,10/01/2006 (20),€300k,2006,300.0,53,54,41,47
+Russia,1.Division,Spartak Kostroma,66,Maksim Nikiforov,Defensive Midfield,02/06/2005 (21),€250k,2005,250.0,53,31,47,50
+Russia,1.Division,Spartak Kostroma,69,Kirill Chursin,Defensive Midfield,26/05/2003 (23),€250k,2003,250.0,53,37,52,50
+Russia,1.Division,Spartak Kostroma,73,David Kirakosyan,Defensive Midfield,13/07/2006 (20),€150k,2006,150.0,49,29,36,56
+Russia,1.Division,Spartak Kostroma,17,Dmitriy Kaptilovich,Defensive Midfield,22/02/2003 (23),€125k,2003,125.0,49,39,51,44
+Russia,1.Division,Spartak Kostroma,18,Vladislav Kamilov,Central Midfield,29/08/1995 (31),€500k,1995,500.0,59,53,58,43
+Russia,1.Division,Spartak Kostroma,22,Anatoliy Nemchenko,Central Midfield,22/08/2000 (26),€200k,2000,200.0,52,47,54,39
+Russia,1.Division,Spartak Kostroma,77,Ilya Meshcheryakov,Right Midfield,24/07/2008 (18),€75k,2008,75.0,44,40,36,36
+Russia,1.Division,Spartak Kostroma,8,Nikita Demchenko,Attacking Midfield,06/09/2002 (24),€400k,2002,400.0,57,47,60,42
+Russia,1.Division,Spartak Kostroma,82,Oleg Nikiforenko,Left Winger,17/03/2001 (25),€300k,2001,300.0,55,61,57,40
+Russia,1.Division,Spartak Kostroma,11,Dimitri Ghurtskaia,Left Winger,02/04/2004 (22),€150k,2004,150.0,50,51,48,49
+Russia,1.Division,Spartak Kostroma,70,Ruslan Chervyakov,Right Winger,18/02/2005 (21),€200k,2005,200.0,51,57,49,39
+Russia,1.Division,Spartak Kostroma,10,David Karaev,Centre-Forward,10/03/1995 (31),€550k,1995,550.0,59,46,51,51
+Russia,1.Division,Spartak Kostroma,87,Armin Spahic,Centre-Forward,29/09/2000 (25),€400k,2000,400.0,57,45,51,60
+Russia,1.Division,Spartak Kostroma,90,Amur Kalmykov,Centre-Forward,29/05/1994 (32),€400k,1994,400.0,57,54,46,51
+Russia,1.Division,Spartak Kostroma,13,Ilya Rubtsov,Centre-Forward,25/12/1998 (27),€275k,1998,275.0,55,40,52,53

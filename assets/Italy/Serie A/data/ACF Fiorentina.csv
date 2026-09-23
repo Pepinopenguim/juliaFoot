@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,ACF Fiorentina,43,David de Gea,Goalkeeper,07/11/1990 (35),€3.50m,1990,3500.0,72,45,53,72
+Italy,Serie A,ACF Fiorentina,53,Oliver Christensen,Goalkeeper,22/03/1999 (27),€1.40m,1999,1400.0,65,50,53,67
+Italy,Serie A,ACF Fiorentina,19,Luca Lezzerini,Goalkeeper,24/03/1995 (31),€350k,1995,350.0,56,47,52,56
+Italy,Serie A,ACF Fiorentina,3,Radu Drăgușin,Centre-Back,03/02/2002 (24),€16.00m,2002,16000.0,81,67,60,88
+Italy,Serie A,ACF Fiorentina,21,Víctor Valdepeñas,Centre-Back,20/10/2006 (19),€12.00m,2006,12000.0,78,61,67,87
+Italy,Serie A,ACF Fiorentina,33,Viery,Centre-Back,02/01/2005 (21),€12.00m,2005,12000.0,78,55,54,86
+Italy,Serie A,ACF Fiorentina,5,Marin Pongracic,Centre-Back,11/09/1997 (29),€6.50m,1997,6500.0,76,53,58,72
+Italy,Serie A,ACF Fiorentina,6,Luca Ranieri,Centre-Back,23/04/1999 (27),€6.00m,1999,6000.0,75,57,56,71
+Italy,Serie A,ACF Fiorentina,65,Fabiano Parisi,Left-Back,09/11/2000 (25),€6.00m,2000,6000.0,75,74,62,59
+Italy,Serie A,ACF Fiorentina,20,Álex Jiménez,Right-Back,08/05/2005 (21),€22.00m,2005,22000.0,83,77,86,58
+Italy,Serie A,ACF Fiorentina,2,Dodô,Right-Back,17/11/1998 (27),€16.00m,1998,16000.0,82,73,74,75
+Italy,Serie A,ACF Fiorentina,17,João Mário,Right-Back,03/01/2000 (26),€8.00m,2000,8000.0,77,74,74,60
+Italy,Serie A,ACF Fiorentina,42,Christ Inao Oulaï,Central Midfield,06/04/2006 (20),€28.00m,2006,28000.0,84,66,80,79
+Italy,Serie A,ACF Fiorentina,14,Arthur Atta,Central Midfield,14/01/2003 (23),€25.00m,2003,25000.0,84,74,73,73
+Italy,Serie A,ACF Fiorentina,27,Cher Ndour,Central Midfield,27/07/2004 (22),€20.00m,2004,20000.0,82,65,88,71
+Italy,Serie A,ACF Fiorentina,44,Nicolò Fagioli,Central Midfield,12/02/2001 (25),€16.00m,2001,16000.0,82,85,90,72
+Italy,Serie A,ACF Fiorentina,4,Marco Brescianini,Central Midfield,20/01/2000 (26),€9.00m,2000,9000.0,78,79,74,64
+Italy,Serie A,ACF Fiorentina,28,Pedro Gonçalves,Left Winger,28/06/1998 (28),€25.00m,1998,25000.0,85,92,77,71
+Italy,Serie A,ACF Fiorentina,25,Alieu Njie,Left Winger,14/05/2005 (21),€15.00m,2005,15000.0,80,87,74,58
+Italy,Serie A,ACF Fiorentina,70,Federico Croci,Left Winger,01/07/2010 (16),€3.00m,2010,3000.0,67,59,63,54
+Italy,Serie A,ACF Fiorentina,-,Riccardo Sottil,Left Winger,03/06/1999 (27),€1.50m,1999,1500.0,66,63,67,51
+Italy,Serie A,ACF Fiorentina,30,Franco Mastantuono,Right Winger,14/08/2007 (19),€45.00m,2007,45000.0,87,89,75,64
+Italy,Serie A,ACF Fiorentina,29,Wilfried Gnonto,Right Winger,05/11/2003 (22),€16.00m,2003,16000.0,81,79,74,69
+Italy,Serie A,ACF Fiorentina,32,Mateo Pellegrino,Centre-Forward,22/10/2001 (24),€22.00m,2001,22000.0,84,70,63,91
+Italy,Serie A,ACF Fiorentina,23,Beto,Centre-Forward,31/01/1998 (28),€18.00m,1998,18000.0,83,71,68,91

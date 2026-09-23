@@ -1,0 +1,21 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Iceland,Lengjudeild,HK Kópavogs,1,Ólafur Örn Ásgeirsson,Goalkeeper,02/04/2003 (23),€25k,2003,25.0,40,33,31,39
+Iceland,Lengjudeild,HK Kópavogs,5,Thorsteinn Antonsson,Centre-Back,13/01/2004 (22),€50k,2004,50.0,43,28,37,42
+Iceland,Lengjudeild,HK Kópavogs,22,Haukur Leifur Eiríksson,Centre-Back,18/07/2002 (24),€50k,2002,50.0,44,40,33,33
+Iceland,Lengjudeild,HK Kópavogs,-,Birgir Steinn Styrmisson,Centre-Back,07/06/2004 (22),€10k,2004,10.0,34,28,29,31
+Iceland,Lengjudeild,HK Kópavogs,26,Viktor Helgi Benediktsson,Centre-Back,15/09/1998 (28),€10k,1998,10.0,35,35,20,35
+Iceland,Lengjudeild,HK Kópavogs,4,Aron Kristófer Lárusson,Left-Back,17/09/1998 (28),€75k,1998,75.0,47,40,50,34
+Iceland,Lengjudeild,HK Kópavogs,-,Breki Hólm Baldursson,Left-Back,26/07/2005 (21),€25k,2005,25.0,39,42,30,33
+Iceland,Lengjudeild,HK Kópavogs,21,Ívar Örn Jónsson,Left-Back,02/02/1994 (32),€25k,1994,25.0,40,41,37,32
+Iceland,Lengjudeild,HK Kópavogs,16,Svavar Örn Þórðarson,Right-Back,19/01/2004 (22),€75k,2004,75.0,46,43,40,40
+Iceland,Lengjudeild,HK Kópavogs,19,Atli Thór Gunnarsson,Midfielder,06/06/2006 (20),€50k,2006,50.0,42,32,40,39
+Iceland,Lengjudeild,HK Kópavogs,14,Brynjar Snaer Pálsson,Defensive Midfield,11/11/2001 (24),-,2001,121.0,49,42,44,39
+Iceland,Lengjudeild,HK Kópavogs,6,Þorvaldur Smári Jónsson,Central Midfield,04/06/2008 (18),€25k,2008,25.0,38,32,42,26
+Iceland,Lengjudeild,HK Kópavogs,24,Magnús Arnar Pétursson,Central Midfield,20/05/2006 (20),€25k,2006,25.0,39,19,37,29
+Iceland,Lengjudeild,HK Kópavogs,8,Arnthór Ari Atlason,Attacking Midfield,12/10/1993 (32),€25k,1993,25.0,41,28,47,34
+Iceland,Lengjudeild,HK Kópavogs,28,Tumi Þorvarsson,Left Winger,15/02/2005 (21),€50k,2005,50.0,43,49,47,30
+Iceland,Lengjudeild,HK Kópavogs,29,Karl Ágúst Karlsson,Left Winger,11/05/2007 (19),€25k,2007,25.0,38,42,36,31
+Iceland,Lengjudeild,HK Kópavogs,18,Robert Árnason,Right Winger,23/05/2005 (21),€10k,2005,10.0,34,44,32,34
+Iceland,Lengjudeild,HK Kópavogs,10,Atli Hrafn Andrason,Second Striker,04/01/1999 (27),€25k,1999,25.0,40,30,42,33
+Iceland,Lengjudeild,HK Kópavogs,17,Dominik Radić,Centre-Forward,26/07/1996 (30),€200k,1996,200.0,53,40,61,49
+Iceland,Lengjudeild,HK Kópavogs,9,Jóhann Thór Arnarsson,Centre-Forward,07/05/2002 (24),€100k,2002,100.0,48,48,44,51

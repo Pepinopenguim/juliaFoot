@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Apertura,Central Español FC,1,Federico Pintado,Goalkeeper,18/05/2001 (25),€250k,2001,250.0,54,48,48,60
+Uruguay,Liga AUF Apertura,Central Español FC,-,Emiliano Márquez,Goalkeeper,02/09/2002 (24),€150k,2002,150.0,50,29,42,43
+Uruguay,Liga AUF Apertura,Central Español FC,39,Rodolfo,Goalkeeper,19/03/1991 (35),€100k,1991,100.0,49,38,36,44
+Uruguay,Liga AUF Apertura,Central Español FC,12,Samuel Rodríguez,Goalkeeper,19/03/2006 (20),€25k,2006,25.0,39,28,28,31
+Uruguay,Liga AUF Apertura,Central Español FC,2,Ignacio Rodríguez,Centre-Back,10/11/2003 (22),€500k,2003,500.0,58,47,40,53
+Uruguay,Liga AUF Apertura,Central Español FC,5,Matías González,Centre-Back,29/11/2002 (23),€400k,2002,400.0,57,52,44,56
+Uruguay,Liga AUF Apertura,Central Español FC,25,Andrés Madruga,Centre-Back,06/02/2004 (22),€300k,2004,300.0,54,50,45,65
+Uruguay,Liga AUF Apertura,Central Español FC,13,Logan Ponce,Centre-Back,25/01/2002 (24),€250k,2002,250.0,54,42,46,56
+Uruguay,Liga AUF Apertura,Central Español FC,6,Mateo Urrutia,Centre-Back,02/06/2003 (23),€100k,2003,100.0,48,38,37,51
+Uruguay,Liga AUF Apertura,Central Español FC,14,Alejandro Villoldo,Centre-Back,08/08/1989 (37),€25k,1989,25.0,41,24,40,44
+Uruguay,Liga AUF Apertura,Central Español FC,22,Ernesto Aramburú,Centre-Back,22/02/1999 (27),€25k,1999,25.0,40,33,40,46
+Uruguay,Liga AUF Apertura,Central Español FC,-,Juan Herrera,Centre-Back,20/01/2005 (21),-,2005,74.0,45,30,35,43
+Uruguay,Liga AUF Apertura,Central Español FC,26,César Nunes,Left-Back,30/09/1999 (26),€400k,1999,400.0,57,61,41,56
+Uruguay,Liga AUF Apertura,Central Español FC,3,Juan Ignacio Dupont,Left-Back,22/07/2004 (22),€250k,2004,250.0,53,54,47,41
+Uruguay,Liga AUF Apertura,Central Español FC,11,Lautaro Gandulfo,Left-Back,25/02/2004 (22),€200k,2004,200.0,52,53,44,46
+Uruguay,Liga AUF Apertura,Central Español FC,17,Luciano Fernández,Right-Back,16/02/2002 (24),€400k,2002,400.0,57,59,52,54
+Uruguay,Liga AUF Apertura,Central Español FC,15,Julián Pou,Right-Back,21/11/2003 (22),€150k,2003,150.0,50,51,45,31
+Uruguay,Liga AUF Apertura,Central Español FC,24,Guillermo Gandolfo,Defensive Midfield,13/08/2002 (24),€500k,2002,500.0,58,41,55,59
+Uruguay,Liga AUF Apertura,Central Español FC,4,Marcos Montiel,Defensive Midfield,12/07/1995 (31),€300k,1995,300.0,55,50,47,55
+Uruguay,Liga AUF Apertura,Central Español FC,16,Isaac Méndez,Defensive Midfield,19/04/2001 (25),€200k,2001,200.0,52,40,50,48
+Uruguay,Liga AUF Apertura,Central Español FC,91,Davi Melo,Defensive Midfield,20/11/2005 (20),-,2005,87.0,46,37,34,47
+Uruguay,Liga AUF Apertura,Central Español FC,7,Franco Muñoz,Central Midfield,06/02/1999 (27),€350k,1999,350.0,56,42,58,43
+Uruguay,Liga AUF Apertura,Central Español FC,21,Lucas Pino,Attacking Midfield,30/10/2005 (20),€450k,2005,450.0,56,56,57,47
+Uruguay,Liga AUF Apertura,Central Español FC,18,Facundo Yocco,Attacking Midfield,14/04/2001 (25),€50k,2001,50.0,44,40,36,30
+Uruguay,Liga AUF Apertura,Central Español FC,30,Máximo Alonso,Left Winger,05/07/2002 (24),€300k,2002,300.0,55,54,52,46
+Uruguay,Liga AUF Apertura,Central Español FC,77,Exequiel Mereles,Left Winger,16/09/2005 (21),€150k,2005,150.0,49,47,54,28
+Uruguay,Liga AUF Apertura,Central Español FC,10,Mariano Aguilera,Right Winger,07/12/2003 (22),€500k,2003,500.0,58,59,54,44
+Uruguay,Liga AUF Apertura,Central Español FC,8,Fernando Camarda,Right Winger,08/11/2003 (22),€350k,2003,350.0,56,63,70,51
+Uruguay,Liga AUF Apertura,Central Español FC,27,Facundo Sosa,Centre-Forward,17/01/2003 (23),€250k,2003,250.0,53,45,42,55
+Uruguay,Liga AUF Apertura,Central Español FC,19,Santiago Sequeira,Centre-Forward,20/11/2004 (21),€125k,2004,125.0,49,41,43,56
+Uruguay,Liga AUF Apertura,Central Español FC,20,Jonathan Dellarossa,Centre-Forward,18/01/2000 (26),€125k,2000,125.0,49,39,42,50
+Uruguay,Liga AUF Apertura,Central Español FC,32,Francisco Montoro,Centre-Forward,23/06/2004 (22),€125k,2004,125.0,49,33,37,54
+Uruguay,Liga AUF Apertura,Central Español FC,-,Facundo Borges,Centre-Forward,14/02/2003 (23),€100k,2003,100.0,48,41,45,51
+Uruguay,Liga AUF Apertura,Central Español FC,23,Ignacio Gonella,Centre-Forward,19/11/2004 (21),€50k,2004,50.0,43,39,37,45
+Uruguay,Liga AUF Apertura,Central Español FC,-,Matías Kusmanis,Centre-Forward,14/04/2004 (22),€25k,2004,25.0,39,27,36,35
+Uruguay,Liga AUF Apertura,Central Español FC,9,Raúl Tarragona,Centre-Forward,06/03/1987 (39),€10k,1987,10.0,36,30,40,35

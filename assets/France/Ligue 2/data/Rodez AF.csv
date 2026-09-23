@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 2,Rodez AF,1,Quentin Braat,Goalkeeper,06/07/1997 (29),€1.20m,1997,1200.0,64,46,52,63
+France,Ligue 2,Rodez AF,16,Lucas Margueron,Goalkeeper,12/02/2001 (25),€200k,2001,200.0,52,34,48,48
+France,Ligue 2,Rodez AF,30,Enzo Crombez,Goalkeeper,23/03/2003 (23),€50k,2003,50.0,44,35,38,42
+France,Ligue 2,Rodez AF,3,Raphaël Lipinski,Centre-Back,30/07/2002 (24),€1.50m,2002,1500.0,65,47,36,65
+France,Ligue 2,Rodez AF,4,Mathis Magnin,Centre-Back,24/09/2001 (24),€1.50m,2001,1500.0,65,55,48,70
+France,Ligue 2,Rodez AF,24,Loni Laurent,Centre-Back,17/04/2001 (25),€800k,2001,800.0,61,51,40,54
+France,Ligue 2,Rodez AF,5,Mohamed Sylla,Centre-Back,30/01/2004 (22),€200k,2004,200.0,52,44,37,50
+France,Ligue 2,Rodez AF,17,Dylan Vangi,Centre-Back,08/08/2005 (21),-,2005,113.0,48,35,36,43
+France,Ligue 2,Rodez AF,15,Evan's Jean-Lambert,Left-Back,17/12/1998 (27),€1.00m,1998,1000.0,63,58,56,60
+France,Ligue 2,Rodez AF,23,Cheick Doumbia,Left-Back,18/10/2004 (21),€75k,2004,75.0,46,56,36,37
+France,Ligue 2,Rodez AF,13,Corentin Issanchou,Right-Back,13/06/2005 (21),€400k,2005,400.0,56,54,53,46
+France,Ligue 2,Rodez AF,28,Steven Luyambula,Right-Back,09/10/2002 (23),€400k,2002,400.0,57,56,55,42
+France,Ligue 2,Rodez AF,6,Jordan Mendes,Defensive Midfield,07/03/2004 (22),€2.00m,2004,2000.0,67,58,64,56
+France,Ligue 2,Rodez AF,8,Damjan Pavlovic,Defensive Midfield,09/07/2001 (25),€500k,2001,500.0,58,39,54,59
+France,Ligue 2,Rodez AF,29,Antonin Cartillier,Defensive Midfield,23/06/2004 (22),€500k,2004,500.0,57,38,47,47
+France,Ligue 2,Rodez AF,22,Octave Joly,Central Midfield,16/09/2002 (24),€600k,2002,600.0,59,51,58,48
+France,Ligue 2,Rodez AF,34,Yanis Dahalani,Central Midfield,23/02/2005 (21),-,2005,123.0,48,40,57,46
+France,Ligue 2,Rodez AF,20,Ryan Ponti,Left Midfield,22/06/1998 (28),€250k,1998,250.0,54,58,49,40
+France,Ligue 2,Rodez AF,10,Mathis Saka,Attacking Midfield,20/09/2006 (20),€500k,2006,500.0,57,53,57,40
+France,Ligue 2,Rodez AF,21,Kelian Nsona,Left Winger,11/05/2002 (24),€600k,2002,600.0,59,57,54,50
+France,Ligue 2,Rodez AF,11,Mathis Touho,Left Winger,24/11/2004 (21),€500k,2004,500.0,57,59,52,47
+France,Ligue 2,Rodez AF,27,Marco Essimi,Right Winger,18/02/1999 (27),€800k,1999,800.0,61,63,52,52
+France,Ligue 2,Rodez AF,7,Kenny Nagera,Centre-Forward,21/02/2002 (24),€600k,2002,600.0,59,51,57,61
+France,Ligue 2,Rodez AF,9,Nachon Nsingi,Centre-Forward,24/04/2001 (25),€300k,2001,300.0,55,44,49,56
+France,Ligue 2,Rodez AF,19,Hermann Tebily,Centre-Forward,24/01/2002 (24),€100k,2002,100.0,48,38,47,52

@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 1 Clausura,Club Sporting Cristal,1,Diego Enríquez,Goalkeeper,24/01/2002 (24),€1.00m,2002,1000.0,62,52,46,52
+Peru,Liga 1 Clausura,Club Sporting Cristal,12,Renato Solís,Goalkeeper,28/01/1998 (28),€300k,1998,300.0,55,42,46,60
+Peru,Liga 1 Clausura,Club Sporting Cristal,33,César Bautista,Goalkeeper,16/01/2007 (19),€25k,2007,25.0,38,26,33,42
+Peru,Liga 1 Clausura,Club Sporting Cristal,35,Tomás Dulanto,Goalkeeper,28/03/2008 (18),-,2008,104.0,46,34,36,45
+Peru,Liga 1 Clausura,Club Sporting Cristal,5,Rafael Lutiger,Centre-Back,03/07/2001 (25),€900k,2001,900.0,62,37,46,65
+Peru,Liga 1 Clausura,Club Sporting Cristal,96,Luis Abram,Centre-Back,27/02/1996 (30),€900k,1996,900.0,62,38,59,59
+Peru,Liga 1 Clausura,Club Sporting Cristal,20,Miguel Araujo,Centre-Back,24/10/1994 (31),€550k,1994,550.0,59,52,37,57
+Peru,Liga 1 Clausura,Club Sporting Cristal,4,Anderson Villacorta,Centre-Back,25/07/2005 (21),€300k,2005,300.0,54,45,40,54
+Peru,Liga 1 Clausura,Club Sporting Cristal,32,Leonardo Díaz,Centre-Back,19/03/2004 (22),€175k,2004,175.0,51,47,35,43
+Peru,Liga 1 Clausura,Club Sporting Cristal,17,Carlos Salgado,Centre-Back,05/04/2008 (18),-,2008,123.0,47,34,37,51
+Peru,Liga 1 Clausura,Club Sporting Cristal,90,Cristiano,Left-Back,29/08/1993 (33),€225k,1993,225.0,54,52,58,44
+Peru,Liga 1 Clausura,Club Sporting Cristal,37,Fabrizio Lora,Left-Back,30/08/2005 (21),€50k,2005,50.0,43,41,38,41
+Peru,Liga 1 Clausura,Club Sporting Cristal,8,Leandro Sosa,Right-Back,24/06/1994 (32),€400k,1994,400.0,57,57,44,38
+Peru,Liga 1 Clausura,Club Sporting Cristal,18,Juan González,Right-Back,15/03/1996 (30),€325k,1996,325.0,56,50,45,47
+Peru,Liga 1 Clausura,Club Sporting Cristal,41,Joao Cuenca,Right-Back,19/04/2007 (19),€50k,2007,50.0,42,44,46,32
+Peru,Liga 1 Clausura,Club Sporting Cristal,2,Duham Ballumbrosio,Right-Back,23/06/2007 (19),€25k,2007,25.0,38,26,36,22
+Peru,Liga 1 Clausura,Club Sporting Cristal,6,Agustín Álvarez,Defensive Midfield,20/04/2001 (25),€500k,2001,500.0,58,45,53,62
+Peru,Liga 1 Clausura,Club Sporting Cristal,44,Gerson Castillo,Defensive Midfield,24/07/2008 (18),-,2008,84.0,45,39,40,39
+Peru,Liga 1 Clausura,Club Sporting Cristal,25,Martín Távara,Central Midfield,25/03/1999 (27),€800k,1999,800.0,61,51,66,54
+Peru,Liga 1 Clausura,Club Sporting Cristal,26,Ian Wisdom,Central Midfield,14/09/2005 (21),€800k,2005,800.0,60,56,61,53
+Peru,Liga 1 Clausura,Club Sporting Cristal,21,Catriel Cabellos,Central Midfield,18/08/2004 (22),€700k,2004,700.0,60,59,59,52
+Peru,Liga 1 Clausura,Club Sporting Cristal,19,Yoshimar Yotún,Central Midfield,07/04/1990 (36),€225k,1990,225.0,54,46,55,43
+Peru,Liga 1 Clausura,Club Sporting Cristal,43,Lionel Herrera,Central Midfield,07/07/2008 (18),€25k,2008,25.0,38,24,34,30
+Peru,Liga 1 Clausura,Club Sporting Cristal,10,Christofer Gonzales,Attacking Midfield,12/10/1992 (33),€250k,1992,250.0,55,42,48,46
+Peru,Liga 1 Clausura,Club Sporting Cristal,27,Gabriel,Attacking Midfield,06/01/1990 (36),€225k,1990,225.0,54,43,56,39
+Peru,Liga 1 Clausura,Club Sporting Cristal,14,Cristian Benavente,Attacking Midfield,19/05/1994 (32),€200k,1994,200.0,53,60,60,44
+Peru,Liga 1 Clausura,Club Sporting Cristal,34,Yamir del Valle,Attacking Midfield,13/02/2006 (20),-,2006,120.0,48,41,54,35
+Peru,Liga 1 Clausura,Club Sporting Cristal,23,Maxloren Castro,Left Winger,08/12/2007 (18),€1.20m,2007,1200.0,62,63,59,48
+Peru,Liga 1 Clausura,Club Sporting Cristal,77,Juan Manuel Cuesta,Left Winger,09/02/2002 (24),€850k,2002,850.0,61,61,56,42
+Peru,Liga 1 Clausura,Club Sporting Cristal,42,Josemaría Mellán,Left Winger,20/01/2007 (19),-,2007,80.0,45,48,52,38
+Peru,Liga 1 Clausura,Club Sporting Cristal,7,Santiago González,Right Winger,25/07/1999 (27),€1.50m,1999,1500.0,66,58,56,52
+Peru,Liga 1 Clausura,Club Sporting Cristal,40,Jair Moretti,Right Winger,01/02/2007 (19),€75k,2007,75.0,44,43,34,35
+Peru,Liga 1 Clausura,Club Sporting Cristal,16,Luis Iberico,Centre-Forward,06/02/1998 (28),€350k,1998,350.0,56,34,47,49
+Peru,Liga 1 Clausura,Club Sporting Cristal,22,Michael Hoyos,Centre-Forward,02/08/1991 (35),€200k,1991,200.0,53,49,43,54
+Peru,Liga 1 Clausura,Club Sporting Cristal,11,Írven Ávila,Centre-Forward,02/07/1990 (36),€100k,1990,100.0,49,39,43,53
+Peru,Liga 1 Clausura,Club Sporting Cristal,29,Hernán Barcos,Centre-Forward,11/04/1984 (42),€50k,1984,50.0,45,41,38,44

@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone B,Calcio Pavonese,1,Luca Vino,Goalkeeper,22/09/1991 (35),-,1991,78.0,47,43,35,46
+Italy,Serie D - Girone B,Calcio Pavonese,12,Andrea Treccani,Goalkeeper,07/05/2007 (19),-,2007,85.0,45,36,36,40
+Italy,Serie D - Girone B,Calcio Pavonese,5,Alessandro Bergamaschi,Defender,17/05/2007 (19),-,2007,101.0,46,30,35,43
+Italy,Serie D - Girone B,Calcio Pavonese,38,Michele Ravelli,Defender,10/04/2007 (19),-,2007,125.0,47,41,42,43
+Italy,Serie D - Girone B,Calcio Pavonese,23,Pietro Pizza,Centre-Back,12/02/1997 (29),-,1997,125.0,50,30,30,55
+Italy,Serie D - Girone B,Calcio Pavonese,29,Alessandro Chiari,Centre-Back,10/10/1997 (28),-,1997,61.0,45,35,35,52
+Italy,Serie D - Girone B,Calcio Pavonese,2,Ludovico Baruzzi Ungari,Centre-Back,27/04/2008 (18),-,2008,75.0,44,30,33,44
+Italy,Serie D - Girone B,Calcio Pavonese,3,Filippo Papetti,Centre-Back,11/04/2007 (19),-,2007,118.0,47,35,49,55
+Italy,Serie D - Girone B,Calcio Pavonese,4,Francesco Turelli,Centre-Back,16/02/2006 (20),-,2006,50.0,42,43,31,45
+Italy,Serie D - Girone B,Calcio Pavonese,33,Andrea Gogna,Left-Back,03/07/2004 (22),-,2004,130.0,49,45,52,46
+Italy,Serie D - Girone B,Calcio Pavonese,8,Lorenzo Andreoli,Defensive Midfield,15/01/2001 (25),€50k,2001,50.0,44,33,43,36
+Italy,Serie D - Girone B,Calcio Pavonese,20,Manuel Conti,Defensive Midfield,12/06/1993 (33),-,1993,128.0,50,33,48,47
+Italy,Serie D - Girone B,Calcio Pavonese,21,Francesco Mondini,Midfielder,20/11/2008 (17),-,2008,71.0,44,43,41,50
+Italy,Serie D - Girone B,Calcio Pavonese,30,Girolamo Volpe,Midfielder,06/02/2006 (20),-,2006,126.0,48,37,45,42
+Italy,Serie D - Girone B,Calcio Pavonese,18,Piergiorgio Cristini,Central Midfield,03/07/2002 (24),-,2002,95.0,48,46,51,33
+Italy,Serie D - Girone B,Calcio Pavonese,31,SImone Bongioni,Central Midfield,05/02/1997 (29),-,1997,119.0,49,39,50,41
+Italy,Serie D - Girone B,Calcio Pavonese,10,Simone Inverardi,Attacking Midfield,26/07/1998 (28),-,1998,61.0,45,35,44,40
+Italy,Serie D - Girone B,Calcio Pavonese,7,Francesco Scacchia,Left Winger,15/05/2008 (18),-,2008,113.0,46,49,41,34
+Italy,Serie D - Girone B,Calcio Pavonese,9,Fabrizio Chiapperini,Second Striker,01/01/2006 (20),-,2006,62.0,44,38,53,38
+Italy,Serie D - Girone B,Calcio Pavonese,26,Marco Bettegazzi,Second Striker,16/01/2002 (24),-,2002,118.0,49,51,49,43
+Italy,Serie D - Girone B,Calcio Pavonese,11,Ibou Faye Pape,Striker,05/05/1989 (37),-,1989,82.0,48,39,57,49
+Italy,Serie D - Girone B,Calcio Pavonese,90,Federico Secli,Centre-Forward,14/05/2002 (24),-,2002,119.0,49,33,51,43
+Italy,Serie D - Girone B,Calcio Pavonese,-,Ernesto Tonziello,Centre-Forward,04/04/2008 (18),-,2008,121.0,47,44,43,41

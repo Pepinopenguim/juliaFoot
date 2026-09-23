@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 2,ADA Jaén,12,Máximo Rabines,Goalkeeper,05/07/1993 (33),€150k,1993,150.0,51,29,34,43
+Peru,Liga 2,ADA Jaén,88,Emile Franco,Goalkeeper,03/11/2000 (25),€150k,2000,150.0,51,38,34,41
+Peru,Liga 2,ADA Jaén,1,Fabrián Caytuiro,Goalkeeper,01/07/1999 (27),€25k,1999,25.0,40,24,32,45
+Peru,Liga 2,ADA Jaén,22,Gabriel Acevedo,Centre-Back,22/03/1995 (31),€225k,1995,225.0,54,39,48,46
+Peru,Liga 2,ADA Jaén,24,Ronald Raffo,Centre-Back,20/08/2004 (22),€100k,2004,100.0,47,35,35,49
+Peru,Liga 2,ADA Jaén,33,Nahuel Tecilla,Centre-Back,16/01/1995 (31),€100k,1995,100.0,49,34,43,43
+Peru,Liga 2,ADA Jaén,3,Benjamín Villalta,Centre-Back,24/07/2000 (26),€50k,2000,50.0,44,29,33,37
+Peru,Liga 2,ADA Jaén,5,Alexander Vidal,Centre-Back,16/08/2004 (22),€25k,2004,25.0,39,34,22,37
+Peru,Liga 2,ADA Jaén,23,Camilo Jiménez,Centre-Back,02/07/1996 (30),-,1996,128.0,50,43,31,52
+Peru,Liga 2,ADA Jaén,13,Luis Cano,Left-Back,07/05/2000 (26),€125k,2000,125.0,49,46,45,43
+Peru,Liga 2,ADA Jaén,21,Franshesko Cassiano,Right-Back,21/06/2005 (21),€75k,2005,75.0,45,38,39,46
+Peru,Liga 2,ADA Jaén,26,Jhosenffer Yllescas,Right-Back,27/04/2006 (20),€50k,2006,50.0,42,35,31,34
+Peru,Liga 2,ADA Jaén,27,Eduardo Rabanal,Right-Back,30/01/1997 (29),€50k,1997,50.0,44,40,51,43
+Peru,Liga 2,ADA Jaén,7,Luis Duque,Defensive Midfield,23/04/2002 (24),€175k,2002,175.0,51,41,40,46
+Peru,Liga 2,ADA Jaén,30,José Marina,Defensive Midfield,30/05/1997 (29),€175k,1997,175.0,52,37,46,43
+Peru,Liga 2,ADA Jaén,-,Juan Tuesta,Defensive Midfield,25/09/1993 (32),€100k,1993,100.0,49,39,53,47
+Peru,Liga 2,ADA Jaén,6,Axel Sánchez,Defensive Midfield,27/11/1996 (29),€100k,1996,100.0,48,34,43,59
+Peru,Liga 2,ADA Jaén,14,Joshep Rivera,Defensive Midfield,30/05/2006 (20),€50k,2006,50.0,42,32,43,51
+Peru,Liga 2,ADA Jaén,37,Emanuel Maciel,Central Midfield,28/03/1997 (29),€150k,1997,150.0,51,42,56,50
+Peru,Liga 2,ADA Jaén,36,Adrián Beltrán,Central Midfield,30/05/2005 (21),€75k,2005,75.0,45,30,42,40
+Peru,Liga 2,ADA Jaén,-,Mauricio Matzuda,Left Winger,05/01/2000 (26),€150k,2000,150.0,51,40,49,49
+Peru,Liga 2,ADA Jaén,15,Piero Ratto,Left Winger,11/05/1998 (28),€150k,1998,150.0,51,54,47,37
+Peru,Liga 2,ADA Jaén,10,Anthony Cubas,Left Winger,20/11/2002 (23),€125k,2002,125.0,49,51,50,39
+Peru,Liga 2,ADA Jaén,8,Nahuel Rodríguez,Right Winger,04/03/2002 (24),€250k,2002,250.0,54,64,55,30
+Peru,Liga 2,ADA Jaén,19,Homali Ruiz,Right Winger,12/03/2006 (20),€75k,2006,75.0,45,40,46,31
+Peru,Liga 2,ADA Jaén,-,Edú Sanchez,Right Winger,18/01/2006 (20),-,2006,72.0,45,43,48,29
+Peru,Liga 2,ADA Jaén,17,Walter Cervera,Right Winger,18/12/1993 (32),-,1993,98.0,49,41,38,41
+Peru,Liga 2,ADA Jaén,9,Facundo Rodríguez,Centre-Forward,08/02/1995 (31),€150k,1995,150.0,51,45,39,54
+Peru,Liga 2,ADA Jaén,18,Nicolás Figueroa,Centre-Forward,24/05/2002 (24),€150k,2002,150.0,50,40,45,55
+Peru,Liga 2,ADA Jaén,16,Gonzalo Sánchez,Centre-Forward,06/05/2000 (26),€100k,2000,100.0,48,36,45,47
+Peru,Liga 2,ADA Jaén,11,Marlon Perea,Centre-Forward,11/02/2003 (23),€75k,2003,75.0,46,38,42,48

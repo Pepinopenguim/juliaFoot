@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Seattle Sounders FC,26,Andrew Thomas,Goalkeeper,01/09/1998 (28),€800k,1998,800.0,61,39,47,61
+United States,Major League Soccer,Seattle Sounders FC,50,Max Anchor,Goalkeeper,21/07/2004 (22),€150k,2004,150.0,50,34,40,43
+United States,Major League Soccer,Seattle Sounders FC,24,Stefan Frei,Goalkeeper,20/04/1986 (40),€100k,1986,100.0,49,41,50,52
+United States,Major League Soccer,Seattle Sounders FC,25,Jackson Ragen,Centre-Back,24/09/1998 (27),€3.00m,1998,3000.0,70,62,53,69
+United States,Major League Soccer,Seattle Sounders FC,28,Yeimar Gómez Andrade,Centre-Back,30/06/1992 (34),€1.00m,1992,1000.0,64,39,50,71
+United States,Major League Soccer,Seattle Sounders FC,35,Antino Lopez,Centre-Back,21/05/2002 (24),€600k,2002,600.0,59,43,51,55
+United States,Major League Soccer,Seattle Sounders FC,4,Ryan Sailor,Centre-Back,27/11/1998 (27),€200k,1998,200.0,53,36,51,65
+United States,Major League Soccer,Seattle Sounders FC,39,Stuart Hawkins,Centre-Back,18/09/2006 (20),€175k,2006,175.0,50,49,55,52
+United States,Major League Soccer,Seattle Sounders FC,20,Kee-hee Kim,Centre-Back,13/07/1989 (37),€100k,1989,100.0,49,49,49,46
+United States,Major League Soccer,Seattle Sounders FC,5,Nouhou,Left-Back,23/06/1997 (29),€3.50m,1997,3500.0,71,66,63,63
+United States,Major League Soccer,Seattle Sounders FC,16,Álex Roldán,Right-Back,28/07/1996 (30),€3.50m,1996,3500.0,72,71,56,63
+United States,Major League Soccer,Seattle Sounders FC,85,Kalani Kossa-Rienzi,Right-Back,27/06/2002 (24),€1.00m,2002,1000.0,62,59,60,47
+United States,Major League Soccer,Seattle Sounders FC,37,Snyder Brunell,Defensive Midfield,27/03/2007 (19),€3.00m,2007,3000.0,68,54,65,67
+United States,Major League Soccer,Seattle Sounders FC,45,Peter Kingston,Defensive Midfield,14/07/2001 (25),€600k,2001,600.0,59,43,63,58
+United States,Major League Soccer,Seattle Sounders FC,7,Cristian Roldán,Central Midfield,03/06/1995 (31),€3.50m,1995,3500.0,72,65,77,71
+United States,Major League Soccer,Seattle Sounders FC,31,Hassani Dotson,Central Midfield,06/08/1997 (29),€3.00m,1997,3000.0,70,58,67,60
+United States,Major League Soccer,Seattle Sounders FC,44,Nikola Petković,Central Midfield,23/02/2003 (23),€1.00m,2003,1000.0,62,41,60,66
+United States,Major League Soccer,Seattle Sounders FC,11,Albert Rusnák,Attacking Midfield,07/07/1994 (32),€3.00m,1994,3000.0,71,60,72,62
+United States,Major League Soccer,Seattle Sounders FC,-,Caden Clark,Attacking Midfield,27/05/2003 (23),€800k,2003,800.0,61,52,47,46
+United States,Major League Soccer,Seattle Sounders FC,90,Sebastian Gomez,Attacking Midfield,21/05/2006 (20),€75k,2006,75.0,45,44,49,30
+United States,Major League Soccer,Seattle Sounders FC,14,Paul Rothrock,Left Winger,09/01/1999 (27),€2.80m,1999,2800.0,70,57,63,38
+United States,Major League Soccer,Seattle Sounders FC,17,Paul Arriola,Right Winger,05/02/1995 (31),€2.00m,1995,2000.0,68,67,70,53
+United States,Major League Soccer,Seattle Sounders FC,10,Pedro de la Vega,Right Winger,07/02/2001 (25),€1.50m,2001,1500.0,65,70,58,46
+United States,Major League Soccer,Seattle Sounders FC,9,Dejan Joveljić,Centre-Forward,07/08/1999 (27),€6.50m,1999,6500.0,75,59,71,77
+United States,Major League Soccer,Seattle Sounders FC,9,Jesús Ferreira,Centre-Forward,24/12/2000 (25),€4.50m,2000,4500.0,73,55,62,80
+United States,Major League Soccer,Seattle Sounders FC,13,Jordan Morris,Centre-Forward,26/10/1994 (31),€3.00m,1994,3000.0,71,54,69,64
+United States,Major League Soccer,Seattle Sounders FC,19,Danny Musovski,Centre-Forward,30/11/1995 (30),€2.50m,1995,2500.0,69,57,62,69

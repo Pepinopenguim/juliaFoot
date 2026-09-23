@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Latvia,Virsliga,FK Liepaja,12,Danijel Petkovic,Goalkeeper,25/05/1993 (33),€300k,1993,300.0,56,43,40,66
+Latvia,Virsliga,FK Liepaja,24,Davis Oss,Goalkeeper,03/12/1994 (31),€150k,1994,150.0,51,34,40,45
+Latvia,Virsliga,FK Liepaja,1,Alvis Sorokins,Goalkeeper,09/02/2001 (25),€50k,2001,50.0,44,30,34,51
+Latvia,Virsliga,FK Liepaja,-,João Gabriel,Defender,02/04/2007 (19),-,2007,128.0,48,35,39,47
+Latvia,Virsliga,FK Liepaja,33,Ilja Korotkovs,Centre-Back,24/05/2000 (26),€275k,2000,275.0,54,50,46,54
+Latvia,Virsliga,FK Liepaja,2,Bart Straalman,Centre-Back,22/08/1996 (30),€250k,1996,250.0,54,47,43,60
+Latvia,Virsliga,FK Liepaja,4,Marvin Martins,Centre-Back,17/02/1995 (31),€250k,1995,250.0,54,44,44,54
+Latvia,Virsliga,FK Liepaja,26,Vjaceslavs Isajevs,Centre-Back,27/08/1993 (33),€125k,1993,125.0,50,44,49,55
+Latvia,Virsliga,FK Liepaja,34,Talisca,Centre-Back,20/03/2003 (23),€75k,2003,75.0,46,32,38,48
+Latvia,Virsliga,FK Liepaja,-,Bastão,Centre-Back,04/02/2008 (18),-,2008,85.0,45,44,43,42
+Latvia,Virsliga,FK Liepaja,-,Favour Itode,Centre-Back,24/01/2008 (18),-,2008,102.0,46,40,41,50
+Latvia,Virsliga,FK Liepaja,15,Cisse Mory,Centre-Back,02/08/2007 (19),-,2007,120.0,47,39,44,47
+Latvia,Virsliga,FK Liepaja,3,Kirils Iljins,Left-Back,03/05/2001 (25),€275k,2001,275.0,54,51,60,38
+Latvia,Virsliga,FK Liepaja,35,Vladislavs Sorokins,Right-Back,10/05/1997 (29),€300k,1997,300.0,55,49,49,48
+Latvia,Virsliga,FK Liepaja,28,Andriy Korobenko,Defensive Midfield,28/05/1997 (29),€400k,1997,400.0,57,45,51,53
+Latvia,Virsliga,FK Liepaja,6,Rodolphe Ekou,Defensive Midfield,14/05/2005 (21),€250k,2005,250.0,53,35,51,48
+Latvia,Virsliga,FK Liepaja,32,Leonel Strumia,Defensive Midfield,29/09/1992 (33),€150k,1992,150.0,51,44,49,50
+Latvia,Virsliga,FK Liepaja,22,Irad Mushindi,Central Midfield,14/04/2007 (19),€50k,2007,50.0,42,37,34,34
+Latvia,Virsliga,FK Liepaja,23,Amar Haïdara,Attacking Midfield,28/11/2003 (22),€250k,2003,250.0,53,54,61,40
+Latvia,Virsliga,FK Liepaja,29,Lauris Lakutis,Attacking Midfield,10/01/2008 (18),-,2008,119.0,47,45,55,38
+Latvia,Virsliga,FK Liepaja,11,Beknaz Almazbekov,Left Winger,23/06/2005 (21),€300k,2005,300.0,54,66,48,41
+Latvia,Virsliga,FK Liepaja,-,Micheal Okafor,Left Winger,03/05/2008 (18),-,2008,49.0,41,38,50,32
+Latvia,Virsliga,FK Liepaja,77,Afonso Leite,Left Winger,19/05/2005 (21),-,2005,51.0,43,51,46,38
+Latvia,Virsliga,FK Liepaja,7,Abiodun Ogunniyi,Right Winger,20/12/2001 (24),€275k,2001,275.0,54,48,51,33
+Latvia,Virsliga,FK Liepaja,70,Danila Patijcuks,Second Striker,22/03/2003 (23),€250k,2003,250.0,53,43,49,43
+Latvia,Virsliga,FK Liepaja,18,Ede Oloko,Centre-Forward,10/01/2001 (25),€500k,2001,500.0,58,46,58,56
+Latvia,Virsliga,FK Liepaja,17,Bruno Melnis,Centre-Forward,21/01/2004 (22),€300k,2004,300.0,54,46,51,60
+Latvia,Virsliga,FK Liepaja,44,Kyvon Leidsman,Centre-Forward,03/09/1998 (28),€275k,1998,275.0,55,43,55,48
+Latvia,Virsliga,FK Liepaja,40,Roberts Untulis,Centre-Forward,06/05/2007 (19),-,2007,65.0,44,33,46,54
+Latvia,Virsliga,FK Liepaja,9,Crysthyan Lucas,Centre-Forward,13/01/2005 (21),-,2005,116.0,48,43,42,39

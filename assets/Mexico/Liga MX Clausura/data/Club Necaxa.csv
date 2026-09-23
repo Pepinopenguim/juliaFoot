@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Clausura,Club Necaxa,1,Christopher Andrade,Goalkeeper,02/07/2001 (25),€150k,2001,150.0,50,28,37,46
+Mexico,Liga MX Clausura,Club Necaxa,12,Luis Jiménez,Goalkeeper,27/08/2004 (22),€100k,2004,100.0,47,44,41,42
+Mexico,Liga MX Clausura,Club Necaxa,5,Naves,Centre-Back,08/05/2002 (24),€4.00m,2002,4000.0,72,54,62,65
+Mexico,Liga MX Clausura,Club Necaxa,3,Agustín Oliveros,Centre-Back,17/08/1998 (28),€3.50m,1998,3500.0,71,58,56,77
+Mexico,Liga MX Clausura,Club Necaxa,4,Alexis Peña,Centre-Back,13/01/1996 (30),€2.50m,1996,2500.0,69,56,50,66
+Mexico,Liga MX Clausura,Club Necaxa,33,Raúl Martínez,Centre-Back,05/03/2003 (23),€1.00m,2003,1000.0,62,45,48,51
+Mexico,Liga MX Clausura,Club Necaxa,20,Francisco Méndez,Centre-Back,04/05/2005 (21),€500k,2005,500.0,57,39,44,52
+Mexico,Liga MX Clausura,Club Necaxa,15,Diego Ochoa,Centre-Back,20/04/2005 (21),€75k,2005,75.0,45,33,37,41
+Mexico,Liga MX Clausura,Club Necaxa,88,Carlos Vargas,Left-Back,14/02/1999 (27),€350k,1999,350.0,56,52,47,53
+Mexico,Liga MX Clausura,Club Necaxa,2,Emilio Martínez,Right-Back,02/02/2003 (23),€1.20m,2003,1200.0,64,56,62,51
+Mexico,Liga MX Clausura,Club Necaxa,16,Pedro Pedraza,Defensive Midfield,30/04/2000 (26),€2.50m,2000,2500.0,69,52,71,64
+Mexico,Liga MX Clausura,Club Necaxa,6,Danny Leyva,Defensive Midfield,05/05/2003 (23),€1.50m,2003,1500.0,65,54,64,68
+Mexico,Liga MX Clausura,Club Necaxa,8,Lorenzo Faravelli,Central Midfield,29/03/1993 (33),€1.20m,1993,1200.0,65,53,64,57
+Mexico,Liga MX Clausura,Club Necaxa,7,Kevin Rosero,Right Midfield,03/12/1998 (27),€1.00m,1998,1000.0,63,56,65,46
+Mexico,Liga MX Clausura,Club Necaxa,14,Mauro Zaleta,Left Midfield,02/04/2002 (24),€1.00m,2002,1000.0,62,55,58,42
+Mexico,Liga MX Clausura,Club Necaxa,10,Javier Ruiz,Attacking Midfield,24/09/2004 (21),€3.50m,2004,3500.0,70,64,71,56
+Mexico,Liga MX Clausura,Club Necaxa,11,Juan Torres,Attacking Midfield,22/06/2004 (22),€1.50m,2004,1500.0,65,54,61,47
+Mexico,Liga MX Clausura,Club Necaxa,21,Matías Espíndola,Attacking Midfield,26/11/2003 (22),€1.00m,2003,1000.0,62,53,57,45
+Mexico,Liga MX Clausura,Club Necaxa,188,Israel Tello,Attacking Midfield,18/01/2006 (20),€1.00m,2006,1000.0,61,54,71,56
+Mexico,Liga MX Clausura,Club Necaxa,17,Rogelio Cortéz,Attacking Midfield,07/07/2004 (22),€600k,2004,600.0,59,43,72,54
+Mexico,Liga MX Clausura,Club Necaxa,13,Owen González,Right Winger,20/07/2003 (23),€1.00m,2003,1000.0,62,63,58,47
+Mexico,Liga MX Clausura,Club Necaxa,99,Emilio Rodríguez,Right Winger,21/04/2003 (23),€1.00m,2003,1000.0,62,66,58,44
+Mexico,Liga MX Clausura,Club Necaxa,9,Julián Carranza,Centre-Forward,22/05/2000 (26),€4.50m,2000,4500.0,73,49,67,73
+Mexico,Liga MX Clausura,Club Necaxa,27,Misael Pedroza,Centre-Forward,14/03/2003 (23),€700k,2003,700.0,60,55,46,66
+Mexico,Liga MX Clausura,Club Necaxa,90,Juan Valencia,Centre-Forward,09/04/2004 (22),€300k,2004,300.0,54,47,45,48

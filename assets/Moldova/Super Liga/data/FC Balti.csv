@@ -1,0 +1,21 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Moldova,Super Liga,FC Balti,33,Artur Nazarciuc,Goalkeeper,06/01/2004 (22),€175k,2004,175.0,51,33,45,49
+Moldova,Super Liga,FC Balti,1,Victor Veșca,Goalkeeper,(-),-,False,50.0,45,27,44,41
+Moldova,Super Liga,FC Balti,55,Chiril Gutul,Defender,(-),-,False,63.0,47,54,40,38
+Moldova,Super Liga,FC Balti,-,Álvaro Bely,Centre-Back,21/03/1994 (32),€200k,1994,200.0,53,44,42,53
+Moldova,Super Liga,FC Balti,5,Sebastian Creciun,Centre-Back,29/07/2006 (20),-,2006,95.0,46,34,37,49
+Moldova,Super Liga,FC Balti,29,Nicu Garciu,Right-Back,04/02/2006 (20),-,2006,94.0,46,46,42,37
+Moldova,Super Liga,FC Balti,4,Catalin Rosca,Midfielder,28/07/2009 (17),-,2009,85.0,45,33,47,44
+Moldova,Super Liga,FC Balti,7,Damian Rusu,Midfielder,06/01/2010 (16),-,2010,110.0,46,40,42,41
+Moldova,Super Liga,FC Balti,8,Vladislav Glavatchi,Midfielder,03/11/2008 (17),-,2008,78.0,44,47,50,38
+Moldova,Super Liga,FC Balti,10,Alexandr Bagrin,Midfielder,(-),-,False,65.0,47,41,43,39
+Moldova,Super Liga,FC Balti,21,Ernest Puga,Midfielder,(-),-,False,47.0,45,27,42,40
+Moldova,Super Liga,FC Balti,31,Dmitrii Harabari,Midfielder,(-),-,False,60.0,46,43,42,37
+Moldova,Super Liga,FC Balti,71,Daniil Faina,Midfielder,(-),-,False,68.0,47,38,41,52
+Moldova,Super Liga,FC Balti,22,Rubén Gomez,Central Midfield,26/01/1984 (42),-,1984,50.0,45,42,33,40
+Moldova,Super Liga,FC Balti,-,Petru Neagu,Left Winger,13/08/1999 (27),€125k,1999,125.0,50,49,50,39
+Moldova,Super Liga,FC Balti,32,Sandu Roga,Right Winger,15/05/2006 (20),-,2006,76.0,45,49,39,43
+Moldova,Super Liga,FC Balti,24,Dumitru Rogac,Centre-Forward,07/11/1998 (27),€25k,1998,25.0,40,33,24,39
+Moldova,Super Liga,FC Balti,19,Alexandr Ghinaitis,Centre-Forward,27/03/2006 (20),-,2006,94.0,46,37,46,45
+Moldova,Super Liga,FC Balti,9,Maxim Cebotari,Centre-Forward,31/07/2007 (19),-,2007,84.0,45,39,46,54
+Moldova,Super Liga,FC Balti,20,Marin Hacina,Centre-Forward,18/06/2005 (21),-,2005,118.0,48,43,41,46

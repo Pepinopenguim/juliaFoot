@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,1,Onur Özalgan,Goalkeeper,27/08/1994 (32),€50k,1994,50.0,45,33,45,35
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,31,Orhan Kurşun,Goalkeeper,24/02/2002 (24),-,2002,131.0,50,27,43,43
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,-,Hamza Şengül,Goalkeeper,02/11/2008 (17),-,2008,59.0,43,27,36,43
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,-,Ada Aksoy,Goalkeeper,12/05/2006 (20),-,2006,122.0,48,40,47,48
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,4,Oğuz Çolak,Centre-Back,16/04/2004 (22),€50k,2004,50.0,43,34,37,51
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,90,Yusuf Avcılar,Centre-Back,21/02/1999 (27),€50k,1999,50.0,44,35,40,51
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,22,İbrahim Has,Centre-Back,24/01/1997 (29),€25k,1997,25.0,40,31,29,47
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,5,Ahmet Kayhan,Centre-Back,02/08/2006 (20),-,2006,94.0,46,39,42,52
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,12,Kerem Kaya,Left-Back,09/03/1993 (33),€50k,1993,50.0,45,39,42,39
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,3,Bedirhan Çetin,Left-Back,15/02/2005 (21),-,2005,94.0,47,45,45,37
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,28,Reşo Akın,Right-Back,01/10/1996 (29),€25k,1996,25.0,40,40,39,27
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,77,Abdul Kadir Dursun,Right-Back,30/08/2004 (22),-,2004,72.0,45,34,41,41
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,23,Berke Özgün,Defensive Midfield,31/07/2002 (24),€75k,2002,75.0,46,43,38,44
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,-,Abdullah Uysal,Defensive Midfield,01/01/2007 (19),€10k,2007,10.0,33,25,31,29
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,6,Enes Çalışkan,Defensive Midfield,01/01/2008 (18),-,2008,66.0,43,31,42,35
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,97,Furkan Kütük,Defensive Midfield,07/12/2002 (23),-,2002,67.0,45,17,41,38
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,-,Enes Nas,Central Midfield,04/07/2006 (20),€25k,2006,25.0,39,37,37,40
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,79,Atakan Dama,Attacking Midfield,01/03/2004 (22),€125k,2004,125.0,49,40,49,36
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,8,Doğanay Kılıç,Attacking Midfield,08/06/1996 (30),€50k,1996,50.0,44,38,47,21
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,18,Bora Yılmaz,Attacking Midfield,22/05/2000 (26),-,2000,74.0,46,45,42,40
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,23,Ahmet Ertuğrul Öztürk,Attacking Midfield,20/02/2003 (23),-,2003,132.0,49,41,50,30
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,19,Sabrican Vural,Left Winger,23/08/2001 (25),€50k,2001,50.0,44,48,49,40
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,17,Arda Yumurtacı,Left Winger,12/08/2005 (21),-,2005,88.0,46,49,42,32
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,7,Niyazi Salman,Right Winger,23/02/1994 (32),€25k,1994,25.0,40,32,34,28
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,-,Kayra Palabıyık,Right Winger,24/11/2007 (18),€10k,2007,10.0,33,34,41,33
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,9,Ali Kerim Yıldız,Right Winger,26/06/2008 (18),-,2008,85.0,45,46,48,34
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,-,Arda Bilmez,Right Winger,01/04/2006 (20),-,2006,117.0,48,46,36,24
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,10,Baran Engül,Centre-Forward,28/02/2003 (23),€100k,2003,100.0,48,34,43,49
+Türkiye,2.Lig Kirmizi,Karacabey Belediye Spor,94,Tayyip Mevlüt Kaya,Centre-Forward,03/04/1999 (27),€25k,1999,25.0,40,37,32,43

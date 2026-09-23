@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Poland,Betclic 1 Liga,Miedz Legnica,1,Ivan Lucic,Goalkeeper,23/03/1995 (31),€250k,1995,250.0,54,32,42,49
+Poland,Betclic 1 Liga,Miedz Legnica,12,Dmytro Sydorenko,Goalkeeper,12/11/2002 (23),-,2002,121.0,49,42,34,48
+Poland,Betclic 1 Liga,Miedz Legnica,24,Hubert Siniecki,Goalkeeper,28/04/2008 (18),-,2008,79.0,44,25,36,43
+Poland,Betclic 1 Liga,Miedz Legnica,77,Krzysztof Narożny,Goalkeeper,27/02/2010 (16),-,2010,98.0,46,41,31,45
+Poland,Betclic 1 Liga,Miedz Legnica,78,Myroslav Mazur,Centre-Back,11/08/1998 (28),€300k,1998,300.0,55,48,47,58
+Poland,Betclic 1 Liga,Miedz Legnica,99,Karol Noiszewski,Centre-Back,13/11/1999 (26),€250k,1999,250.0,54,34,49,56
+Poland,Betclic 1 Liga,Miedz Legnica,30,Milos Jovicic,Centre-Back,29/01/1995 (31),€150k,1995,150.0,51,41,34,55
+Poland,Betclic 1 Liga,Miedz Legnica,28,Babacar Diallo,Centre-Back,18/08/2005 (21),€100k,2005,100.0,47,36,35,49
+Poland,Betclic 1 Liga,Miedz Legnica,5,Adnan Kovacevic,Centre-Back,09/09/1993 (33),€75k,1993,75.0,47,36,40,46
+Poland,Betclic 1 Liga,Miedz Legnica,20,Marcin Umnicki,Centre-Back,15/04/2007 (19),-,2007,80.0,45,33,34,49
+Poland,Betclic 1 Liga,Miedz Legnica,29,Kacper Michałeczko,Centre-Back,12/02/2007 (19),-,2007,100.0,46,35,41,43
+Poland,Betclic 1 Liga,Miedz Legnica,3,Mateusz Grudziński,Left-Back,20/06/2000 (26),€200k,2000,200.0,52,49,55,43
+Poland,Betclic 1 Liga,Miedz Legnica,52,Oliwier Olewiński,Right-Back,15/02/2006 (20),€400k,2006,400.0,55,56,51,48
+Poland,Betclic 1 Liga,Miedz Legnica,69,Wojciech Rezacz,Right-Back,28/06/2008 (18),€25k,2008,25.0,38,37,38,37
+Poland,Betclic 1 Liga,Miedz Legnica,17,Igor Maliszewski,Right-Back,06/11/2007 (18),€10k,2007,10.0,33,24,23,28
+Poland,Betclic 1 Liga,Miedz Legnica,8,Jakub Serafin,Defensive Midfield,25/05/1996 (30),€200k,1996,200.0,53,45,48,51
+Poland,Betclic 1 Liga,Miedz Legnica,70,Wojciech Hajda,Defensive Midfield,23/05/2000 (26),€200k,2000,200.0,52,41,46,44
+Poland,Betclic 1 Liga,Miedz Legnica,10,Juliusz Letniowski,Defensive Midfield,08/04/1998 (28),€150k,1998,150.0,51,35,39,58
+Poland,Betclic 1 Liga,Miedz Legnica,23,Filip Żur,Defensive Midfield,30/10/2007 (18),-,2007,96.0,46,44,42,33
+Poland,Betclic 1 Liga,Miedz Legnica,51,Marceli Żwan,Defensive Midfield,26/01/2008 (18),-,2008,104.0,46,32,38,63
+Poland,Betclic 1 Liga,Miedz Legnica,80,Zvonimir Petrovic,Attacking Midfield,11/12/2000 (25),€200k,2000,200.0,52,41,49,46
+Poland,Betclic 1 Liga,Miedz Legnica,44,Igor Korczakowski,Attacking Midfield,26/09/1998 (27),€125k,1998,125.0,50,49,57,38
+Poland,Betclic 1 Liga,Miedz Legnica,98,Kamil Antonik,Left Winger,28/11/1998 (27),€300k,1998,300.0,55,54,52,48
+Poland,Betclic 1 Liga,Miedz Legnica,11,Gustaf Norlin,Left Winger,09/01/1997 (29),€200k,1997,200.0,53,54,53,54
+Poland,Betclic 1 Liga,Miedz Legnica,88,Szymon Pączek,Left Winger,13/05/2008 (18),-,2008,92.0,45,46,50,30
+Poland,Betclic 1 Liga,Miedz Legnica,18,Asier Córdoba,Right Winger,31/03/2000 (26),€350k,2000,350.0,56,52,61,44
+Poland,Betclic 1 Liga,Miedz Legnica,49,Oliwier Szymoniak,Right Winger,15/12/2006 (19),€350k,2006,350.0,54,56,56,50
+Poland,Betclic 1 Liga,Miedz Legnica,7,Mateusz Bochnak,Right Winger,11/02/1998 (28),€150k,1998,150.0,51,47,52,32
+Poland,Betclic 1 Liga,Miedz Legnica,6,Jacek Podgórski,Right Winger,23/06/1996 (30),€75k,1996,75.0,47,43,52,38
+Poland,Betclic 1 Liga,Miedz Legnica,21,Daniel Stanclik,Centre-Forward,22/03/2000 (26),€300k,2000,300.0,55,47,47,56
+Poland,Betclic 1 Liga,Miedz Legnica,9,Kristian Fucak,Centre-Forward,14/11/1998 (27),€200k,1998,200.0,53,41,49,56
+Poland,Betclic 1 Liga,Miedz Legnica,95,Marcel Mansfeld,Centre-Forward,23/06/2001 (25),€175k,2001,175.0,51,36,48,61
+Poland,Betclic 1 Liga,Miedz Legnica,-,Mame Mody Sy,Centre-Forward,08/03/2007 (19),€10k,2007,10.0,33,27,31,33
+Poland,Betclic 1 Liga,Miedz Legnica,71,Sebastian Herbut,Centre-Forward,18/10/2008 (17),-,2008,119.0,47,34,44,49

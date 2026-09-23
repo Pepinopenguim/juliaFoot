@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Ettan Norra,Gefle IF,1,Max Croon,Goalkeeper,26/11/2005 (20),€100k,2005,100.0,47,39,38,47
+Sweden,Ettan Norra,Gefle IF,27,Tim Markström,Goalkeeper,09/10/1986 (39),-,1986,31.0,42,30,33,36
+Sweden,Ettan Norra,Gefle IF,22,William Hedvall,Goalkeeper,21/12/2007 (18),-,2007,120.0,47,46,48,39
+Sweden,Ettan Norra,Gefle IF,4,Theodor Hansemon,Centre-Back,08/10/2002 (23),-,2002,126.0,49,40,45,46
+Sweden,Ettan Norra,Gefle IF,5,Dillan Ismail,Centre-Back,02/04/1992 (34),-,1992,69.0,47,26,38,49
+Sweden,Ettan Norra,Gefle IF,24,Kevin Persson,Centre-Back,22/09/1998 (28),-,1998,86.0,47,34,39,52
+Sweden,Ettan Norra,Gefle IF,77,Semin Zulum,Centre-Back,26/08/2007 (19),-,2007,48.0,42,37,40,42
+Sweden,Ettan Norra,Gefle IF,14,Deniz Yaldir,Left-Back,26/10/1994 (31),-,1994,110.0,49,48,38,40
+Sweden,Ettan Norra,Gefle IF,2,Eric Larsson,Right-Back,15/07/1991 (35),-,1991,71.0,47,43,40,41
+Sweden,Ettan Norra,Gefle IF,15,Alem Nezirevic,Right-Back,27/02/2004 (22),-,2004,52.0,44,41,41,32
+Sweden,Ettan Norra,Gefle IF,6,Isak Edman,Right-Back,30/05/2005 (21),-,2005,86.0,46,51,49,49
+Sweden,Ettan Norra,Gefle IF,16,Rasmus Nehrman,Midfielder,03/02/2007 (19),-,2007,89.0,45,38,45,45
+Sweden,Ettan Norra,Gefle IF,8,Mamadou Kouyaté,Central Midfield,13/09/1997 (29),-,1997,66.0,46,46,48,49
+Sweden,Ettan Norra,Gefle IF,13,Måns Berggren,Central Midfield,29/05/2001 (25),-,2001,103.0,48,36,49,50
+Sweden,Ettan Norra,Gefle IF,20,Yukiya Sugita,Attacking Midfield,22/04/1993 (33),-,1993,59.0,46,42,50,33
+Sweden,Ettan Norra,Gefle IF,18,Melker Spångberg,Attacking Midfield,17/04/2004 (22),-,2004,126.0,49,51,45,33
+Sweden,Ettan Norra,Gefle IF,11,Lukas Vikgren,Left Winger,19/08/2004 (22),-,2004,110.0,48,47,46,41
+Sweden,Ettan Norra,Gefle IF,19,Adem Sipic,Centre-Forward,05/04/2006 (20),€75k,2006,75.0,45,34,42,47
+Sweden,Ettan Norra,Gefle IF,9,Alen Zahirovic,Centre-Forward,19/10/2002 (23),-,2002,81.0,47,43,46,45
+Sweden,Ettan Norra,Gefle IF,10,Malik Mokédé,Centre-Forward,09/02/2005 (21),-,2005,77.0,45,38,45,46
+Sweden,Ettan Norra,Gefle IF,23,Noah Lundström,Centre-Forward,09/09/1999 (27),-,1999,114.0,49,32,32,43
+Sweden,Ettan Norra,Gefle IF,21,Leon Beronius,Centre-Forward,21/02/2005 (21),-,2005,65.0,44,36,35,49

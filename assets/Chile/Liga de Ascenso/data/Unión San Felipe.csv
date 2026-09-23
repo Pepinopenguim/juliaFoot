@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Ascenso,Unión San Felipe,1,Andrés Fernández,Goalkeeper,30/07/1998 (28),€200k,1998,200.0,53,31,46,51
+Chile,Liga de Ascenso,Unión San Felipe,12,Leandro Cañete,Goalkeeper,22/03/1995 (31),€150k,1995,150.0,51,33,41,42
+Chile,Liga de Ascenso,Unión San Felipe,22,Máximo Pantoja,Goalkeeper,18/03/2006 (20),-,2006,100.0,47,35,47,39
+Chile,Liga de Ascenso,Unión San Felipe,2,Valentín Perales,Centre-Back,02/08/1995 (31),€125k,1995,125.0,50,44,35,51
+Chile,Liga de Ascenso,Unión San Felipe,3,Byron Guajardo,Centre-Back,25/05/1992 (34),€100k,1992,100.0,49,40,36,45
+Chile,Liga de Ascenso,Unión San Felipe,34,Cristian Suárez,Centre-Back,06/02/1987 (39),€10k,1987,10.0,36,18,26,39
+Chile,Liga de Ascenso,Unión San Felipe,29,Lucas Martínez,Centre-Back,22/09/2006 (20),-,2006,55.0,43,28,22,48
+Chile,Liga de Ascenso,Unión San Felipe,5,Diego Bravo,Left-Back,22/11/1996 (29),€250k,1996,250.0,54,53,48,41
+Chile,Liga de Ascenso,Unión San Felipe,16,Diego Pereira,Left-Back,20/06/1998 (28),€125k,1998,125.0,50,46,48,36
+Chile,Liga de Ascenso,Unión San Felipe,4,Martín Ramírez,Right-Back,31/12/2003 (22),€175k,2003,175.0,51,57,44,48
+Chile,Liga de Ascenso,Unión San Felipe,25,Valentín Sánchez,Right-Back,22/03/2007 (19),€75k,2007,75.0,44,50,40,42
+Chile,Liga de Ascenso,Unión San Felipe,6,Axel León,Defensive Midfield,06/05/2003 (23),€250k,2003,250.0,53,46,52,52
+Chile,Liga de Ascenso,Unión San Felipe,27,Luis García,Defensive Midfield,09/02/1996 (30),€250k,1996,250.0,54,31,59,58
+Chile,Liga de Ascenso,Unión San Felipe,8,Norberto Palmieri,Defensive Midfield,23/03/1996 (30),€150k,1996,150.0,51,49,42,54
+Chile,Liga de Ascenso,Unión San Felipe,33,Bryan González,Central Midfield,23/02/2003 (23),€200k,2003,200.0,52,47,55,32
+Chile,Liga de Ascenso,Unión San Felipe,24,Mariano Galleguillos,Central Midfield,17/07/2007 (19),€125k,2007,125.0,47,47,58,43
+Chile,Liga de Ascenso,Unión San Felipe,17,Raimundo Díaz,Central Midfield,22/05/2006 (20),€100k,2006,100.0,47,34,46,34
+Chile,Liga de Ascenso,Unión San Felipe,21,Nicolás Brun,Attacking Midfield,02/08/1999 (27),€250k,1999,250.0,54,42,52,39
+Chile,Liga de Ascenso,Unión San Felipe,28,Ignacio Jara,Attacking Midfield,28/01/1997 (29),€175k,1997,175.0,52,53,64,42
+Chile,Liga de Ascenso,Unión San Felipe,32,Franco Lobos,Left Winger,22/02/1999 (27),€300k,1999,300.0,55,62,59,45
+Chile,Liga de Ascenso,Unión San Felipe,14,Bairo Riveros,Left Winger,24/02/1999 (27),€250k,1999,250.0,54,54,52,43
+Chile,Liga de Ascenso,Unión San Felipe,10,Gonzalo Jara,Right Winger,01/12/1998 (27),€500k,1998,500.0,58,50,48,43
+Chile,Liga de Ascenso,Unión San Felipe,9,Benjamín Aravena,Right Winger,04/01/2005 (21),€175k,2005,175.0,50,55,51,44
+Chile,Liga de Ascenso,Unión San Felipe,7,Óscar Henríquez,Right Winger,30/01/2007 (19),€75k,2007,75.0,44,44,41,34
+Chile,Liga de Ascenso,Unión San Felipe,18,Patricio Muñoz,Centre-Forward,05/11/2001 (24),€150k,2001,150.0,50,46,48,46
+Chile,Liga de Ascenso,Unión San Felipe,20,Agustín Fontana,Centre-Forward,11/06/1996 (30),€150k,1996,150.0,51,46,42,47
+Chile,Liga de Ascenso,Unión San Felipe,23,Bruno Vides,Centre-Forward,20/02/1993 (33),€75k,1993,75.0,47,42,35,45

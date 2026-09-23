@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Houston Dynamo FC,31,Jonathan Bond,Goalkeeper,19/05/1993 (33),€500k,1993,500.0,59,41,56,60
+United States,Major League Soccer,Houston Dynamo FC,26,Blake Gillingham,Goalkeeper,11/10/2002 (23),€150k,2002,150.0,50,35,30,45
+United States,Major League Soccer,Houston Dynamo FC,1,Jimmy Maurer,Goalkeeper,14/10/1988 (37),€100k,1988,100.0,49,36,39,54
+United States,Major League Soccer,Houston Dynamo FC,35,Logan Erb,Goalkeeper,07/01/2004 (22),-,2004,58.0,44,30,32,47
+United States,Major League Soccer,Houston Dynamo FC,5,Lucas Halter,Centre-Back,02/05/2000 (26),€1.50m,2000,1500.0,65,53,61,74
+United States,Major League Soccer,Houston Dynamo FC,34,Agustin Resch,Centre-Back,28/02/2002 (24),€800k,2002,800.0,61,54,59,58
+United States,Major League Soccer,Houston Dynamo FC,3,Antônio Carlos,Centre-Back,07/03/1993 (33),€500k,1993,500.0,59,46,41,63
+United States,Major League Soccer,Houston Dynamo FC,36,Felipe Andrade,Left-Back,29/05/2002 (24),€2.00m,2002,2000.0,67,71,60,64
+United States,Major League Soccer,Houston Dynamo FC,4,Marcelo Saracchi,Left-Back,23/04/1998 (28),€1.50m,1998,1500.0,66,56,61,62
+United States,Major League Soccer,Houston Dynamo FC,21,Franco Negri,Left-Back,20/02/1995 (31),€400k,1995,400.0,57,52,54,53
+United States,Major League Soccer,Houston Dynamo FC,27,Reese Miller,Left-Back,17/01/2004 (22),-,2004,101.0,47,46,47,39
+United States,Major League Soccer,Houston Dynamo FC,6,Artur,Defensive Midfield,11/03/1996 (30),€3.00m,1996,3000.0,71,58,78,74
+United States,Major League Soccer,Houston Dynamo FC,18,Diadié Samassékou,Defensive Midfield,11/01/1996 (30),€1.00m,1996,1000.0,63,49,58,59
+United States,Major League Soccer,Houston Dynamo FC,30,Agustín Bouzat,Defensive Midfield,28/03/1994 (32),€600k,1994,600.0,60,45,48,65
+United States,Major League Soccer,Houston Dynamo FC,16,Héctor Herrera,Central Midfield,19/04/1990 (36),€600k,1990,600.0,60,34,65,53
+United States,Major League Soccer,Houston Dynamo FC,22,Matthew Arana,Central Midfield,28/08/2010 (16),-,2010,76.0,44,30,47,29
+United States,Major League Soccer,Houston Dynamo FC,14,Duane Holmes,Right Midfield,06/11/1994 (31),€600k,1994,600.0,60,54,49,55
+United States,Major League Soccer,Houston Dynamo FC,19,Mateusz Bogusz,Attacking Midfield,22/08/2001 (25),€6.00m,2001,6000.0,75,64,78,67
+United States,Major League Soccer,Houston Dynamo FC,20,Guilherme,Left Winger,13/04/1995 (31),€2.80m,1995,2800.0,70,67,65,49
+United States,Major League Soccer,Houston Dynamo FC,11,Lawrence Ennali,Left Winger,07/03/2002 (24),€2.00m,2002,2000.0,67,70,65,50
+United States,Major League Soccer,Houston Dynamo FC,17,Nick Markanich,Right Winger,26/12/1999 (26),€400k,1999,400.0,57,63,51,43
+United States,Major League Soccer,Houston Dynamo FC,-,Lyle Foster,Centre-Forward,03/09/2000 (26),€7.00m,2000,7000.0,76,62,74,79
+United States,Major League Soccer,Houston Dynamo FC,23,Duncan McGuire,Centre-Forward,05/02/2001 (25),€1.50m,2001,1500.0,65,53,60,65
+United States,Major League Soccer,Houston Dynamo FC,24,Ibrahim Aliyu,Centre-Forward,16/01/2002 (24),€1.00m,2002,1000.0,62,50,54,61

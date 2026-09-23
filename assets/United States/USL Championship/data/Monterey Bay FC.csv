@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,USL Championship,Monterey Bay FC,1,Fernando Delgado,Goalkeeper,25/07/2006 (20),€100k,2006,100.0,47,35,37,47
+United States,USL Championship,Monterey Bay FC,98,Jacob Jackson,Goalkeeper,25/04/2000 (26),€100k,2000,100.0,48,25,37,39
+United States,USL Championship,Monterey Bay FC,31,Ciaran Dalton,Goalkeeper,21/01/2004 (22),-,2004,63.0,45,26,29,44
+United States,USL Championship,Monterey Bay FC,28,Andres O'Neal,Defender,05/06/2009 (17),-,2009,103.0,46,34,36,46
+United States,USL Championship,Monterey Bay FC,33,Diego Carbajal,Defender,13/12/2007 (18),-,2007,83.0,45,36,35,50
+United States,USL Championship,Monterey Bay FC,5,Nico Gordon,Centre-Back,28/04/2002 (24),€200k,2002,200.0,52,39,42,52
+United States,USL Championship,Monterey Bay FC,25,Kelsey Egwu,Centre-Back,01/02/2004 (22),€125k,2004,125.0,49,28,40,44
+United States,USL Championship,Monterey Bay FC,32,Zack Farnsworth,Centre-Back,13/07/2002 (24),€125k,2002,125.0,49,42,50,55
+United States,USL Championship,Monterey Bay FC,2,Abdel Talabi,Centre-Back,03/07/2001 (25),€75k,2001,75.0,46,34,39,48
+United States,USL Championship,Monterey Bay FC,3,Stuart Ritchie,Left-Back,10/09/2001 (25),€200k,2001,200.0,52,44,50,46
+United States,USL Championship,Monterey Bay FC,22,Joel Garcia,Right-Back,26/04/2002 (24),€150k,2002,150.0,50,54,49,48
+United States,USL Championship,Monterey Bay FC,6,Luka Malesevic,Right-Back,01/08/1998 (28),€125k,1998,125.0,50,43,44,36
+United States,USL Championship,Monterey Bay FC,18,Belmar Joseph,Defensive Midfield,13/10/2005 (20),€100k,2005,100.0,47,46,44,38
+United States,USL Championship,Monterey Bay FC,30,Angel Villasana,Midfielder,04/01/2007 (19),-,2007,89.0,45,46,38,46
+United States,USL Championship,Monterey Bay FC,88,Sebastian Lletget,Central Midfield,03/09/1992 (34),€400k,1992,400.0,58,55,65,53
+United States,USL Championship,Monterey Bay FC,23,Eduardo Blancas,Central Midfield,14/11/2001 (24),€175k,2001,175.0,51,40,51,37
+United States,USL Championship,Monterey Bay FC,14,Ryuga Nakamura,Central Midfield,24/07/2001 (25),€125k,2001,125.0,49,39,45,41
+United States,USL Championship,Monterey Bay FC,4,Nick Ross,Central Midfield,11/11/1991 (34),€100k,1991,100.0,49,42,49,31
+United States,USL Championship,Monterey Bay FC,17,Omari Glasgow,Right Midfield,22/11/2003 (22),€400k,2003,400.0,56,50,58,51
+United States,USL Championship,Monterey Bay FC,47,Quinton Elliot,Right Midfield,30/01/2004 (22),-,2004,130.0,49,40,57,46
+United States,USL Championship,Monterey Bay FC,7,Adrian Rebollar,Attacking Midfield,12/11/1999 (26),€175k,1999,175.0,52,44,50,45
+United States,USL Championship,Monterey Bay FC,16,Jacob Montes,Attacking Midfield,20/10/1998 (27),€150k,1998,150.0,51,47,52,32
+United States,USL Championship,Monterey Bay FC,10,Facundo Canete,Attacking Midfield,22/02/2000 (26),-,2000,91.0,48,43,38,41
+United States,USL Championship,Monterey Bay FC,15,Fidel Barajas,Right Winger,05/04/2006 (20),€1.80m,2006,1800.0,65,59,65,43
+United States,USL Championship,Monterey Bay FC,11,Wesley Leggett,Centre-Forward,16/03/2001 (25),€200k,2001,200.0,52,45,50,53
+United States,USL Championship,Monterey Bay FC,20,Ilijah Paul,Centre-Forward,26/07/2002 (24),€175k,2002,175.0,51,51,49,53
+United States,USL Championship,Monterey Bay FC,21,Diego Otoya,Centre-Forward,13/09/2004 (22),€150k,2004,150.0,50,49,51,51
+United States,USL Championship,Monterey Bay FC,15,Youssou Ndiaye,Striker,30/05/2007 (19),-,2007,53.0,42,30,38,33
+United States,USL Championship,Monterey Bay FC,29,Djimon Anderson,Striker,16/06/2008 (18),-,2008,85.0,45,38,43,30

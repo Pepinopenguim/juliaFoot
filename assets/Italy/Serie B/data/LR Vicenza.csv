@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,LR Vicenza,16,Riccardo Gagno,Goalkeeper,26/07/1997 (29),€600k,1997,600.0,60,36,54,60
+Italy,Serie B,LR Vicenza,68,Elia Tantalocchi,Goalkeeper,30/06/2004 (22),€200k,2004,200.0,52,38,46,50
+Italy,Serie B,LR Vicenza,1,Fabrizio Bagheria,Goalkeeper,05/04/2001 (25),€50k,2001,50.0,44,23,31,36
+Italy,Serie B,LR Vicenza,5,Riccardo Marchizza,Centre-Back,26/03/1998 (28),€1.00m,1998,1000.0,63,45,43,61
+Italy,Serie B,LR Vicenza,66,Andrea Papetti,Centre-Back,03/07/2002 (24),€750k,2002,750.0,61,46,49,77
+Italy,Serie B,LR Vicenza,27,Thomas Sandon,Centre-Back,11/07/2003 (23),€600k,2003,600.0,59,42,35,53
+Italy,Serie B,LR Vicenza,6,Maxime Leverbe,Centre-Back,15/02/1997 (29),€550k,1997,550.0,59,53,46,56
+Italy,Serie B,LR Vicenza,14,Giuseppe Cuomo,Centre-Back,02/02/1998 (28),€550k,1998,550.0,59,48,50,57
+Italy,Serie B,LR Vicenza,23,Nicolò Brighenti,Centre-Back,01/08/1989 (37),€200k,1989,200.0,53,53,50,45
+Italy,Serie B,LR Vicenza,30,Matteo Vescovi,Centre-Back,30/03/2005 (21),€175k,2005,175.0,50,42,42,58
+Italy,Serie B,LR Vicenza,32,Filippo Costa,Left-Back,21/05/1995 (31),€400k,1995,400.0,57,54,57,52
+Italy,Serie B,LR Vicenza,28,Lorenzo Caferri,Right-Back,26/04/1999 (27),€400k,1999,400.0,57,47,55,41
+Italy,Serie B,LR Vicenza,4,Marco Carraro,Defensive Midfield,09/01/1998 (28),€500k,1998,500.0,58,44,61,57
+Italy,Serie B,LR Vicenza,77,Armand Rada,Defensive Midfield,10/01/1999 (27),€200k,1999,200.0,52,44,47,67
+Italy,Serie B,LR Vicenza,8,Alessandro Bellemo,Central Midfield,07/08/1995 (31),€400k,1995,400.0,57,48,56,50
+Italy,Serie B,LR Vicenza,29,Loris Zonta,Central Midfield,22/05/1997 (29),€350k,1997,350.0,56,49,62,37
+Italy,Serie B,LR Vicenza,10,Mattia Valoti,Central Midfield,06/09/1993 (33),€300k,1993,300.0,56,37,59,45
+Italy,Serie B,LR Vicenza,26,Giulio Pellizzari,Central Midfield,26/03/2004 (22),€250k,2004,250.0,53,48,51,49
+Italy,Serie B,LR Vicenza,44,Raul Talarico,Central Midfield,31/05/2002 (24),€175k,2002,175.0,51,49,50,49
+Italy,Serie B,LR Vicenza,99,Alessandro Pietrelli,Right Midfield,05/01/2003 (23),€600k,2003,600.0,59,58,57,45
+Italy,Serie B,LR Vicenza,21,Tommaso Corazza,Left Midfield,29/06/2004 (22),€1.50m,2004,1500.0,65,54,59,54
+Italy,Serie B,LR Vicenza,7,Nicola Rauti,Second Striker,17/04/2000 (26),€450k,2000,450.0,58,59,64,51
+Italy,Serie B,LR Vicenza,24,Filippo Alessio,Second Striker,24/12/2004 (21),€350k,2004,350.0,55,49,56,40
+Italy,Serie B,LR Vicenza,33,Silvio Merkaj,Centre-Forward,04/12/1997 (28),€900k,1997,900.0,62,54,59,62
+Italy,Serie B,LR Vicenza,11,Gabriele Moncini,Centre-Forward,26/04/1996 (30),€500k,1996,500.0,59,51,51,57
+Italy,Serie B,LR Vicenza,9,Claudio Morra,Centre-Forward,22/01/1995 (31),€450k,1995,450.0,58,42,53,53
+Italy,Serie B,LR Vicenza,74,Frank Tsadjout,Centre-Forward,28/07/1999 (27),€300k,1999,300.0,55,36,44,58

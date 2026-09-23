@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone C,Casertana FC,1,Victor De Lucia,Goalkeeper,28/05/1996 (30),€300k,1996,300.0,55,32,49,55
+Italy,Serie C - Girone C,Casertana FC,22,Federico Magro,Goalkeeper,10/01/2005 (21),€300k,2005,300.0,54,36,44,47
+Italy,Serie C - Girone C,Casertana FC,17,Alessandro Caporale,Centre-Back,28/10/1995 (30),€300k,1995,300.0,55,37,51,53
+Italy,Serie C - Girone C,Casertana FC,33,Gabriele Rocchi,Centre-Back,07/05/1996 (30),€250k,1996,250.0,54,44,47,60
+Italy,Serie C - Girone C,Casertana FC,24,Francesco Belli,Centre-Back,16/03/1994 (32),€200k,1994,200.0,53,42,47,51
+Italy,Serie C - Girone C,Casertana FC,4,Ivan Kontek,Centre-Back,29/01/1997 (29),€125k,1997,125.0,50,43,27,56
+Italy,Serie C - Girone C,Casertana FC,11,Giulio Favale,Left-Back,25/01/1998 (28),€250k,1998,250.0,54,49,50,47
+Italy,Serie C - Girone C,Casertana FC,18,Shady Oukhadda,Right-Back,17/01/1999 (27),€600k,1999,600.0,59,48,47,49
+Italy,Serie C - Girone C,Casertana FC,23,Pietro Martino,Right-Back,04/08/1997 (29),€150k,1997,150.0,51,55,45,35
+Italy,Serie C - Girone C,Casertana FC,16,Salvatore Pezzella,Defensive Midfield,11/03/2000 (26),€275k,2000,275.0,54,40,48,55
+Italy,Serie C - Girone C,Casertana FC,5,Dino Mehić,Defensive Midfield,25/03/2003 (23),€250k,2003,250.0,53,52,57,47
+Italy,Serie C - Girone C,Casertana FC,32,Francesco Di Tacchio,Defensive Midfield,20/04/1990 (36),€175k,1990,175.0,53,40,57,45
+Italy,Serie C - Girone C,Casertana FC,51,Vincenzo Arzillo,Defensive Midfield,18/05/2006 (20),€10k,2006,10.0,34,25,30,30
+Italy,Serie C - Girone C,Casertana FC,27,Mattia Sandri,Central Midfield,04/04/2001 (25),€275k,2001,275.0,54,46,51,41
+Italy,Serie C - Girone C,Casertana FC,8,Stefano Girelli,Central Midfield,09/01/2001 (25),€250k,2001,250.0,54,42,49,42
+Italy,Serie C - Girone C,Casertana FC,21,Franco Vezzoni,Left Midfield,12/11/2001 (24),€300k,2001,300.0,55,41,61,41
+Italy,Serie C - Girone C,Casertana FC,10,Jacopo Manconi,Left Winger,24/04/1994 (32),€400k,1994,400.0,57,53,59,52
+Italy,Serie C - Girone C,Casertana FC,20,Accursio Bentivegna,Left Winger,21/06/1996 (30),€400k,1996,400.0,57,54,56,47
+Italy,Serie C - Girone C,Casertana FC,99,Gabriel Henin,Left Winger,26/03/2003 (23),€25k,2003,25.0,40,47,34,31
+Italy,Serie C - Girone C,Casertana FC,7,Enrico Piovanello,Right Winger,20/04/2000 (26),€200k,2000,200.0,52,51,57,39
+Italy,Serie C - Girone C,Casertana FC,9,Davide Castelli,Centre-Forward,30/08/1999 (27),€300k,1999,300.0,55,43,51,64
+Italy,Serie C - Girone C,Casertana FC,14,Junior Ajayi,Centre-Forward,11/10/2004 (21),€300k,2004,300.0,54,46,57,45
+Italy,Serie C - Girone C,Casertana FC,19,Muhammed Colley,Centre-Forward,01/03/2006 (20),€100k,2006,100.0,47,35,46,40

@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 2,Alianza Universidad,12,Willy Díaz,Goalkeeper,15/05/1993 (33),€150k,1993,150.0,51,40,38,44
+Peru,Liga 2,Alianza Universidad,23,Carlos Mosquera,Goalkeeper,19/10/1994 (31),€150k,1994,150.0,51,27,54,42
+Peru,Liga 2,Alianza Universidad,-,Manuel Montero,Goalkeeper,26/09/2001 (24),-,2001,88.0,47,30,42,58
+Peru,Liga 2,Alianza Universidad,1,Gabriel Arana,Goalkeeper,24/09/2007 (18),-,2007,99.0,46,36,35,42
+Peru,Liga 2,Alianza Universidad,-,Carlos Montoya,Centre-Back,04/05/2002 (24),€250k,2002,250.0,54,44,39,52
+Peru,Liga 2,Alianza Universidad,32,Anghelo Flores,Centre-Back,02/02/2004 (22),€250k,2004,250.0,53,39,34,52
+Peru,Liga 2,Alianza Universidad,-,Maelo Reátegui,Centre-Back,14/06/1995 (31),€125k,1995,125.0,50,42,30,54
+Peru,Liga 2,Alianza Universidad,30,Farihd Ortega,Centre-Back,08/01/2004 (22),€125k,2004,125.0,49,43,40,48
+Peru,Liga 2,Alianza Universidad,4,Ederson Mogollón,Centre-Back,04/10/1992 (33),€100k,1992,100.0,49,32,35,48
+Peru,Liga 2,Alianza Universidad,47,Sebastián Ramírez,Centre-Back,18/05/1992 (34),€50k,1992,50.0,45,29,28,41
+Peru,Liga 2,Alianza Universidad,27,Orlando Cúneo,Left-Back,21/05/2003 (23),€250k,2003,250.0,53,47,44,42
+Peru,Liga 2,Alianza Universidad,35,Santiago Cavero,Left-Back,15/09/2007 (19),-,2007,62.0,43,35,39,34
+Peru,Liga 2,Alianza Universidad,29,Víctor Labrín,Right-Back,29/01/1993 (33),€75k,1993,75.0,47,55,43,42
+Peru,Liga 2,Alianza Universidad,-,Leonardo Mena,Right-Back,13/08/2006 (20),-,2006,105.0,47,32,39,40
+Peru,Liga 2,Alianza Universidad,6,Rudy Palomino,Defensive Midfield,23/07/1998 (28),€250k,1998,250.0,54,49,57,48
+Peru,Liga 2,Alianza Universidad,67,Keyvin Paico,Defensive Midfield,08/04/1995 (31),€225k,1995,225.0,54,45,48,48
+Peru,Liga 2,Alianza Universidad,5,Pedro Peral,Defensive Midfield,02/09/1996 (30),€150k,1996,150.0,51,48,49,46
+Peru,Liga 2,Alianza Universidad,99,Jeremy Alvirena,Midfielder,17/09/2006 (20),-,2006,129.0,48,44,48,50
+Peru,Liga 2,Alianza Universidad,10,Jorginho Sernaqué,Central Midfield,11/07/1994 (32),€250k,1994,250.0,54,57,46,45
+Peru,Liga 2,Alianza Universidad,16,Marcio Valverde,Central Midfield,23/10/1987 (38),€25k,1987,25.0,41,41,38,34
+Peru,Liga 2,Alianza Universidad,17,Angel Mautino,Central Midfield,15/07/2007 (19),€25k,2007,25.0,38,29,41,31
+Peru,Liga 2,Alianza Universidad,11,Michael Ortega,Attacking Midfield,06/04/1991 (35),€75k,1991,75.0,47,37,58,34
+Peru,Liga 2,Alianza Universidad,90,Juan Carlos Gonzáles,Left Winger,20/08/2003 (23),€300k,2003,300.0,55,54,54,50
+Peru,Liga 2,Alianza Universidad,19,Jhojan Domínguez,Left Winger,09/07/2000 (26),€250k,2000,250.0,54,52,55,38
+Peru,Liga 2,Alianza Universidad,14,Sandro Rengifo,Left Winger,31/10/1995 (30),-,1995,63.0,46,46,52,34
+Peru,Liga 2,Alianza Universidad,7,Abel Casquete,Right Winger,08/08/1997 (29),€275k,1997,275.0,55,57,65,50
+Peru,Liga 2,Alianza Universidad,8,Fernando Leguía,Right Winger,18/05/2001 (25),€225k,2001,225.0,53,36,43,38
+Peru,Liga 2,Alianza Universidad,33,Geremi Cavero,Right Winger,01/07/2006 (20),€150k,2006,150.0,49,52,44,42
+Peru,Liga 2,Alianza Universidad,-,Piero Vivanco,Right Winger,17/01/2000 (26),€125k,2000,125.0,49,44,48,44
+Peru,Liga 2,Alianza Universidad,18,José Cuero,Right Winger,30/03/1990 (36),€25k,1990,25.0,41,43,38,44
+Peru,Liga 2,Alianza Universidad,15,Tito Angulo,Right Winger,09/02/2008 (18),-,2008,101.0,46,48,44,30
+Peru,Liga 2,Alianza Universidad,24,Alexander Succar,Centre-Forward,12/08/1995 (31),€150k,1995,150.0,51,45,40,55
+Peru,Liga 2,Alianza Universidad,9,Héctor Zeta,Centre-Forward,15/05/1994 (32),€125k,1994,125.0,50,52,36,55

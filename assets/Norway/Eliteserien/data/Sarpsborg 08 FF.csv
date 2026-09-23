@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Eliteserien,Sarpsborg 08 FF,87,Leander Øy,Goalkeeper,24/10/2003 (22),€1.50m,2003,1500.0,65,42,40,61
+Norway,Eliteserien,Sarpsborg 08 FF,1,Jacob Pryts,Goalkeeper,25/06/1998 (28),€300k,1998,300.0,55,37,48,45
+Norway,Eliteserien,Sarpsborg 08 FF,4,Bjørn Inge Utvik,Centre-Back,28/02/1996 (30),€600k,1996,600.0,60,47,42,64
+Norway,Eliteserien,Sarpsborg 08 FF,24,Sigurd Rosted,Centre-Back,22/07/1994 (32),€600k,1994,600.0,60,52,44,58
+Norway,Eliteserien,Sarpsborg 08 FF,2,Marius Lode,Centre-Back,11/03/1993 (33),€350k,1993,350.0,57,36,44,62
+Norway,Eliteserien,Sarpsborg 08 FF,5,Luca Høyland,Centre-Back,26/06/2006 (20),€300k,2006,300.0,53,38,29,53
+Norway,Eliteserien,Sarpsborg 08 FF,21,Anders Hiim,Left-Back,13/09/2002 (24),€900k,2002,900.0,62,63,55,56
+Norway,Eliteserien,Sarpsborg 08 FF,12,Claus Niyukuri,Right-Back,13/02/2000 (26),€600k,2000,600.0,59,59,47,39
+Norway,Eliteserien,Sarpsborg 08 FF,32,Eirik Wichne,Right-Back,12/05/1997 (29),€350k,1997,350.0,56,46,49,46
+Norway,Eliteserien,Sarpsborg 08 FF,20,Peter Reinhardsen,Right-Back,21/04/1999 (27),€300k,1999,300.0,55,52,45,48
+Norway,Eliteserien,Sarpsborg 08 FF,6,Aimar Sher,Central Midfield,20/12/2002 (23),€1.50m,2002,1500.0,65,56,64,49
+Norway,Eliteserien,Sarpsborg 08 FF,8,Sander Christiansen,Central Midfield,29/04/2001 (25),€900k,2001,900.0,62,57,67,55
+Norway,Eliteserien,Sarpsborg 08 FF,22,Victor Halvorsen,Central Midfield,03/07/2004 (22),€900k,2004,900.0,61,50,53,41
+Norway,Eliteserien,Sarpsborg 08 FF,77,Olaus Skarsem,Central Midfield,02/07/1998 (28),€400k,1998,400.0,57,54,50,40
+Norway,Eliteserien,Sarpsborg 08 FF,33,Andreas Nibe,Attacking Midfield,31/05/2003 (23),€700k,2003,700.0,60,49,57,48
+Norway,Eliteserien,Sarpsborg 08 FF,18,Bop Guèye,Attacking Midfield,06/03/2007 (19),€300k,2007,300.0,53,52,44,32
+Norway,Eliteserien,Sarpsborg 08 FF,15,Michael Opoku,Left Winger,20/07/2005 (21),€700k,2005,700.0,59,60,57,45
+Norway,Eliteserien,Sarpsborg 08 FF,17,Noa Williams,Left Winger,27/11/2001 (24),€700k,2001,700.0,60,54,54,51
+Norway,Eliteserien,Sarpsborg 08 FF,10,Sondre Sørli,Right Winger,30/10/1995 (30),€450k,1995,450.0,58,58,60,40
+Norway,Eliteserien,Sarpsborg 08 FF,16,Frederik Carstensen,Right Winger,09/04/2002 (24),€350k,2002,350.0,56,67,57,48
+Norway,Eliteserien,Sarpsborg 08 FF,7,Camil Mmaee,Right Winger,21/02/2004 (22),€300k,2004,300.0,54,51,55,27
+Norway,Eliteserien,Sarpsborg 08 FF,11,Daniel Karlsbakk,Centre-Forward,07/04/2003 (23),€4.50m,2003,4500.0,72,65,60,66

@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),1,Lucas Bruera,Goalkeeper,19/10/1997 (28),€900k,1997,900.0,62,52,48,64
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),43,Agustín Lastra,Goalkeeper,02/01/2001 (25),€200k,2001,200.0,52,27,45,48
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),12,Francisco Gualtieri,Goalkeeper,17/03/2003 (23),-,2003,121.0,49,39,43,29
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),29,Agustín Quiroga,Centre-Back,06/04/2002 (24),€300k,2002,300.0,55,47,51,47
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),6,Juan Antonini,Centre-Back,04/03/1999 (27),€250k,1999,250.0,54,32,40,49
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),31,Matías Valenti,Centre-Back,03/09/2002 (24),€200k,2002,200.0,52,45,41,60
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),2,Gonzalo Maffini,Centre-Back,17/01/1993 (33),€150k,1993,150.0,51,34,39,55
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),30,Sergio Ojeda,Centre-Back,04/01/1992 (34),€50k,1992,50.0,45,35,24,44
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),3,Lucas Baños,Centre-Back,09/05/2005 (21),-,2005,130.0,49,34,36,59
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),28,Facundo Cobos,Left-Back,19/02/1993 (33),€150k,1993,150.0,51,44,45,36
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),23,Fernando Rodríguez,Left-Back,05/10/2000 (25),€75k,2000,75.0,46,40,44,27
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),14,Gonzalo González,Right-Back,15/04/2003 (23),€325k,2003,325.0,55,57,52,40
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),4,Valentín Fenoglio,Right-Back,26/09/2003 (22),€200k,2003,200.0,52,48,43,34
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),45,Raúl Lozano,Right-Back,02/09/1997 (29),€200k,1997,200.0,53,57,39,30
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),21,Matías Ruiz Díaz,Right-Back,09/09/1996 (30),€175k,1996,175.0,52,47,45,39
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),8,Siro Rosané,Defensive Midfield,07/06/2000 (26),€600k,2000,600.0,59,50,61,59
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),5,Alejandro Cabrera,Defensive Midfield,30/09/1992 (33),€250k,1992,250.0,55,33,53,56
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),13,Francisco Romero,Central Midfield,08/03/1999 (27),€350k,1999,350.0,56,59,59,51
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),19,Nicolás Talpone,Right Midfield,09/04/1996 (30),€275k,1996,275.0,55,45,45,50
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),17,Gabriel Alanís,Left Midfield,16/03/1994 (32),€350k,1994,350.0,57,62,55,41
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),10,Tomás González,Attacking Midfield,01/11/1998 (27),€450k,1998,450.0,58,52,58,43
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),40,Francesco Lo Celso,Attacking Midfield,05/03/2000 (26),€25k,2000,25.0,40,31,40,35
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),22,Mauro Valiente,Left Winger,26/01/2000 (26),€175k,2000,175.0,52,51,42,32
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),77,Ibrahim Hesar,Left Winger,15/11/1993 (32),€100k,1993,100.0,49,60,43,39
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),99,Juan Chala,Right Winger,04/03/2004 (22),€300k,2004,300.0,54,55,51,35
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),27,Juan Garro,Right Winger,24/11/1992 (33),€100k,1992,100.0,49,40,36,46
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),32,Mateo Bajamich,Centre-Forward,03/08/1999 (27),€600k,1999,600.0,59,45,52,71
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),11,Martín Garnerone,Centre-Forward,28/09/1998 (27),€350k,1998,350.0,56,39,53,50
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),7,Lucas González,Centre-Forward,27/07/1997 (29),€200k,1997,200.0,53,41,59,47
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),16,Yeison Moreno,Centre-Forward,08/04/1997 (29),€200k,1997,200.0,53,42,50,57
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),9,Javier Ferreira,Centre-Forward,15/02/1992 (34),€50k,1992,50.0,45,43,47,58
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),-,Mauro Molina,Centre-Forward,29/07/1999 (27),€25k,1999,25.0,40,36,27,39
+Argentina,Torneo Clausura,AA Estudiantes (Río Cuarto),50,Ramón Ábila,Centre-Forward,14/10/1989 (36),€25k,1989,25.0,41,32,25,37

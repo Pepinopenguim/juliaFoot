@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,Cesena FC,33,Jonathan Klinsmann,Goalkeeper,08/04/1997 (29),€2.50m,1997,2500.0,69,42,60,67
+Italy,Serie B,Cesena FC,1,Alessandro Siano,Goalkeeper,28/04/2001 (25),€250k,2001,250.0,54,32,48,53
+Italy,Serie B,Cesena FC,90,Tommaso Mazzi,Goalkeeper,27/05/2009 (17),€200k,2009,200.0,50,38,57,46
+Italy,Serie B,Cesena FC,39,Niccolò Fontana,Goalkeeper,15/10/2007 (18),€100k,2007,100.0,46,34,46,47
+Italy,Serie B,Cesena FC,40,Luca Ferretti,Goalkeeper,23/12/2003 (22),€50k,2003,50.0,44,40,41,41
+Italy,Serie B,Cesena FC,6,Mihajlo Ilić,Centre-Back,04/06/2003 (23),€2.00m,2003,2000.0,67,49,57,61
+Italy,Serie B,Cesena FC,15,Andrea Ciofi,Centre-Back,28/06/1999 (27),€1.70m,1999,1700.0,66,53,57,70
+Italy,Serie B,Cesena FC,24,Massimiliano Mangraviti,Centre-Back,24/01/1998 (28),€1.20m,1998,1200.0,64,56,51,70
+Italy,Serie B,Cesena FC,4,Jacopo Gelli,Centre-Back,11/05/2001 (25),€750k,2001,750.0,61,47,43,57
+Italy,Serie B,Cesena FC,2,Mark Natta,Centre-Back,28/11/2002 (23),€600k,2002,600.0,59,50,40,66
+Italy,Serie B,Cesena FC,26,Matteo Piacentini,Centre-Back,20/04/1999 (27),€250k,1999,250.0,54,35,49,43
+Italy,Serie B,Cesena FC,7,Gianluca Frabotta,Left-Back,24/06/1999 (27),€1.50m,1999,1500.0,66,61,56,55
+Italy,Serie B,Cesena FC,3,Antonio David,Left-Back,08/01/2004 (22),€275k,2004,275.0,54,60,41,51
+Italy,Serie B,Cesena FC,23,Vittorio Magni,Right-Back,01/06/2006 (20),€750k,2006,750.0,59,62,51,49
+Italy,Serie B,Cesena FC,32,Emil Bohinen,Defensive Midfield,12/03/1999 (27),€1.00m,1999,1000.0,63,52,53,63
+Italy,Serie B,Cesena FC,18,Matteo Guidi,Defensive Midfield,03/07/2003 (23),€300k,2003,300.0,55,47,50,46
+Italy,Serie B,Cesena FC,10,Riccardo Pagano,Central Midfield,28/11/2004 (21),€1.80m,2004,1800.0,66,59,78,57
+Italy,Serie B,Cesena FC,8,Matteo Francesconi,Central Midfield,11/02/2004 (22),€1.40m,2004,1400.0,64,60,62,63
+Italy,Serie B,Cesena FC,27,Marco Dalla Vecchia,Central Midfield,13/02/2005 (21),€500k,2005,500.0,57,52,67,46
+Italy,Serie B,Cesena FC,25,Dimitri Bisoli,Central Midfield,25/03/1994 (32),€400k,1994,400.0,57,43,60,52
+Italy,Serie B,Cesena FC,5,Luca Schirone,Central Midfield,24/02/2003 (23),€300k,2003,300.0,55,45,53,44
+Italy,Serie B,Cesena FC,20,Matteo Casadei,Central Midfield,16/02/2009 (17),€150k,2009,150.0,48,41,38,42
+Italy,Serie B,Cesena FC,76,Enea Casadei,Central Midfield,03/02/2008 (18),€100k,2008,100.0,46,39,37,36
+Italy,Serie B,Cesena FC,43,Filippo Bertaccini,Attacking Midfield,04/03/2007 (19),€300k,2007,300.0,53,38,54,41
+Italy,Serie B,Cesena FC,11,Maat Daniel Caprini,Left Winger,11/02/2006 (20),€1.80m,2006,1800.0,65,65,70,59
+Italy,Serie B,Cesena FC,80,Antonio Fiori,Left Winger,21/02/2003 (23),€1.50m,2003,1500.0,65,69,68,43
+Italy,Serie B,Cesena FC,16,Luca D'Andrea,Right Winger,06/09/2004 (22),€500k,2004,500.0,57,57,54,39
+Italy,Serie B,Cesena FC,14,Xavello Druiventak,Right Winger,03/05/2004 (22),€200k,2004,200.0,52,45,49,48
+Italy,Serie B,Cesena FC,9,Cristian Shpendi,Centre-Forward,19/05/2003 (23),€4.50m,2003,4500.0,72,64,66,87
+Italy,Serie B,Cesena FC,91,Alessandro Debenedetti,Centre-Forward,23/09/2003 (22),€700k,2003,700.0,60,66,53,52

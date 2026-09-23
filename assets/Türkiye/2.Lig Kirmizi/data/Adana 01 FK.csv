@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,2.Lig Kirmizi,Adana 01 FK,29,Taha Demirtaş,Goalkeeper,15/05/1994 (32),€25k,1994,25.0,40,17,46,35
+Türkiye,2.Lig Kirmizi,Adana 01 FK,-,Furkan Yardım,Goalkeeper,23/02/2000 (26),-,2000,121.0,49,28,53,48
+Türkiye,2.Lig Kirmizi,Adana 01 FK,1,Engin Can Biterge,Goalkeeper,22/01/2007 (19),-,2007,93.0,46,28,26,40
+Türkiye,2.Lig Kirmizi,Adana 01 FK,15,Mir Tuğra Bilgici,Goalkeeper,07/02/2008 (18),-,2008,100.0,46,25,34,51
+Türkiye,2.Lig Kirmizi,Adana 01 FK,4,Batuhan Özduran,Centre-Back,16/07/1999 (27),€50k,1999,50.0,44,33,38,46
+Türkiye,2.Lig Kirmizi,Adana 01 FK,55,Yusuf Abdioğlu,Centre-Back,14/10/1989 (36),€25k,1989,25.0,41,34,32,49
+Türkiye,2.Lig Kirmizi,Adana 01 FK,41,Talha Özler,Centre-Back,02/01/2000 (26),-,2000,60.0,45,32,45,42
+Türkiye,2.Lig Kirmizi,Adana 01 FK,44,Erdem Erdogan,Centre-Back,18/04/2001 (25),-,2001,118.0,49,39,33,48
+Türkiye,2.Lig Kirmizi,Adana 01 FK,94,Doğukan Tuzcu,Left-Back,14/09/2005 (21),€150k,2005,150.0,49,44,37,36
+Türkiye,2.Lig Kirmizi,Adana 01 FK,3,Erkan Sasa,Left-Back,01/04/2003 (23),-,2003,109.0,48,39,41,34
+Türkiye,2.Lig Kirmizi,Adana 01 FK,27,Emre Sağlık,Right-Back,14/09/1997 (29),€75k,1997,75.0,47,45,45,41
+Türkiye,2.Lig Kirmizi,Adana 01 FK,22,Ali Akçay,Right-Back,19/10/2006 (19),-,2006,94.0,46,48,38,40
+Türkiye,2.Lig Kirmizi,Adana 01 FK,17,Atamer Bilgin,Defensive Midfield,10/01/2001 (25),€150k,2001,150.0,50,43,48,53
+Türkiye,2.Lig Kirmizi,Adana 01 FK,-,Furkan Ünverdi,Defensive Midfield,01/01/2008 (18),€10k,2008,10.0,33,19,35,31
+Türkiye,2.Lig Kirmizi,Adana 01 FK,-,Berat Hakverdi,Midfielder,16/08/2008 (18),-,2008,109.0,46,42,41,36
+Türkiye,2.Lig Kirmizi,Adana 01 FK,6,Ege Araç,Defensive Midfield,28/02/2007 (19),-,2007,59.0,43,42,39,42
+Türkiye,2.Lig Kirmizi,Adana 01 FK,5,Emre Keleşoğlu,Central Midfield,10/10/1996 (29),€150k,1996,150.0,51,56,50,38
+Türkiye,2.Lig Kirmizi,Adana 01 FK,8,Mesut Can Tunalı,Central Midfield,08/07/2001 (25),€150k,2001,150.0,50,37,47,38
+Türkiye,2.Lig Kirmizi,Adana 01 FK,10,Hakan Demir,Central Midfield,08/05/1998 (28),-,1998,64.0,46,47,54,35
+Türkiye,2.Lig Kirmizi,Adana 01 FK,18,Siraçhan Nas,Attacking Midfield,20/06/2002 (24),€150k,2002,150.0,50,40,40,45
+Türkiye,2.Lig Kirmizi,Adana 01 FK,42,Mehmet Ali Büyüksayar,Left Winger,08/05/2004 (22),€75k,2004,75.0,46,50,47,41
+Türkiye,2.Lig Kirmizi,Adana 01 FK,7,Burak Yeşilay,Left Winger,28/05/2001 (25),€25k,2001,25.0,40,49,31,36
+Türkiye,2.Lig Kirmizi,Adana 01 FK,77,Samed Kaya,Right Winger,10/09/1995 (31),€125k,1995,125.0,50,48,49,41
+Türkiye,2.Lig Kirmizi,Adana 01 FK,11,Melih İnan,Right Winger,15/02/1999 (27),€100k,1999,100.0,48,53,53,43
+Türkiye,2.Lig Kirmizi,Adana 01 FK,24,Mikail Arslan,Right Winger,24/12/2000 (25),€100k,2000,100.0,48,51,47,36
+Türkiye,2.Lig Kirmizi,Adana 01 FK,35,Tuna Sezen,Centre-Forward,22/10/2005 (20),€75k,2005,75.0,45,33,39,47
+Türkiye,2.Lig Kirmizi,Adana 01 FK,97,Ali Demirel,Centre-Forward,02/01/2003 (23),€75k,2003,75.0,46,30,45,43
+Türkiye,2.Lig Kirmizi,Adana 01 FK,9,İshak Kurt,Centre-Forward,01/01/1993 (33),-,1993,63.0,46,36,41,42

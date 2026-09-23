@@ -1,0 +1,40 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Torneo DIMAYOR I,Real Santander,-,Kevin Chacón,Goalkeeper,15/12/2002 (23),€50k,2002,50.0,44,26,32,50
+Colombia,Torneo DIMAYOR I,Real Santander,12,Juan Lazaro,Goalkeeper,09/11/2006 (19),€10k,2006,10.0,34,37,28,39
+Colombia,Torneo DIMAYOR I,Real Santander,24,Luis Rangel,Defender,(-),€100k,False,100.0,49,39,33,49
+Colombia,Torneo DIMAYOR I,Real Santander,2,Juan Pérez,Defender,13/09/2002 (24),€50k,2002,50.0,44,36,33,45
+Colombia,Torneo DIMAYOR I,Real Santander,16,Jordi Hernández,Defender,13/04/2006 (20),€25k,2006,25.0,39,23,38,46
+Colombia,Torneo DIMAYOR I,Real Santander,-,José Torres,Defender,18/09/2007 (19),-,2007,89.0,45,36,35,43
+Colombia,Torneo DIMAYOR I,Real Santander,3,Camilo Durán,Centre-Back,11/12/2004 (21),€150k,2004,150.0,50,35,29,49
+Colombia,Torneo DIMAYOR I,Real Santander,-,Luyz Caicedo,Centre-Back,23/01/2004 (22),€50k,2004,50.0,43,39,37,49
+Colombia,Torneo DIMAYOR I,Real Santander,34,Jhon Villamizar,Centre-Back,24/08/2005 (21),€25k,2005,25.0,39,27,25,43
+Colombia,Torneo DIMAYOR I,Real Santander,-,Juan Holguín,Left-Back,04/01/2005 (21),-,2005,88.0,46,43,37,39
+Colombia,Torneo DIMAYOR I,Real Santander,14,Juan García,Right-Back,18/05/2005 (21),€100k,2005,100.0,47,47,43,37
+Colombia,Torneo DIMAYOR I,Real Santander,23,Brandon Moreno,Right-Back,20/10/2005 (20),€50k,2005,50.0,43,45,45,36
+Colombia,Torneo DIMAYOR I,Real Santander,-,Pedro Rodríguez,Right-Back,29/06/2005 (21),-,2005,67.0,45,49,39,41
+Colombia,Torneo DIMAYOR I,Real Santander,6,Duván Ruiz,Midfielder,14/05/2003 (23),€50k,2003,50.0,44,44,40,34
+Colombia,Torneo DIMAYOR I,Real Santander,26,Breiner Román,Defensive Midfield,07/01/2004 (22),€25k,2004,25.0,39,36,31,42
+Colombia,Torneo DIMAYOR I,Real Santander,-,Jorge Carrasco,Midfielder,(-),€10k,False,10.0,36,27,35,39
+Colombia,Torneo DIMAYOR I,Real Santander,-,Efraín Chacón,Midfielder,27/07/2002 (24),-,2002,63.0,45,39,49,34
+Colombia,Torneo DIMAYOR I,Real Santander,21,Wilmer Bustamante,Midfielder,(-),-,False,45.0,45,40,49,39
+Colombia,Torneo DIMAYOR I,Real Santander,30,Jorge Pérez,Central Midfield,03/10/2006 (19),€100k,2006,100.0,47,33,41,42
+Colombia,Torneo DIMAYOR I,Real Santander,-,Faiber Mendoza,Central Midfield,25/04/2001 (25),€50k,2001,50.0,44,43,47,45
+Colombia,Torneo DIMAYOR I,Real Santander,-,Allan Rodríguez,Central Midfield,18/03/2004 (22),€25k,2004,25.0,39,35,39,34
+Colombia,Torneo DIMAYOR I,Real Santander,-,Santiago Jiménez,Central Midfield,25/05/2004 (22),€10k,2004,10.0,34,25,38,29
+Colombia,Torneo DIMAYOR I,Real Santander,8,Junior Garcia,Attacking Midfield,01/09/2004 (22),€100k,2004,100.0,47,31,48,36
+Colombia,Torneo DIMAYOR I,Real Santander,20,Harlem Salas,Left Winger,13/01/2000 (26),€100k,2000,100.0,48,49,44,40
+Colombia,Torneo DIMAYOR I,Real Santander,-,Jorlan Liñan,Left Winger,05/05/2000 (26),€10k,2000,10.0,35,27,27,30
+Colombia,Torneo DIMAYOR I,Real Santander,28,Samuel Acuña,Left Winger,28/08/2006 (20),€10k,2006,10.0,34,36,28,25
+Colombia,Torneo DIMAYOR I,Real Santander,31,Rafael Tapia,Right Winger,04/04/2000 (26),€100k,2000,100.0,48,48,42,33
+Colombia,Torneo DIMAYOR I,Real Santander,15,Juan Ararat,Right Winger,20/01/2003 (23),€50k,2003,50.0,44,37,43,29
+Colombia,Torneo DIMAYOR I,Real Santander,19,Santiago Ahumada,Right Winger,11/01/2004 (22),€50k,2004,50.0,43,45,43,34
+Colombia,Torneo DIMAYOR I,Real Santander,-,José Ascanio,Right Winger,13/05/2000 (26),€25k,2000,25.0,40,33,37,29
+Colombia,Torneo DIMAYOR I,Real Santander,-,Jhon Darwin Flor,Right Winger,04/09/2004 (22),€10k,2004,10.0,34,28,40,27
+Colombia,Torneo DIMAYOR I,Real Santander,277,Juan Guillen,Striker,16/01/2006 (20),€150k,2006,150.0,49,45,47,40
+Colombia,Torneo DIMAYOR I,Real Santander,9,Santiago Rey,Centre-Forward,10/09/2004 (22),€100k,2004,100.0,47,35,41,43
+Colombia,Torneo DIMAYOR I,Real Santander,11,Michell Díaz,Striker,19/12/2004 (21),€100k,2004,100.0,47,43,35,46
+Colombia,Torneo DIMAYOR I,Real Santander,7,Juan David Rueda,Centre-Forward,07/02/2001 (25),€50k,2001,50.0,44,34,39,40
+Colombia,Torneo DIMAYOR I,Real Santander,25,Alex Segura,Centre-Forward,10/04/2003 (23),€50k,2003,50.0,44,33,34,41
+Colombia,Torneo DIMAYOR I,Real Santander,-,Yeison Castillo,Striker,29/05/2006 (20),€25k,2006,25.0,39,37,25,38
+Colombia,Torneo DIMAYOR I,Real Santander,-,Juan Delgado,Centre-Forward,08/01/2006 (20),-,2006,64.0,44,24,40,46
+Colombia,Torneo DIMAYOR I,Real Santander,-,Daniel Misatt,Striker,19/03/2006 (20),-,2006,57.0,43,42,33,41

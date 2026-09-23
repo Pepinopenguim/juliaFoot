@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Switzerland,Super League,FC St. Gallen 1879,1,Lawrence Ati Zigi,Goalkeeper,29/11/1996 (29),€1.50m,1996,1500.0,66,42,62,61
+Switzerland,Super League,FC St. Gallen 1879,25,Lukas Watkowiak,Goalkeeper,06/03/1996 (30),€300k,1996,300.0,55,38,33,53
+Switzerland,Super League,FC St. Gallen 1879,35,Bela Dumrath,Goalkeeper,18/11/2003 (22),€100k,2003,100.0,48,44,46,55
+Switzerland,Super League,FC St. Gallen 1879,81,Yannick Bujard,Goalkeeper,20/10/2003 (22),-,2003,70.0,46,29,30,49
+Switzerland,Super League,FC St. Gallen 1879,2,Cyrill May,Centre-Back,06/02/2007 (19),€3.50m,2007,3500.0,69,48,50,64
+Switzerland,Super League,FC St. Gallen 1879,4,Jozo Stanic,Centre-Back,06/04/1999 (27),€2.00m,1999,2000.0,67,50,51,65
+Switzerland,Super League,FC St. Gallen 1879,26,Tom Gaal,Centre-Back,03/03/2001 (25),€1.80m,2001,1800.0,67,50,45,72
+Switzerland,Super League,FC St. Gallen 1879,36,Chima Okoroji,Centre-Back,19/04/1997 (29),€1.00m,1997,1000.0,63,43,48,61
+Switzerland,Super League,FC St. Gallen 1879,3,Colin Kleine-Bekel,Centre-Back,24/01/2003 (23),€800k,2003,800.0,61,57,41,53
+Switzerland,Super League,FC St. Gallen 1879,74,Joel Ruiz,Centre-Back,20/10/2006 (19),€800k,2006,800.0,60,46,53,63
+Switzerland,Super League,FC St. Gallen 1879,5,Stephan Ambrosius,Centre-Back,18/12/1998 (27),€600k,1998,600.0,60,39,43,64
+Switzerland,Super League,FC St. Gallen 1879,71,Pascal Büttiker,Centre-Back,07/03/2006 (20),-,2006,105.0,47,37,42,48
+Switzerland,Super League,FC St. Gallen 1879,28,Hugo Vandermersch,Right-Back,05/05/1999 (27),€1.20m,1999,1200.0,64,61,55,52
+Switzerland,Super League,FC St. Gallen 1879,6,Behar Neziri,Defensive Midfield,06/01/2003 (23),€1.20m,2003,1200.0,64,59,60,60
+Switzerland,Super League,FC St. Gallen 1879,23,Betim Fazliji,Defensive Midfield,25/04/1999 (27),€200k,1999,200.0,52,42,48,52
+Switzerland,Super League,FC St. Gallen 1879,20,Leon Frokaj,Central Midfield,23/04/2005 (21),€1.00m,2005,1000.0,62,43,58,50
+Switzerland,Super League,FC St. Gallen 1879,16,Lukas Görtler,Central Midfield,15/06/1994 (32),€900k,1994,900.0,63,59,64,59
+Switzerland,Super League,FC St. Gallen 1879,64,Mihailo Stevanovic,Central Midfield,04/01/2002 (24),€800k,2002,800.0,61,58,55,60
+Switzerland,Super League,FC St. Gallen 1879,7,Christian Witzig,Left Midfield,09/01/2001 (25),€3.00m,2001,3000.0,70,75,62,52
+Switzerland,Super League,FC St. Gallen 1879,11,Carlo Boukhalfa,Attacking Midfield,03/05/1999 (27),€3.00m,1999,3000.0,70,62,64,60
+Switzerland,Super League,FC St. Gallen 1879,63,Corsin Konietzke,Attacking Midfield,21/06/2006 (20),€1.20m,2006,1200.0,62,55,63,49
+Switzerland,Super League,FC St. Gallen 1879,10,Lukas Daschner,Attacking Midfield,01/10/1998 (27),€1.00m,1998,1000.0,63,59,69,50
+Switzerland,Super League,FC St. Gallen 1879,8,Nino Weibel,Attacking Midfield,11/04/2007 (19),€300k,2007,300.0,53,48,46,38
+Switzerland,Super League,FC St. Gallen 1879,27,Kevin Csoboth,Left Winger,20/06/2000 (26),€300k,2000,300.0,55,50,43,38
+Switzerland,Super League,FC St. Gallen 1879,47,Enoch Owusu,Right Winger,08/01/2005 (21),€800k,2005,800.0,60,63,62,54
+Switzerland,Super League,FC St. Gallen 1879,21,Malamine Efekele,Right Winger,19/07/2004 (22),€500k,2004,500.0,57,61,54,46
+Switzerland,Super League,FC St. Gallen 1879,14,Aliou Baldé,Centre-Forward,12/12/2002 (23),€2.50m,2002,2500.0,69,50,59,77
+Switzerland,Super League,FC St. Gallen 1879,31,Diego Besio,Centre-Forward,23/06/2006 (20),€1.50m,2006,1500.0,64,54,53,72
+Switzerland,Super League,FC St. Gallen 1879,9,Andrin Hunziker,Centre-Forward,21/02/2003 (23),€1.20m,2003,1200.0,64,56,58,58
+Switzerland,Super League,FC St. Gallen 1879,70,Nevio Scherrer,Centre-Forward,08/04/2008 (18),€1.00m,2008,1000.0,60,46,49,54

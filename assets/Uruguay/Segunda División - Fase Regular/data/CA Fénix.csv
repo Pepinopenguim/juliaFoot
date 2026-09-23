@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Segunda División - Fase Regular,CA Fénix,33,Nahuel Suárez,Goalkeeper,02/06/2000 (26),€325k,2000,325.0,55,31,42,49
+Uruguay,Segunda División - Fase Regular,CA Fénix,12,Ernesto Hernández,Goalkeeper,26/07/1985 (41),€10k,1985,10.0,36,33,30,42
+Uruguay,Segunda División - Fase Regular,CA Fénix,77,Santiago Rodríguez,Goalkeeper,21/03/2001 (25),-,2001,95.0,48,31,46,48
+Uruguay,Segunda División - Fase Regular,CA Fénix,13,Guillermo Pereira,Centre-Back,03/07/2002 (24),€275k,2002,275.0,54,35,38,53
+Uruguay,Segunda División - Fase Regular,CA Fénix,2,Lautaro Centurión,Centre-Back,31/03/2000 (26),€225k,2000,225.0,53,47,37,55
+Uruguay,Segunda División - Fase Regular,CA Fénix,6,Guido Segalerba,Centre-Back,20/01/1999 (27),-,1999,114.0,49,33,45,56
+Uruguay,Segunda División - Fase Regular,CA Fénix,-,Renzo Galeano,Centre-Back,25/08/2005 (21),-,2005,93.0,47,39,36,45
+Uruguay,Segunda División - Fase Regular,CA Fénix,14,Fabián Píriz,Left-Back,25/01/1998 (28),€150k,1998,150.0,51,49,42,42
+Uruguay,Segunda División - Fase Regular,CA Fénix,20,Jorge González,Left-Back,26/06/1992 (34),€25k,1992,25.0,41,47,38,22
+Uruguay,Segunda División - Fase Regular,CA Fénix,25,Augusto Gallo,Left-Back,05/10/2000 (25),€10k,2000,10.0,35,32,28,33
+Uruguay,Segunda División - Fase Regular,CA Fénix,28,Alan Acevedo,Right-Back,28/01/2002 (24),€150k,2002,150.0,50,54,37,36
+Uruguay,Segunda División - Fase Regular,CA Fénix,22,Alex Silva,Right-Back,15/06/1993 (33),€100k,1993,100.0,49,51,24,48
+Uruguay,Segunda División - Fase Regular,CA Fénix,27,Ángel Rodríguez,Defensive Midfield,02/12/1992 (33),€125k,1992,125.0,50,39,51,42
+Uruguay,Segunda División - Fase Regular,CA Fénix,5,Nicolás Prieto,Defensive Midfield,05/09/1992 (34),€50k,1992,50.0,45,38,34,37
+Uruguay,Segunda División - Fase Regular,CA Fénix,31,Enzo Suárez,Defensive Midfield,24/04/2001 (25),€25k,2001,25.0,40,34,41,40
+Uruguay,Segunda División - Fase Regular,CA Fénix,30,Gonzalo Andrada,Central Midfield,04/07/1997 (29),€325k,1997,325.0,56,43,53,45
+Uruguay,Segunda División - Fase Regular,CA Fénix,8,Matías Cabrera,Central Midfield,08/03/2002 (24),€200k,2002,200.0,52,44,42,49
+Uruguay,Segunda División - Fase Regular,CA Fénix,21,Nahuel De Armas,Central Midfield,07/03/2003 (23),€125k,2003,125.0,49,46,54,36
+Uruguay,Segunda División - Fase Regular,CA Fénix,26,Nicholas Negro,Central Midfield,21/12/2008 (17),€25k,2008,25.0,38,27,53,31
+Uruguay,Segunda División - Fase Regular,CA Fénix,44,Esteban González,Right Midfield,26/01/1991 (35),€25k,1991,25.0,41,36,45,24
+Uruguay,Segunda División - Fase Regular,CA Fénix,17,Diego Rosa,Left Midfield,27/08/1998 (28),€150k,1998,150.0,51,47,45,45
+Uruguay,Segunda División - Fase Regular,CA Fénix,40,Fabricio Fernández,Attacking Midfield,09/04/1993 (33),€75k,1993,75.0,47,43,47,40
+Uruguay,Segunda División - Fase Regular,CA Fénix,10,Bryan Olivera,Attacking Midfield,11/03/1994 (32),€50k,1994,50.0,45,39,40,35
+Uruguay,Segunda División - Fase Regular,CA Fénix,32,Lucas Goberville,Attacking Midfield,17/04/2000 (26),€50k,2000,50.0,44,40,40,38
+Uruguay,Segunda División - Fase Regular,CA Fénix,29,Luca Babino,Attacking Midfield,30/08/2005 (21),-,2005,66.0,45,39,43,28
+Uruguay,Segunda División - Fase Regular,CA Fénix,9,Sebastián De Marco,Left Winger,22/01/2002 (24),€200k,2002,200.0,52,52,57,46
+Uruguay,Segunda División - Fase Regular,CA Fénix,19,Sebastián Guerrero,Centre-Forward,23/09/2000 (26),€200k,2000,200.0,52,45,41,48
+Uruguay,Segunda División - Fase Regular,CA Fénix,23,Valentin Luciani,Centre-Forward,30/11/2004 (21),€200k,2004,200.0,52,43,53,53
+Uruguay,Segunda División - Fase Regular,CA Fénix,7,Diago Fernández,Centre-Forward,25/12/2005 (20),€150k,2005,150.0,49,45,41,57
+Uruguay,Segunda División - Fase Regular,CA Fénix,18,Jeremías Silveira,Centre-Forward,20/07/2003 (23),€100k,2003,100.0,48,46,43,58
+Uruguay,Segunda División - Fase Regular,CA Fénix,11,Gastón Colmán,Centre-Forward,04/04/1989 (37),€10k,1989,10.0,36,32,47,35
+Uruguay,Segunda División - Fase Regular,CA Fénix,15,Sebastián Ribas,Centre-Forward,11/03/1988 (38),€10k,1988,10.0,36,34,34,34

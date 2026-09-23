@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,93,Jandrei,Goalkeeper,01/03/1993 (33),€200k,1993,200.0,53,34,40,46
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,12,Pedro Rocha,Goalkeeper,01/06/1998 (28),-,1998,75.0,47,33,37,50
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,21,Ruan Carneiro,Goalkeeper,28/03/1990 (36),-,1990,57.0,46,30,38,44
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,31,Zé Henrique,Goalkeeper,23/10/2004 (21),-,2004,123.0,49,35,46,49
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,4,Messias,Centre-Back,03/11/1994 (31),€500k,1994,500.0,59,46,44,62
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,34,Rodrigo Sam,Centre-Back,24/07/1995 (31),€350k,1995,350.0,56,50,47,61
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,47,Marcos Paulo,Centre-Back,18/01/2003 (23),€300k,2003,300.0,55,42,40,60
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,97,Gabriel Pinheiro,Centre-Back,19/04/1997 (29),€250k,1997,250.0,54,43,44,54
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,3,Titi,Centre-Back,12/03/1988 (38),€50k,1988,50.0,45,36,35,48
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,30,Patryck,Left-Back,18/01/2003 (23),€1.20m,2003,1200.0,64,74,51,51
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,6,Wadson,Left-Back,02/09/2000 (26),€200k,2000,200.0,52,47,43,39
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,16,Diogo Barbosa,Left-Back,17/08/1992 (34),€200k,1992,200.0,53,45,48,41
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,28,Alan Ruschel,Left-Back,23/08/1989 (37),€75k,1989,75.0,47,47,51,38
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,22,Nathan,Right-Back,05/09/2001 (25),€1.20m,2001,1200.0,64,66,58,57
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,2,Raí Ramos,Right-Back,06/05/1994 (32),€300k,1994,300.0,56,54,59,57
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,13,Aderlan,Right-Back,18/08/1990 (36),€100k,1990,100.0,49,54,42,39
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,8,Lucas Mineiro,Defensive Midfield,24/02/1996 (30),€900k,1996,900.0,62,48,61,51
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,29,Gabriel Pires,Defensive Midfield,18/09/1993 (33),€400k,1993,400.0,57,53,54,54
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,5,Luan Martins,Defensive Midfield,20/10/1998 (27),€250k,1998,250.0,54,40,35,43
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,26,Iba Ly,Defensive Midfield,22/01/2003 (23),€250k,2003,250.0,53,51,48,50
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,88,Davi Góes,Defensive Midfield,22/06/2005 (21),€250k,2005,250.0,53,39,48,50
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,44,Mandaca,Central Midfield,02/10/2001 (24),€2.20m,2001,2200.0,68,66,71,63
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,7,Pablo Roberto,Central Midfield,14/11/1999 (26),€600k,1999,600.0,59,53,60,49
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,75,Raí,Attacking Midfield,21/04/2002 (24),€700k,2002,700.0,60,50,62,54
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,27,Ray Breno,Attacking Midfield,31/08/2004 (22),-,2004,78.0,46,35,53,31
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,10,Marcos Paulo,Left Winger,01/02/2001 (25),€550k,2001,550.0,59,70,50,43
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,20,Allanzinho,Left Winger,04/04/2000 (26),€400k,2000,400.0,57,57,57,39
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,11,Fábio Lima,Left Winger,22/12/1996 (29),€300k,1996,300.0,55,63,44,44
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,17,Manuel Castro,Right Winger,27/09/1995 (30),€1.00m,1995,1000.0,63,63,62,49
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,70,Juan Christian,Right Winger,10/03/2001 (25),€600k,2001,600.0,59,57,54,52
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,-,Ari Moura,Right Winger,31/07/1996 (30),€500k,1996,500.0,59,59,59,49
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,72,Lucas Alves,Second Striker,21/04/2002 (24),-,2002,103.0,48,45,49,40
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,25,Alisson Safira,Centre-Forward,17/03/1995 (31),€750k,1995,750.0,61,48,52,58
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,18,Luis Amarilla,Centre-Forward,25/08/1995 (31),€500k,1995,500.0,59,41,38,68
+Brazil,Campeonato Brasileiro Série B,Esporte Clube Juventude,9,Alan Kardec,Centre-Forward,12/01/1989 (37),€100k,1989,100.0,49,40,50,46

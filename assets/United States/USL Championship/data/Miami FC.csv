@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,USL Championship,Miami FC,1,Eloy Room,Goalkeeper,06/02/1989 (37),€150k,1989,150.0,52,37,46,50
+United States,USL Championship,Miami FC,31,Felipe Rodriguez,Goalkeeper,14/05/2004 (22),-,2004,95.0,47,37,39,50
+United States,USL Championship,Miami FC,41,Julian Rodriguez,Goalkeeper,16/01/2005 (21),-,2005,100.0,47,36,34,56
+United States,USL Championship,Miami FC,2,Harwan Al-Zubaidi,Centre-Back,15/10/1999 (26),€275k,1999,275.0,54,44,36,58
+United States,USL Championship,Miami FC,13,Daltyn Knutson,Centre-Back,01/03/1997 (29),€200k,1997,200.0,53,38,52,53
+United States,USL Championship,Miami FC,4,Angelo Calfo,Centre-Back,04/11/1998 (27),€150k,1998,150.0,51,38,42,48
+United States,USL Championship,Miami FC,6,Tulu,Centre-Back,09/04/1997 (29),€100k,1997,100.0,48,39,41,49
+United States,USL Championship,Miami FC,21,Alessandro Milesi,Left-Back,21/12/1999 (26),€350k,1999,350.0,56,47,48,43
+United States,USL Championship,Miami FC,47,Massimo Mlekus,Left-Back,11/01/2007 (19),-,2007,50.0,42,41,42,39
+United States,USL Championship,Miami FC,14,Arthur Rogers,Right-Back,26/09/1996 (29),€200k,1996,200.0,53,50,49,56
+United States,USL Championship,Miami FC,39,Santiago García,Right-Back,02/08/2006 (20),€200k,2006,200.0,51,57,45,49
+United States,USL Championship,Miami FC,12,Bachir Ndiaye,Defensive Midfield,27/01/1999 (27),€175k,1999,175.0,52,37,44,60
+United States,USL Championship,Miami FC,23,Tommy Musto,Defensive Midfield,10/11/2003 (22),€125k,2003,125.0,49,43,52,46
+United States,USL Championship,Miami FC,5,Riyon Tori,Defensive Midfield,25/09/2001 (24),€75k,2001,75.0,46,32,40,48
+United States,USL Championship,Miami FC,18,Mame Diallo,Midfielder,05/12/2007 (18),-,2007,52.0,42,41,39,29
+United States,USL Championship,Miami FC,46,Justin White,Defensive Midfield,09/06/2008 (18),-,2008,59.0,43,34,37,35
+United States,USL Championship,Miami FC,8,Matías Romero,Central Midfield,01/02/1996 (30),€175k,1996,175.0,52,49,47,45
+United States,USL Championship,Miami FC,16,Gerald Díaz,Central Midfield,29/03/1999 (27),€75k,1999,75.0,46,38,44,41
+United States,USL Championship,Miami FC,17,Jonathan Levin,Central Midfield,06/05/1993 (33),€25k,1993,25.0,41,44,40,34
+United States,USL Championship,Miami FC,24,Denilson Milanés,Central Midfield,16/12/2002 (23),-,2002,72.0,46,36,48,42
+United States,USL Championship,Miami FC,7,Mason Tunbridge,Attacking Midfield,27/12/2000 (25),€200k,2000,200.0,52,48,54,37
+United States,USL Championship,Miami FC,9,Joel Soñora,Attacking Midfield,15/09/1996 (30),€125k,1996,125.0,50,39,47,46
+United States,USL Championship,Miami FC,22,Rodrigo Da Costa,Attacking Midfield,20/12/1993 (32),€125k,1993,125.0,50,41,59,42
+United States,USL Championship,Miami FC,26,Arney Rocha,Left Winger,22/09/2003 (23),€450k,2003,450.0,57,60,58,58
+United States,USL Championship,Miami FC,37,Diego Mello,Right Winger,09/01/2007 (19),-,2007,98.0,46,58,54,35
+United States,USL Championship,Miami FC,27,Mathieu Ndongo,Centre-Forward,20/01/2007 (19),€75k,2007,75.0,44,42,25,45
+United States,USL Championship,Miami FC,34,Tomas Castro Celdran,Striker,28/02/2007 (19),-,2007,71.0,44,31,31,44
+United States,USL Championship,Miami FC,45,Daniel Betancourt,Striker,01/04/2008 (18),-,2008,121.0,47,43,51,44

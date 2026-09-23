@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Premier League,Crystal Palace,1,Dean Henderson,Goalkeeper,12/03/1997 (29),€28.00m,1997,28000.0,86,60,68,91
+England,Premier League,Crystal Palace,44,Walter Benítez,Goalkeeper,19/01/1993 (33),€4.00m,1993,4000.0,73,50,56,68
+England,Premier League,Crystal Palace,31,Remi Matthews,Goalkeeper,10/02/1994 (32),€200k,1994,200.0,53,29,50,56
+England,Premier League,Crystal Palace,21,Honest Ahanor,Centre-Back,23/02/2008 (18),€30.00m,2008,30000.0,83,69,69,90
+England,Premier League,Crystal Palace,6,Jaydee Canvot,Centre-Back,29/07/2006 (20),€28.00m,2006,28000.0,84,71,61,76
+England,Premier League,Crystal Palace,26,Chris Richards,Centre-Back,28/03/2000 (26),€28.00m,2000,28000.0,86,68,67,93
+England,Premier League,Crystal Palace,4,Chadi Riad,Centre-Back,17/06/2003 (23),€20.00m,2003,20000.0,83,66,70,90
+England,Premier League,Crystal Palace,5,Axel Disasi,Centre-Back,11/03/1998 (28),€15.00m,1998,15000.0,81,61,69,81
+England,Premier League,Crystal Palace,17,Takehiro Tomiyasu,Centre-Back,05/11/1998 (27),€5.00m,1998,5000.0,74,57,69,89
+England,Premier League,Crystal Palace,3,Tyrick Mitchell,Left-Back,01/09/1999 (27),€25.00m,1999,25000.0,85,82,72,72
+England,Premier League,Crystal Palace,33,Ben Chilwell,Left-Back,21/12/1996 (29),€10.00m,1996,10000.0,79,84,66,62
+England,Premier League,Crystal Palace,30,Óscar Mingueza,Right-Back,13/05/1999 (27),€18.00m,1999,18000.0,83,84,63,65
+England,Premier League,Crystal Palace,20,Adam Wharton,Defensive Midfield,06/02/2004 (22),€70.00m,2004,70000.0,91,74,76,82
+England,Premier League,Crystal Palace,28,Cheick Doucouré,Defensive Midfield,08/01/2000 (26),€10.00m,2000,10000.0,78,62,69,75
+England,Premier League,Crystal Palace,8,Jefferson Lerma,Defensive Midfield,25/10/1994 (31),€6.00m,1994,6000.0,75,59,68,79
+England,Premier League,Crystal Palace,23,Quinten Timber,Central Midfield,17/06/2001 (25),€25.00m,2001,25000.0,85,84,81,83
+England,Premier League,Crystal Palace,18,Daichi Kamada,Central Midfield,05/08/1996 (30),€10.00m,1996,10000.0,79,66,80,67
+England,Premier League,Crystal Palace,19,Will Hughes,Central Midfield,17/04/1995 (31),€5.00m,1995,5000.0,74,51,76,63
+England,Premier League,Crystal Palace,25,Anan Khalaili,Right Midfield,03/09/2004 (22),€23.00m,2004,23000.0,83,78,82,63
+England,Premier League,Crystal Palace,10,Yéremy Pino,Left Winger,20/10/2002 (23),€30.00m,2002,30000.0,86,93,88,60
+England,Premier League,Crystal Palace,11,Dwight McNeil,Left Winger,22/11/1999 (26),€18.00m,1999,18000.0,83,95,80,80
+England,Premier League,Crystal Palace,7,Ismaïla Sarr,Right Winger,25/02/1998 (28),€45.00m,1998,45000.0,89,99,85,72
+England,Premier League,Crystal Palace,29,Evann Guessand,Right Winger,01/07/2001 (25),€25.00m,2001,25000.0,85,75,79,73
+England,Premier League,Crystal Palace,24,Darío Osorio,Right Winger,24/01/2004 (22),€15.00m,2004,15000.0,80,80,85,57
+England,Premier League,Crystal Palace,12,Zavier Gozo,Right Winger,22/03/2007 (19),€6.00m,2007,6000.0,73,66,63,61
+England,Premier League,Crystal Palace,22,Jørgen Strand Larsen,Centre-Forward,06/02/2000 (26),€40.00m,2000,40000.0,88,70,75,86
+England,Premier League,Crystal Palace,14,Jean-Philippe Mateta,Centre-Forward,28/06/1997 (29),€30.00m,1997,30000.0,86,72,76,81
+England,Premier League,Crystal Palace,9,Eddie Nketiah,Centre-Forward,30/05/1999 (27),€10.00m,1999,10000.0,78,60,63,87

@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Bundesliga,SC Paderborn 07,15,Nahuel Noll,Goalkeeper,17/03/2003 (23),€2.00m,2003,2000.0,67,47,61,63
+Germany,Bundesliga,SC Paderborn 07,1,Markus Schubert,Goalkeeper,12/06/1998 (28),€500k,1998,500.0,58,43,55,52
+Germany,Bundesliga,SC Paderborn 07,31,Florian Pruhs,Goalkeeper,06/02/2006 (20),€150k,2006,150.0,49,36,46,43
+Germany,Bundesliga,SC Paderborn 07,22,Mattes Hansen,Centre-Back,15/05/2004 (22),€2.50m,2004,2500.0,68,44,59,59
+Germany,Bundesliga,SC Paderborn 07,25,Tjark Scheller,Centre-Back,12/01/2002 (24),€2.50m,2002,2500.0,69,55,50,62
+Germany,Bundesliga,SC Paderborn 07,20,Felix Götze,Centre-Back,11/02/1998 (28),€2.00m,1998,2000.0,68,62,51,70
+Germany,Bundesliga,SC Paderborn 07,21,Jano ter Horst,Centre-Back,19/06/2002 (24),€1.20m,2002,1200.0,64,42,45,70
+Germany,Bundesliga,SC Paderborn 07,33,Marcel Hoffmeier,Centre-Back,15/07/1999 (27),€1.00m,1999,1000.0,63,40,45,63
+Germany,Bundesliga,SC Paderborn 07,3,Jonah Sticker,Centre-Back,08/05/2004 (22),€750k,2004,750.0,60,47,51,64
+Germany,Bundesliga,SC Paderborn 07,4,Nyamekye Awortwie-Grant,Centre-Back,07/08/2000 (26),€400k,2000,400.0,57,51,40,60
+Germany,Bundesliga,SC Paderborn 07,-,Tristan Zobel,Centre-Back,04/10/2003 (22),€225k,2003,225.0,53,46,39,65
+Germany,Bundesliga,SC Paderborn 07,5,Santiago Castañeda,Defensive Midfield,13/11/2004 (21),€5.00m,2004,5000.0,73,55,60,70
+Germany,Bundesliga,SC Paderborn 07,6,Tom Baack,Defensive Midfield,13/03/1999 (27),€600k,1999,600.0,59,48,60,46
+Germany,Bundesliga,SC Paderborn 07,28,Laurin Ulrich,Central Midfield,31/01/2005 (21),€3.50m,2005,3500.0,70,65,74,56
+Germany,Bundesliga,SC Paderborn 07,26,Sebastian Klaas,Central Midfield,30/06/1998 (28),€900k,1998,900.0,62,46,67,59
+Germany,Bundesliga,SC Paderborn 07,8,Luka Duric,Central Midfield,18/06/2003 (23),€800k,2003,800.0,61,54,62,39
+Germany,Bundesliga,SC Paderborn 07,44,Timur Gayret,Central Midfield,08/08/1998 (28),€450k,1998,450.0,58,45,52,50
+Germany,Bundesliga,SC Paderborn 07,17,Laurin Curda,Right Midfield,30/10/2001 (24),€3.00m,2001,3000.0,70,67,72,56
+Germany,Bundesliga,SC Paderborn 07,2,Ruben Müller,Right Midfield,24/08/2005 (21),€1.00m,2005,1000.0,62,66,53,44
+Germany,Bundesliga,SC Paderborn 07,29,Clemens Lippmann,Right Midfield,29/06/2006 (20),€400k,2006,400.0,55,53,53,43
+Germany,Bundesliga,SC Paderborn 07,23,Raphael Obermair,Left Midfield,01/04/1996 (30),€1.20m,1996,1200.0,64,49,64,48
+Germany,Bundesliga,SC Paderborn 07,24,Niklas Mohr,Left Midfield,23/07/2004 (22),€500k,2004,500.0,57,48,52,51
+Germany,Bundesliga,SC Paderborn 07,38,Deniz Zeitler,Left Winger,13/12/2006 (19),€4.00m,2006,4000.0,70,66,69,50
+Germany,Bundesliga,SC Paderborn 07,40,Gabriel Vidovic,Left Winger,01/12/2003 (22),€3.00m,2003,3000.0,70,73,72,48
+Germany,Bundesliga,SC Paderborn 07,7,Oliver Batista Meier,Left Winger,16/02/2001 (25),€1.50m,2001,1500.0,65,63,65,50
+Germany,Bundesliga,SC Paderborn 07,19,Albert Millgramm,Left Winger,12/11/2004 (21),€150k,2004,150.0,50,44,46,40
+Germany,Bundesliga,SC Paderborn 07,9,Rayan Philippe,Right Winger,23/10/2000 (25),€4.00m,2000,4000.0,72,71,67,47
+Germany,Bundesliga,SC Paderborn 07,11,Sven Michel,Right Winger,15/07/1990 (36),€300k,1990,300.0,56,57,46,43
+Germany,Bundesliga,SC Paderborn 07,18,Marvin Pieringer,Centre-Forward,04/10/1999 (26),€3.00m,1999,3000.0,70,54,69,69
+Germany,Bundesliga,SC Paderborn 07,30,Stefano Marino,Centre-Forward,12/03/2004 (22),€1.00m,2004,1000.0,62,49,62,64
+Germany,Bundesliga,SC Paderborn 07,27,Steffen Tigges,Centre-Forward,31/07/1998 (28),€700k,1998,700.0,61,60,60,47
+Germany,Bundesliga,SC Paderborn 07,32,Lasse Eickel,Centre-Forward,28/02/2008 (18),€150k,2008,150.0,48,40,42,56

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,FC Leningradets,1,Egor Smirnov,Goalkeeper,21/02/2002 (24),€225k,2002,225.0,53,40,38,43
+Russia,1.Division,FC Leningradets,96,Aleksey Kuznetsov,Goalkeeper,20/08/1996 (30),€200k,1996,200.0,53,34,41,58
+Russia,1.Division,FC Leningradets,3,Erving Botaka,Centre-Back,05/10/1998 (27),€450k,1998,450.0,58,39,56,53
+Russia,1.Division,FC Leningradets,44,Nikita Kalugin,Centre-Back,12/03/1998 (28),€350k,1998,350.0,56,39,42,62
+Russia,1.Division,FC Leningradets,4,Roman Kudryavtsev,Centre-Back,04/02/2004 (22),€225k,2004,225.0,52,42,54,54
+Russia,1.Division,FC Leningradets,37,Kirill Isaev,Centre-Back,02/04/2005 (21),€200k,2005,200.0,51,40,53,48
+Russia,1.Division,FC Leningradets,19,Artur Maksetsov,Left-Back,19/04/2004 (22),€100k,2004,100.0,47,45,34,50
+Russia,1.Division,FC Leningradets,78,Gennadiy Kiselev,Right-Back,03/01/1999 (27),€300k,1999,300.0,55,56,45,47
+Russia,1.Division,FC Leningradets,2,Sergey Nikolaev,Right-Back,16/02/2003 (23),€250k,2003,250.0,53,41,36,37
+Russia,1.Division,FC Leningradets,31,Ivan Orlyanskiy,Right-Back,05/05/2006 (20),-,2006,116.0,47,56,36,38
+Russia,1.Division,FC Leningradets,6,Daniil Rodin,Defensive Midfield,07/12/2002 (23),€300k,2002,300.0,55,47,56,48
+Russia,1.Division,FC Leningradets,10,Eldiyar Zarypbekov,Defensive Midfield,14/09/2001 (25),€300k,2001,300.0,55,39,48,56
+Russia,1.Division,FC Leningradets,5,Kirill Morozov,Defensive Midfield,11/04/1995 (31),€150k,1995,150.0,51,41,48,45
+Russia,1.Division,FC Leningradets,52,Ilya Petukhov,Defensive Midfield,08/01/2001 (25),-,2001,86.0,47,47,45,45
+Russia,1.Division,FC Leningradets,99,Danila Emeljanov,Central Midfield,23/01/2000 (26),€300k,2000,300.0,55,51,65,48
+Russia,1.Division,FC Leningradets,21,Anatoliy Makarov,Central Midfield,10/04/1996 (30),€150k,1996,150.0,51,49,44,38
+Russia,1.Division,FC Leningradets,14,Olivier Kenfack,Left Winger,04/04/2005 (21),€225k,2005,225.0,52,48,54,45
+Russia,1.Division,FC Leningradets,83,Ivan Petrov,Left Winger,03/07/2006 (20),-,2006,115.0,47,54,52,39
+Russia,1.Division,FC Leningradets,32,Artem Kulishev,Right Winger,26/08/1993 (33),€150k,1993,150.0,51,63,42,41
+Russia,1.Division,FC Leningradets,11,Dmitriy Yakovlev,Second Striker,11/03/2005 (21),€175k,2005,175.0,50,32,53,27
+Russia,1.Division,FC Leningradets,77,Maksim Bachinskiy,Centre-Forward,02/02/2000 (26),€275k,2000,275.0,54,53,41,52
+Russia,1.Division,FC Leningradets,7,Dmitriy Nikitin,Centre-Forward,31/10/2006 (19),€200k,2006,200.0,51,48,43,52
+Russia,1.Division,FC Leningradets,23,Ilya Stefanovich,Centre-Forward,23/06/1996 (30),€200k,1996,200.0,53,49,54,62
+Russia,1.Division,FC Leningradets,9,Matvey Pershin,Centre-Forward,08/07/2003 (23),€150k,2003,150.0,50,46,34,48

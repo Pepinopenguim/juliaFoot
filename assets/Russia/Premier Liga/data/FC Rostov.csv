@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,Premier Liga,FC Rostov,1,Rustam Yatimov,Goalkeeper,13/07/1998 (28),€2.00m,1998,2000.0,68,53,63,65
+Russia,Premier Liga,FC Rostov,84,Artem Petrov,Goalkeeper,24/02/2008 (18),€250k,2008,250.0,51,37,39,55
+Russia,Premier Liga,FC Rostov,34,Daniil Golikov,Goalkeeper,24/03/2004 (22),€175k,2004,175.0,51,39,36,47
+Russia,Premier Liga,FC Rostov,4,Viktor Melekhin,Centre-Back,16/12/2003 (22),€3.00m,2003,3000.0,70,54,60,67
+Russia,Premier Liga,FC Rostov,3,Oumar Sako,Centre-Back,04/05/1996 (30),€2.50m,1996,2500.0,69,56,52,74
+Russia,Premier Liga,FC Rostov,27,Danila Prokhin,Centre-Back,24/05/2001 (25),€1.00m,2001,1000.0,63,54,53,57
+Russia,Premier Liga,FC Rostov,22,David Semenchuk,Centre-Back,22/10/2004 (21),€900k,2004,900.0,61,46,44,58
+Russia,Premier Liga,FC Rostov,78,Dmitriy Chistyakov,Centre-Back,13/01/1994 (32),€750k,1994,750.0,61,43,57,43
+Russia,Premier Liga,FC Rostov,40,Ygor Nogueira,Centre-Back,27/03/1995 (31),€650k,1995,650.0,60,35,48,61
+Russia,Premier Liga,FC Rostov,67,German Ignatov,Centre-Back,11/08/2005 (21),€600k,2005,600.0,58,32,43,53
+Russia,Premier Liga,FC Rostov,59,Nikita Babakin,Centre-Back,05/01/2006 (20),€150k,2006,150.0,49,39,43,56
+Russia,Premier Liga,FC Rostov,26,Daniil Khlusevich,Right-Back,26/02/2001 (25),€2.00m,2001,2000.0,67,60,56,55
+Russia,Premier Liga,FC Rostov,87,Andrey Langovich,Right-Back,28/05/2003 (23),€1.50m,2003,1500.0,65,72,60,53
+Russia,Premier Liga,FC Rostov,16,Maksim Mukhin,Defensive Midfield,04/11/2001 (24),€1.20m,2001,1200.0,64,45,48,65
+Russia,Premier Liga,FC Rostov,8,Aleksey Mironov,Central Midfield,01/01/2000 (26),€1.80m,2000,1800.0,67,40,71,53
+Russia,Premier Liga,FC Rostov,21,Daniil Shantaliy,Central Midfield,25/05/2004 (22),€750k,2004,750.0,60,53,62,57
+Russia,Premier Liga,FC Rostov,5,Yaroslav Mikhailov,Central Midfield,28/04/2003 (23),€700k,2003,700.0,60,47,67,61
+Russia,Premier Liga,FC Rostov,57,Ilya Zhbanov,Left Midfield,25/07/2004 (22),€250k,2004,250.0,53,51,42,35
+Russia,Premier Liga,FC Rostov,18,Konstantin Kuchaev,Attacking Midfield,18/03/1998 (28),€2.00m,1998,2000.0,68,50,68,50
+Russia,Premier Liga,FC Rostov,10,Ivan Komarov,Attacking Midfield,15/04/2003 (23),€1.50m,2003,1500.0,65,59,74,54
+Russia,Premier Liga,FC Rostov,6,Olakunle Olusegun,Left Winger,23/04/2002 (24),€2.50m,2002,2500.0,69,62,80,57
+Russia,Premier Liga,FC Rostov,73,Imran Aznaurov,Left Winger,23/08/2004 (22),€350k,2004,350.0,55,54,56,44
+Russia,Premier Liga,FC Rostov,11,Ibraheem Mahfus Ajasa,Left Winger,26/11/2005 (20),€150k,2005,150.0,49,66,52,39
+Russia,Premier Liga,FC Rostov,13,Denis Titov,Left Winger,06/11/2006 (19),€100k,2006,100.0,47,52,43,27
+Russia,Premier Liga,FC Rostov,7,Ronaldo,Right Winger,07/12/2000 (25),€3.50m,2000,3500.0,71,76,66,57
+Russia,Premier Liga,FC Rostov,80,Karim Madrakhimov,Right Winger,20/05/2008 (18),€250k,2008,250.0,51,47,43,38
+Russia,Premier Liga,FC Rostov,99,Timur Suleymanov,Centre-Forward,17/03/2000 (26),€1.50m,2000,1500.0,65,48,66,58
+Russia,Premier Liga,FC Rostov,91,Anton Shamonin,Centre-Forward,28/03/2005 (21),€350k,2005,350.0,55,46,45,55

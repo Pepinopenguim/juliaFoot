@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,81,Luka Lijeskic,Goalkeeper,23/02/2005 (21),€600k,2005,600.0,58,46,47,54
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,1,Muhamed Sahinovic,Goalkeeper,30/09/2003 (22),€300k,2003,300.0,55,30,38,61
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,93,Strahinja Aleksic,Goalkeeper,09/06/2008 (18),-,2008,118.0,47,33,29,51
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,4,Nikola Milicic,Centre-Back,04/07/2004 (22),€500k,2004,500.0,57,54,41,56
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,5,Nikola Marjanovic,Centre-Back,16/04/1998 (28),€400k,1998,400.0,57,32,44,58
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,6,Hasan Hilu,Centre-Back,25/11/1999 (26),€300k,1999,300.0,55,32,45,52
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,14,Slobodan Simovic,Centre-Back,22/05/1989 (37),€50k,1989,50.0,45,28,35,48
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,25,Thomas Ude,Centre-Back,30/10/2006 (19),€50k,2006,50.0,42,35,36,44
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,33,Mateja Dukic,Left-Back,13/10/2001 (24),€150k,2001,150.0,50,38,35,48
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,3,Nemanja Miletic,Left-Back,26/07/1991 (35),€100k,1991,100.0,49,48,54,47
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,-,Aleksa Celic,Left-Back,16/04/2004 (22),-,2004,64.0,45,49,40,41
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,24,Dimitrije Nikolic,Right-Back,10/02/2007 (19),€100k,2007,100.0,46,42,40,40
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,2,Mohamed Mezghrani,Right-Back,02/06/1994 (32),€75k,1994,75.0,47,40,42,40
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,28,Semir Alic,Defensive Midfield,27/03/2004 (22),€800k,2004,800.0,61,44,59,60
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,27,Milos Ristic,Defensive Midfield,06/04/1995 (31),€300k,1995,300.0,55,46,44,51
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,80,Jovan Ilic,Defensive Midfield,30/01/2000 (26),€300k,2000,300.0,55,46,49,50
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,35,Nemanja Glavcic,Central Midfield,19/02/1997 (29),€550k,1997,550.0,59,55,61,41
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,16,Vanja Tomic,Central Midfield,15/07/2005 (21),€150k,2005,150.0,49,42,49,42
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,77,Issa Bah,Left Winger,05/07/2002 (24),€600k,2002,600.0,59,58,63,49
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,99,Asmir Suljic,Left Winger,11/09/1991 (35),€50k,1991,50.0,45,44,32,33
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,7,Bojica Nikcevic,Right Winger,04/02/2000 (26),€800k,2000,800.0,61,58,59,41
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,19,David Buchta,Right Winger,27/06/1999 (27),€600k,1999,600.0,59,68,60,56
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,11,Ilija Babic,Right Winger,03/08/2002 (24),€500k,2002,500.0,58,58,57,47
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,70,Jovan Zivkovic,Right Winger,23/05/2006 (20),€400k,2006,400.0,55,55,59,40
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,8,Mico Kuzmanovic,Right Winger,18/03/1996 (30),€300k,1996,300.0,55,48,58,54
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,10,Mohamed Cissé,Right Winger,26/04/2001 (25),€300k,2001,300.0,55,46,57,43
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,29,António Gomes,Right Winger,29/08/2000 (26),€150k,2000,150.0,51,46,49,42
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,41,Aleksa Jelic,Right Winger,22/04/2007 (19),€50k,2007,50.0,42,52,41,36
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,9,Uros Sremcevic,Centre-Forward,24/04/2006 (20),€700k,2006,700.0,59,49,51,63
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,26,Aleksa Marusic,Centre-Forward,08/06/1999 (27),€300k,1999,300.0,55,51,46,48
+Serbia,Super liga Srbije,FK Radnicki 1923 Kragujevac,40,Srdjan Borovina,Centre-Forward,26/02/2007 (19),-,2007,67.0,44,32,40,45

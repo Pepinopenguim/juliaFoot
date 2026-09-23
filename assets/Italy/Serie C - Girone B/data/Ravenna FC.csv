@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone B,Ravenna FC,22,Giacomo Venturi,Goalkeeper,02/01/1992 (34),€275k,1992,275.0,55,32,39,63
+Italy,Serie C - Girone B,Ravenna FC,1,Tommaso Ciardi,Goalkeeper,01/02/2006 (20),€75k,2006,75.0,45,33,37,50
+Italy,Serie C - Girone B,Ravenna FC,12,Tommaso Stagni,Goalkeeper,06/04/2007 (19),€10k,2007,10.0,33,26,23,27
+Italy,Serie C - Girone B,Ravenna FC,24,Giovanni Zaro,Centre-Back,12/05/1994 (32),€500k,1994,500.0,59,41,56,50
+Italy,Serie C - Girone B,Ravenna FC,21,Adriano Esposito,Centre-Back,28/07/1999 (27),€300k,1999,300.0,55,35,45,54
+Italy,Serie C - Girone B,Ravenna FC,5,Matteo Solini,Centre-Back,09/03/1993 (33),€225k,1993,225.0,54,39,39,56
+Italy,Serie C - Girone B,Ravenna FC,44,Alessandro Bianconi,Centre-Back,20/01/1999 (27),€150k,1999,150.0,51,35,32,55
+Italy,Serie C - Girone B,Ravenna FC,14,Cristiano Bani,Left-Back,14/01/1999 (27),€500k,1999,500.0,58,52,57,54
+Italy,Serie C - Girone B,Ravenna FC,2,Giulio Donati,Right-Back,05/02/1990 (36),€175k,1990,175.0,53,46,39,51
+Italy,Serie C - Girone B,Ravenna FC,17,Lorenzo Lonardi,Defensive Midfield,10/02/1999 (27),€300k,1999,300.0,55,50,56,57
+Italy,Serie C - Girone B,Ravenna FC,16,Joshua Tenkorang,Central Midfield,26/05/2000 (26),€400k,2000,400.0,57,49,59,58
+Italy,Serie C - Girone B,Ravenna FC,97,Edoardo Duca,Central Midfield,03/05/1997 (29),€300k,1997,300.0,55,48,56,49
+Italy,Serie C - Girone B,Ravenna FC,4,Vinicius,Central Midfield,23/09/2002 (23),€250k,2002,250.0,54,49,65,54
+Italy,Serie C - Girone B,Ravenna FC,6,Carlo Ilari,Central Midfield,12/12/1991 (34),€75k,1991,75.0,47,49,49,32
+Italy,Serie C - Girone B,Ravenna FC,20,Giacomo Calandrini,Central Midfield,13/02/2005 (21),€50k,2005,50.0,43,42,45,37
+Italy,Serie C - Girone B,Ravenna FC,77,Lorenzo Da Pozzo,Right Midfield,23/09/2004 (21),€150k,2004,150.0,50,49,52,43
+Italy,Serie C - Girone B,Ravenna FC,3,Luca Falbo,Left Midfield,21/02/2000 (26),€200k,2000,200.0,52,54,59,50
+Italy,Serie C - Girone B,Ravenna FC,8,Daniele Casiraghi,Attacking Midfield,10/03/1993 (33),€600k,1993,600.0,60,48,63,48
+Italy,Serie C - Girone B,Ravenna FC,19,Nicolas Viola,Attacking Midfield,12/10/1989 (36),€300k,1989,300.0,56,39,61,34
+Italy,Serie C - Girone B,Ravenna FC,30,Marcelo Orellana,Attacking Midfield,06/06/2001 (25),€200k,2001,200.0,52,47,49,40
+Italy,Serie C - Girone B,Ravenna FC,10,Ronaldinho,Attacking Midfield,21/03/1980 (46),-,1980,86.0,48,37,43,33
+Italy,Serie C - Girone B,Ravenna FC,27,Matteo Maggio,Left Winger,06/01/2002 (24),€550k,2002,550.0,59,58,56,44
+Italy,Serie C - Girone B,Ravenna FC,7,Cristian Spini,Second Striker,22/10/2001 (24),€300k,2001,300.0,55,54,57,55
+Italy,Serie C - Girone B,Ravenna FC,9,Simone Rabbi,Centre-Forward,30/10/2001 (24),€450k,2001,450.0,57,54,48,57
+Italy,Serie C - Girone B,Ravenna FC,11,Edoardo Soleri,Centre-Forward,19/10/1997 (28),€300k,1997,300.0,55,49,53,55
+Italy,Serie C - Girone B,Ravenna FC,23,Manuel Fischnaller,Centre-Forward,20/07/1991 (35),€275k,1991,275.0,55,41,49,45
+Italy,Serie C - Girone B,Ravenna FC,-,Abdel Zagrè,Centre-Forward,09/03/2004 (22),€100k,2004,100.0,47,39,44,40

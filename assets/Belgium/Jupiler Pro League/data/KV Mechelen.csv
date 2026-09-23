@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belgium,Jupiler Pro League,KV Mechelen,13,Nacho Miras,Goalkeeper,19/07/1997 (29),€3.50m,1997,3500.0,71,41,59,69
+Belgium,Jupiler Pro League,KV Mechelen,1,Ortwin De Wolf,Goalkeeper,23/04/1997 (29),€500k,1997,500.0,59,36,54,58
+Belgium,Jupiler Pro League,KV Mechelen,15,Tijn Van Ingelgom,Goalkeeper,05/03/2007 (19),€100k,2007,100.0,46,31,37,38
+Belgium,Jupiler Pro League,KV Mechelen,32,Axel Willockx,Goalkeeper,07/02/2007 (19),€50k,2007,50.0,42,28,37,38
+Belgium,Jupiler Pro League,KV Mechelen,3,José Marsà,Centre-Back,04/03/2002 (24),€3.50m,2002,3500.0,71,56,58,79
+Belgium,Jupiler Pro League,KV Mechelen,33,Tommy St. Jago,Centre-Back,03/01/2000 (26),€2.00m,2000,2000.0,67,42,58,71
+Belgium,Jupiler Pro League,KV Mechelen,2,Luc Marijnissen,Centre-Back,09/01/2003 (23),€1.50m,2003,1500.0,65,43,52,63
+Belgium,Jupiler Pro League,KV Mechelen,4,Gora Diouf,Centre-Back,20/09/2003 (23),€1.50m,2003,1500.0,65,51,53,71
+Belgium,Jupiler Pro League,KV Mechelen,5,Leo Hjelde,Centre-Back,26/08/2003 (23),€1.50m,2003,1500.0,65,45,51,63
+Belgium,Jupiler Pro League,KV Mechelen,44,Mike Eerdhuijzen,Centre-Back,13/07/2000 (26),€1.30m,2000,1300.0,64,45,45,78
+Belgium,Jupiler Pro League,KV Mechelen,18,Ian Struyf,Centre-Back,22/08/2007 (19),€400k,2007,400.0,55,26,34,62
+Belgium,Jupiler Pro League,KV Mechelen,7,Thérence Koudou,Right-Back,13/12/2004 (21),€4.00m,2004,4000.0,71,62,60,48
+Belgium,Jupiler Pro League,KV Mechelen,20,Kobe Corbanie,Right-Back,10/05/2005 (21),€700k,2005,700.0,59,61,49,36
+Belgium,Jupiler Pro League,KV Mechelen,6,Fredrik Hammar,Defensive Midfield,26/02/2001 (25),€3.00m,2001,3000.0,70,54,63,65
+Belgium,Jupiler Pro League,KV Mechelen,43,Ryan Teague,Defensive Midfield,24/01/2002 (24),€600k,2002,600.0,59,42,56,62
+Belgium,Jupiler Pro League,KV Mechelen,39,Massimo Decoene,Defensive Midfield,11/02/2004 (22),€400k,2004,400.0,56,37,45,56
+Belgium,Jupiler Pro League,KV Mechelen,26,Dennis Praet,Central Midfield,14/05/1994 (32),€1.50m,1994,1500.0,66,54,68,56
+Belgium,Jupiler Pro League,KV Mechelen,8,Dikeni Salifou,Central Midfield,08/06/2003 (23),€1.00m,2003,1000.0,62,62,54,53
+Belgium,Jupiler Pro League,KV Mechelen,40,Amine Ouahabi,Central Midfield,04/07/2008 (18),€100k,2008,100.0,46,42,48,39
+Belgium,Jupiler Pro League,KV Mechelen,30,Marco Decherf,Central Midfield,23/10/2006 (19),€50k,2006,50.0,42,42,42,47
+Belgium,Jupiler Pro League,KV Mechelen,23,Simion Michez,Right Midfield,09/02/2002 (24),€600k,2002,600.0,59,57,52,45
+Belgium,Jupiler Pro League,KV Mechelen,11,Bilal Bafdili,Attacking Midfield,03/08/2004 (22),€1.00m,2004,1000.0,62,52,74,49
+Belgium,Jupiler Pro League,KV Mechelen,10,Maksim Kireev,Attacking Midfield,09/07/2004 (22),€700k,2004,700.0,60,51,62,45
+Belgium,Jupiler Pro League,KV Mechelen,-,Yanis Asghir,Attacking Midfield,05/01/2009 (17),-,2009,106.0,46,33,50,32
+Belgium,Jupiler Pro League,KV Mechelen,49,Mats Van Helden,Attacking Midfield,01/06/2006 (20),-,2006,104.0,47,43,49,32
+Belgium,Jupiler Pro League,KV Mechelen,9,Myron van Brederode,Left Winger,06/07/2003 (23),€4.50m,2003,4500.0,72,73,69,52
+Belgium,Jupiler Pro League,KV Mechelen,17,Cedric Van Meirvenne,Left Winger,18/04/2005 (21),€400k,2005,400.0,56,53,61,42
+Belgium,Jupiler Pro League,KV Mechelen,29,Bill Antonio,Right Winger,03/09/2002 (24),€1.20m,2002,1200.0,64,75,67,53
+Belgium,Jupiler Pro League,KV Mechelen,21,Halil Özdemir,Second Striker,18/08/2005 (21),€400k,2005,400.0,56,51,63,42
+Belgium,Jupiler Pro League,KV Mechelen,28,Bouke Boersma,Centre-Forward,23/06/2005 (21),€2.50m,2005,2500.0,68,52,66,74
+Belgium,Jupiler Pro League,KV Mechelen,27,Keano Vanrafelghem,Centre-Forward,02/08/2003 (23),€1.50m,2003,1500.0,65,58,67,65
+Belgium,Jupiler Pro League,KV Mechelen,14,Benito Raman,Centre-Forward,07/11/1994 (31),€800k,1994,800.0,62,56,57,63
+Belgium,Jupiler Pro League,KV Mechelen,19,Malcolm Lohunanu-Mbasi,Centre-Forward,11/05/2008 (18),€500k,2008,500.0,56,60,49,61
+Belgium,Jupiler Pro League,KV Mechelen,16,Adeshina Ayodele,Centre-Forward,22/06/2006 (20),€300k,2006,300.0,53,37,40,60

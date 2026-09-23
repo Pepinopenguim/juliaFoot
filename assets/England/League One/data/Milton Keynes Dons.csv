@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Milton Keynes Dons,23,Will Dennis,Goalkeeper,10/07/2000 (26),€325k,2000,325.0,55,30,37,51
+England,League One,Milton Keynes Dons,1,Craig MacGillivray,Goalkeeper,12/01/1993 (33),€100k,1993,100.0,49,37,44,52
+England,League One,Milton Keynes Dons,51,Sebastian Stacey,Goalkeeper,19/05/2006 (20),-,2006,72.0,45,38,37,40
+England,League One,Milton Keynes Dons,32,Jack Sanders,Centre-Back,18/03/1999 (27),€600k,1999,600.0,59,45,40,58
+England,League One,Milton Keynes Dons,21,Marvin Ekpiteta,Centre-Back,26/08/1995 (31),€550k,1995,550.0,59,54,51,62
+England,League One,Milton Keynes Dons,5,Charlie Goode,Centre-Back,03/08/1995 (31),€300k,1995,300.0,55,48,50,50
+England,League One,Milton Keynes Dons,35,Curtis Nelson,Centre-Back,21/05/1993 (33),€275k,1993,275.0,55,49,38,56
+England,League One,Milton Keynes Dons,20,Elijah Campbell,Centre-Back,02/08/2004 (22),€250k,2004,250.0,53,52,45,54
+England,League One,Milton Keynes Dons,34,Callum Tripp,Centre-Back,28/08/2006 (20),€50k,2006,50.0,42,35,31,44
+England,League One,Milton Keynes Dons,15,Cohen Bramall,Left-Back,02/04/1996 (30),€350k,1996,350.0,56,56,59,55
+England,League One,Milton Keynes Dons,19,Ryan Barnett,Right-Back,23/09/1999 (26),€700k,1999,700.0,60,64,47,58
+England,League One,Milton Keynes Dons,12,Kane Wilson,Right-Back,11/03/2000 (26),€300k,2000,300.0,55,50,58,46
+England,League One,Milton Keynes Dons,2,Gethin Jones,Right-Back,13/10/1995 (30),€275k,1995,275.0,55,52,44,46
+England,League One,Milton Keynes Dons,24,Ryan Wintle,Defensive Midfield,13/06/1997 (29),€3.00m,1997,3000.0,70,63,64,73
+England,League One,Milton Keynes Dons,4,Dan Barlaser,Defensive Midfield,18/01/1997 (29),€1.20m,1997,1200.0,64,54,56,50
+England,League One,Milton Keynes Dons,26,Ben Wiles,Central Midfield,17/04/1999 (27),€1.80m,1999,1800.0,67,50,73,54
+England,League One,Milton Keynes Dons,22,Ibrahim Fullah,Central Midfield,05/04/2007 (19),€400k,2007,400.0,55,38,62,51
+England,League One,Milton Keynes Dons,28,Jay Matete,Central Midfield,11/02/2001 (25),€250k,2001,250.0,54,46,51,47
+England,League One,Milton Keynes Dons,7,Dan Crowley,Attacking Midfield,03/08/1997 (29),€400k,1997,400.0,57,43,57,54
+England,League One,Milton Keynes Dons,8,Alex Gilbey,Attacking Midfield,09/12/1994 (31),€300k,1994,300.0,56,49,56,47
+England,League One,Milton Keynes Dons,17,Sam Silvera,Left Winger,25/10/2000 (25),€1.50m,2000,1500.0,65,69,63,50
+England,League One,Milton Keynes Dons,11,Nathaniel Méndez-Laing,Right Winger,15/04/1992 (34),€250k,1992,250.0,55,54,47,34
+England,League One,Milton Keynes Dons,9,Sam Nombe,Centre-Forward,22/10/1998 (27),€800k,1998,800.0,61,47,54,65
+England,League One,Milton Keynes Dons,10,Aaron Collins,Centre-Forward,27/05/1997 (29),€700k,1997,700.0,61,52,50,64
+England,League One,Milton Keynes Dons,13,Callum Paterson,Centre-Forward,13/10/1994 (31),€550k,1994,550.0,59,45,50,61
+England,League One,Milton Keynes Dons,29,Rushian Hepburn-Murphy,Centre-Forward,28/08/1998 (28),€350k,1998,350.0,56,53,50,59

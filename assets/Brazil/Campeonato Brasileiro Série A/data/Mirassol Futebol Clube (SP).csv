@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),22,Walter,Goalkeeper,18/11/1987 (38),€150k,1987,150.0,52,40,44,60
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),23,Alex Muralha,Goalkeeper,10/11/1989 (36),€75k,1989,75.0,47,33,48,51
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),1,Georgemy,Goalkeeper,15/08/1995 (31),€50k,1995,50.0,44,27,36,37
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),90,Thomazella,Goalkeeper,15/08/1990 (36),-,1990,86.0,48,32,35,50
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),3,Willian Machado,Centre-Back,13/11/1996 (29),€2.00m,1996,2000.0,68,51,54,63
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),34,João Victor,Centre-Back,02/09/1997 (29),€1.50m,1997,1500.0,66,47,52,71
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),2,Lucas Oliveira,Centre-Back,02/02/1996 (30),€1.00m,1996,1000.0,63,46,41,60
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),44,Gabriel,Centre-Back,18/10/2003 (22),€700k,2003,700.0,60,43,47,55
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),6,Reinaldo,Left-Back,28/09/1989 (36),€350k,1989,350.0,57,50,54,50
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),12,Victor Luís,Left-Back,23/06/1993 (33),€300k,1993,300.0,56,54,49,51
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),32,Igor Formiga,Right-Back,08/01/1999 (27),€2.00m,1999,2000.0,67,64,74,50
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),18,Elias,Right-Back,16/07/1999 (27),€550k,1999,550.0,59,56,53,43
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),20,Daniel Borges,Right-Back,23/03/1993 (33),€300k,1993,300.0,56,51,42,62
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),-,Wesley Santos,Right-Back,06/06/2004 (22),€100k,2004,100.0,47,44,39,41
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),25,Neto Moura,Defensive Midfield,06/08/1996 (30),€2.00m,1996,2000.0,68,61,57,75
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),80,Wallisson,Defensive Midfield,23/09/1997 (29),€900k,1997,900.0,62,46,51,62
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),55,Gustavo Cazonatti,Defensive Midfield,03/07/1996 (30),€450k,1996,450.0,58,39,47,52
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),8,Denilson,Central Midfield,23/03/2001 (25),€2.00m,2001,2000.0,67,65,71,55
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),21,Aldo Filho,Central Midfield,25/07/1998 (28),€1.50m,1998,1500.0,66,51,61,53
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),5,Japa,Central Midfield,02/01/2004 (22),€1.00m,2004,1000.0,62,46,65,50
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),7,Shaylon,Attacking Midfield,27/04/1997 (29),€1.00m,1997,1000.0,63,52,65,42
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),33,Eduardo,Attacking Midfield,17/10/1989 (36),€600k,1989,600.0,60,56,66,48
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),10,Chico Kim,Attacking Midfield,16/05/1991 (35),€150k,1991,150.0,51,41,57,39
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),77,Alesson,Left Winger,16/02/1999 (27),€2.50m,1999,2500.0,69,64,67,53
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),17,Fernandinho,Left Winger,19/07/1997 (29),€600k,1997,600.0,60,55,58,46
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),11,Negueba,Right Winger,03/12/1999 (26),€3.00m,1999,3000.0,70,70,68,56
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),19,Gustavo Silva,Right Winger,07/09/1997 (29),€1.00m,1997,1000.0,63,64,59,45
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),96,Carlos Eduardo,Right Winger,10/10/1996 (29),€500k,1996,500.0,59,59,61,47
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),-,Luiz Filipe,Right Winger,28/05/2001 (25),€100k,2001,100.0,48,56,54,39
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),95,Edson Carioca,Centre-Forward,04/06/1997 (29),€1.50m,1997,1500.0,66,54,59,75
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),9,André Luis,Centre-Forward,09/03/1994 (32),€1.00m,1994,1000.0,63,54,69,75
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),99,Zé Roberto,Centre-Forward,14/09/1993 (33),€400k,1993,400.0,57,50,52,64
+Brazil,Campeonato Brasileiro Série A,Mirassol Futebol Clube (SP),30,Bruno Santos,Centre-Forward,18/11/1996 (29),€200k,1996,200.0,53,39,48,50

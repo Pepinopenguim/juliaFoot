@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,Grimsby Town,31,Christy Pym,Goalkeeper,24/04/1995 (31),€200k,1995,200.0,53,42,42,47
+England,League Two,Grimsby Town,1,Harvey Cartwright,Goalkeeper,09/05/2002 (24),€150k,2002,150.0,50,26,36,47
+England,League Two,Grimsby Town,41,Sebastian Auton,Goalkeeper,17/11/2006 (19),-,2006,130.0,48,39,48,40
+England,League Two,Grimsby Town,2,Maldini Kacurri,Centre-Back,04/10/2005 (20),€450k,2005,450.0,56,44,34,56
+England,League Two,Grimsby Town,5,Harvey Rodgers,Centre-Back,20/10/1996 (29),€350k,1996,350.0,56,42,46,57
+England,League Two,Grimsby Town,17,Cameron McJannet,Centre-Back,06/09/1998 (28),€350k,1998,350.0,56,40,48,59
+England,League Two,Grimsby Town,6,Sam Lavelle,Centre-Back,03/10/1996 (29),€125k,1996,125.0,50,42,38,47
+England,League Two,Grimsby Town,24,Doug Tharme,Centre-Back,17/08/1999 (27),€125k,1999,125.0,50,32,44,50
+England,League Two,Grimsby Town,26,Edon Pruti,Centre-Back,08/04/2002 (24),-,2002,68.0,46,42,38,50
+England,League Two,Grimsby Town,36,Alex Graham,Centre-Back,03/11/2007 (18),-,2007,119.0,47,38,42,42
+England,League Two,Grimsby Town,16,Reece Staunton,Left-Back,10/12/2001 (24),€300k,2001,300.0,55,50,50,52
+England,League Two,Grimsby Town,3,Jayden Sweeney,Left-Back,04/12/2001 (24),€200k,2001,200.0,52,58,38,41
+England,League Two,Grimsby Town,12,Joe Foulkes,Right-Back,23/06/2003 (23),-,2003,77.0,46,47,29,33
+England,League Two,Grimsby Town,15,Géza Dávid Turi,Central Midfield,06/10/2001 (24),€250k,2001,250.0,54,38,46,47
+England,League Two,Grimsby Town,29,Mark Shelton,Central Midfield,12/09/1996 (30),€150k,1996,150.0,51,32,45,47
+England,League Two,Grimsby Town,8,Cian Doyle,Central Midfield,07/01/2005 (21),-,2005,58.0,44,39,36,35
+England,League Two,Grimsby Town,11,Ryley Reynolds,Central Midfield,30/08/2005 (21),-,2005,77.0,45,35,45,40
+England,League Two,Grimsby Town,18,Kristian Catchpole,Central Midfield,15/12/2008 (17),-,2008,124.0,47,39,42,43
+England,League Two,Grimsby Town,28,Finlay Cartwright,Central Midfield,28/02/2007 (19),-,2007,75.0,44,37,48,35
+England,League Two,Grimsby Town,4,Kieran Green,Attacking Midfield,30/06/1997 (29),€350k,1997,350.0,56,49,49,40
+England,League Two,Grimsby Town,7,Jamie Walker,Attacking Midfield,25/06/1993 (33),€125k,1993,125.0,50,48,45,42
+England,League Two,Grimsby Town,30,Charles Vernam,Left Winger,08/10/1996 (29),€150k,1996,150.0,51,47,49,44
+England,League Two,Grimsby Town,14,Justin Amaluzor,Right Winger,17/10/1996 (29),€125k,1996,125.0,50,49,44,40
+England,League Two,Grimsby Town,19,Josh Andrews,Centre-Forward,16/10/2001 (24),€250k,2001,250.0,54,35,51,47
+England,League Two,Grimsby Town,22,Cameron Gardner,Centre-Forward,22/09/2005 (21),€50k,2005,50.0,43,31,39,45
+England,League Two,Grimsby Town,39,Andy Cook,Centre-Forward,18/10/1990 (35),€50k,1990,50.0,45,35,43,49
+England,League Two,Grimsby Town,10,Sonny Finch,Centre-Forward,05/08/2005 (21),-,2005,121.0,48,47,49,55
+England,League Two,Grimsby Town,9,Iwan Morgan,Centre-Forward,29/01/2006 (20),-,2006,85.0,46,35,43,55

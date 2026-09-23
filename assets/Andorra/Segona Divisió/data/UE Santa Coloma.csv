@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Andorra,Segona Divisió,UE Santa Coloma,1,Iván Periáñez,Goalkeeper,25/01/1982 (44),-,1982,41,44,35,45,46
+Andorra,Segona Divisió,UE Santa Coloma,-,Pau Bustos,Goalkeeper,24/12/2005 (20),-,2005,123,48,43,30,51
+Andorra,Segona Divisió,UE Santa Coloma,-,Joan Castells,Defender,(-),-,False,78,48,30,42,52
+Andorra,Segona Divisió,UE Santa Coloma,2,Alex Correia,Defender,(-),-,False,60,46,28,40,43
+Andorra,Segona Divisió,UE Santa Coloma,-,Pedro Muñoz,Centre-Back,09/01/1988 (38),-,1988,52,45,33,44,36
+Andorra,Segona Divisió,UE Santa Coloma,-,Aarón Martínez,Centre-Back,24/05/2000 (26),-,2000,114,49,46,39,54
+Andorra,Segona Divisió,UE Santa Coloma,-,Tobias Nkounkou,Centre-Back,23/11/2000 (25),-,2000,67,46,37,38,46
+Andorra,Segona Divisió,UE Santa Coloma,-,Martì Garcia,Centre-Back,(-),-,False,70,47,36,41,48
+Andorra,Segona Divisió,UE Santa Coloma,15,Pol Cabanes,Centre-Back,25/08/2007 (19),-,2007,93,46,39,37,52
+Andorra,Segona Divisió,UE Santa Coloma,20,Carles Medina,Centre-Back,01/01/1995 (31),-,1995,94,48,36,29,50
+Andorra,Segona Divisió,UE Santa Coloma,-,Andreu da Costa,Left-Back,05/06/1999 (27),-,1999,125,50,45,58,40
+Andorra,Segona Divisió,UE Santa Coloma,-,Martí Campbell,Left-Back,21/03/2006 (20),-,2006,97,46,43,41,34
+Andorra,Segona Divisió,UE Santa Coloma,3,Adrià Pérez,Left-Back,(-),-,False,95,49,50,49,48
+Andorra,Segona Divisió,UE Santa Coloma,6,Nicolás Romero,Midfielder,06/11/1996 (29),-,1996,128,50,57,44,47
+Andorra,Segona Divisió,UE Santa Coloma,12,Ismail Khalifi,Midfielder,14/09/2008 (18),-,2008,74,44,46,38,32
+Andorra,Segona Divisió,UE Santa Coloma,16,Adrià Balbàs,Midfielder,03/09/2007 (19),-,2007,117,47,41,47,38
+Andorra,Segona Divisió,UE Santa Coloma,-,Adrián López,Central Midfield,02/04/2000 (26),-,2000,90,47,48,52,42
+Andorra,Segona Divisió,UE Santa Coloma,8,Álvaro Domingues,Central Midfield,01/07/1999 (27),-,1999,71,46,32,52,35
+Andorra,Segona Divisió,UE Santa Coloma,10,Alex Soares,Central Midfield,07/11/2003 (22),-,2003,104,48,32,38,41
+Andorra,Segona Divisió,UE Santa Coloma,22,Jordi Gomez,Central Midfield,(-),-,False,26,41,36,31,21
+Andorra,Segona Divisió,UE Santa Coloma,-,Gerard Aloy,Right Winger,17/04/1989 (37),-,1989,88,48,42,52,41
+Andorra,Segona Divisió,UE Santa Coloma,18,Adria Figueiredo,Striker,07/01/2007 (19),-,2007,109,47,36,54,44
+Andorra,Segona Divisió,UE Santa Coloma,-,Iker,Centre-Forward,23/01/2003 (23),-,2003,59,45,37,44,36
+Andorra,Segona Divisió,UE Santa Coloma,17,Alvar Riestra,Striker,(-),-,False,56,46,37,47,36
+Andorra,Segona Divisió,UE Santa Coloma,18,Miguel Costa,Centre-Forward,(-),-,False,58,46,30,40,51

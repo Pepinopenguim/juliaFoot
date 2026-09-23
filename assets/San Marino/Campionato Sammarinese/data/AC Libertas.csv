@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+San Marino,Campionato Sammarinese,AC Libertas,1,Alex Foiera,Goalkeeper,09/08/1985 (41),-,1985,65.0,47,32,44,43
+San Marino,Campionato Sammarinese,AC Libertas,95,Moussa Gueye,Goalkeeper,31/12/1995 (30),-,1995,116.0,49,40,44,44
+San Marino,Campionato Sammarinese,AC Libertas,6,Angelo Gregorio,Centre-Back,11/04/1991 (35),€25k,1991,25.0,41,40,36,47
+San Marino,Campionato Sammarinese,AC Libertas,28,Alex De Biagi,Centre-Back,02/01/2000 (26),€25k,2000,25.0,40,29,36,52
+San Marino,Campionato Sammarinese,AC Libertas,27,Kristian Ginobi,Centre-Back,25/09/2006 (19),€10k,2006,10.0,34,20,30,34
+San Marino,Campionato Sammarinese,AC Libertas,19,Andrea Magi,Centre-Back,03/02/2001 (25),-,2001,128.0,50,40,34,57
+San Marino,Campionato Sammarinese,AC Libertas,55,Matteo Lepri,Centre-Back,19/04/1989 (37),-,1989,52.0,45,25,35,53
+San Marino,Campionato Sammarinese,AC Libertas,20,Paolo Vandi,Left-Back,23/09/1994 (31),€75k,1994,75.0,47,42,34,45
+San Marino,Campionato Sammarinese,AC Libertas,21,Luca Tomassoni,Left-Back,21/11/1994 (31),€10k,1994,10.0,35,34,33,26
+San Marino,Campionato Sammarinese,AC Libertas,23,Manuel De Biagi,Right-Back,07/03/2002 (24),€25k,2002,25.0,40,38,38,27
+San Marino,Campionato Sammarinese,AC Libertas,30,Andrea Cristiani,Right-Back,04/07/2001 (25),-,2001,83.0,47,42,53,42
+San Marino,Campionato Sammarinese,AC Libertas,5,Gian Luca Morelli,Defensive Midfield,13/02/1985 (41),€10k,1985,10.0,36,21,32,33
+San Marino,Campionato Sammarinese,AC Libertas,4,Nicola Gori,Defensive Midfield,19/09/1996 (30),-,1996,115.0,49,33,41,42
+San Marino,Campionato Sammarinese,AC Libertas,22,Manuel Socciarelli,Central Midfield,22/12/2001 (24),€25k,2001,25.0,40,31,44,42
+San Marino,Campionato Sammarinese,AC Libertas,45,Moussa Simaha,Central Midfield,27/07/1999 (27),-,1999,120.0,49,37,56,45
+San Marino,Campionato Sammarinese,AC Libertas,8,Luca Guglielmo,Central Midfield,19/10/2007 (18),-,2007,63.0,43,29,40,46
+San Marino,Campionato Sammarinese,AC Libertas,10,Fabio Ramon Tomassini,Left Midfield,05/02/1996 (30),€50k,1996,50.0,44,53,45,36
+San Marino,Campionato Sammarinese,AC Libertas,34,Nicola Greco,Left Midfield,30/06/2000 (26),€25k,2000,25.0,40,33,32,39
+San Marino,Campionato Sammarinese,AC Libertas,7,Daniele Melandri,Second Striker,12/11/1988 (37),-,1988,89.0,49,40,40,34
+San Marino,Campionato Sammarinese,AC Libertas,69,Osagie Osayande,Centre-Forward,08/09/2001 (25),-,2001,120.0,49,47,44,47
+San Marino,Campionato Sammarinese,AC Libertas,87,Alessandro Gabellini,Striker,25/06/2007 (19),-,2007,101.0,46,31,52,48
+San Marino,Campionato Sammarinese,AC Libertas,99,Hamza Hamidou Boureima,Centre-Forward,19/03/2004 (22),-,2004,112.0,48,35,35,53

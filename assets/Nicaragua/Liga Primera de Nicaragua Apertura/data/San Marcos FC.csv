@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,1,Denis Espinoza,Goalkeeper,25/08/1983 (43),-,1983,70.0,47,34,39,53
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,42,Eyner Calero,Goalkeeper,21/02/2010 (16),-,2010,94.0,45,24,36,54
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,14,David Rodríguez,Centre-Back,19/04/2000 (26),€100k,2000,100.0,48,39,40,42
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,3,Hernán Benítez,Centre-Back,(-),-,False,34.0,43,29,35,40
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,5,Erick Velásquez,Centre-Back,(-),-,False,35.0,43,33,30,49
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,15,Wilder Wilson,Centre-Back,01/07/2000 (26),-,2000,104.0,48,45,41,45
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,4,Jhon Quiñónes,Midfielder,25/01/2003 (23),-,2003,112.0,48,45,41,45
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,5,Joarlyn Caldera,Midfielder,15/08/2004 (22),-,2004,116.0,48,37,38,49
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,17,Harrys Rivas,Midfielder,23/09/2003 (23),-,2003,89.0,47,38,43,44
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,18,Eduardo Hernández,Midfielder,07/11/2005 (20),-,2005,130.0,49,52,49,40
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,21,Tyron Acevedo,Midfielder,24/06/2008 (18),-,2008,98.0,46,40,41,38
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,6,Jeremías Hurtado,Central Midfield,17/01/2005 (21),-,2005,94.0,47,44,52,42
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,-,Esteban Molina,Attacking Midfield,(-),-,False,92.0,49,37,49,40
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,8,Erick Alcázar,Attacking Midfield,20/09/1987 (39),-,1987,68.0,47,45,45,50
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,10,Ángel Olier,Attacking Midfield,20/05/2002 (24),-,2002,58.0,45,38,51,41
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,23,Ramón Morales,Attacking Midfield,11/06/2004 (22),-,2004,130.0,49,46,58,31
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,7,Ángel Osorno,Left Winger,19/06/1993 (33),-,1993,126.0,50,53,50,44
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,20,Jurgen Borge,Left Winger,(-),-,False,92.0,49,57,54,26
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,16,Julio Sánchez,Right Winger,05/02/1993 (33),-,1993,87.0,48,50,42,42
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,19,Freddy Ortiz,Right Winger,22/11/2005 (20),-,2005,99.0,47,46,52,38
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,-,Robinson Paterson,Centre-Forward,26/09/2004 (21),-,2004,111.0,48,36,42,53
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,9,Allan Mercado,Striker,22/02/1998 (28),-,1998,78.0,47,34,35,39
+Nicaragua,Liga Primera de Nicaragua Apertura,San Marcos FC,24,Giovani Romero,Striker,(-),-,False,81.0,48,27,50,41

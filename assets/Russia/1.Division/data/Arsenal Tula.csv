@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,Arsenal Tula,18,Mikhail Tsulaya,Goalkeeper,08/02/2005 (21),€500k,2005,500.0,57,41,42,50
+Russia,1.Division,Arsenal Tula,42,Aleksandr Melikhov,Goalkeeper,23/03/1998 (28),€150k,1998,150.0,51,38,50,53
+Russia,1.Division,Arsenal Tula,36,Mikhail Levashov,Goalkeeper,04/10/1991 (34),€50k,1991,50.0,45,25,29,40
+Russia,1.Division,Arsenal Tula,31,Kirill Bolshakov,Centre-Back,31/03/2000 (26),€550k,2000,550.0,59,43,37,70
+Russia,1.Division,Arsenal Tula,24,Kirill Gotsuk,Centre-Back,10/09/1992 (34),€400k,1992,400.0,58,50,48,47
+Russia,1.Division,Arsenal Tula,45,Nikita Karmaev,Centre-Back,17/07/2000 (26),€225k,2000,225.0,53,36,37,56
+Russia,1.Division,Arsenal Tula,82,Aleksandr Alekhin,Centre-Back,30/01/2005 (21),€200k,2005,200.0,51,36,35,57
+Russia,1.Division,Arsenal Tula,5,Yaroslav Krashevskiy,Left-Back,16/03/2004 (22),€250k,2004,250.0,53,60,46,42
+Russia,1.Division,Arsenal Tula,4,Daniil Penchikov,Right-Back,21/03/1998 (28),€400k,1998,400.0,57,51,52,43
+Russia,1.Division,Arsenal Tula,44,Oleg Isaenko,Right-Back,31/01/2000 (26),€250k,2000,250.0,54,58,52,40
+Russia,1.Division,Arsenal Tula,35,Ivan Enin,Defensive Midfield,06/02/1994 (32),€250k,1994,250.0,54,36,56,46
+Russia,1.Division,Arsenal Tula,10,Ilya Zhigulev,Central Midfield,01/02/1996 (30),€500k,1996,500.0,59,55,56,61
+Russia,1.Division,Arsenal Tula,14,Milos Brnovic,Central Midfield,26/04/2000 (26),€300k,2000,300.0,55,49,55,51
+Russia,1.Division,Arsenal Tula,21,Nikita Razdorskikh,Central Midfield,13/01/2000 (26),€300k,2000,300.0,55,47,46,49
+Russia,1.Division,Arsenal Tula,71,Arseniy Efremov,Central Midfield,17/07/2006 (20),€125k,2006,125.0,48,40,51,41
+Russia,1.Division,Arsenal Tula,9,David Davidyan,Right Midfield,14/12/1997 (28),€400k,1997,400.0,57,59,46,37
+Russia,1.Division,Arsenal Tula,77,Daniil Plotnikov,Right Midfield,27/05/2006 (20),€200k,2006,200.0,51,44,40,33
+Russia,1.Division,Arsenal Tula,17,Igor Gorbunov,Left Midfield,20/09/1994 (32),€275k,1994,275.0,55,48,48,46
+Russia,1.Division,Arsenal Tula,8,Daniil Shamkin,Attacking Midfield,22/06/2002 (24),€350k,2002,350.0,56,59,61,49
+Russia,1.Division,Arsenal Tula,25,Artem Biryukov,Attacking Midfield,18/05/2006 (20),€200k,2006,200.0,51,52,57,47
+Russia,1.Division,Arsenal Tula,19,Nikita Glushkov,Left Winger,23/06/1994 (32),€600k,1994,600.0,60,54,58,44
+Russia,1.Division,Arsenal Tula,7,Edarlyn Reyes,Left Winger,30/09/1997 (28),€500k,1997,500.0,59,59,66,54
+Russia,1.Division,Arsenal Tula,22,Georgiy Uridia,Left Winger,06/01/2002 (24),€250k,2002,250.0,54,49,49,36
+Russia,1.Division,Arsenal Tula,11,Rashid Magomedov,Centre-Forward,17/03/1997 (29),€500k,1997,500.0,59,52,49,61
+Russia,1.Division,Arsenal Tula,23,Timur Melekestsev,Centre-Forward,03/07/2001 (25),€400k,2001,400.0,57,44,47,48
+Russia,1.Division,Arsenal Tula,75,Timur Zhamaletdinov,Centre-Forward,21/05/1997 (29),€200k,1997,200.0,53,43,43,56

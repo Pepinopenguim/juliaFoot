@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Eredivisie,Ajax Amsterdam,1,Marc ter Stegen,Goalkeeper,30/04/1992 (34),€3.00m,1992,3000.0,71,53,59,72
+Netherlands,Eredivisie,Ajax Amsterdam,26,Maarten Paes,Goalkeeper,14/05/1998 (28),€2.00m,1998,2000.0,68,46,48,60
+Netherlands,Eredivisie,Ajax Amsterdam,22,Joeri Heerkens,Goalkeeper,08/05/2006 (20),€1.00m,2006,1000.0,61,43,42,60
+Netherlands,Eredivisie,Ajax Amsterdam,15,Youri Baas,Centre-Back,17/03/2003 (23),€20.00m,2003,20000.0,83,64,65,82
+Netherlands,Eredivisie,Ajax Amsterdam,6,Thilo Kehrer,Centre-Back,21/09/1996 (30),€12.00m,1996,12000.0,80,59,63,81
+Netherlands,Eredivisie,Ajax Amsterdam,36,Dies Janse,Centre-Back,17/01/2006 (20),€6.50m,2006,6500.0,74,60,60,76
+Netherlands,Eredivisie,Ajax Amsterdam,30,Aaron Bouwman,Centre-Back,28/08/2007 (19),€3.50m,2007,3500.0,69,56,58,73
+Netherlands,Eredivisie,Ajax Amsterdam,17,Daley Blind,Centre-Back,09/03/1990 (36),€1.20m,1990,1200.0,65,49,44,61
+Netherlands,Eredivisie,Ajax Amsterdam,12,Caio Henrique,Left-Back,31/07/1997 (29),€12.00m,1997,12000.0,80,76,72,67
+Netherlands,Eredivisie,Ajax Amsterdam,5,Owen Wijndal,Left-Back,28/11/1999 (26),€3.00m,1999,3000.0,70,72,60,53
+Netherlands,Eredivisie,Ajax Amsterdam,21,Jofre Torrents,Left-Back,28/01/2007 (19),€1.00m,2007,1000.0,61,65,55,48
+Netherlands,Eredivisie,Ajax Amsterdam,2,Lucas Rosa,Right-Back,03/04/2000 (26),€5.00m,2000,5000.0,74,78,60,59
+Netherlands,Eredivisie,Ajax Amsterdam,3,Anton Gaaei,Right-Back,19/11/2002 (23),€5.00m,2002,5000.0,73,60,61,58
+Netherlands,Eredivisie,Ajax Amsterdam,4,Sofyan Amrabat,Defensive Midfield,21/08/1996 (30),€10.00m,1996,10000.0,79,67,67,66
+Netherlands,Eredivisie,Ajax Amsterdam,28,Yves Bissouma,Defensive Midfield,30/08/1996 (30),€10.00m,1996,10000.0,79,59,78,78
+Netherlands,Eredivisie,Ajax Amsterdam,24,Jorthy Mokio,Defensive Midfield,29/02/2008 (18),€8.00m,2008,8000.0,74,48,61,62
+Netherlands,Eredivisie,Ajax Amsterdam,18,Davy Klaassen,Central Midfield,21/02/1993 (33),€2.00m,1993,2000.0,68,69,69,66
+Netherlands,Eredivisie,Ajax Amsterdam,8,Julian Brandt,Attacking Midfield,02/05/1996 (30),€15.00m,1996,15000.0,82,62,82,66
+Netherlands,Eredivisie,Ajax Amsterdam,10,Oscar Gloukh,Attacking Midfield,01/04/2004 (22),€13.00m,2004,13000.0,79,67,74,58
+Netherlands,Eredivisie,Ajax Amsterdam,43,Rayane Bounida,Attacking Midfield,03/03/2006 (20),€5.00m,2006,5000.0,72,65,76,64
+Netherlands,Eredivisie,Ajax Amsterdam,68,Abdellah Ouazane,Attacking Midfield,15/01/2009 (17),€1.50m,2009,1500.0,63,47,59,35
+Netherlands,Eredivisie,Ajax Amsterdam,7,Simon Adingra,Left Winger,01/01/2002 (24),€22.00m,2002,22000.0,84,98,75,54
+Netherlands,Eredivisie,Ajax Amsterdam,20,Oliver Edvardsen,Left Winger,19/03/1999 (27),€3.00m,1999,3000.0,70,76,59,57
+Netherlands,Eredivisie,Ajax Amsterdam,11,Viktor Tsygankov,Right Winger,15/11/1997 (28),€15.00m,1997,15000.0,82,84,87,63
+Netherlands,Eredivisie,Ajax Amsterdam,23,Steven Berghuis,Right Winger,19/12/1991 (34),€2.00m,1991,2000.0,68,70,70,61
+Netherlands,Eredivisie,Ajax Amsterdam,38,Marcos Leonardo,Centre-Forward,02/05/2003 (23),€20.00m,2003,20000.0,83,76,82,86
+Netherlands,Eredivisie,Ajax Amsterdam,99,Tolu Arokodare,Centre-Forward,23/11/2000 (25),€20.00m,2000,20000.0,83,74,67,82
+Netherlands,Eredivisie,Ajax Amsterdam,9,Kasper Dolberg,Centre-Forward,06/10/1997 (28),€7.00m,1997,7000.0,76,61,63,82

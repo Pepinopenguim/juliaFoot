@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,FAI National League,Mayo FC,-,Mícheál Schlingermann,Goalkeeper,23/06/1991 (35),-,1991,73,47,26,46,43
+Ireland,FAI National League,Mayo FC,1,Matthew Fox,Goalkeeper,10/06/2005 (21),-,2005,119,48,34,41,55
+Ireland,FAI National League,Mayo FC,25,Arran Boyle,Goalkeeper,04/03/2008 (18),-,2008,73,44,35,30,63
+Ireland,FAI National League,Mayo FC,27,Oisin O'Reilly,Centre-Back,27/11/2000 (25),-,2000,71,46,29,47,50
+Ireland,FAI National League,Mayo FC,5,Daire O'Connor,Centre-Back,20/09/2008 (18),-,2008,55,42,21,35,45
+Ireland,FAI National League,Mayo FC,18,Zack Stone,Centre-Back,(-),-,False,63,47,34,39,49
+Ireland,FAI National League,Mayo FC,-,Jason Devaney,Left-Back,28/05/2002 (24),-,2002,71,46,50,36,32
+Ireland,FAI National League,Mayo FC,-,Conor Gorman,Right-Back,08/01/2006 (20),-,2006,107,47,38,51,54
+Ireland,FAI National League,Mayo FC,13,Daniel Lynch,Right-Back,20/03/2007 (19),-,2007,64,43,38,36,30
+Ireland,FAI National League,Mayo FC,6,Noe Baba,Defensive Midfield,08/08/1996 (30),-,1996,108,49,34,40,50
+Ireland,FAI National League,Mayo FC,4,Gary Armstrong,Defensive Midfield,28/01/1996 (30),-,1996,95,48,33,46,37
+Ireland,FAI National League,Mayo FC,22,Padraig Heinz-Ward,Central Midfield,09/11/2008 (17),-,2008,104,46,41,35,37
+Ireland,FAI National League,Mayo FC,23,Guga Kokaia,Central Midfield,26/08/2005 (21),-,2005,98,47,30,44,42
+Ireland,FAI National League,Mayo FC,28,Aidan Coyle,Central Midfield,26/01/1998 (28),-,1998,75,47,46,44,37
+Ireland,FAI National League,Mayo FC,8,Sean McAteer,Attacking Midfield,25/10/2003 (22),-,2003,61,45,46,44,29
+Ireland,FAI National League,Mayo FC,10,James McGrath,Attacking Midfield,30/11/2001 (24),-,2001,121,49,51,44,32
+Ireland,FAI National League,Mayo FC,24,Aron Heaney,Attacking Midfield,19/11/2008 (17),-,2008,68,43,43,42,22
+Ireland,FAI National League,Mayo FC,-,Michael Clifford,Left Winger,01/01/2005 (21),-,2005,78,46,55,40,32
+Ireland,FAI National League,Mayo FC,14,Darragh Forde,Left Winger,03/06/2002 (24),-,2002,107,48,50,57,33
+Ireland,FAI National League,Mayo FC,15,Daviti Tsikarishvili,Left Winger,04/08/2008 (18),-,2008,62,43,45,37,28
+Ireland,FAI National League,Mayo FC,17,Alfonso Barrios,Left Winger,01/09/1999 (27),-,1999,99,48,44,44,43
+Ireland,FAI National League,Mayo FC,7,Ben Edeh,Centre-Forward,13/10/2001 (24),-,2001,70,46,29,42,49
+Ireland,FAI National League,Mayo FC,9,Connor McCarthy,Centre-Forward,06/04/1995 (31),-,1995,81,47,44,30,43
+Ireland,FAI National League,Mayo FC,12,Daithi Gannon,Centre-Forward,12/08/2007 (19),-,2007,75,44,43,38,51
+Ireland,FAI National League,Mayo FC,19,Jayden Reynolds,Centre-Forward,(-),-,False,43,44,41,40,40
+Ireland,FAI National League,Mayo FC,20,Aiden Dunleavy,Centre-Forward,01/09/2003 (23),-,2003,95,47,38,44,53

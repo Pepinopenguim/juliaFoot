@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Ykkösliiga,Pallokerho-35,1,Alex Ramula,Goalkeeper,17/01/2005 (21),€50k,2005,50.0,43,30,36,38
+Finland,Ykkösliiga,Pallokerho-35,12,Diar Azabani,Goalkeeper,16/02/2006 (20),-,2006,72.0,45,33,37,40
+Finland,Ykkösliiga,Pallokerho-35,25,Atte Kivelä,Goalkeeper,09/02/2006 (20),-,2006,95.0,46,31,39,44
+Finland,Ykkösliiga,Pallokerho-35,2,Rasmus Sipi,Centre-Back,18/02/2003 (23),€25k,2003,25.0,40,39,38,32
+Finland,Ykkösliiga,Pallokerho-35,3,Alexander Forsström,Centre-Back,23/09/2000 (25),€25k,2000,25.0,40,34,24,40
+Finland,Ykkösliiga,Pallokerho-35,34,Tuukka Andberg,Centre-Back,01/05/1998 (28),€25k,1998,25.0,40,26,28,40
+Finland,Ykkösliiga,Pallokerho-35,23,Shunta Uchiyama,Right-Back,12/06/1997 (29),€50k,1997,50.0,44,41,43,38
+Finland,Ykkösliiga,Pallokerho-35,21,Karo Räsänen,Right-Back,30/10/2005 (20),€25k,2005,25.0,39,33,31,31
+Finland,Ykkösliiga,Pallokerho-35,22,Liam Lokake,Right-Back,19/09/2002 (24),€25k,2002,25.0,40,40,38,25
+Finland,Ykkösliiga,Pallokerho-35,6,Juta Nakanishi,Defensive Midfield,27/08/1999 (27),€25k,1999,25.0,40,29,36,41
+Finland,Ykkösliiga,Pallokerho-35,14,Emu Kawakita,Central Midfield,24/09/2000 (25),€50k,2000,50.0,44,37,51,35
+Finland,Ykkösliiga,Pallokerho-35,4,Ayuub Abdi,Central Midfield,08/10/1996 (29),€25k,1996,25.0,40,43,39,25
+Finland,Ykkösliiga,Pallokerho-35,8,João Costa,Central Midfield,17/01/2000 (26),€25k,2000,25.0,40,33,36,36
+Finland,Ykkösliiga,Pallokerho-35,15,Joona Tapani,Central Midfield,14/01/1997 (29),€25k,1997,25.0,40,32,50,47
+Finland,Ykkösliiga,Pallokerho-35,88,Jasper Pikkuhookana,Central Midfield,06/07/2003 (23),€25k,2003,25.0,40,32,42,47
+Finland,Ykkösliiga,Pallokerho-35,24,Ngabo Ndaziramiye,Central Midfield,14/04/2003 (23),€10k,2003,10.0,35,27,45,36
+Finland,Ykkösliiga,Pallokerho-35,18,Eino-Iivari Pitkälä,Attacking Midfield,06/08/2003 (23),€50k,2003,50.0,44,28,45,45
+Finland,Ykkösliiga,Pallokerho-35,19,Maximo Tolonen,Attacking Midfield,04/03/2001 (25),€25k,2001,25.0,40,39,44,30
+Finland,Ykkösliiga,Pallokerho-35,10,Otto Salmensuu,Left Winger,09/02/2004 (22),€25k,2004,25.0,39,31,44,40
+Finland,Ykkösliiga,Pallokerho-35,-,Ayuub Ahmed-Nur,Right Winger,02/06/2002 (24),€50k,2002,50.0,44,43,37,36
+Finland,Ykkösliiga,Pallokerho-35,17,Arez Goshnaw,Right Winger,10/02/2005 (21),-,2005,104.0,47,51,48,33
+Finland,Ykkösliiga,Pallokerho-35,9,Irfan Sadik,Centre-Forward,12/01/1999 (27),€100k,1999,100.0,48,45,55,54
+Finland,Ykkösliiga,Pallokerho-35,7,Pedro Diniz,Centre-Forward,22/03/1999 (27),€25k,1999,25.0,40,44,48,44

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,USL Championship,Tampa Bay Rowdies,1,Jahmali Waite,Goalkeeper,24/12/1998 (27),€200k,1998,200.0,53,36,47,59
+United States,USL Championship,Tampa Bay Rowdies,24,Austin Pack,Goalkeeper,25/02/1994 (32),€125k,1994,125.0,50,35,42,45
+United States,USL Championship,Tampa Bay Rowdies,41,Joshua Kachurak,Goalkeeper,06/12/2006 (19),-,2006,50.0,42,33,29,38
+United States,USL Championship,Tampa Bay Rowdies,37,Jesse Tita,Defender,18/11/2006 (19),-,2006,63.0,44,36,37,46
+United States,USL Championship,Tampa Bay Rowdies,21,Ethan Bartlow,Centre-Back,02/02/2000 (26),€600k,2000,600.0,59,44,40,63
+United States,USL Championship,Tampa Bay Rowdies,3,Brian Schaefer,Centre-Back,17/04/2002 (24),€200k,2002,200.0,52,42,38,45
+United States,USL Championship,Tampa Bay Rowdies,27,Laurence Wyke,Centre-Back,20/09/1996 (30),€200k,1996,200.0,53,44,41,48
+United States,USL Championship,Tampa Bay Rowdies,55,Leland Archer,Centre-Back,08/01/1996 (30),€200k,1996,200.0,53,30,42,65
+United States,USL Championship,Tampa Bay Rowdies,5,Yanis Leerman,Centre-Back,15/06/1998 (28),€150k,1998,150.0,51,41,43,54
+United States,USL Championship,Tampa Bay Rowdies,62,Nathan Dossantos,Left-Back,11/04/1999 (27),€250k,1999,250.0,54,58,42,36
+United States,USL Championship,Tampa Bay Rowdies,20,Charlie Ostrem,Left-Back,12/10/1999 (26),€200k,1999,200.0,52,48,42,33
+United States,USL Championship,Tampa Bay Rowdies,22,Gennaro Nigro,Left-Back,29/05/2000 (26),€150k,2000,150.0,51,51,37,42
+United States,USL Championship,Tampa Bay Rowdies,8,Pedro Dolabella,Central Midfield,29/07/1999 (27),€250k,1999,250.0,54,47,56,40
+United States,USL Championship,Tampa Bay Rowdies,23,Max Schneider,Central Midfield,28/07/2000 (26),€250k,2000,250.0,54,36,64,35
+United States,USL Championship,Tampa Bay Rowdies,13,Louis Perez,Central Midfield,11/06/1997 (29),€200k,1997,200.0,53,40,48,43
+United States,USL Championship,Tampa Bay Rowdies,4,Lewis Hilton,Central Midfield,22/10/1993 (32),€125k,1993,125.0,50,39,48,37
+United States,USL Championship,Tampa Bay Rowdies,16,Marco Micaletto,Attacking Midfield,19/01/1996 (30),€200k,1996,200.0,53,45,52,46
+United States,USL Championship,Tampa Bay Rowdies,10,Russell Cicerone,Left Winger,17/11/1994 (31),€200k,1994,200.0,53,49,54,43
+United States,USL Championship,Tampa Bay Rowdies,11,Gino Vivi,Left Winger,20/12/2000 (25),€175k,2000,175.0,52,43,55,41
+United States,USL Championship,Tampa Bay Rowdies,30,Sebastian Cruz,Right Winger,31/07/2000 (26),€175k,2000,175.0,52,50,48,44
+United States,USL Championship,Tampa Bay Rowdies,26,Dion Acoff,Right Winger,23/09/1991 (35),€75k,1991,75.0,47,42,48,38
+United States,USL Championship,Tampa Bay Rowdies,36,Alex Rodriguez,Right Winger,20/11/2006 (19),-,2006,64.0,44,47,39,29
+United States,USL Championship,Tampa Bay Rowdies,9,MD Myers,Centre-Forward,05/04/2001 (25),€350k,2001,350.0,56,47,59,57
+United States,USL Championship,Tampa Bay Rowdies,7,Evan Conway,Centre-Forward,07/11/1997 (28),€200k,1997,200.0,53,44,50,54
+United States,USL Championship,Tampa Bay Rowdies,19,Jürgen Locadia,Centre-Forward,07/11/1993 (32),€200k,1993,200.0,53,50,38,52
+United States,USL Championship,Tampa Bay Rowdies,14,Karsen Henderlong,Centre-Forward,24/09/2000 (25),€175k,2000,175.0,52,40,51,50

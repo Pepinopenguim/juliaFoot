@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,1,Brandon Mayorga,Goalkeeper,06/01/1998 (28),€100k,1998,100.0,48,30,36,40
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,25,Lester Acevedo,Goalkeeper,20/03/1992 (34),€10k,1992,10.0,36,35,28,31
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,-,Jonathan Roman,Defender,(-),-,False,62.0,46,28,44,54
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,3,Darío Ramos,Centre-Back,02/02/1996 (30),€25k,1996,25.0,40,37,27,47
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,2,Jeffry Pérez,Centre-Back,23/11/1999 (26),-,1999,93.0,48,36,41,47
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,12,Alberto Alemán,Centre-Back,10/08/2006 (20),-,2006,60.0,44,31,29,44
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,28,Lucas Carrizo,Left-Back,13/02/1999 (27),€25k,1999,25.0,40,32,44,25
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,17,Hilber Flores,Right-Back,12/10/2005 (20),€75k,2005,75.0,45,47,44,42
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,21,Dany Mendoza,Defensive Midfield,03/07/2008 (18),€150k,2008,150.0,48,40,43,43
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,4,Dylan Pineda,Defensive Midfield,03/05/2004 (22),€25k,2004,25.0,39,17,48,29
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,16,Ethan Castañeda,Midfielder,(-),€25k,False,25.0,41,33,43,37
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,5,Juan Alejandro Osorio,Defensive Midfield,30/06/2001 (25),€10k,2001,10.0,35,31,35,42
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,24,Miguel Morales,Midfielder,(-),€10k,False,10.0,36,22,31,30
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,-,Pastor Argüello,Midfielder,(-),-,False,66.0,47,33,42,46
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,8,Pedrinho,Defensive Midfield,21/11/1991 (34),-,1991,127.0,50,53,46,55
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,29,Windell Gastón,Attacking Midfield,(-),-,False,22.0,40,21,42,27
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,19,Ángel Brenes,Left Winger,02/08/1997 (29),€50k,1997,50.0,44,42,48,33
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,20,Brandón Arana,Left Winger,24/09/1996 (29),€25k,1996,25.0,40,38,34,33
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,22,Roger Gómez,Left Winger,17/05/2004 (22),€25k,2004,25.0,39,34,35,23
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,18,Miguel Guerrero,Right Winger,06/08/2001 (25),€50k,2001,50.0,44,34,47,37
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,10,Henry García,Right Winger,03/08/1991 (35),€25k,1991,25.0,41,36,30,36
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,15,Óscar Soto,Right Winger,05/03/2003 (23),€25k,2003,25.0,40,50,49,43
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,9,Fabián Lemus,Centre-Forward,14/11/1999 (26),€50k,1999,50.0,44,39,30,36
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,7,Anderson Treminio,Centre-Forward,17/04/1998 (28),€25k,1998,25.0,40,36,37,42
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,11,Maycon Santana,Striker,11/07/1992 (34),€25k,1992,25.0,41,37,35,41
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,23,Ronald Palacios,Striker,09/09/2002 (24),€25k,2002,25.0,40,37,31,40
+Nicaragua,Liga Primera de Nicaragua Apertura,UNAN Managua,13,Bryan Tenorio,Striker,28/06/2004 (22),-,2004,122.0,49,42,56,47

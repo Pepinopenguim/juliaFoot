@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Portugal,Liga Portugal,Casa Pia AC,1,Patrick Sequeira,Goalkeeper,01/03/1999 (27),€3.50m,1999,3500.0,71,50,64,70
+Portugal,Liga Portugal,Casa Pia AC,31,André Gomes,Goalkeeper,20/10/2004 (21),€3.00m,2004,3000.0,69,52,48,70
+Portugal,Liga Portugal,Casa Pia AC,95,Ivan Mandić,Goalkeeper,10/03/2003 (23),€300k,2003,300.0,55,36,41,38
+Portugal,Liga Portugal,Casa Pia AC,22,Daniel Azevedo,Goalkeeper,12/02/1998 (28),€200k,1998,200.0,53,39,36,44
+Portugal,Liga Portugal,Casa Pia AC,4,João Goulart,Centre-Back,27/01/2000 (26),€1.50m,2000,1500.0,65,55,42,69
+Portugal,Liga Portugal,Casa Pia AC,27,Kaique Rocha,Centre-Back,28/02/2001 (25),€1.00m,2001,1000.0,63,48,53,55
+Portugal,Liga Portugal,Casa Pia AC,43,David Sousa,Centre-Back,04/07/2001 (25),€1.00m,2001,1000.0,63,47,61,56
+Portugal,Liga Portugal,Casa Pia AC,44,Felipe Silva,Centre-Back,19/02/2002 (24),€1.00m,2002,1000.0,62,51,53,61
+Portugal,Liga Portugal,Casa Pia AC,3,Kaly,Centre-Back,27/11/2003 (22),€400k,2003,400.0,56,43,28,60
+Portugal,Liga Portugal,Casa Pia AC,5,Abdu Conté,Left-Back,24/03/1998 (28),€700k,1998,700.0,61,55,49,51
+Portugal,Liga Portugal,Casa Pia AC,75,Pedro Rosas,Left-Back,28/11/2000 (25),€450k,2000,450.0,58,60,50,48
+Portugal,Liga Portugal,Casa Pia AC,18,André Geraldes,Right-Back,02/05/1991 (35),€150k,1991,150.0,51,49,43,46
+Portugal,Liga Portugal,Casa Pia AC,24,Seba Pérez,Defensive Midfield,29/03/1993 (33),€500k,1993,500.0,59,46,49,42
+Portugal,Liga Portugal,Casa Pia AC,16,Selvi Clua,Defensive Midfield,29/01/2005 (21),€300k,2005,300.0,54,42,57,48
+Portugal,Liga Portugal,Casa Pia AC,98,JP,Central Midfield,19/04/2005 (21),€2.00m,2005,2000.0,66,48,66,48
+Portugal,Liga Portugal,Casa Pia AC,80,Lawrence Ofori,Central Midfield,28/06/1998 (28),€1.50m,1998,1500.0,66,61,68,52
+Portugal,Liga Portugal,Casa Pia AC,8,Gabi,Central Midfield,18/04/2000 (26),€550k,2000,550.0,59,52,67,45
+Portugal,Liga Portugal,Casa Pia AC,59,Abdu Dafe,Central Midfield,10/06/2008 (18),-,2008,121.0,47,29,55,35
+Portugal,Liga Portugal,Casa Pia AC,19,Kevin Prieto,Right Midfield,27/06/2003 (23),€500k,2003,500.0,58,65,57,47
+Portugal,Liga Portugal,Casa Pia AC,70,João Rego,Attacking Midfield,20/06/2005 (21),€3.00m,2005,3000.0,69,60,72,60
+Portugal,Liga Portugal,Casa Pia AC,77,Benjamin Pauwels,Left Winger,29/10/2004 (21),€800k,2004,800.0,61,64,58,50
+Portugal,Liga Portugal,Casa Pia AC,10,Rochinha,Left Winger,03/05/1995 (31),€500k,1995,500.0,59,54,62,49
+Portugal,Liga Portugal,Casa Pia AC,21,Aymen Zouin,Left Winger,29/12/2006 (19),€250k,2006,250.0,52,55,44,48
+Portugal,Liga Portugal,Casa Pia AC,29,Jérémy Livolant,Right Winger,09/01/1998 (28),€2.50m,1998,2500.0,69,61,67,50
+Portugal,Liga Portugal,Casa Pia AC,11,Mohamed Salah,Right Winger,27/05/2004 (22),€900k,2004,900.0,61,75,48,43
+Portugal,Liga Portugal,Casa Pia AC,9,Henrique Araújo,Centre-Forward,19/01/2002 (24),€1.00m,2002,1000.0,62,47,62,60
+Portugal,Liga Portugal,Casa Pia AC,20,Alassana Jatta,Centre-Forward,12/01/1999 (27),€600k,1999,600.0,59,43,44,70
+Portugal,Liga Portugal,Casa Pia AC,17,Evans Maurin,Centre-Forward,30/03/2001 (25),€300k,2001,300.0,55,48,50,59
+Portugal,Liga Portugal,Casa Pia AC,90,Cassiano,Centre-Forward,16/06/1989 (37),€150k,1989,150.0,52,47,49,50

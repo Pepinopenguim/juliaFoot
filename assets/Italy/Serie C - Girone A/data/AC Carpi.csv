@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone A,AC Carpi,22,Tito Gasperini,Goalkeeper,09/03/2006 (20),€125k,2006,125.0,48,29,34,44
+Italy,Serie C - Girone A,AC Carpi,1,Alessandro Scacchetti,Goalkeeper,22/02/2005 (21),€75k,2005,75.0,45,40,30,49
+Italy,Serie C - Girone A,AC Carpi,12,Alex Perta,Goalkeeper,04/06/2008 (18),-,2008,101.0,46,34,43,54
+Italy,Serie C - Girone A,AC Carpi,4,Davide Zagnoni,Centre-Back,19/02/1995 (31),€300k,1995,300.0,55,49,52,49
+Italy,Serie C - Girone A,AC Carpi,19,Matteo Rossini,Centre-Back,02/03/1998 (28),€200k,1998,200.0,53,36,32,56
+Italy,Serie C - Girone A,AC Carpi,17,Lorenzo Lombardi,Centre-Back,10/12/2000 (25),€150k,2000,150.0,51,36,50,49
+Italy,Serie C - Girone A,AC Carpi,24,Fabio Desole,Centre-Back,20/01/2006 (20),€125k,2006,125.0,48,34,41,53
+Italy,Serie C - Girone A,AC Carpi,44,Riccardo Gatti,Centre-Back,30/03/1997 (29),€125k,1997,125.0,50,43,41,54
+Italy,Serie C - Girone A,AC Carpi,2,Mattia Maggio,Centre-Back,20/02/2007 (19),€100k,2007,100.0,46,28,34,51
+Italy,Serie C - Girone A,AC Carpi,7,Tommaso Cecotti,Left-Back,13/09/2005 (21),€300k,2005,300.0,54,54,37,49
+Italy,Serie C - Girone A,AC Carpi,25,Giovanni Vaglica,Left-Back,06/02/2003 (23),€100k,2003,100.0,48,49,40,40
+Italy,Serie C - Girone A,AC Carpi,16,Luca Nesi,Right-Back,14/08/2006 (20),€150k,2006,150.0,49,53,42,46
+Italy,Serie C - Girone A,AC Carpi,95,Rodrick Tcheuna,Right-Back,18/09/2004 (22),€100k,2004,100.0,47,53,44,37
+Italy,Serie C - Girone A,AC Carpi,6,Andrea Astrologo,Defensive Midfield,06/04/2002 (24),€200k,2002,200.0,52,34,48,52
+Italy,Serie C - Girone A,AC Carpi,14,Leonardo Zarpellon,Central Midfield,22/05/1999 (27),€225k,1999,225.0,53,33,58,52
+Italy,Serie C - Girone A,AC Carpi,5,Matteo Figoli,Central Midfield,17/12/2000 (25),€200k,2000,200.0,52,46,53,52
+Italy,Serie C - Girone A,AC Carpi,8,Niccolò Bagatti,Central Midfield,15/11/1998 (27),€125k,1998,125.0,50,45,39,45
+Italy,Serie C - Girone A,AC Carpi,10,Federico Casarini,Central Midfield,07/09/1989 (37),€100k,1989,100.0,49,49,48,41
+Italy,Serie C - Girone A,AC Carpi,21,Marco Forapani,Central Midfield,26/03/2003 (23),€50k,2003,50.0,44,36,38,41
+Italy,Serie C - Girone A,AC Carpi,23,Leonardo Morosini,Attacking Midfield,13/10/1995 (30),€100k,1995,100.0,49,41,52,33
+Italy,Serie C - Girone A,AC Carpi,9,Martin Montipò,Attacking Midfield,09/04/2000 (26),€50k,2000,50.0,44,36,39,43
+Italy,Serie C - Girone A,AC Carpi,11,Filippo Puletto,Left Winger,01/05/2004 (22),€75k,2004,75.0,46,44,49,36
+Italy,Serie C - Girone A,AC Carpi,90,Vincenzo Vitale,Right Winger,26/11/2000 (25),€125k,2000,125.0,49,49,39,37
+Italy,Serie C - Girone A,AC Carpi,18,Tommaso Carcani,Centre-Forward,10/09/2002 (24),€200k,2002,200.0,52,38,41,56
+Italy,Serie C - Girone A,AC Carpi,83,Abdoulaye Sall,Centre-Forward,28/12/2000 (25),€100k,2000,100.0,48,39,45,46

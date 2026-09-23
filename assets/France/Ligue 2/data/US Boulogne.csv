@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 2,US Boulogne,99,Blondy Nna Noukeu,Goalkeeper,31/05/2001 (25),€900k,2001,900.0,62,47,55,62
+France,Ligue 2,US Boulogne,16,Ibrahim Koné,Goalkeeper,05/12/1989 (36),€50k,1989,50.0,45,35,36,39
+France,Ligue 2,US Boulogne,1,Xavier Lenogue,Goalkeeper,27/12/1996 (29),-,1996,117.0,49,29,35,49
+France,Ligue 2,US Boulogne,25,Antoine Kerriou,Centre-Back,21/08/2003 (23),€500k,2003,500.0,58,38,44,53
+France,Ligue 2,US Boulogne,15,Adrien Pinot,Centre-Back,06/05/2001 (25),€400k,2001,400.0,57,44,36,64
+France,Ligue 2,US Boulogne,20,Théo Brusco,Centre-Back,20/11/1999 (26),€400k,1999,400.0,57,38,44,57
+France,Ligue 2,US Boulogne,4,Jonathan Kapenga,Centre-Back,16/01/2004 (22),€100k,2004,100.0,47,28,40,43
+France,Ligue 2,US Boulogne,12,Julien Boyer,Left-Back,10/04/1998 (28),€600k,1998,600.0,60,66,55,54
+France,Ligue 2,US Boulogne,29,Mathieu Mion,Left-Back,02/09/2000 (26),€300k,2000,300.0,55,54,56,48
+France,Ligue 2,US Boulogne,26,Oscar Lenne,Left-Back,09/09/2006 (20),€100k,2006,100.0,47,43,43,34
+France,Ligue 2,US Boulogne,24,Louis Siliadin,Left-Back,21/10/2001 (24),€75k,2001,75.0,46,47,42,42
+France,Ligue 2,US Boulogne,97,Zoran Moco,Right-Back,27/06/2003 (23),€400k,2003,400.0,56,56,49,49
+France,Ligue 2,US Boulogne,18,Demba Thiam,Right-Back,02/12/1989 (36),€100k,1989,100.0,49,49,42,32
+France,Ligue 2,US Boulogne,19,Nolan Binet,Defensive Midfield,21/03/2004 (22),€1.20m,2004,1200.0,63,47,58,57
+France,Ligue 2,US Boulogne,14,Joffrey Bultel,Defensive Midfield,14/03/2000 (26),€400k,2000,400.0,57,38,52,59
+France,Ligue 2,US Boulogne,8,Jonas Martin,Defensive Midfield,09/04/1990 (36),€250k,1990,250.0,55,41,51,57
+France,Ligue 2,US Boulogne,22,Sonny Duflos,Central Midfield,08/06/1995 (31),€200k,1995,200.0,53,51,40,46
+France,Ligue 2,US Boulogne,21,Aurélien Platret,Right Midfield,20/02/2003 (23),€700k,2003,700.0,60,54,60,46
+France,Ligue 2,US Boulogne,28,Sohan Paillard,Right Midfield,02/11/2003 (22),€25k,2003,25.0,40,34,36,33
+France,Ligue 2,US Boulogne,10,Abdel Hbouch,Attacking Midfield,25/01/1999 (27),€600k,1999,600.0,59,54,61,53
+France,Ligue 2,US Boulogne,11,Noah Fatar,Left Winger,15/02/2002 (24),€500k,2002,500.0,58,58,54,37
+France,Ligue 2,US Boulogne,64,Théo Epailly,Left Winger,10/02/1999 (27),€500k,1999,500.0,58,57,58,46
+France,Ligue 2,US Boulogne,7,Aymane Nassiri,Right Winger,17/01/2005 (21),€200k,2005,200.0,51,51,51,37
+France,Ligue 2,US Boulogne,9,Martin Lecolier,Centre-Forward,24/06/2003 (23),€500k,2003,500.0,58,45,45,60
+France,Ligue 2,US Boulogne,17,Benjamin Bešić,Centre-Forward,02/06/2002 (24),€500k,2002,500.0,58,44,52,69
+France,Ligue 2,US Boulogne,13,Ludéric Etonde,Centre-Forward,30/08/2000 (26),€100k,2000,100.0,48,37,43,49

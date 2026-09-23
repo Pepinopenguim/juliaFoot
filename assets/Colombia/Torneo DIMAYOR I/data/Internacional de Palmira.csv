@@ -1,0 +1,41 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,1,Andrés Pérez,Goalkeeper,07/05/1999 (27),€100k,1999,100.0,48,35,40,57
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,22,William Cuesta,Goalkeeper,19/02/1993 (33),€100k,1993,100.0,49,32,46,50
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,22,José Escobar,Goalkeeper,10/09/1987 (39),€50k,1987,50.0,45,33,43,47
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,78,Manuel Caicedo,Centre-Back,20/01/2004 (22),€250k,2004,250.0,53,38,39,44
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Alejandro Mejía,Centre-Back,07/09/1996 (30),€200k,1996,200.0,53,34,32,48
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,30,Jaison Mina,Centre-Back,29/01/2000 (26),€200k,2000,200.0,52,29,42,51
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,4,Yacer Ariza,Centre-Back,05/12/2005 (20),€100k,2005,100.0,47,26,46,51
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,29,Carlos Ramírez,Centre-Back,01/05/1988 (38),€50k,1988,50.0,45,44,44,47
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Andrés Álvarez,Left-Back,12/03/1999 (27),€100k,1999,100.0,48,47,44,39
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,16,Brayan Ortiz,Left-Back,15/04/1997 (29),€50k,1997,50.0,44,49,36,32
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,13,Juan Angulo,Right-Back,26/09/1988 (37),€50k,1988,50.0,45,47,43,38
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,27,Didier Delgado,Right-Back,25/07/1992 (34),€50k,1992,50.0,45,43,33,34
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,4,Juan Escobar,Right-Back,21/05/2002 (24),€25k,2002,25.0,40,34,36,41
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,31,Jhonatan Charrupi,Right-Back,05/11/2005 (20),€25k,2005,25.0,39,43,26,43
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Luis Becerra,Right-Back,03/12/1994 (31),-,1994,77.0,47,43,43,40
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Jhon Vélez,Defensive Midfield,25/07/2003 (23),€150k,2003,150.0,50,34,46,45
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,8,Carlos Franco,Defensive Midfield,01/01/2004 (22),€150k,2004,150.0,50,43,49,42
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,80,Harlin Suárez,Defensive Midfield,28/06/1994 (32),€100k,1994,100.0,49,45,43,45
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Emerson Viveros,Midfielder,23/08/2005 (21),€50k,2005,50.0,43,41,39,46
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,28,Juan Abonía,Midfielder,05/04/1998 (28),-,1998,121.0,49,33,51,43
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,19,Kener González,Central Midfield,05/10/2005 (20),€700k,2005,700.0,59,46,56,47
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,11,Kevin Padilla,Central Midfield,27/04/2001 (25),€100k,2001,100.0,48,27,51,35
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,24,Néider Góngora,Central Midfield,29/03/2004 (22),€25k,2004,25.0,39,39,46,33
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Stiven Mina,Left Midfield,11/10/1994 (31),-,1994,129.0,50,46,49,47
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Ronald Rodallega,Attacking Midfield,05/02/2008 (18),-,2008,61.0,43,35,40,35
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,21,Jaider Moreno,Left Winger,10/05/2004 (22),€200k,2004,200.0,52,47,57,41
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,18,Jhon Mosquera,Left Winger,08/05/1990 (36),€100k,1990,100.0,49,60,55,49
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,10,Jown Cardona,Left Winger,09/01/1995 (31),€75k,1995,75.0,47,46,38,34
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Fabián Castillo,Left Winger,17/06/1992 (34),€50k,1992,50.0,45,45,49,32
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Junior Mosquera,Left Winger,26/03/2007 (19),-,2007,85.0,45,37,43,32
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,11,Johan Gamboa,Right Winger,04/03/2001 (25),€100k,2001,100.0,48,37,51,35
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Carlos Cortés,Centre-Forward,17/09/2001 (25),€300k,2001,300.0,55,54,57,56
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,14,David Orozco,Centre-Forward,21/10/1995 (30),€200k,1995,200.0,53,46,60,48
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Danny Zúñiga,Centre-Forward,01/03/2006 (20),€175k,2006,175.0,50,48,46,52
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,9,Ramiro Brochero,Centre-Forward,05/03/2000 (26),€150k,2000,150.0,51,35,51,56
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,7,Duvier Riascos,Centre-Forward,26/06/1986 (40),€25k,1986,25.0,41,36,38,39
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Rivaldo Correa,Centre-Forward,07/09/1999 (27),-,1999,104.0,48,41,56,44
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Sebastián Bermúdez,Centre-Forward,05/06/2000 (26),-,2000,102.0,48,36,38,48
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,-,Jhawer Díaz,Centre-Forward,07/06/2007 (19),-,2007,57.0,43,30,49,47
+Colombia,Torneo DIMAYOR I,Internacional de Palmira,17,Brayan Quejada,Centre-Forward,26/01/2005 (21),-,2005,81.0,46,40,41,38

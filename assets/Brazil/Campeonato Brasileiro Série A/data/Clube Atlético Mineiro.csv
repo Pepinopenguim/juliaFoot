@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,22,Everson,Goalkeeper,22/07/1990 (36),€900k,1990,900.0,63,39,38,64
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,46,Pedro Cobra,Goalkeeper,15/05/2006 (20),€600k,2006,600.0,58,45,50,53
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,1,Gabriel Delfim,Goalkeeper,10/07/2002 (24),€300k,2002,300.0,55,32,46,50
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,31,Robert,Goalkeeper,03/02/2005 (21),-,2005,104.0,47,36,46,37
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,13,Lyanco,Centre-Back,01/02/1997 (29),€4.50m,1997,4500.0,73,57,70,76
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,4,Ruan,Centre-Back,07/06/1999 (27),€4.00m,1999,4000.0,72,54,56,71
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,3,Léo Duarte,Centre-Back,17/07/1996 (30),€2.50m,1996,2500.0,69,54,48,68
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,14,Vitor Hugo,Centre-Back,20/05/1991 (35),€500k,1991,500.0,59,44,46,58
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,40,Vitão,Centre-Back,04/03/2008 (18),-,2008,57.0,42,27,27,42
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,6,Renan Lodi,Left-Back,08/04/1998 (28),€11.00m,1998,11000.0,79,69,61,76
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,36,Kauã Pascini,Left-Back,05/03/2008 (18),€500k,2008,500.0,56,56,50,48
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,2,Natanael,Right-Back,05/01/2002 (24),€4.50m,2002,4500.0,73,68,65,52
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,23,Angelo Preciado,Right-Back,18/02/1998 (28),€3.50m,1998,3500.0,71,76,61,65
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,5,Alexsander,Defensive Midfield,08/10/2003 (22),€5.50m,2003,5500.0,74,64,73,66
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,15,Kevin Castaño,Defensive Midfield,29/09/2000 (25),€5.00m,2000,5000.0,74,60,69,71
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,25,Tomás Pérez,Defensive Midfield,26/08/2005 (21),€3.00m,2005,3000.0,69,58,66,64
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,30,Victor Hugo,Central Midfield,11/05/2004 (22),€7.00m,2004,7000.0,75,67,81,57
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,7,Fred,Central Midfield,05/03/1993 (33),€4.50m,1993,4500.0,74,64,72,58
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,21,Alan Franco,Central Midfield,21/08/1998 (28),€4.50m,1998,4500.0,73,65,71,58
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,8,Maycon,Central Midfield,15/07/1997 (29),€2.00m,1997,2000.0,68,42,69,63
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,39,Mamady Cissé,Central Midfield,01/07/2007 (19),€1.00m,2007,1000.0,61,45,57,49
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,38,Índio,Central Midfield,03/04/2008 (18),-,2008,55.0,42,45,37,41
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,10,Gustavo Scarpa,Attacking Midfield,05/01/1994 (32),€4.50m,1994,4500.0,73,66,60,56
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,17,Igor Gomes,Attacking Midfield,17/03/1999 (27),€2.50m,1999,2500.0,69,66,68,69
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,19,Reinier,Attacking Midfield,19/01/2002 (24),€2.00m,2002,2000.0,67,54,56,59
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,28,Tomás Cuello,Left Winger,05/03/2000 (26),€6.00m,2000,6000.0,75,65,82,61
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,92,Dudu,Left Winger,07/01/1992 (34),€800k,1992,800.0,62,56,66,43
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,11,Bernard,Left Winger,08/09/1992 (34),€600k,1992,600.0,60,51,60,44
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,27,Alan Minda,Right Winger,14/05/2003 (23),€3.00m,2003,3000.0,70,63,67,55
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,9,Mateo Cassierra,Centre-Forward,13/04/1997 (29),€8.00m,1997,8000.0,77,64,73,84
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,18,Thiago Borbas,Centre-Forward,07/04/2002 (24),€3.50m,2002,3500.0,71,65,58,79
+Brazil,Campeonato Brasileiro Série A,Clube Atlético Mineiro,29,Cauã Soares,Centre-Forward,30/06/2008 (18),€500k,2008,500.0,56,43,42,56

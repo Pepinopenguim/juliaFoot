@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Iceland,Lengjudeild,Leiknir Reykjavík,1,Ólafur Ólafsson,Goalkeeper,08/05/1995 (31),€50k,1995,50.0,44,26,40,51
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Jakub Górski,Goalkeeper,09/09/1998 (28),-,1998,58.0,45,35,41,41
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Alexander Rúnar Róbertsson,Defender,25/04/2006 (20),-,2006,77.0,45,32,27,42
+Iceland,Lengjudeild,Leiknir Reykjavík,45,Djordje Vladisavljevic,Centre-Back,23/07/2002 (24),€75k,2002,75.0,46,40,38,41
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Eiríkur Örn Beck,Centre-Back,04/08/2006 (20),€50k,2006,50.0,42,32,30,50
+Iceland,Lengjudeild,Leiknir Reykjavík,4,Marko Veselinovic,Centre-Back,23/04/2003 (23),€50k,2003,50.0,44,34,32,55
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Arnór Valur Ágústsson,Left-Back,01/08/2007 (19),€25k,2007,25.0,38,41,28,32
+Iceland,Lengjudeild,Leiknir Reykjavík,3,Bogdan Bogdanovic,Left-Back,12/06/2006 (20),-,2006,85.0,46,42,49,42
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Gudjón Pétur Stefánsson,Left-Back,01/05/2003 (23),-,2003,101.0,48,50,45,43
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Rúrik Gunnarsson,Right-Back,09/03/2005 (21),€75k,2005,75.0,45,45,32,42
+Iceland,Lengjudeild,Leiknir Reykjavík,55,Anton Fannar Kjartansson,Right-Back,18/10/2004 (21),€50k,2004,50.0,43,45,36,51
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Adam Örn Arnarson,Right-Back,27/08/1995 (31),€10k,1995,10.0,35,29,34,32
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Viktor Andri Pétursson,Midfielder,06/07/2004 (22),€50k,2004,50.0,43,44,37,45
+Iceland,Lengjudeild,Leiknir Reykjavík,5,Dadi Baerings Halldórsson,Defensive Midfield,08/04/1997 (29),€50k,1997,50.0,44,32,44,42
+Iceland,Lengjudeild,Leiknir Reykjavík,21,Egill Ingi Benediktsson,Midfielder,30/05/2008 (18),-,2008,62.0,43,33,44,38
+Iceland,Lengjudeild,Leiknir Reykjavík,25,Daði Freyr Helgason,Midfielder,01/01/2008 (18),-,2008,58.0,42,30,48,31
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Birnir Breki Burknason,Central Midfield,04/06/2006 (20),€25k,2006,25.0,39,48,38,33
+Iceland,Lengjudeild,Leiknir Reykjavík,22,Thorsteinn Emil Jónsson,Central Midfield,13/02/2004 (22),€25k,2004,25.0,39,37,38,32
+Iceland,Lengjudeild,Leiknir Reykjavík,11,Gísli Alexander Ágústsson,Central Midfield,16/10/2006 (19),€10k,2006,10.0,34,22,34,29
+Iceland,Lengjudeild,Leiknir Reykjavík,-,Árni Elvar Árnason,Central Midfield,18/11/1996 (29),-,1996,67.0,46,37,40,45
+Iceland,Lengjudeild,Leiknir Reykjavík,43,Kári Steinn Hlífarsson,Attacking Midfield,08/12/1999 (26),€25k,1999,25.0,40,40,45,41
+Iceland,Lengjudeild,Leiknir Reykjavík,80,Karan Gurung,Attacking Midfield,21/03/2008 (18),-,2008,51.0,42,37,49,40
+Iceland,Lengjudeild,Leiknir Reykjavík,19,Axel Freyr Hardarson,Right Winger,22/10/1999 (26),€50k,1999,50.0,44,46,40,28
+Iceland,Lengjudeild,Leiknir Reykjavík,30,Axel Örn Kjartansson,Right Winger,01/01/2008 (18),-,2008,107.0,46,44,49,40
+Iceland,Lengjudeild,Leiknir Reykjavík,20,Dagur Ingi Hammer Gunnarsson,Centre-Forward,02/07/2000 (26),€50k,2000,50.0,44,35,40,49
+Iceland,Lengjudeild,Leiknir Reykjavík,9,Jóhann Kanfory Tjörvason,Centre-Forward,02/08/2006 (20),€10k,2006,10.0,34,33,34,35

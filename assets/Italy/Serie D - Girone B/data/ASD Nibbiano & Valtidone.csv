@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,22,Leonardo Taina,Goalkeeper,15/01/2007 (19),€25k,2007,25.0,38,30,26,48
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,1,Paolo Guerci,Goalkeeper,13/07/1993 (33),-,1993,108.0,49,24,28,51
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,12,Lorenzo Novati,Goalkeeper,22/02/2008 (18),-,2008,91.0,45,33,33,47
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,4,Dario Suardi,Centre-Back,11/04/1993 (33),€100k,1993,100.0,49,36,38,50
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,13,Raffaele Alcibiade,Centre-Back,23/05/1990 (36),-,1990,123.0,50,53,38,55
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,17,Leonardo Tambussi,Centre-Back,17/08/1999 (27),-,1999,113.0,49,41,49,50
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,6,Filippo Boccenti,Centre-Back,10/06/2003 (23),-,2003,107.0,48,37,36,60
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,3,Jean Castegnaro,Left-Back,25/04/2006 (20),€50k,2006,50.0,42,46,34,39
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,2,Elia Caneva,Right-Back,06/11/2006 (19),€100k,2006,100.0,47,48,29,39
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,-,Antonio Napoletano,Right-Back,11/08/2006 (20),€50k,2006,50.0,42,46,43,39
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,21,Simone Confalonieri,Right-Back,22/07/2001 (25),€50k,2001,50.0,44,35,30,27
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,26,Andrea Autiero,Right-Back,01/07/2008 (18),€25k,2008,25.0,38,49,30,35
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,70,Christian Patitucci,Right-Back,23/02/2008 (18),-,2008,76.0,44,39,44,29
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,14,Giorgio Panigada,Midfielder,20/12/2007 (18),€50k,2007,50.0,42,28,32,41
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,11,Luca Palesi,Central Midfield,12/07/1997 (29),€100k,1997,100.0,48,40,55,43
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,8,Alberto Filiciotto,Central Midfield,10/10/1992 (33),€75k,1992,75.0,47,36,38,38
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,20,Giacomo Armaroli,Central Midfield,13/04/2006 (20),€75k,2006,75.0,45,37,46,41
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,5,Arber Hasanaj,Central Midfield,08/07/1998 (28),-,1998,56.0,45,34,52,37
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,42,Amin Ababio,Central Midfield,15/03/1993 (33),-,1993,61.0,46,52,42,49
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,19,Lorenzo Pio Marino,Central Midfield,01/01/2007 (19),-,2007,57.0,43,36,41,33
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,30,Edoardo Callegari,Central Midfield,11/04/2008 (18),-,2008,106.0,46,45,55,35
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,23,Giacomo Rossi,Right Midfield,14/08/1999 (27),-,1999,90.0,48,41,50,42
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,24,Alberto Boschetti,Left Midfield,05/08/1996 (30),€100k,1996,100.0,48,45,39,29
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,45,Jacopo Zoli,Attacking Midfield,28/02/2007 (19),€10k,2007,10.0,33,36,31,33
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,32,Max Pajonk,Attacking Midfield,12/03/2008 (18),-,2008,91.0,45,44,43,32
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,10,Gianmarco Lancellotti,Left Winger,15/09/1995 (31),-,1995,101.0,49,50,49,48
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,77,Alessandro Minasola,Left Winger,16/03/1996 (30),-,1996,60.0,45,44,43,34
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,25,Edmund Isaac Boateng,Left Winger,26/08/2008 (18),-,2008,47.0,41,39,43,34
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,7,Tommaso Spaviero,Second Striker,26/04/1999 (27),-,1999,57.0,45,48,44,38
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,27,Mattia Mencagli,Centre-Forward,13/03/1999 (27),€50k,1999,50.0,44,34,53,45
+Italy,Serie D - Girone B,ASD Nibbiano & Valtidone,9,Domenico Grasso,Centre-Forward,16/12/1993 (32),-,1993,76.0,47,40,45,50

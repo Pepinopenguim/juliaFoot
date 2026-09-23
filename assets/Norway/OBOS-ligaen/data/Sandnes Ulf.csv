@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,OBOS-ligaen,Sandnes Ulf,13,Tord Flolid,Goalkeeper,02/03/2005 (21),€150k,2005,150.0,49,38,45,54
+Norway,OBOS-ligaen,Sandnes Ulf,1,Aslak Falch,Goalkeeper,25/05/1992 (34),€50k,1992,50.0,45,28,46,40
+Norway,OBOS-ligaen,Sandnes Ulf,3,Fillip Voster Botnen,Centre-Back,11/06/2006 (20),€200k,2006,200.0,51,44,45,52
+Norway,OBOS-ligaen,Sandnes Ulf,5,Gullbrandur Øregaard,Centre-Back,18/07/2002 (24),€150k,2002,150.0,50,38,45,44
+Norway,OBOS-ligaen,Sandnes Ulf,28,Malthe Henriksen,Centre-Back,02/06/2006 (20),€50k,2006,50.0,42,39,43,47
+Norway,OBOS-ligaen,Sandnes Ulf,17,Andreas Rosendal Nyhagen,Left-Back,04/11/1998 (27),€150k,1998,150.0,51,59,47,43
+Norway,OBOS-ligaen,Sandnes Ulf,23,Erik Berland,Left-Back,11/09/2004 (22),€150k,2004,150.0,50,47,50,43
+Norway,OBOS-ligaen,Sandnes Ulf,4,Axel Kryger,Right-Back,21/10/1997 (28),€250k,1997,250.0,54,57,46,46
+Norway,OBOS-ligaen,Sandnes Ulf,2,Kevin Egell-Johnsen,Right-Back,13/05/2000 (26),€75k,2000,75.0,46,44,45,42
+Norway,OBOS-ligaen,Sandnes Ulf,19,Kevin Nilsen Pereira,Right-Back,28/06/2002 (24),€50k,2002,50.0,44,42,36,40
+Norway,OBOS-ligaen,Sandnes Ulf,8,Sander Saugestad,Defensive Midfield,20/12/2000 (25),€150k,2000,150.0,51,49,43,42
+Norway,OBOS-ligaen,Sandnes Ulf,15,Zifarlino Nsoni,Defensive Midfield,20/05/2002 (24),€150k,2002,150.0,50,35,40,47
+Norway,OBOS-ligaen,Sandnes Ulf,22,Daniel Arifagic,Midfielder,01/08/2006 (20),€50k,2006,50.0,42,29,40,43
+Norway,OBOS-ligaen,Sandnes Ulf,10,Kaloyan Kostadinov,Central Midfield,18/07/2002 (24),€250k,2002,250.0,54,47,49,36
+Norway,OBOS-ligaen,Sandnes Ulf,6,Aksel Jørgensen,Central Midfield,11/01/2007 (19),€100k,2007,100.0,46,35,52,37
+Norway,OBOS-ligaen,Sandnes Ulf,16,Yann-Erik de Lanlay,Central Midfield,14/05/1992 (34),€100k,1992,100.0,49,45,40,42
+Norway,OBOS-ligaen,Sandnes Ulf,18,Ådne Gikling Bruseth,Right Midfield,07/11/1998 (27),€100k,1998,100.0,48,45,40,43
+Norway,OBOS-ligaen,Sandnes Ulf,7,Olaf Bárdarson,Left Midfield,20/10/2003 (22),€250k,2003,250.0,53,57,44,45
+Norway,OBOS-ligaen,Sandnes Ulf,14,Peder Brekke,Right Winger,18/02/2005 (21),€100k,2005,100.0,47,51,37,38
+Norway,OBOS-ligaen,Sandnes Ulf,9,Ole Sebastian Sundgot,Centre-Forward,12/01/2001 (25),€350k,2001,350.0,56,32,56,64
+Norway,OBOS-ligaen,Sandnes Ulf,11,Mathias Sundberg,Centre-Forward,10/01/2002 (24),€250k,2002,250.0,54,48,52,49
+Norway,OBOS-ligaen,Sandnes Ulf,25,Eliah Røksund Debes,Striker,15/03/2008 (18),€100k,2008,100.0,46,35,47,33
+Norway,OBOS-ligaen,Sandnes Ulf,20,Jonas Aune,Centre-Forward,20/08/2003 (23),€50k,2003,50.0,44,44,41,46
+Norway,OBOS-ligaen,Sandnes Ulf,77,Ali Memed,Centre-Forward,30/06/2003 (23),€50k,2003,50.0,44,38,39,45

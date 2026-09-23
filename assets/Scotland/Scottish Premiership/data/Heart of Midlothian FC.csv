@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish Premiership,Heart of Midlothian FC,1,Beau Reus,Goalkeeper,30/10/2001 (24),€1.50m,2001,1500.0,65,44,56,64
+Scotland,Scottish Premiership,Heart of Midlothian FC,28,Zander Clark,Goalkeeper,26/06/1992 (34),€150k,1992,150.0,51,29,41,56
+Scotland,Scottish Premiership,Heart of Midlothian FC,30,Ryan Fulton,Goalkeeper,23/05/1996 (30),€50k,1996,50.0,44,28,35,35
+Scotland,Scottish Premiership,Heart of Midlothian FC,34,Kieran Wright,Goalkeeper,01/04/1999 (27),€50k,1999,50.0,44,42,26,39
+Scotland,Scottish Premiership,Heart of Midlothian FC,17,Stuart Findlay,Centre-Back,14/09/1995 (31),€700k,1995,700.0,61,48,50,61
+Scotland,Scottish Premiership,Heart of Midlothian FC,4,Craig Halkett,Centre-Back,29/05/1995 (31),€500k,1995,500.0,59,51,42,55
+Scotland,Scottish Premiership,Heart of Midlothian FC,6,Oisin McEntee,Centre-Back,05/01/2001 (25),€500k,2001,500.0,58,46,46,65
+Scotland,Scottish Premiership,Heart of Midlothian FC,5,Jamie McCart,Centre-Back,20/06/1997 (29),€350k,1997,350.0,56,35,46,61
+Scotland,Scottish Premiership,Heart of Midlothian FC,64,Malachi Fagan-Walcott,Centre-Back,11/03/2002 (24),-,2002,76.0,46,42,30,49
+Scotland,Scottish Premiership,Heart of Midlothian FC,18,Harry Milne,Left-Back,29/10/1996 (29),€550k,1996,550.0,59,59,54,43
+Scotland,Scottish Premiership,Heart of Midlothian FC,3,Stephen Kingsley,Left-Back,23/07/1994 (32),€500k,1994,500.0,59,51,50,50
+Scotland,Scottish Premiership,Heart of Midlothian FC,23,Jordi Altena,Right-Back,04/12/2003 (22),€600k,2003,600.0,59,58,44,48
+Scotland,Scottish Premiership,Heart of Midlothian FC,2,Christian Borchgrevink,Right-Back,11/05/1999 (27),€450k,1999,450.0,58,62,51,60
+Scotland,Scottish Premiership,Heart of Midlothian FC,12,Tom Renaud,Defensive Midfield,19/11/2000 (25),€400k,2000,400.0,57,38,51,47
+Scotland,Scottish Premiership,Heart of Midlothian FC,8,Ageu,Central Midfield,20/02/2002 (24),€1.30m,2002,1300.0,64,54,56,57
+Scotland,Scottish Premiership,Heart of Midlothian FC,16,Blair Spittal,Central Midfield,19/12/1995 (30),€600k,1995,600.0,60,49,64,55
+Scotland,Scottish Premiership,Heart of Midlothian FC,22,Tómas Bent Magnússon,Central Midfield,14/08/2002 (24),€600k,2002,600.0,59,50,60,59
+Scotland,Scottish Premiership,Heart of Midlothian FC,20,Leart Kabashi,Central Midfield,29/11/2007 (18),€100k,2007,100.0,46,39,47,37
+Scotland,Scottish Premiership,Heart of Midlothian FC,78,Laurent Mendy,Central Midfield,26/03/1997 (29),-,1997,64.0,46,45,44,45
+Scotland,Scottish Premiership,Heart of Midlothian FC,7,Calvin Miller,Left Midfield,09/01/1998 (28),€600k,1998,600.0,60,70,68,54
+Scotland,Scottish Premiership,Heart of Midlothian FC,31,Yan Dhanda,Attacking Midfield,14/12/1998 (27),€400k,1998,400.0,57,55,66,51
+Scotland,Scottish Premiership,Heart of Midlothian FC,33,Finlay Pollock,Attacking Midfield,27/06/2004 (22),€75k,2004,75.0,46,35,46,30
+Scotland,Scottish Premiership,Heart of Midlothian FC,74,Rogers Mato,Left Winger,10/10/2003 (22),€700k,2003,700.0,60,68,68,49
+Scotland,Scottish Premiership,Heart of Midlothian FC,15,Josh McPake,Left Winger,31/08/2001 (25),€500k,2001,500.0,58,68,64,29
+Scotland,Scottish Premiership,Heart of Midlothian FC,19,Sabri Guendouz,Left Winger,09/02/2000 (26),€500k,2000,500.0,58,50,48,43
+Scotland,Scottish Premiership,Heart of Midlothian FC,29,Sabah Kerjota,Right Winger,14/08/2001 (25),€400k,2001,400.0,57,52,51,46
+Scotland,Scottish Premiership,Heart of Midlothian FC,27,Aron Benjaminsen,Right Winger,02/11/2007 (18),€150k,2007,150.0,49,59,56,38
+Scotland,Scottish Premiership,Heart of Midlothian FC,10,Cláudio Braga,Centre-Forward,28/10/1999 (26),€7.00m,1999,7000.0,76,66,72,66
+Scotland,Scottish Premiership,Heart of Midlothian FC,21,James Wilson,Centre-Forward,06/03/2007 (19),€1.20m,2007,1200.0,62,51,54,70
+Scotland,Scottish Premiership,Heart of Midlothian FC,20,Elton Kabangu,Centre-Forward,08/02/1998 (28),€500k,1998,500.0,58,48,56,60
+Scotland,Scottish Premiership,Heart of Midlothian FC,77,Amadou Ba-Sy,Centre-Forward,08/06/2001 (25),€500k,2001,500.0,58,53,53,52
+Scotland,Scottish Premiership,Heart of Midlothian FC,9,JJ Williams,Centre-Forward,04/01/1998 (28),€300k,1998,300.0,55,45,54,56
+Scotland,Scottish Premiership,Heart of Midlothian FC,11,Pierre Landry Kaboré,Centre-Forward,05/07/2001 (25),€300k,2001,300.0,55,38,50,46

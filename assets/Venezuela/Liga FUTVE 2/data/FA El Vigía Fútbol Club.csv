@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,12,José Febres,Goalkeeper,14/08/2003 (23),€250k,2003,250.0,53,40,34,43
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,1,Juan Vergara,Goalkeeper,13/01/2005 (21),€100k,2005,100.0,47,40,39,41
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,-,Yeferson Escudero,Centre-Back,06/05/1998 (28),€175k,1998,175.0,52,40,47,69
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,15,Enyerver Bravo,Centre-Back,24/07/2006 (20),€50k,2006,50.0,42,35,33,31
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,35,Edgar Rodriguez,Centre-Back,17/04/1998 (28),-,1998,83.0,47,35,32,45
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,-,Karim Maaz,Centre-Back,07/01/2006 (20),-,2006,90.0,46,37,40,46
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,15,Leandro Tamara,Centre-Back,03/10/2007 (18),-,2007,59.0,43,34,35,42
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,-,Sebastián Fernández,Left-Back,22/11/2006 (19),€25k,2006,25.0,39,36,27,40
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,13,Keivis Páez,Left-Back,23/05/2001 (25),-,2001,64.0,45,41,38,37
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,2,Óscar Rojas,Right-Back,17/01/2004 (22),€100k,2004,100.0,47,45,43,41
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,-,Ronaldo Romero,Right-Back,12/07/2005 (21),€25k,2005,25.0,39,39,30,43
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,6,Elio López,Defensive Midfield,05/04/2004 (22),€50k,2004,50.0,43,45,34,42
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,14,Jhan Guerrero,Midfielder,10/10/1999 (26),-,1999,83.0,47,38,42,44
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,8,Denny Herrera,Central Midfield,20/05/1995 (31),€50k,1995,50.0,44,44,44,32
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,10,Axel Izarra,Central Midfield,18/01/2010 (16),€50k,2010,50.0,42,23,35,38
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,-,Jorge Salcedo,Central Midfield,(-),-,False,100.0,49,40,54,36
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,-,Edixon Rodriguez,Central Midfield,27/06/2006 (20),-,2006,90.0,46,34,47,54
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,20,Manuel Leon,Central Midfield,(-),-,False,22.0,40,37,39,41
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,19,Ronny Salazar,Attacking Midfield,05/02/2008 (18),€50k,2008,50.0,42,29,43,26
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,6,Fabian Santana,Attacking Midfield,(-),-,False,56.0,46,32,41,23
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,15,Leonardo Ospino,Attacking Midfield,06/08/2000 (26),-,2000,128.0,50,35,49,45
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,16,Elvis Torres,Left Winger,09/07/2008 (18),€175k,2008,175.0,49,50,47,46
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,10,Joel Infante,Left Winger,15/02/1993 (33),€50k,1993,50.0,45,48,45,34
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,11,Daniel Palacios,Left Winger,28/06/2004 (22),-,2004,97.0,47,49,49,45
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,7,Yefferson Colmenárez,Right Winger,16/05/1998 (28),€75k,1998,75.0,47,46,49,34
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,18,Yeremy Parra,Right Winger,10/10/2007 (18),€50k,2007,50.0,42,44,44,39
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,20,Edmilson Angulo,Right Winger,(-),€50k,False,50.0,45,41,47,44
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,32,Juan Marcano,Right Winger,11/09/2009 (17),-,2009,49.0,41,43,43,40
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,33,Samuel Deseos,Centre-Forward,13/11/2006 (19),€25k,2006,25.0,39,27,42,34
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,27,Arturo Aizpu,Centre-Forward,22/09/2001 (25),-,2001,121.0,49,46,37,37
+Venezuela,Liga FUTVE 2,FA El Vigía Fútbol Club,17,Bryan Duarte,Centre-Forward,12/11/2006 (19),-,2006,130.0,48,37,47,59

@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Canada,Canadian Premier League,Pacific FC,1,Eleias Himaras,Goalkeeper,08/03/2002 (24),€100k,2002,100.0,48,37,34,51
+Canada,Canadian Premier League,Pacific FC,55,Sean Melvin,Goalkeeper,09/07/1994 (32),€100k,1994,100.0,49,29,44,44
+Canada,Canadian Premier League,Pacific FC,14,Fin Tugwell,Defender,02/02/2003 (23),-,2003,110.0,48,43,44,47
+Canada,Canadian Premier League,Pacific FC,4,Diego Konincks,Centre-Back,30/11/2000 (25),€125k,2000,125.0,49,38,48,53
+Canada,Canadian Premier League,Pacific FC,-,Tristan Marshall,Centre-Back,19/12/2003 (22),€100k,2003,100.0,48,34,45,43
+Canada,Canadian Premier League,Pacific FC,5,Juan Quintana,Centre-Back,10/11/2003 (22),€100k,2003,100.0,48,41,40,52
+Canada,Canadian Premier League,Pacific FC,12,Josh Belluz,Centre-Back,04/04/2001 (25),€100k,2001,100.0,48,40,29,44
+Canada,Canadian Premier League,Pacific FC,15,Christian Greco-Taylor,Left-Back,20/02/2005 (21),€150k,2005,150.0,49,47,38,40
+Canada,Canadian Premier League,Pacific FC,3,Eric Lajeunesse,Left-Back,10/03/2003 (23),€75k,2003,75.0,46,48,42,50
+Canada,Canadian Premier League,Pacific FC,7,Kadin Chung,Right-Back,05/09/1998 (28),€150k,1998,150.0,51,49,41,48
+Canada,Canadian Premier League,Pacific FC,16,Taras Gomulka,Defensive Midfield,16/09/2001 (25),€250k,2001,250.0,54,52,55,50
+Canada,Canadian Premier League,Pacific FC,33,Matthew Baldisimo,Defensive Midfield,20/01/1998 (28),€125k,1998,125.0,50,43,44,49
+Canada,Canadian Premier League,Pacific FC,66,Roshawn Juhmi,Midfielder,24/07/2001 (25),€125k,2001,125.0,49,35,33,40
+Canada,Canadian Premier League,Pacific FC,6,Lukas Browning-Lagerfeldt,Defensive Midfield,06/01/1999 (27),€100k,1999,100.0,48,48,50,47
+Canada,Canadian Premier League,Pacific FC,-,Marley Edwards,Midfielder,22/11/2002 (23),€50k,2002,50.0,44,37,54,47
+Canada,Canadian Premier League,Pacific FC,37,Mattias Vales,Midfielder,29/02/2008 (18),€50k,2008,50.0,42,29,52,44
+Canada,Canadian Premier League,Pacific FC,-,Max Piepgrass,Midfielder,07/02/2004 (22),-,2004,96.0,47,42,49,47
+Canada,Canadian Premier League,Pacific FC,34,Sami Keshavarz,Central Midfield,18/08/2006 (20),€125k,2006,125.0,48,39,43,32
+Canada,Canadian Premier League,Pacific FC,21,Matteo Schiavoni,Right Midfield,09/04/2005 (21),€25k,2005,25.0,39,34,38,35
+Canada,Canadian Premier League,Pacific FC,8,Aidan Daniels,Attacking Midfield,06/09/1998 (28),€125k,1998,125.0,50,49,52,43
+Canada,Canadian Premier League,Pacific FC,11,Josh Heard,Left Winger,29/11/1994 (31),€150k,1994,150.0,51,49,53,42
+Canada,Canadian Premier League,Pacific FC,64,Yann Toualy,Left Winger,01/06/2001 (25),€100k,2001,100.0,48,51,51,39
+Canada,Canadian Premier League,Pacific FC,10,Marco Bustos,Right Winger,22/04/1996 (30),€200k,1996,200.0,53,53,51,44
+Canada,Canadian Premier League,Pacific FC,27,Ronan Kratt,Right Winger,02/09/2003 (23),€100k,2003,100.0,48,48,49,36
+Canada,Canadian Premier League,Pacific FC,-,Shaan Hundal,Centre-Forward,14/07/1999 (27),€175k,1999,175.0,52,45,47,50
+Canada,Canadian Premier League,Pacific FC,9,Alejandro Díaz,Centre-Forward,27/01/1996 (30),€175k,1996,175.0,52,35,49,50
+Canada,Canadian Premier League,Pacific FC,-,Dylan DeMelo,Striker,05/08/2009 (17),-,2009,73.0,44,35,35,42

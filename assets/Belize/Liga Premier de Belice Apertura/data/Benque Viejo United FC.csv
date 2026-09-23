@@ -1,0 +1,47 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Tevin Gamboa,Goalkeeper,22/01/1994 (32),-,1994,117,50,38,39,56
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Elijah Pelayo,Goalkeeper,11/06/2006 (20),-,2006,101,47,29,44,55
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Khalid Castillo,Goalkeeper,20/07/2009 (17),-,2009,50,42,28,41,45
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Dustin Juan,Goalkeeper,08/07/1992 (34),-,1992,72,47,29,40,35
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,1,Jerry Hidalgo,Goalkeeper,16/12/2001 (24),-,2001,120,49,29,40,34
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Jahmal Chaplin,Defender,23/07/2002 (24),-,2002,123,49,40,42,49
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Alvan Hyde,Defender,20/06/2001 (25),-,2001,54,44,32,33,42
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Akeem Travis,Defender,17/12/1991 (34),-,1991,54,45,33,30,44
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Laruni Herrera,Defender,20/03/2009 (17),-,2009,64,43,43,39,48
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Dwayne Sampson,Defender,21/08/1989 (37),-,1989,104,49,42,50,47
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Jose Tinoco,Defender,13/04/1984 (42),-,1984,39,44,34,43,44
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Liston Augustine,Defender,08/02/1993 (33),-,1993,108,49,37,46,38
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,2,Enrique Guevara,Centre-Back,(-),-,False,42,44,39,39,49
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,3,Delton Williams,Centre-Back,(-),-,False,61,46,33,39,45
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,4,Mateus,Centre-Back,04/07/2004 (22),-,2004,69,45,42,35,46
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,10,Ahdanye Lewis,Centre-Back,11/05/2003 (23),-,2003,93,47,29,38,54
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,11,Hakeem Smith,Centre-Back,21/09/2000 (26),-,2000,107,49,40,46,56
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,18,Adriel Mejía,Centre-Back,21/08/2004 (22),-,2004,94,47,31,40,44
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Jardehl Muschamp,Midfielder,03/11/2002 (23),-,2002,117,49,52,37,46
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Levi Pixabaj,Midfielder,13/10/1999 (26),-,1999,109,49,43,50,44
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Justo Lewis,Midfielder,27/01/1989 (37),-,1989,91,49,38,40,42
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Jeremy Gentle,Midfielder,29/05/1993 (33),-,1993,111,49,39,48,44
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Jean Serano,Midfielder,15/01/2006 (20),-,2006,73,45,35,34,38
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Kevin McKenzie,Midfielder,28/08/1996 (30),-,1996,81,47,53,41,50
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Erin Walton,Midfielder,31/08/2000 (26),-,2000,115,49,45,44,42
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,14,Davin López,Midfielder,(-),-,False,79,48,48,58,38
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,16,Avaunt Moody,Midfielder,(-),-,False,72,47,48,38,50
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,6,Alejandro Quintero,Central Midfield,(-),-,False,40,44,43,54,32
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,7,Rasheed Thomas,Central Midfield,01/05/2004 (22),-,2004,57,44,33,46,41
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,9,José De La Mora,Central Midfield,20/09/2001 (25),-,2001,56,45,36,41,38
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,13,Jordan Ramírez,Central Midfield,21/08/2008 (18),-,2008,53,42,37,34,31
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,15,José González,Central Midfield,20/05/2004 (22),-,2004,126,49,40,43,43
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,20,Luis Valdez,Central Midfield,30/12/1994 (31),-,1994,84,48,28,40,45
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,21,Wanderley Wandurraga,Attacking Midfield,15/02/2000 (26),-,2000,133,50,39,58,39
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Gabriel Ramos,Left Winger,19/01/2000 (26),-,2000,56,45,43,48,37
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,7,Kerdell Díaz,Right Winger,(-),-,False,79,48,53,56,36
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Jamal Herrera,Centre-Forward,04/01/2008 (18),-,2008,56,42,37,45,37
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Tyronell Castillo,Striker,27/10/2008 (17),-,2008,75,44,40,37,31
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Nigel Elijio,Striker,01/09/1998 (28),-,1998,108,49,49,51,40
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Robert Mendoza,Striker,23/10/1998 (27),-,1998,75,47,31,43,35
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Rayshawn Middleton,Striker,24/02/2001 (25),-,2001,78,46,48,54,42
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,-,Arlen Mendoza,Striker,06/11/2005 (20),-,2005,108,47,47,36,44
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,4,Jorge Núñez,Centre-Forward,01/07/2008 (18),-,2008,124,47,40,44,48
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,6,Guillermo Cárdenas,Centre-Forward,20/02/2000 (26),-,2000,125,49,36,46,61
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,8,Antoine Augustine,Striker,(-),-,False,77,48,44,40,42
+Belize,Liga Premier de Belice Apertura,Benque Viejo United FC,12,Dirrel Salguero,Centre-Forward,28/12/2006 (19),-,2006,93,46,37,37,51

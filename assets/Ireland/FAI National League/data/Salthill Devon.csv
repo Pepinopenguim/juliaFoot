@@ -1,0 +1,47 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,FAI National League,Salthill Devon,-,Arkadiusz Mamala,Goalkeeper,15/11/1997 (28),-,1997,62,46,25,41,44
+Ireland,FAI National League,Salthill Devon,-,Cian Mulryan,Goalkeeper,03/05/2000 (26),-,2000,103,48,30,40,54
+Ireland,FAI National League,Salthill Devon,-,Aaron Hestor,Goalkeeper,(-),-,False,93,49,40,39,47
+Ireland,FAI National League,Salthill Devon,1,Ethan Fahy,Goalkeeper,22/08/2001 (25),-,2001,102,48,42,46,43
+Ireland,FAI National League,Salthill Devon,13,David Gavriliak,Goalkeeper,17/09/2002 (24),-,2002,86,47,31,35,48
+Ireland,FAI National League,Salthill Devon,23,Sam Begley,Goalkeeper,(-),-,False,87,49,41,47,43
+Ireland,FAI National League,Salthill Devon,-,Paul Scally,Centre-Back,28/05/1991 (35),-,1991,57,46,38,34,53
+Ireland,FAI National League,Salthill Devon,-,Patrick Baranyai,Centre-Back,28/11/2005 (20),-,2005,116,48,37,37,54
+Ireland,FAI National League,Salthill Devon,-,Reuben Hickey,Centre-Back,(-),-,False,55,46,32,41,37
+Ireland,FAI National League,Salthill Devon,4,Calym Crowe,Centre-Back,14/09/2000 (26),-,2000,53,44,23,38,37
+Ireland,FAI National League,Salthill Devon,-,Marc Ludden,Left-Back,28/02/1990 (36),-,1990,76,47,43,46,44
+Ireland,FAI National League,Salthill Devon,-,Gary Kinneen,Left-Back,01/07/1997 (29),-,1997,88,48,53,47,42
+Ireland,FAI National League,Salthill Devon,-,Ben Molloy,Left-Back,20/08/2002 (24),-,2002,73,46,45,43,38
+Ireland,FAI National League,Salthill Devon,3,Churchill Idemudia,Left-Back,27/01/2004 (22),-,2004,56,44,36,41,33
+Ireland,FAI National League,Salthill Devon,24,Jamal Sow,Left-Back,07/12/2009 (16),-,2009,73,44,43,33,45
+Ireland,FAI National League,Salthill Devon,-,Enda Cullen,Right-Back,(-),-,False,55,46,40,47,41
+Ireland,FAI National League,Salthill Devon,2,Al-Amin Obasa,Right-Back,05/09/1999 (27),-,1999,124,50,59,42,37
+Ireland,FAI National League,Salthill Devon,5,Shane O'Rourke,Right-Back,25/03/1994 (32),-,1994,98,49,42,40,42
+Ireland,FAI National League,Salthill Devon,12,Ruari Hatch,Right-Back,09/02/2005 (21),-,2005,89,46,35,41,47
+Ireland,FAI National League,Salthill Devon,21,Richard Lapointe,Right-Back,11/03/2002 (24),-,2002,78,46,46,45,38
+Ireland,FAI National League,Salthill Devon,-,Mike Lee,Defensive Midfield,29/01/1990 (36),-,1990,70,47,34,44,47
+Ireland,FAI National League,Salthill Devon,6,Nnabuike Nneji,Defensive Midfield,29/10/1999 (26),-,1999,131,50,35,52,54
+Ireland,FAI National League,Salthill Devon,-,Alex Byrne,Central Midfield,08/03/1995 (31),-,1995,101,49,43,51,45
+Ireland,FAI National League,Salthill Devon,-,Matthew Murray,Central Midfield,(-),-,False,61,46,38,59,44
+Ireland,FAI National League,Salthill Devon,-,Oisin McCartan,Central Midfield,29/06/2009 (17),-,2009,89,45,38,46,43
+Ireland,FAI National League,Salthill Devon,11,Princewill Diala,Central Midfield,11/11/2001 (24),-,2001,99,48,46,49,31
+Ireland,FAI National League,Salthill Devon,17,Callum Loomes,Central Midfield,22/11/2003 (22),-,2003,68,45,40,49,40
+Ireland,FAI National League,Salthill Devon,18,Jacob Carroll,Central Midfield,(-),-,False,28,42,25,41,41
+Ireland,FAI National League,Salthill Devon,-,Jamie Allen,Right Midfield,(-),-,False,61,46,42,53,38
+Ireland,FAI National League,Salthill Devon,-,Mahamadu Cham Sakolley,Left Midfield,15/03/1997 (29),-,1997,69,46,42,41,46
+Ireland,FAI National League,Salthill Devon,7,Ben McDonnell,Left Midfield,16/02/2006 (20),-,2006,61,44,40,40,34
+Ireland,FAI National League,Salthill Devon,15,Osakpolor Omorodion,Attacking Midfield,23/11/1999 (26),-,1999,91,48,38,43,40
+Ireland,FAI National League,Salthill Devon,-,Owen McDonnell,Attacking Midfield,30/10/2009 (16),-,2009,108,46,38,56,38
+Ireland,FAI National League,Salthill Devon,10,Joshua Keane Quinlivan,Attacking Midfield,18/05/2000 (26),-,2000,108,49,34,53,36
+Ireland,FAI National League,Salthill Devon,16,Darren Darcy,Attacking Midfield,01/02/2005 (21),-,2005,87,46,39,52,49
+Ireland,FAI National League,Salthill Devon,20,Kyle Cooney-Murray,Left Winger,02/10/2007 (18),-,2007,52,42,31,44,29
+Ireland,FAI National League,Salthill Devon,14,Dermot Ford,Right Winger,13/03/2007 (19),-,2007,125,47,46,33,41
+Ireland,FAI National League,Salthill Devon,-,Vinny Faherty,Centre-Forward,13/06/1987 (39),-,1987,52,45,36,38,39
+Ireland,FAI National League,Salthill Devon,-,Darren Collins,Centre-Forward,29/09/2000 (25),-,2000,80,47,34,44,42
+Ireland,FAI National League,Salthill Devon,-,Enda Curran,Centre-Forward,11/06/1992 (34),-,1992,96,49,30,40,57
+Ireland,FAI National League,Salthill Devon,-,Colin Kelly,Centre-Forward,22/11/2001 (24),-,2001,122,49,35,53,52
+Ireland,FAI National League,Salthill Devon,-,Daniel Onanuga,Centre-Forward,28/04/2002 (24),-,2002,54,44,42,36,41
+Ireland,FAI National League,Salthill Devon,-,Aidan Halloran,Centre-Forward,28/02/2001 (25),-,2001,69,46,39,40,43
+Ireland,FAI National League,Salthill Devon,8,Timmy Molloy,Centre-Forward,07/04/1994 (32),-,1994,124,50,39,55,46
+Ireland,FAI National League,Salthill Devon,9,Cole Connolly,Centre-Forward,05/09/1998 (28),-,1998,76,47,42,39,47
+Ireland,FAI National League,Salthill Devon,22,Ronan Kerin,Centre-Forward,22/08/1997 (29),-,1997,59,45,39,33,46

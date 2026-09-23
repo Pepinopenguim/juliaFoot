@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,Újpest FC,1,Péter Szappanos,Goalkeeper,14/11/1990 (35),€300k,1990,300.0,56,34,45,58
+Hungary,Nemzeti Bajnokság,Újpest FC,23,Dávid Banai,Goalkeeper,09/05/1994 (32),€250k,1994,250.0,54,37,54,58
+Hungary,Nemzeti Bajnokság,Újpest FC,32,Dávid Dombó,Goalkeeper,26/02/1993 (33),€150k,1993,150.0,51,36,43,51
+Hungary,Nemzeti Bajnokság,Újpest FC,22,Ádám Szentmihályi,Goalkeeper,22/04/2008 (18),-,2008,70.0,44,34,32,38
+Hungary,Nemzeti Bajnokság,Újpest FC,94,Patrizio Stronati,Centre-Back,17/11/1994 (31),€800k,1994,800.0,62,49,42,70
+Hungary,Nemzeti Bajnokság,Újpest FC,3,Heitor,Centre-Back,27/04/2000 (26),€650k,2000,650.0,60,49,48,56
+Hungary,Nemzeti Bajnokság,Újpest FC,30,João Nunes,Centre-Back,19/11/1995 (30),€500k,1995,500.0,59,49,50,67
+Hungary,Nemzeti Bajnokság,Újpest FC,20,Márió Zeke,Left-Back,01/09/2000 (26),€500k,2000,500.0,58,54,57,49
+Hungary,Nemzeti Bajnokság,Újpest FC,2,Gergő Bodnár,Right-Back,18/04/2005 (21),€400k,2005,400.0,56,55,50,53
+Hungary,Nemzeti Bajnokság,Újpest FC,36,Ferenc Ujváry,Right-Back,26/08/2008 (18),€400k,2008,400.0,54,46,55,39
+Hungary,Nemzeti Bajnokság,Újpest FC,33,Barnabás Bese,Right-Back,06/05/1994 (32),€200k,1994,200.0,53,60,49,40
+Hungary,Nemzeti Bajnokság,Újpest FC,55,Attila Fiola,Right-Back,17/02/1990 (36),€200k,1990,200.0,53,53,44,49
+Hungary,Nemzeti Bajnokság,Újpest FC,77,Noah Fenyő,Defensive Midfield,30/01/2006 (20),€500k,2006,500.0,57,52,49,52
+Hungary,Nemzeti Bajnokság,Újpest FC,45,Arijan Ademi,Defensive Midfield,29/05/1991 (35),€100k,1991,100.0,49,35,47,46
+Hungary,Nemzeti Bajnokság,Újpest FC,10,Arne Maier,Central Midfield,08/01/1999 (27),€1.50m,1999,1500.0,66,60,69,63
+Hungary,Nemzeti Bajnokság,Újpest FC,8,Norbert Szendrei,Central Midfield,27/03/2000 (26),€900k,2000,900.0,62,59,70,55
+Hungary,Nemzeti Bajnokság,Újpest FC,15,Miron Mucsányi,Central Midfield,14/10/2005 (20),€200k,2005,200.0,51,45,51,49
+Hungary,Nemzeti Bajnokság,Újpest FC,38,Kristóf Sarkadi,Right Midfield,06/04/2006 (20),€150k,2006,150.0,49,44,44,41
+Hungary,Nemzeti Bajnokság,Újpest FC,21,Tizian-Valentino Scharmer,Left Midfield,13/02/2004 (22),€200k,2004,200.0,52,52,49,43
+Hungary,Nemzeti Bajnokság,Újpest FC,88,Matija Ljujic,Attacking Midfield,28/10/1993 (32),€400k,1993,400.0,57,50,62,43
+Hungary,Nemzeti Bajnokság,Újpest FC,11,Krisztofer Horváth,Left Winger,08/01/2002 (24),€900k,2002,900.0,62,64,59,53
+Hungary,Nemzeti Bajnokság,Újpest FC,17,Aljosa Matko,Right Winger,29/03/2000 (26),€2.00m,2000,2000.0,67,74,73,52
+Hungary,Nemzeti Bajnokság,Újpest FC,27,Ábel Krajcsovics,Right Winger,17/08/2004 (22),€450k,2004,450.0,57,65,57,39
+Hungary,Nemzeti Bajnokság,Újpest FC,26,Muhamed Tijani,Centre-Forward,26/07/2000 (26),€800k,2000,800.0,61,53,56,61
+Hungary,Nemzeti Bajnokság,Újpest FC,39,Gleofilo Vlijter,Centre-Forward,17/09/1999 (27),€600k,1999,600.0,59,51,43,54
+Hungary,Nemzeti Bajnokság,Újpest FC,14,Etienne Amenyido,Centre-Forward,01/03/1998 (28),€500k,1998,500.0,58,41,51,49
+Hungary,Nemzeti Bajnokság,Újpest FC,19,Prince Manu Balladom,Centre-Forward,09/04/2007 (19),€100k,2007,100.0,46,39,44,51

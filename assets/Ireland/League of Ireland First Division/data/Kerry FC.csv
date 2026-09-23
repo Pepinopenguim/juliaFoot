@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,League of Ireland First Division,Kerry FC,1,Matthew Connor,Goalkeeper,08/04/1997 (29),-,1997,102.0,49,34,36,37
+Ireland,League of Ireland First Division,Kerry FC,40,Harvey Mangan,Goalkeeper,(-),-,False,78.0,48,35,38,44
+Ireland,League of Ireland First Division,Kerry FC,44,Harry Halwax,Goalkeeper,20/03/2002 (24),-,2002,53.0,44,40,35,38
+Ireland,League of Ireland First Division,Kerry FC,50,Ewan McCrohan,Goalkeeper,24/09/2008 (17),-,2008,109.0,46,31,46,40
+Ireland,League of Ireland First Division,Kerry FC,32,Shayne Stack,Defender,02/11/2007 (18),-,2007,87.0,45,31,31,49
+Ireland,League of Ireland First Division,Kerry FC,14,Jonas Häkkinen,Centre-Back,21/03/1999 (27),-,1999,75.0,46,31,35,52
+Ireland,League of Ireland First Division,Kerry FC,18,Samuel Aladesanusi,Centre-Back,26/03/2004 (22),-,2004,129.0,49,33,36,53
+Ireland,League of Ireland First Division,Kerry FC,22,Oran Horgan,Centre-Back,07/11/2007 (18),-,2007,109.0,47,39,38,54
+Ireland,League of Ireland First Division,Kerry FC,29,Ewan Lee,Centre-Back,18/10/2002 (23),-,2002,98.0,48,46,50,50
+Ireland,League of Ireland First Division,Kerry FC,3,Sean O'Connell,Left-Back,11/11/2004 (21),-,2004,94.0,47,52,41,40
+Ireland,League of Ireland First Division,Kerry FC,37,Callum McCormack,Left-Back,31/07/2008 (18),-,2008,76.0,44,49,40,42
+Ireland,League of Ireland First Division,Kerry FC,2,Finn Barrett,Right-Back,01/08/2006 (20),-,2006,51.0,43,49,45,32
+Ireland,League of Ireland First Division,Kerry FC,28,Niall Brookwell,Defensive Midfield,22/03/2002 (24),-,2002,58.0,45,40,45,50
+Ireland,League of Ireland First Division,Kerry FC,8,Simon Lüchinger,Central Midfield,28/11/2002 (23),€75k,2002,75.0,46,38,51,31
+Ireland,League of Ireland First Division,Kerry FC,24,Vincent Borden,Central Midfield,21/02/1999 (27),-,1999,104.0,48,40,48,42
+Ireland,League of Ireland First Division,Kerry FC,35,Arran Healy,Central Midfield,21/04/2005 (21),-,2005,60.0,44,45,47,32
+Ireland,League of Ireland First Division,Kerry FC,23,Ryan Perez,Right Midfield,08/07/2005 (21),-,2005,120.0,48,47,35,44
+Ireland,League of Ireland First Division,Kerry FC,7,Sean McGrath,Attacking Midfield,15/10/2002 (23),-,2002,84.0,47,42,53,33
+Ireland,League of Ireland First Division,Kerry FC,34,Robert Keane,Attacking Midfield,20/10/2008 (17),-,2008,61.0,43,40,38,36
+Ireland,League of Ireland First Division,Kerry FC,51,Charlie Campbell,Attacking Midfield,26/02/2008 (18),-,2008,84.0,45,33,37,35
+Ireland,League of Ireland First Division,Kerry FC,17,Cian Brosnan,Left Winger,23/12/2003 (22),-,2003,110.0,48,39,52,35
+Ireland,League of Ireland First Division,Kerry FC,41,Cian Bargary,Right Winger,22/11/2000 (25),-,2000,62.0,45,50,38,33
+Ireland,League of Ireland First Division,Kerry FC,11,Daniel Okwute,Right Winger,25/09/2003 (22),-,2003,108.0,48,48,42,34
+Ireland,League of Ireland First Division,Kerry FC,10,Cian Murphy,Centre-Forward,08/06/2000 (26),-,2000,100.0,48,36,42,43
+Ireland,League of Ireland First Division,Kerry FC,9,Ryan Kelliher,Centre-Forward,09/02/2001 (25),-,2001,109.0,49,45,33,51
+Ireland,League of Ireland First Division,Kerry FC,21,Luke Palmer,Centre-Forward,21/12/2007 (18),-,2007,97.0,46,39,44,50
+Ireland,League of Ireland First Division,Kerry FC,26,Matthew Britton,Centre-Forward,04/11/2007 (18),-,2007,113.0,47,37,49,49
+Ireland,League of Ireland First Division,Kerry FC,27,Luke Doolan,Centre-Forward,17/09/2007 (19),-,2007,71.0,44,32,35,44
+Ireland,League of Ireland First Division,Kerry FC,38,Colin Healy,Centre-Forward,25/09/2008 (17),-,2008,107.0,46,45,37,49

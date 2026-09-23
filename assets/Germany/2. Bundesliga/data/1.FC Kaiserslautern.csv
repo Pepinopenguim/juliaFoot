@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,2. Bundesliga,1.FC Kaiserslautern,1,Julian Krahl,Goalkeeper,22/01/2000 (26),€1.00m,2000,1000.0,63,36,45,55
+Germany,2. Bundesliga,1.FC Kaiserslautern,40,Enis Kamga,Goalkeeper,08/07/2007 (19),€400k,2007,400.0,55,47,43,52
+Germany,2. Bundesliga,1.FC Kaiserslautern,34,Yannick Onohiol,Goalkeeper,21/08/2004 (22),€200k,2004,200.0,52,41,32,50
+Germany,2. Bundesliga,1.FC Kaiserslautern,4,Maxwell Gyamfi,Centre-Back,18/01/2000 (26),€1.00m,2000,1000.0,63,44,52,67
+Germany,2. Bundesliga,1.FC Kaiserslautern,14,Jacob Rasmussen,Centre-Back,28/05/1997 (29),€1.00m,1997,1000.0,63,54,49,73
+Germany,2. Bundesliga,1.FC Kaiserslautern,33,Jan Elvedi,Centre-Back,30/09/1996 (29),€700k,1996,700.0,61,46,43,63
+Germany,2. Bundesliga,1.FC Kaiserslautern,5,Kelven Frees,Centre-Back,03/02/2005 (21),€500k,2005,500.0,57,45,47,53
+Germany,2. Bundesliga,1.FC Kaiserslautern,22,Mika Haas,Left-Back,11/08/2005 (21),€3.00m,2005,3000.0,69,66,57,71
+Germany,2. Bundesliga,1.FC Kaiserslautern,3,Alex Murphy,Left-Back,25/06/2004 (22),€1.50m,2004,1500.0,65,55,57,63
+Germany,2. Bundesliga,1.FC Kaiserslautern,26,Paul Joly,Right-Back,07/06/2000 (26),€2.00m,2000,2000.0,67,56,54,54
+Germany,2. Bundesliga,1.FC Kaiserslautern,2,Simon Asta,Right-Back,25/01/2001 (25),€800k,2001,800.0,61,70,62,46
+Germany,2. Bundesliga,1.FC Kaiserslautern,6,Fabian Kunze,Defensive Midfield,14/06/1998 (28),€1.20m,1998,1200.0,64,57,62,65
+Germany,2. Bundesliga,1.FC Kaiserslautern,37,Leon Robinson,Defensive Midfield,11/07/2001 (25),€800k,2001,800.0,61,44,47,68
+Germany,2. Bundesliga,1.FC Kaiserslautern,41,David Schramm,Defensive Midfield,28/06/2006 (20),€500k,2006,500.0,57,49,52,53
+Germany,2. Bundesliga,1.FC Kaiserslautern,8,Semih Sahin,Central Midfield,22/12/1999 (26),€1.50m,1999,1500.0,66,51,65,64
+Germany,2. Bundesliga,1.FC Kaiserslautern,21,Mário Sauer,Central Midfield,15/05/2004 (22),€1.50m,2004,1500.0,65,54,66,52
+Germany,2. Bundesliga,1.FC Kaiserslautern,44,Dion Hofmeister,Central Midfield,11/07/2009 (17),€1.00m,2009,1000.0,60,53,57,56
+Germany,2. Bundesliga,1.FC Kaiserslautern,46,Kian Scheer,Central Midfield,30/06/2007 (19),€100k,2007,100.0,46,37,59,47
+Germany,2. Bundesliga,1.FC Kaiserslautern,15,Naatan Skyttä,Attacking Midfield,07/05/2002 (24),€5.00m,2002,5000.0,73,65,79,59
+Germany,2. Bundesliga,1.FC Kaiserslautern,7,Marlon Ritter,Attacking Midfield,15/10/1994 (31),€800k,1994,800.0,62,50,66,54
+Germany,2. Bundesliga,1.FC Kaiserslautern,43,Owen Gibs,Attacking Midfield,21/11/2006 (19),€200k,2006,200.0,51,44,56,30
+Germany,2. Bundesliga,1.FC Kaiserslautern,11,Ibrahim Kanaté,Left Winger,23/10/2006 (19),€1.00m,2006,1000.0,61,59,63,57
+Germany,2. Bundesliga,1.FC Kaiserslautern,47,Ben Jungfleisch,Right Winger,14/06/2008 (18),€250k,2008,250.0,51,51,44,48
+Germany,2. Bundesliga,1.FC Kaiserslautern,42,Erik Müller,Right Winger,11/06/2006 (20),€200k,2006,200.0,51,52,50,40
+Germany,2. Bundesliga,1.FC Kaiserslautern,45,Milos Lukovic,Centre-Forward,18/11/2005 (20),€3.50m,2005,3500.0,70,57,65,68
+Germany,2. Bundesliga,1.FC Kaiserslautern,17,Erencan Yardımcı,Centre-Forward,04/02/2002 (24),€1.80m,2002,1800.0,66,49,57,69
+Germany,2. Bundesliga,1.FC Kaiserslautern,20,Mergim Berisha,Centre-Forward,11/05/1998 (28),€1.20m,1998,1200.0,64,57,50,71
+Germany,2. Bundesliga,1.FC Kaiserslautern,9,Ivan Prtajin,Centre-Forward,14/05/1996 (30),€1.00m,1996,1000.0,63,53,63,66
+Germany,2. Bundesliga,1.FC Kaiserslautern,39,Thierry Tazemeta,Centre-Forward,27/07/2007 (19),€500k,2007,500.0,56,46,55,60

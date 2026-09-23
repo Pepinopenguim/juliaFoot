@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Canada,Canadian Premier League,HFX Wanderers FC,1,Marco Carducci,Goalkeeper,24/09/1996 (29),€175k,1996,175.0,52,31,37,57
+Canada,Canadian Premier League,HFX Wanderers FC,12,Sinclair Astridge,Goalkeeper,12/04/2005 (21),-,2005,108.0,47,30,34,37
+Canada,Canadian Premier League,HFX Wanderers FC,26,Thomas Meilleur-Giguère,Centre-Back,13/11/1997 (28),€200k,1997,200.0,53,33,38,60
+Canada,Canadian Premier League,HFX Wanderers FC,16,Kareem Sow,Centre-Back,28/09/2000 (25),€175k,2000,175.0,52,42,37,64
+Canada,Canadian Premier League,HFX Wanderers FC,2,Finn Linder,Centre-Back,06/05/2004 (22),€100k,2004,100.0,47,42,24,46
+Canada,Canadian Premier League,HFX Wanderers FC,21,Jefferson Alphonse,Centre-Back,12/06/2003 (23),€100k,2003,100.0,48,35,36,45
+Canada,Canadian Premier League,HFX Wanderers FC,33,Ilan Ahmed,Centre-Back,20/02/2009 (17),-,2009,77.0,44,32,35,42
+Canada,Canadian Premier League,HFX Wanderers FC,41,Harvey Hughes,Left-Back,20/12/2003 (22),-,2003,111.0,48,54,43,49
+Canada,Canadian Premier League,HFX Wanderers FC,17,Francesco Troisi,Right-Back,11/04/2007 (19),€100k,2007,100.0,46,49,45,45
+Canada,Canadian Premier League,HFX Wanderers FC,6,Lorenzo Callegari,Defensive Midfield,27/02/1998 (28),€200k,1998,200.0,53,29,48,52
+Canada,Canadian Premier League,HFX Wanderers FC,-,Caden Trestrail,Midfielder,08/01/2008 (18),-,2008,96.0,45,52,40,42
+Canada,Canadian Premier League,HFX Wanderers FC,8,Isaiah Johnston,Central Midfield,16/12/2001 (24),€200k,2001,200.0,52,36,48,35
+Canada,Canadian Premier League,HFX Wanderers FC,18,Andre Rampersad,Central Midfield,02/02/1995 (31),€125k,1995,125.0,50,47,47,38
+Canada,Canadian Premier League,HFX Wanderers FC,22,Sven Zitman,Central Midfield,24/02/2002 (24),€125k,2002,125.0,49,31,54,35
+Canada,Canadian Premier League,HFX Wanderers FC,5,Lucas Olguin,Central Midfield,26/09/2005 (20),€75k,2005,75.0,45,53,38,32
+Canada,Canadian Premier League,HFX Wanderers FC,25,Liam MacKenzie,Attacking Midfield,15/03/2007 (19),€200k,2007,200.0,50,46,48,33
+Canada,Canadian Premier League,HFX Wanderers FC,23,Miguel Arilla,Attacking Midfield,02/06/2003 (23),€75k,2003,75.0,46,37,56,33
+Canada,Canadian Premier League,HFX Wanderers FC,-,Adonijah Reid,Left Winger,13/08/1999 (27),€150k,1999,150.0,51,54,42,30
+Canada,Canadian Premier League,HFX Wanderers FC,7,Ryan Telfer,Left Winger,04/03/1994 (32),€125k,1994,125.0,50,53,51,53
+Canada,Canadian Premier League,HFX Wanderers FC,14,Jason Bahamboula,Right Winger,15/06/2001 (25),€150k,2001,150.0,50,49,43,43
+Canada,Canadian Premier League,HFX Wanderers FC,10,Yohan Baï,Right Winger,28/09/1996 (29),€100k,1996,100.0,48,50,51,43
+Canada,Canadian Premier League,HFX Wanderers FC,-,Nelson Pierre,Centre-Forward,22/03/2005 (21),€175k,2005,175.0,50,36,46,52
+Canada,Canadian Premier League,HFX Wanderers FC,20,Tavio Ciccarelli,Centre-Forward,24/07/2006 (20),€100k,2006,100.0,47,36,46,53
+Canada,Canadian Premier League,HFX Wanderers FC,9,Victor Akinwale,Centre-Forward,06/08/2004 (22),€50k,2004,50.0,43,34,43,50

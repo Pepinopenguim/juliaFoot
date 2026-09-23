@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Bromley FC,30,Shamal George,Goalkeeper,06/01/1998 (28),€300k,1998,300.0,55,47,38,55
+England,League One,Bromley FC,1,Grant Smith,Goalkeeper,20/11/1993 (32),€100k,1993,100.0,49,39,38,39
+England,League One,Bromley FC,31,Owen Mason,Goalkeeper,24/03/2004 (22),€50k,2004,50.0,43,32,53,38
+England,League One,Bromley FC,5,Omar Sowunmi,Centre-Back,07/11/1995 (30),€500k,1995,500.0,59,46,48,56
+England,League One,Bromley FC,3,Richard Taylor,Centre-Back,02/10/2000 (25),€325k,2000,325.0,55,40,44,57
+England,League One,Bromley FC,21,Kamarl Grant,Centre-Back,26/01/2003 (23),€125k,2003,125.0,49,42,35,51
+England,League One,Bromley FC,2,Chanse Headman,Centre-Back,03/06/2005 (21),€75k,2005,75.0,45,33,40,38
+England,League One,Bromley FC,15,Deon Woodman,Centre-Back,01/12/2002 (23),-,2002,57.0,45,38,29,44
+England,League One,Bromley FC,35,Nathan Patten,Centre-Back,06/10/2007 (18),-,2007,62.0,43,35,33,42
+England,League One,Bromley FC,17,Jacob Mendy,Left-Back,27/12/1996 (29),€125k,1996,125.0,50,58,53,52
+England,League One,Bromley FC,12,Marcus Ifill,Right-Back,02/11/2003 (22),€275k,2003,275.0,54,51,55,48
+England,League One,Bromley FC,42,Freddie Taylor,Right-Back,05/10/2006 (19),-,2006,56.0,43,41,38,39
+England,League One,Bromley FC,6,George Saville,Central Midfield,01/06/1993 (33),€700k,1993,700.0,61,46,63,56
+England,League One,Bromley FC,22,Kamil Conteh,Central Midfield,26/12/2002 (23),€400k,2002,400.0,57,45,59,46
+England,League One,Bromley FC,28,JJ McKiernan,Central Midfield,18/01/2002 (24),€275k,2002,275.0,54,39,52,55
+England,League One,Bromley FC,4,Ashley Charles,Central Midfield,15/05/1999 (27),€250k,1999,250.0,54,44,57,46
+England,League One,Bromley FC,16,Will Hondermarck,Central Midfield,21/11/2000 (25),€250k,2000,250.0,54,49,60,48
+England,League One,Bromley FC,8,Ben Thompson,Central Midfield,03/10/1995 (30),€200k,1995,200.0,53,41,55,53
+England,League One,Bromley FC,27,Tobias Brenan,Central Midfield,16/07/2006 (20),€75k,2006,75.0,45,35,46,27
+England,League One,Bromley FC,18,Corey Whitely,Right Midfield,11/07/1991 (35),€50k,1991,50.0,45,42,31,32
+England,League One,Bromley FC,19,Mickel Miller,Left Midfield,02/12/1995 (30),€325k,1995,325.0,56,51,58,47
+England,League One,Bromley FC,7,Ethon Archer,Left Winger,28/08/2002 (24),€200k,2002,200.0,52,58,50,41
+England,League One,Bromley FC,11,Mitch Pinnock,Left Winger,12/12/1994 (31),€200k,1994,200.0,53,60,61,43
+England,League One,Bromley FC,-,Jodi Jones,Right Winger,22/10/1997 (28),€350k,1997,350.0,56,58,56,35
+England,League One,Bromley FC,20,Victor Adeboyejo,Centre-Forward,12/01/1998 (28),€400k,1998,400.0,57,47,43,58
+England,League One,Bromley FC,9,Michael Cheek,Centre-Forward,23/08/1991 (35),€100k,1991,100.0,49,41,42,49
+England,League One,Bromley FC,14,Nicke Kabamba,Centre-Forward,01/02/1993 (33),€50k,1993,50.0,45,33,44,42
+England,League One,Bromley FC,24,Soul Kader,Centre-Forward,31/01/2004 (22),-,2004,105.0,48,46,45,46

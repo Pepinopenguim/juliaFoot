@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Premier League,Tottenham Hotspur,31,Antonín Kinský,Goalkeeper,13/03/2003 (23),€15.00m,2003,15000.0,81,54,72,90
+England,Premier League,Tottenham Hotspur,39,Martin Dúbravka,Goalkeeper,15/01/1989 (37),€500k,1989,500.0,59,44,57,47
+England,Premier League,Tottenham Hotspur,40,Brandon Austin,Goalkeeper,08/01/1999 (27),€500k,1999,500.0,58,38,47,57
+England,Premier League,Tottenham Hotspur,6,Jan Paul van Hecke,Centre-Back,08/06/2000 (26),€60.00m,2000,60000.0,91,67,68,92
+England,Premier League,Tottenham Hotspur,37,Micky van de Ven,Centre-Back,19/04/2001 (25),€50.00m,2001,50000.0,90,68,71,91
+England,Premier League,Tottenham Hotspur,5,Marcos Senesi,Centre-Back,10/05/1997 (29),€25.00m,1997,25000.0,85,67,82,85
+England,Premier League,Tottenham Hotspur,4,Tosin Adarabioyo,Centre-Back,24/09/1997 (28),€16.00m,1997,16000.0,82,70,67,86
+England,Premier League,Tottenham Hotspur,33,Ben Davies,Centre-Back,24/04/1993 (33),€3.00m,1993,3000.0,71,58,58,60
+England,Premier League,Tottenham Hotspur,13,Destiny Udogie,Left-Back,28/11/2002 (23),€30.00m,2002,30000.0,86,96,73,69
+England,Premier League,Tottenham Hotspur,3,Andrew Robertson,Left-Back,11/03/1994 (32),€7.00m,1994,7000.0,77,78,84,65
+England,Premier League,Tottenham Hotspur,23,Pedro Porro,Right-Back,13/09/1999 (27),€45.00m,1999,45000.0,89,90,79,75
+England,Premier League,Tottenham Hotspur,14,Archie Gray,Right-Back,12/03/2006 (20),€35.00m,2006,35000.0,85,82,82,74
+England,Premier League,Tottenham Hotspur,16,Sandro Tonali,Defensive Midfield,08/05/2000 (26),€80.00m,2000,80000.0,93,73,82,78
+England,Premier League,Tottenham Hotspur,30,Rodrigo Bentancur,Defensive Midfield,25/06/1997 (29),€20.00m,1997,20000.0,84,64,76,83
+England,Premier League,Tottenham Hotspur,18,Mateus Fernandes,Central Midfield,10/07/2004 (22),€50.00m,2004,50000.0,89,80,92,78
+England,Premier League,Tottenham Hotspur,15,Lucas Bergvall,Central Midfield,02/02/2006 (20),€35.00m,2006,35000.0,85,70,81,74
+England,Premier League,Tottenham Hotspur,8,Conor Gallagher,Central Midfield,06/02/2000 (26),€32.00m,2000,32000.0,87,69,77,76
+England,Premier League,Tottenham Hotspur,7,Xavi Simons,Attacking Midfield,21/04/2003 (23),€40.00m,2003,40000.0,88,78,89,71
+England,Premier League,Tottenham Hotspur,10,James Maddison,Attacking Midfield,23/11/1996 (29),€20.00m,1996,20000.0,84,68,81,60
+England,Premier League,Tottenham Hotspur,21,Dejan Kulusevski,Attacking Midfield,25/04/2000 (26),€17.00m,2000,17000.0,82,69,80,58
+England,Premier League,Tottenham Hotspur,17,Sávio,Left Winger,10/04/2004 (22),€35.00m,2004,35000.0,86,90,88,73
+England,Premier League,Tottenham Hotspur,11,Mathys Tel,Left Winger,27/04/2005 (21),€22.00m,2005,22000.0,83,72,88,76
+England,Premier League,Tottenham Hotspur,28,Wilson Odobert,Left Winger,28/11/2004 (21),€18.00m,2004,18000.0,82,77,75,70
+England,Premier League,Tottenham Hotspur,27,Mykhaylo Mudryk,Left Winger,05/01/2001 (25),€15.00m,2001,15000.0,81,75,73,58
+England,Premier League,Tottenham Hotspur,20,Mohammed Kudus,Right Winger,02/08/2000 (26),€50.00m,2000,50000.0,90,85,80,77
+England,Premier League,Tottenham Hotspur,22,Omar Marmoush,Centre-Forward,07/02/1999 (27),€50.00m,1999,50000.0,90,78,78,89
+England,Premier League,Tottenham Hotspur,19,Dominic Solanke,Centre-Forward,14/09/1997 (29),€28.00m,1997,28000.0,86,62,74,74
+England,Premier League,Tottenham Hotspur,9,Richarlison,Centre-Forward,10/05/1997 (29),€25.00m,1997,25000.0,85,79,81,80

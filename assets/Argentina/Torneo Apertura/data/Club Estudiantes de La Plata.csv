@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,16,Fernando Muslera,Goalkeeper,16/06/1986 (40),€700k,1986,700.0,62,42,50,52
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,1,Fabricio Iacovich,Goalkeeper,29/01/2002 (24),€500k,2002,500.0,58,40,48,56
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,12,Rodrigo Borzone,Goalkeeper,21/10/2004 (21),-,2004,113.0,48,33,44,44
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,24,Tomás Palacios,Centre-Back,28/04/2003 (23),€8.00m,2003,8000.0,76,70,50,85
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,4,Santiago Núñez,Centre-Back,29/04/2000 (26),€2.00m,2000,2000.0,67,62,57,62
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,14,Leandro González Pírez,Centre-Back,26/02/1992 (34),€350k,1992,350.0,57,41,52,60
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,35,Valente Pierani,Centre-Back,22/02/2006 (20),€200k,2006,200.0,51,43,33,55
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,26,Ramiro Funes Mori,Centre-Back,05/03/1991 (35),€25k,1991,25.0,41,19,28,44
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,15,Santiago Arzamendia,Left-Back,05/05/1998 (28),€2.30m,1998,2300.0,68,59,62,58
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,13,Gastón Benedetti,Left-Back,29/03/2001 (25),€2.00m,2001,2000.0,67,61,57,57
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,36,Joaquín Pereyra,Left-Back,16/06/2005 (21),€25k,2005,25.0,39,34,27,31
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,40,Eros Mancuso,Right-Back,17/04/1999 (27),€2.80m,1999,2800.0,70,60,63,67
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,20,Eric Meza,Right-Back,08/04/1999 (27),€2.50m,1999,2500.0,69,55,57,58
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,39,Jalil Elías,Defensive Midfield,25/04/1996 (30),€1.80m,1996,1800.0,67,48,68,59
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,8,Gabriel Neves,Defensive Midfield,11/08/1997 (29),€1.30m,1997,1300.0,65,63,67,56
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,21,Ezequiel Piovi,Defensive Midfield,20/08/1992 (34),€800k,1992,800.0,62,50,47,64
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,22,Alexis Castro,Central Midfield,18/10/1994 (31),€1.20m,1994,1200.0,65,54,62,59
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,52,Bautista Kociubinski,Central Midfield,26/04/2001 (25),€350k,2001,350.0,56,51,57,44
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,31,Baltasar Rodríguez,Attacking Midfield,09/07/2003 (23),€4.00m,2003,4000.0,72,60,74,52
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,34,Miguel Monsalve,Attacking Midfield,27/02/2004 (22),€3.50m,2004,3500.0,70,68,69,56
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,7,José Sosa,Attacking Midfield,19/06/1985 (41),€50k,1985,50.0,45,41,38,30
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,17,Joaquín Tobio Burgos,Left Winger,14/12/2004 (21),€3.20m,2004,3200.0,70,68,67,67
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,18,Edwuin Cetré,Left Winger,01/01/1998 (28),€3.00m,1998,3000.0,70,74,64,51
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,28,Brian Aguirre,Left Winger,06/01/2003 (23),€3.00m,2003,3000.0,70,77,63,64
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,10,Tiago Palacios,Right Winger,28/03/2001 (25),€4.50m,2001,4500.0,73,83,71,65
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,29,Fabricio Pérez,Right Winger,07/12/2005 (20),€3.50m,2005,3500.0,70,69,71,43
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,32,Joaquín Correa,Second Striker,13/08/1994 (32),€1.50m,1994,1500.0,66,69,58,52
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,19,Adolfo Gaich,Centre-Forward,26/02/1999 (27),€1.00m,1999,1000.0,63,45,54,55
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,9,Guido Carrillo,Centre-Forward,25/05/1991 (35),€300k,1991,300.0,56,45,52,70
+Argentina,Torneo Apertura,Club Estudiantes de La Plata,27,Lucas Alario,Centre-Forward,08/10/1992 (33),€250k,1992,250.0,55,40,43,55

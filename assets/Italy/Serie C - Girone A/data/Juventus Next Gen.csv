@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone A,Juventus Next Gen,22,Stefano Mangiapoco,Goalkeeper,27/01/2004 (22),€250k,2004,250.0,53,28,46,62
+Italy,Serie C - Girone A,Juventus Next Gen,1,Matteo Fuscaldo,Goalkeeper,25/02/2005 (21),€50k,2005,50.0,43,36,37,47
+Italy,Serie C - Girone A,Juventus Next Gen,30,Simone Cat Berro,Goalkeeper,15/05/2007 (19),€50k,2007,50.0,42,39,37,39
+Italy,Serie C - Girone A,Juventus Next Gen,40,Riccardo Radu,Goalkeeper,07/08/2007 (19),-,2007,52.0,42,30,28,37
+Italy,Serie C - Girone A,Juventus Next Gen,38,Christian Corradi,Centre-Back,21/02/2005 (21),€800k,2005,800.0,60,52,37,60
+Italy,Serie C - Girone A,Juventus Next Gen,13,Francesco Verde,Centre-Back,21/02/2007 (19),€600k,2007,600.0,57,42,49,55
+Italy,Serie C - Girone A,Juventus Next Gen,2,Niccolò Rizzo,Centre-Back,19/07/2007 (19),€300k,2007,300.0,53,33,45,42
+Italy,Serie C - Girone A,Juventus Next Gen,4,Shane van Aarle,Centre-Back,05/06/2006 (20),€300k,2006,300.0,53,26,40,54
+Italy,Serie C - Girone A,Juventus Next Gen,44,Alfonso Montero,Centre-Back,23/02/2007 (19),€300k,2007,300.0,53,48,38,52
+Italy,Serie C - Girone A,Juventus Next Gen,18,Mattia Brugarello,Centre-Back,28/10/2005 (20),€150k,2005,150.0,49,37,42,52
+Italy,Serie C - Girone A,Juventus Next Gen,43,Louis Reynaud,Centre-Back,12/04/2008 (18),-,2008,96.0,45,38,39,44
+Italy,Serie C - Girone A,Juventus Next Gen,48,Josue Grelaud,Left-Back,02/05/2007 (19),€200k,2007,200.0,50,52,46,47
+Italy,Serie C - Girone A,Juventus Next Gen,15,Federico Savio,Right-Back,23/06/2005 (21),€350k,2005,350.0,55,50,54,43
+Italy,Serie C - Girone A,Juventus Next Gen,24,Patryk Mazur,Defensive Midfield,25/01/2007 (19),€350k,2007,350.0,54,40,51,47
+Italy,Serie C - Girone A,Juventus Next Gen,26,Diego Ripani,Defensive Midfield,12/09/2005 (21),€250k,2005,250.0,53,39,58,60
+Italy,Serie C - Girone A,Juventus Next Gen,23,Edoardo Vallana,Defensive Midfield,26/04/2007 (19),€100k,2007,100.0,46,32,50,47
+Italy,Serie C - Girone A,Juventus Next Gen,8,Augusto Owusu,Central Midfield,28/01/2005 (21),€1.50m,2005,1500.0,64,63,64,53
+Italy,Serie C - Girone A,Juventus Next Gen,72,Filippo Melegoni,Central Midfield,18/02/1999 (27),€450k,1999,450.0,58,41,57,45
+Italy,Serie C - Girone A,Juventus Next Gen,5,Federico Macca,Central Midfield,22/10/2003 (22),€250k,2003,250.0,53,36,66,49
+Italy,Serie C - Girone A,Juventus Next Gen,10,Teoman Gündüz,Central Midfield,07/06/2004 (22),€250k,2004,250.0,53,42,52,44
+Italy,Serie C - Girone A,Juventus Next Gen,6,Grady Makiobo,Central Midfield,11/05/2007 (19),€200k,2007,200.0,50,33,52,42
+Italy,Serie C - Girone A,Juventus Next Gen,20,Enzo Keutgen,Central Midfield,05/04/2007 (19),€200k,2007,200.0,50,40,45,41
+Italy,Serie C - Girone A,Juventus Next Gen,34,Stefano Turco,Right Midfield,24/01/2005 (21),€300k,2005,300.0,54,49,45,44
+Italy,Serie C - Girone A,Juventus Next Gen,19,Léo Bamballi,Right Midfield,17/10/2007 (18),-,2007,88.0,45,43,56,39
+Italy,Serie C - Girone A,Juventus Next Gen,16,Filippo Pagnucco,Left Midfield,09/02/2006 (20),€700k,2006,700.0,59,49,57,47
+Italy,Serie C - Girone A,Juventus Next Gen,14,Destiny Elimoghale,Left Winger,23/04/2009 (17),€1.20m,2009,1200.0,61,65,62,46
+Italy,Serie C - Girone A,Juventus Next Gen,21,Antonio Stefano Merola,Left Winger,05/01/2007 (19),€250k,2007,250.0,52,53,41,37
+Italy,Serie C - Girone A,Juventus Next Gen,11,Luca Amaradio,Left Winger,16/08/2005 (21),€200k,2005,200.0,51,49,47,40
+Italy,Serie C - Girone A,Juventus Next Gen,27,Francesco Leone,Right Winger,03/05/2007 (19),€500k,2007,500.0,56,53,45,50
+Italy,Serie C - Girone A,Juventus Next Gen,25,Ali Camara,Right Winger,13/01/2008 (18),€350k,2008,350.0,53,53,48,42
+Italy,Serie C - Girone A,Juventus Next Gen,7,Justin Oboavwoduo,Centre-Forward,23/08/2006 (20),€1.00m,2006,1000.0,61,48,55,70
+Italy,Serie C - Girone A,Juventus Next Gen,29,Ismaël Konaté,Centre-Forward,29/03/2006 (20),€1.00m,2006,1000.0,61,43,64,62
+Italy,Serie C - Girone A,Juventus Next Gen,17,Simone Guerra,Centre-Forward,30/08/1989 (37),€125k,1989,125.0,51,46,38,56
+Italy,Serie C - Girone A,Juventus Next Gen,9,Arman Durmiši,Centre-Forward,25/06/2008 (18),-,2008,103.0,46,38,52,36
+Italy,Serie C - Girone A,Juventus Next Gen,45,Daniel Okolo,Centre-Forward,30/08/2007 (19),-,2007,103.0,46,44,43,47

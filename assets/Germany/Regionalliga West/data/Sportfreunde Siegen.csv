@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga West,Sportfreunde Siegen,1,Marcel Johnen,Goalkeeper,11/10/2002 (23),€125k,2002,125.0,49,23,43,49
+Germany,Regionalliga West,Sportfreunde Siegen,20,Pascal Manitz,Goalkeeper,20/02/2005 (21),€75k,2005,75.0,45,33,38,50
+Germany,Regionalliga West,Sportfreunde Siegen,12,Moritz Schrief,Goalkeeper,13/03/2007 (19),-,2007,67.0,44,38,34,46
+Germany,Regionalliga West,Sportfreunde Siegen,24,Michel Stöcker,Centre-Back,14/04/1999 (27),€200k,1999,200.0,52,40,48,45
+Germany,Regionalliga West,Sportfreunde Siegen,13,Jan-Luca Rumpf,Centre-Back,08/07/1999 (27),€150k,1999,150.0,51,43,41,56
+Germany,Regionalliga West,Sportfreunde Siegen,42,Florian Mayer,Centre-Back,04/03/1998 (28),€125k,1998,125.0,50,43,40,42
+Germany,Regionalliga West,Sportfreunde Siegen,5,Tom Gutsch,Centre-Back,01/06/2006 (20),€25k,2006,25.0,39,34,39,37
+Germany,Regionalliga West,Sportfreunde Siegen,17,Tim Arnold,Left-Back,29/07/2006 (20),€50k,2006,50.0,42,39,32,40
+Germany,Regionalliga West,Sportfreunde Siegen,2,Rikuhei Nabesaka,Right-Back,01/09/1999 (27),€25k,1999,25.0,40,34,35,43
+Germany,Regionalliga West,Sportfreunde Siegen,8,Matona-Glody Ngyombo,Central Midfield,14/02/1998 (28),€150k,1998,150.0,51,40,53,39
+Germany,Regionalliga West,Sportfreunde Siegen,37,Hamza Saghiri,Central Midfield,18/02/1997 (29),€150k,1997,150.0,51,39,45,49
+Germany,Regionalliga West,Sportfreunde Siegen,31,Konstantin Gerhardt,Central Midfield,16/04/2005 (21),€100k,2005,100.0,47,39,44,40
+Germany,Regionalliga West,Sportfreunde Siegen,34,Dennis Brock,Central Midfield,27/02/1995 (31),€100k,1995,100.0,49,36,44,39
+Germany,Regionalliga West,Sportfreunde Siegen,21,Eros Dacaj,Attacking Midfield,09/09/1996 (30),€150k,1996,150.0,51,41,56,38
+Germany,Regionalliga West,Sportfreunde Siegen,10,Lucas Cueto,Left Winger,24/03/1996 (30),€150k,1996,150.0,51,41,41,43
+Germany,Regionalliga West,Sportfreunde Siegen,11,Elsamed Ramaj,Left Winger,26/04/1996 (30),€100k,1996,100.0,48,41,47,37
+Germany,Regionalliga West,Sportfreunde Siegen,14,Ömer Tokac,Left Winger,26/10/2000 (25),€75k,2000,75.0,46,42,47,41
+Germany,Regionalliga West,Sportfreunde Siegen,6,Leon Pursian,Left Winger,30/08/2004 (22),€25k,2004,25.0,39,40,39,29
+Germany,Regionalliga West,Sportfreunde Siegen,30,Dustin Willms,Right Winger,30/06/1999 (27),€150k,1999,150.0,51,56,41,45
+Germany,Regionalliga West,Sportfreunde Siegen,7,Shaibou Oubeyapwa,Right Winger,27/03/1993 (33),€50k,1993,50.0,45,42,43,33
+Germany,Regionalliga West,Sportfreunde Siegen,28,Hassan El-Chaabi,Second Striker,03/05/2006 (20),-,2006,122.0,48,47,42,39
+Germany,Regionalliga West,Sportfreunde Siegen,9,Serhat-Semih Güler,Centre-Forward,12/07/1997 (29),€250k,1997,250.0,54,38,50,49
+Germany,Regionalliga West,Sportfreunde Siegen,29,Elias Huth,Centre-Forward,10/02/1997 (29),€250k,1997,250.0,54,49,51,57
+Germany,Regionalliga West,Sportfreunde Siegen,27,Kevin Goden,Centre-Forward,22/02/1999 (27),€150k,1999,150.0,51,49,47,47
+Germany,Regionalliga West,Sportfreunde Siegen,18,Arif Güclü,Centre-Forward,26/02/1993 (33),€75k,1993,75.0,47,35,43,44

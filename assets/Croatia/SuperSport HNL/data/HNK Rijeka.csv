@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Croatia,SuperSport HNL,HNK Rijeka,13,Igor Vekic,Goalkeeper,06/05/1998 (28),€500k,1998,500.0,58,40,48,54
+Croatia,SuperSport HNL,HNK Rijeka,31,David Nwolokor,Goalkeeper,10/01/1996 (30),€150k,1996,150.0,51,40,43,46
+Croatia,SuperSport HNL,HNK Rijeka,99,Aleksa Todorovic,Goalkeeper,25/01/2004 (22),€150k,2004,150.0,50,33,37,47
+Croatia,SuperSport HNL,HNK Rijeka,51,Anel Husic,Centre-Back,01/03/2001 (25),€850k,2001,850.0,62,44,54,66
+Croatia,SuperSport HNL,HNK Rijeka,45,Ante Majstorovic,Centre-Back,06/11/1993 (32),€450k,1993,450.0,58,47,50,61
+Croatia,SuperSport HNL,HNK Rijeka,3,Moreno Zivkovic,Centre-Back,22/05/2004 (22),€350k,2004,350.0,55,41,50,54
+Croatia,SuperSport HNL,HNK Rijeka,-,Roko Valincic,Centre-Back,18/08/2006 (20),€50k,2006,50.0,42,29,27,40
+Croatia,SuperSport HNL,HNK Rijeka,-,Junior Ligue,Left-Back,21/03/2005 (21),€2.50m,2005,2500.0,68,68,62,50
+Croatia,SuperSport HNL,HNK Rijeka,34,Mladen Devetak,Left-Back,12/03/1999 (27),€1.20m,1999,1200.0,64,54,57,58
+Croatia,SuperSport HNL,HNK Rijeka,91,Noel Bodetic,Left-Back,24/02/2004 (22),€500k,2004,500.0,57,56,59,55
+Croatia,SuperSport HNL,HNK Rijeka,22,Ante Orec,Right-Back,29/08/2001 (25),€2.00m,2001,2000.0,67,64,64,55
+Croatia,SuperSport HNL,HNK Rijeka,28,Téo Barišić,Right-Back,30/09/2004 (21),€700k,2004,700.0,60,58,64,49
+Croatia,SuperSport HNL,HNK Rijeka,23,Justas Lasickas,Right-Back,06/10/1997 (28),€500k,1997,500.0,59,57,57,45
+Croatia,SuperSport HNL,HNK Rijeka,5,Alfonso Barco,Defensive Midfield,07/12/2001 (24),€850k,2001,850.0,62,47,51,59
+Croatia,SuperSport HNL,HNK Rijeka,6,Branko Pavic,Defensive Midfield,07/11/2006 (19),€600k,2006,600.0,58,42,56,56
+Croatia,SuperSport HNL,HNK Rijeka,26,Tiago Dantas,Central Midfield,24/12/2000 (25),€4.00m,2000,4000.0,72,65,66,61
+Croatia,SuperSport HNL,HNK Rijeka,10,Toni Fruk,Attacking Midfield,09/03/2001 (25),€9.00m,2001,9000.0,78,70,83,58
+Croatia,SuperSport HNL,HNK Rijeka,4,Niko Jankovic,Attacking Midfield,25/08/2001 (25),€3.50m,2001,3500.0,71,65,56,60
+Croatia,SuperSport HNL,HNK Rijeka,19,Samuele Vignato,Attacking Midfield,24/02/2004 (22),€2.00m,2004,2000.0,67,64,65,48
+Croatia,SuperSport HNL,HNK Rijeka,14,Amer Gojak,Attacking Midfield,13/02/1997 (29),€600k,1997,600.0,60,52,63,44
+Croatia,SuperSport HNL,HNK Rijeka,8,Ivan Cubelic,Attacking Midfield,02/06/2003 (23),€550k,2003,550.0,58,55,59,44
+Croatia,SuperSport HNL,HNK Rijeka,-,Florent Shehu,Attacking Midfield,17/05/2002 (24),€25k,2002,25.0,40,33,34,26
+Croatia,SuperSport HNL,HNK Rijeka,-,Talib Sibi,Attacking Midfield,11/01/2007 (19),-,2007,107.0,47,40,43,34
+Croatia,SuperSport HNL,HNK Rijeka,9,Mohammad Mohebi,Left Winger,20/12/1998 (27),€2.50m,1998,2500.0,69,71,65,57
+Croatia,SuperSport HNL,HNK Rijeka,7,Yusuf Kabadayi,Left Winger,02/02/2004 (22),€1.20m,2004,1200.0,63,60,58,41
+Croatia,SuperSport HNL,HNK Rijeka,18,Daniel Adu-Adjei,Centre-Forward,21/06/2005 (21),€2.50m,2005,2500.0,68,54,52,73
+Croatia,SuperSport HNL,HNK Rijeka,77,Ante Matej Juric,Centre-Forward,26/11/2002 (23),€850k,2002,850.0,61,42,48,57
+Croatia,SuperSport HNL,HNK Rijeka,21,Jakov Puljic,Centre-Forward,04/08/1993 (33),€250k,1993,250.0,54,48,52,58

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,IK Oddevold,12,Morten Sætra,Goalkeeper,18/06/1997 (29),€450k,1997,450.0,58,44,43,56
+Sweden,Superettan,IK Oddevold,33,Filip Järlesand,Goalkeeper,29/03/2004 (22),€75k,2004,75.0,46,36,35,38
+Sweden,Superettan,IK Oddevold,1,Noel Hermansson,Goalkeeper,06/01/2007 (19),-,2007,50.0,42,28,26,41
+Sweden,Superettan,IK Oddevold,3,Erik Hedenquist,Centre-Back,02/01/1999 (27),€500k,1999,500.0,58,47,39,61
+Sweden,Superettan,IK Oddevold,6,Jesper Merbom Adolfsson,Centre-Back,15/01/1999 (27),€450k,1999,450.0,58,37,41,54
+Sweden,Superettan,IK Oddevold,4,Oskar Cotton,Centre-Back,18/02/2006 (20),€300k,2006,300.0,53,34,41,50
+Sweden,Superettan,IK Oddevold,4,Philip Engelbrektsson,Centre-Back,05/07/2000 (26),€100k,2000,100.0,48,34,25,50
+Sweden,Superettan,IK Oddevold,21,Oliver Thoreson,Centre-Back,05/02/2006 (20),-,2006,118.0,48,40,32,45
+Sweden,Superettan,IK Oddevold,5,Esim Mehmed,Left-Back,03/07/2004 (22),€450k,2004,450.0,57,62,59,57
+Sweden,Superettan,IK Oddevold,25,Jimi Nikko,Left-Back,17/08/2006 (20),€50k,2006,50.0,42,36,44,34
+Sweden,Superettan,IK Oddevold,7,Vincent Sundberg,Right-Back,28/01/2004 (22),€400k,2004,400.0,56,49,54,48
+Sweden,Superettan,IK Oddevold,15,Elias Forsberg,Defensive Midfield,27/01/2006 (20),€175k,2006,175.0,50,40,38,48
+Sweden,Superettan,IK Oddevold,24,Mattias Bahno,Defensive Midfield,14/05/2003 (23),€25k,2003,25.0,40,33,32,36
+Sweden,Superettan,IK Oddevold,26,Freddie Lantz,Defensive Midfield,13/01/2007 (19),-,2007,119.0,47,36,48,42
+Sweden,Superettan,IK Oddevold,14,Gabriel Sandberg,Central Midfield,10/03/2003 (23),€400k,2003,400.0,56,45,59,48
+Sweden,Superettan,IK Oddevold,16,Awaka Djoro,Central Midfield,24/12/2005 (20),€75k,2005,75.0,45,41,44,33
+Sweden,Superettan,IK Oddevold,20,Adam Engelbrektsson,Right Midfield,23/08/1996 (30),€175k,1996,175.0,52,39,43,46
+Sweden,Superettan,IK Oddevold,11,Daniel Krezic,Left Midfield,03/05/1996 (30),€250k,1996,250.0,54,48,56,46
+Sweden,Superettan,IK Oddevold,19,Hugo Engström,Left Midfield,02/05/2001 (25),€250k,2001,250.0,54,54,58,46
+Sweden,Superettan,IK Oddevold,17,Olle Kjellman Olblad,Left Winger,19/06/2002 (24),€400k,2002,400.0,57,60,53,38
+Sweden,Superettan,IK Oddevold,10,Leonardo Farah Shahin,Centre-Forward,10/08/2003 (23),€550k,2003,550.0,58,50,46,59
+Sweden,Superettan,IK Oddevold,18,Gustav Forssell,Centre-Forward,06/04/2000 (26),€300k,2000,300.0,55,47,52,53
+Sweden,Superettan,IK Oddevold,8,Oscar Iglicar Berntsson,Centre-Forward,31/07/1997 (29),€150k,1997,150.0,51,41,49,58
+Sweden,Superettan,IK Oddevold,9,Rudi Vikström,Centre-Forward,18/07/2007 (19),€150k,2007,150.0,49,39,35,52
+Sweden,Superettan,IK Oddevold,13,Emmanuel Gono,Centre-Forward,29/10/2005 (20),€125k,2005,125.0,48,42,45,56
+Sweden,Superettan,IK Oddevold,23,Aulon Bitiqi,Centre-Forward,27/01/2004 (22),€125k,2004,125.0,49,42,51,39

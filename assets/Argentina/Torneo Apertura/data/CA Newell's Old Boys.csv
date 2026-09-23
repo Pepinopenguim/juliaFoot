@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA Newell's Old Boys,30,Josué Reinatti,Goalkeeper,02/06/2003 (23),€2.50m,2003,2500.0,68,49,56,66
+Argentina,Torneo Apertura,CA Newell's Old Boys,21,Gabriel Arias,Goalkeeper,13/09/1987 (39),€200k,1987,200.0,54,36,50,47
+Argentina,Torneo Apertura,CA Newell's Old Boys,17,Lautaro Giannetti,Centre-Back,13/11/1993 (32),€1.20m,1993,1200.0,65,49,47,69
+Argentina,Torneo Apertura,CA Newell's Old Boys,22,Oscar Salomón,Centre-Back,22/03/1999 (27),€1.20m,1999,1200.0,64,50,58,57
+Argentina,Torneo Apertura,CA Newell's Old Boys,15,Saúl Salcedo,Centre-Back,29/08/1997 (29),€1.00m,1997,1000.0,63,54,49,69
+Argentina,Torneo Apertura,CA Newell's Old Boys,2,Ian Glavinovich,Centre-Back,27/10/2001 (24),€900k,2001,900.0,62,51,51,67
+Argentina,Torneo Apertura,CA Newell's Old Boys,16,Lucas Carrizo,Centre-Back,20/05/1997 (29),€800k,1997,800.0,62,48,45,57
+Argentina,Torneo Apertura,CA Newell's Old Boys,25,Bruno Cabrera,Centre-Back,28/04/1997 (29),€700k,1997,700.0,61,44,50,64
+Argentina,Torneo Apertura,CA Newell's Old Boys,23,Nicolás Goitea,Centre-Back,11/06/1997 (29),€300k,1997,300.0,55,44,46,61
+Argentina,Torneo Apertura,CA Newell's Old Boys,28,Jeronimo Russo,Left-Back,30/05/2005 (21),€1.00m,2005,1000.0,62,65,68,46
+Argentina,Torneo Apertura,CA Newell's Old Boys,3,Martín Luciano,Left-Back,12/08/2003 (23),€100k,2003,100.0,48,47,35,36
+Argentina,Torneo Apertura,CA Newell's Old Boys,6,Martín Ortega,Right-Back,20/08/1999 (27),€1.00m,1999,1000.0,63,75,51,50
+Argentina,Torneo Apertura,CA Newell's Old Boys,4,Alejo Montero,Right-Back,05/05/1998 (28),€600k,1998,600.0,60,69,61,62
+Argentina,Torneo Apertura,CA Newell's Old Boys,24,Franco Escobar,Right-Back,21/02/1995 (31),€600k,1995,600.0,60,67,57,54
+Argentina,Torneo Apertura,CA Newell's Old Boys,5,Luca Regiardo,Defensive Midfield,23/10/2006 (19),€4.00m,2006,4000.0,70,53,56,71
+Argentina,Torneo Apertura,CA Newell's Old Boys,10,Valentino Acuña,Defensive Midfield,27/01/2006 (20),€1.50m,2006,1500.0,64,47,61,71
+Argentina,Torneo Apertura,CA Newell's Old Boys,26,Rodrigo Herrera,Defensive Midfield,02/08/2000 (26),€1.50m,2000,1500.0,65,56,64,62
+Argentina,Torneo Apertura,CA Newell's Old Boys,29,Marcelo Esponda,Defensive Midfield,14/01/2003 (23),€225k,2003,225.0,53,30,49,50
+Argentina,Torneo Apertura,CA Newell's Old Boys,8,David Sotelo,Central Midfield,30/07/2003 (23),€200k,2003,200.0,52,48,54,40
+Argentina,Torneo Apertura,CA Newell's Old Boys,27,Lucas Gómez,Central Midfield,17/06/2004 (22),€150k,2004,150.0,50,35,56,37
+Argentina,Torneo Apertura,CA Newell's Old Boys,20,Facundo Guch,Attacking Midfield,20/01/2007 (19),€3.50m,2007,3500.0,69,57,62,59
+Argentina,Torneo Apertura,CA Newell's Old Boys,19,Jerónimo Gómez Mattar,Attacking Midfield,07/08/2008 (18),€2.00m,2008,2000.0,65,51,53,51
+Argentina,Torneo Apertura,CA Newell's Old Boys,15,Alan Soñora,Attacking Midfield,03/08/1998 (28),€300k,1998,300.0,55,63,53,51
+Argentina,Torneo Apertura,CA Newell's Old Boys,-,Fabricio Tirado,Attacking Midfield,18/09/2004 (22),€50k,2004,50.0,43,41,41,31
+Argentina,Torneo Apertura,CA Newell's Old Boys,33,Walter Núñez,Left Winger,13/02/2003 (23),€900k,2003,900.0,62,59,64,47
+Argentina,Torneo Apertura,CA Newell's Old Boys,39,Thomas Rios,Left Winger,22/09/2006 (20),€300k,2006,300.0,53,59,53,39
+Argentina,Torneo Apertura,CA Newell's Old Boys,-,Santiago Solari,Right Winger,19/01/1998 (28),€2.70m,1998,2700.0,70,70,63,55
+Argentina,Torneo Apertura,CA Newell's Old Boys,18,Walter Mazzantti,Right Winger,05/09/1996 (30),€2.20m,1996,2200.0,68,79,63,57
+Argentina,Torneo Apertura,CA Newell's Old Boys,18,Mateo García,Right Winger,10/09/1996 (30),€1.00m,1996,1000.0,63,56,63,51
+Argentina,Torneo Apertura,CA Newell's Old Boys,9,Matías Cóccaro,Centre-Forward,15/11/1997 (28),€2.00m,1997,2000.0,68,51,58,73
+Argentina,Torneo Apertura,CA Newell's Old Boys,99,Ignacio Ramírez,Centre-Forward,01/02/1997 (29),€1.20m,1997,1200.0,64,58,57,58
+Argentina,Torneo Apertura,CA Newell's Old Boys,36,Francisco Scarpeccio,Centre-Forward,22/01/2006 (20),€150k,2006,150.0,49,41,46,44

@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Eliteserien,Tromsø IL,1,Jakob Haugaard,Goalkeeper,01/05/1992 (34),€400k,1992,400.0,58,42,50,46
+Norway,Eliteserien,Tromsø IL,12,Ole Kristian Lauvli,Goalkeeper,13/05/1994 (32),€200k,1994,200.0,53,27,51,48
+Norway,Eliteserien,Tromsø IL,-,Øystein Norheim,Goalkeeper,01/01/2008 (18),-,2008,73.0,44,28,47,40
+Norway,Eliteserien,Tromsø IL,3,Mathias Tønnessen,Centre-Back,22/11/2003 (22),€1.20m,2003,1200.0,64,51,57,63
+Norway,Eliteserien,Tromsø IL,30,Isak Vådebu,Centre-Back,10/08/2003 (23),€1.20m,2003,1200.0,64,47,52,64
+Norway,Eliteserien,Tromsø IL,4,Vetle Skjærvik,Centre-Back,15/09/2000 (26),€900k,2000,900.0,62,52,39,56
+Norway,Eliteserien,Tromsø IL,20,Musa Jatta,Centre-Back,20/12/2004 (21),€900k,2004,900.0,61,52,45,70
+Norway,Eliteserien,Tromsø IL,24,Vince Osuji,Centre-Back,06/04/2006 (20),€800k,2006,800.0,60,49,37,65
+Norway,Eliteserien,Tromsø IL,21,Leon Hien,Centre-Back,31/07/2001 (25),€600k,2001,600.0,59,44,56,61
+Norway,Eliteserien,Tromsø IL,25,Casper Øyvann,Centre-Back,07/12/1999 (26),€450k,1999,450.0,58,49,45,63
+Norway,Eliteserien,Tromsø IL,16,Benjamin Myrvold,Centre-Back,17/06/2010 (16),-,2010,52.0,42,36,36,47
+Norway,Eliteserien,Tromsø IL,29,Alexander Warneryd,Left-Back,21/08/2005 (21),€3.50m,2005,3500.0,70,70,65,56
+Norway,Eliteserien,Tromsø IL,37,Sander Håvik Innvær,Left-Back,11/10/2004 (21),€600k,2004,600.0,59,50,53,42
+Norway,Eliteserien,Tromsø IL,27,Mads Mikkelsen,Right-Back,28/08/2008 (18),€300k,2008,300.0,52,55,47,38
+Norway,Eliteserien,Tromsø IL,5,David Edvardsson,Central Midfield,05/03/2002 (24),€1.50m,2002,1500.0,65,54,69,53
+Norway,Eliteserien,Tromsø IL,70,Morten Bjørlo,Central Midfield,04/10/1995 (30),€800k,1995,800.0,62,50,65,52
+Norway,Eliteserien,Tromsø IL,8,Jesper Grundt,Central Midfield,20/10/2002 (23),€500k,2002,500.0,58,52,60,45
+Norway,Eliteserien,Tromsø IL,14,Sigurd Prestmo,Central Midfield,06/10/2006 (19),€200k,2006,200.0,51,43,51,44
+Norway,Eliteserien,Tromsø IL,11,Ruben Yttergård Jenssen,Central Midfield,04/05/1988 (38),€150k,1988,150.0,52,44,50,51
+Norway,Eliteserien,Tromsø IL,17,Isak Dahlqvist,Right Midfield,25/09/2001 (24),€800k,2001,800.0,61,63,53,41
+Norway,Eliteserien,Tromsø IL,10,Troy Nyhammer,Attacking Midfield,19/08/2006 (20),€2.00m,2006,2000.0,66,61,66,56
+Norway,Eliteserien,Tromsø IL,19,Aleksander Elvebu,Attacking Midfield,22/03/2009 (17),-,2009,110.0,46,36,40,39
+Norway,Eliteserien,Tromsø IL,7,Lars Olden Larsen,Second Striker,17/09/1998 (28),€600k,1998,600.0,60,54,72,52
+Norway,Eliteserien,Tromsø IL,22,Heine Åsen Larsen,Centre-Forward,09/07/2002 (24),€2.00m,2002,2000.0,67,47,60,66
+Norway,Eliteserien,Tromsø IL,15,Vegard Erlien,Centre-Forward,24/06/1998 (28),€1.00m,1998,1000.0,63,55,65,63
+Norway,Eliteserien,Tromsø IL,9,Daniel Braut,Centre-Forward,01/05/2005 (21),€500k,2005,500.0,57,49,49,63
+Norway,Eliteserien,Tromsø IL,18,Nikolai Hristov,Centre-Forward,24/05/2000 (26),€250k,2000,250.0,54,43,44,54

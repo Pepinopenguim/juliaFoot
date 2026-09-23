@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Intermedio,Central Español FC,1,Federico Pintado,Goalkeeper,18/05/2001 (25),€250k,2001,250.0,54,47,34,52
+Uruguay,Liga AUF Intermedio,Central Español FC,-,Emiliano Márquez,Goalkeeper,02/09/2002 (24),€150k,2002,150.0,50,31,42,40
+Uruguay,Liga AUF Intermedio,Central Español FC,39,Rodolfo,Goalkeeper,19/03/1991 (35),€100k,1991,100.0,49,32,35,38
+Uruguay,Liga AUF Intermedio,Central Español FC,12,Samuel Rodríguez,Goalkeeper,19/03/2006 (20),€25k,2006,25.0,39,23,32,35
+Uruguay,Liga AUF Intermedio,Central Español FC,2,Ignacio Rodríguez,Centre-Back,10/11/2003 (22),€500k,2003,500.0,58,40,48,64
+Uruguay,Liga AUF Intermedio,Central Español FC,5,Matías González,Centre-Back,29/11/2002 (23),€400k,2002,400.0,57,45,40,55
+Uruguay,Liga AUF Intermedio,Central Español FC,25,Andrés Madruga,Centre-Back,06/02/2004 (22),€300k,2004,300.0,54,40,45,61
+Uruguay,Liga AUF Intermedio,Central Español FC,13,Logan Ponce,Centre-Back,25/01/2002 (24),€250k,2002,250.0,54,38,41,41
+Uruguay,Liga AUF Intermedio,Central Español FC,6,Mateo Urrutia,Centre-Back,02/06/2003 (23),€100k,2003,100.0,48,27,37,43
+Uruguay,Liga AUF Intermedio,Central Español FC,14,Alejandro Villoldo,Centre-Back,08/08/1989 (37),€25k,1989,25.0,41,33,36,39
+Uruguay,Liga AUF Intermedio,Central Español FC,22,Ernesto Aramburú,Centre-Back,22/02/1999 (27),€25k,1999,25.0,40,29,30,34
+Uruguay,Liga AUF Intermedio,Central Español FC,-,Juan Herrera,Centre-Back,20/01/2005 (21),-,2005,126.0,48,40,28,53
+Uruguay,Liga AUF Intermedio,Central Español FC,26,César Nunes,Left-Back,30/09/1999 (26),€400k,1999,400.0,57,60,49,43
+Uruguay,Liga AUF Intermedio,Central Español FC,3,Juan Ignacio Dupont,Left-Back,22/07/2004 (22),€250k,2004,250.0,53,42,52,37
+Uruguay,Liga AUF Intermedio,Central Español FC,11,Lautaro Gandulfo,Left-Back,25/02/2004 (22),€200k,2004,200.0,52,52,50,39
+Uruguay,Liga AUF Intermedio,Central Español FC,17,Luciano Fernández,Right-Back,16/02/2002 (24),€400k,2002,400.0,57,56,47,61
+Uruguay,Liga AUF Intermedio,Central Español FC,15,Julián Pou,Right-Back,21/11/2003 (22),€150k,2003,150.0,50,53,44,27
+Uruguay,Liga AUF Intermedio,Central Español FC,24,Guillermo Gandolfo,Defensive Midfield,13/08/2002 (24),€500k,2002,500.0,58,51,46,61
+Uruguay,Liga AUF Intermedio,Central Español FC,4,Marcos Montiel,Defensive Midfield,12/07/1995 (31),€300k,1995,300.0,55,40,62,57
+Uruguay,Liga AUF Intermedio,Central Español FC,16,Isaac Méndez,Defensive Midfield,19/04/2001 (25),€200k,2001,200.0,52,44,60,51
+Uruguay,Liga AUF Intermedio,Central Español FC,91,Davi Melo,Defensive Midfield,20/11/2005 (20),-,2005,92.0,47,33,43,57
+Uruguay,Liga AUF Intermedio,Central Español FC,7,Franco Muñoz,Central Midfield,06/02/1999 (27),€350k,1999,350.0,56,45,59,53
+Uruguay,Liga AUF Intermedio,Central Español FC,21,Lucas Pino,Attacking Midfield,30/10/2005 (20),€450k,2005,450.0,56,58,63,34
+Uruguay,Liga AUF Intermedio,Central Español FC,18,Facundo Yocco,Attacking Midfield,14/04/2001 (25),€50k,2001,50.0,44,42,35,29
+Uruguay,Liga AUF Intermedio,Central Español FC,30,Máximo Alonso,Left Winger,05/07/2002 (24),€300k,2002,300.0,55,55,55,45
+Uruguay,Liga AUF Intermedio,Central Español FC,77,Exequiel Mereles,Left Winger,16/09/2005 (21),€150k,2005,150.0,49,51,41,39
+Uruguay,Liga AUF Intermedio,Central Español FC,10,Mariano Aguilera,Right Winger,07/12/2003 (22),€500k,2003,500.0,58,66,54,49
+Uruguay,Liga AUF Intermedio,Central Español FC,8,Fernando Camarda,Right Winger,08/11/2003 (22),€350k,2003,350.0,56,66,58,51
+Uruguay,Liga AUF Intermedio,Central Español FC,27,Facundo Sosa,Centre-Forward,17/01/2003 (23),€250k,2003,250.0,53,41,50,49
+Uruguay,Liga AUF Intermedio,Central Español FC,19,Santiago Sequeira,Centre-Forward,20/11/2004 (21),€125k,2004,125.0,49,40,34,46
+Uruguay,Liga AUF Intermedio,Central Español FC,20,Jonathan Dellarossa,Centre-Forward,18/01/2000 (26),€125k,2000,125.0,49,38,42,40
+Uruguay,Liga AUF Intermedio,Central Español FC,32,Francisco Montoro,Centre-Forward,23/06/2004 (22),€125k,2004,125.0,49,33,47,55
+Uruguay,Liga AUF Intermedio,Central Español FC,-,Facundo Borges,Centre-Forward,14/02/2003 (23),€100k,2003,100.0,48,42,52,46
+Uruguay,Liga AUF Intermedio,Central Español FC,23,Ignacio Gonella,Centre-Forward,19/11/2004 (21),€50k,2004,50.0,43,35,33,38
+Uruguay,Liga AUF Intermedio,Central Español FC,-,Matías Kusmanis,Centre-Forward,14/04/2004 (22),€25k,2004,25.0,39,26,32,36
+Uruguay,Liga AUF Intermedio,Central Español FC,9,Raúl Tarragona,Centre-Forward,06/03/1987 (39),€10k,1987,10.0,36,35,36,36

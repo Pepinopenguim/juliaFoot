@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga West,1.FC Bocholt,1,Paul Grave,Goalkeeper,10/04/2001 (25),€50k,2001,50.0,44,38,35,40
+Germany,Regionalliga West,1.FC Bocholt,12,Haakon Pomorin,Goalkeeper,24/05/2002 (24),€10k,2002,10.0,35,32,25,30
+Germany,Regionalliga West,1.FC Bocholt,33,Mats Remberg,Goalkeeper,29/01/2006 (20),-,2006,129.0,48,36,39,46
+Germany,Regionalliga West,1.FC Bocholt,24,Alexander Hahn,Centre-Back,20/01/1993 (33),€200k,1993,200.0,53,34,43,58
+Germany,Regionalliga West,1.FC Bocholt,13,Dominik Lanius,Centre-Back,28/03/1997 (29),€125k,1997,125.0,50,29,41,55
+Germany,Regionalliga West,1.FC Bocholt,3,Elano Yegen,Centre-Back,08/10/2002 (23),€50k,2002,50.0,44,40,42,46
+Germany,Regionalliga West,1.FC Bocholt,4,Kilian Zaruba,Centre-Back,04/04/2002 (24),€50k,2002,50.0,44,37,35,44
+Germany,Regionalliga West,1.FC Bocholt,16,Linus Olthoff,Centre-Back,07/12/2007 (18),€25k,2007,25.0,38,27,24,31
+Germany,Regionalliga West,1.FC Bocholt,28,Jonas Carls,Left-Back,25/03/1997 (29),€125k,1997,125.0,50,51,51,52
+Germany,Regionalliga West,1.FC Bocholt,20,Ozan Hot,Left-Back,09/05/2005 (21),€25k,2005,25.0,39,38,38,34
+Germany,Regionalliga West,1.FC Bocholt,37,Paul Seidel,Right-Back,20/04/2006 (20),€75k,2006,75.0,45,48,46,42
+Germany,Regionalliga West,1.FC Bocholt,39,Gianluca Swajkowski,Defensive Midfield,05/04/2005 (21),€200k,2005,200.0,51,40,46,47
+Germany,Regionalliga West,1.FC Bocholt,18,Marlon Frey,Defensive Midfield,24/03/1996 (30),€150k,1996,150.0,51,37,44,51
+Germany,Regionalliga West,1.FC Bocholt,38,Filip Ilic,Defensive Midfield,22/01/2004 (22),€100k,2004,100.0,47,27,41,46
+Germany,Regionalliga West,1.FC Bocholt,6,Maximilian Jansen,Defensive Midfield,26/05/1993 (33),€75k,1993,75.0,47,34,34,44
+Germany,Regionalliga West,1.FC Bocholt,23,Mika Walther,Central Midfield,26/09/2007 (18),€50k,2007,50.0,42,44,40,42
+Germany,Regionalliga West,1.FC Bocholt,17,Boran Özbek,Attacking Midfield,01/05/2007 (19),€10k,2007,10.0,33,29,30,20
+Germany,Regionalliga West,1.FC Bocholt,8,Stipe Batarilo,Left Winger,17/11/1993 (32),€100k,1993,100.0,49,50,53,42
+Germany,Regionalliga West,1.FC Bocholt,42,Luca Puhe,Left Winger,16/09/2002 (24),€10k,2002,10.0,35,31,35,35
+Germany,Regionalliga West,1.FC Bocholt,7,Patrick Kurzen,Right Winger,28/12/1996 (29),€125k,1996,125.0,50,51,47,30
+Germany,Regionalliga West,1.FC Bocholt,10,Arnold Budimbu,Right Winger,20/02/1995 (31),€125k,1995,125.0,50,47,45,39
+Germany,Regionalliga West,1.FC Bocholt,25,Marvin Lorch,Right Winger,20/12/1996 (29),€125k,1996,125.0,50,45,52,46
+Germany,Regionalliga West,1.FC Bocholt,15,Lennart Garlipp,Right Winger,01/04/2004 (22),€75k,2004,75.0,46,32,52,38
+Germany,Regionalliga West,1.FC Bocholt,22,Benjamin Friesen,Right Winger,14/07/2003 (23),€75k,2003,75.0,46,47,51,36
+Germany,Regionalliga West,1.FC Bocholt,44,Tim Krohn,Centre-Forward,07/10/2005 (20),€175k,2005,175.0,50,46,51,48
+Germany,Regionalliga West,1.FC Bocholt,9,Malek Fakhro,Centre-Forward,14/12/1997 (28),€125k,1997,125.0,50,45,42,55
+Germany,Regionalliga West,1.FC Bocholt,19,Daniel Gerstmayer,Centre-Forward,26/06/2003 (23),€75k,2003,75.0,46,36,42,44

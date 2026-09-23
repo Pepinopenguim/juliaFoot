@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Israel,Ligat ha'Al,Maccabi Petah Tikva,39,Maor Erlich,Goalkeeper,03/03/2003 (23),€225k,2003,225.0,53,38,45,54
+Israel,Ligat ha'Al,Maccabi Petah Tikva,1,Dor Hevron,Goalkeeper,28/06/2001 (25),€175k,2001,175.0,51,33,39,39
+Israel,Ligat ha'Al,Maccabi Petah Tikva,-,Ilay Tovim,Goalkeeper,08/09/2004 (22),-,2004,93.0,47,30,41,38
+Israel,Ligat ha'Al,Maccabi Petah Tikva,44,Pavlos Correa,Centre-Back,14/07/1998 (28),€200k,1998,200.0,53,36,37,51
+Israel,Ligat ha'Al,Maccabi Petah Tikva,22,Bashar Abdach,Centre-Back,01/12/2004 (21),€175k,2004,175.0,51,36,48,50
+Israel,Ligat ha'Al,Maccabi Petah Tikva,81,Eitan Tibi,Centre-Back,16/11/1987 (38),€25k,1987,25.0,41,38,37,38
+Israel,Ligat ha'Al,Maccabi Petah Tikva,17,Aviv Salem,Left-Back,18/11/1999 (26),€150k,1999,150.0,51,41,42,47
+Israel,Ligat ha'Al,Maccabi Petah Tikva,-,Or Dadia,Right-Back,12/07/1997 (29),€250k,1997,250.0,54,48,55,44
+Israel,Ligat ha'Al,Maccabi Petah Tikva,26,Guy Dezent,Right-Back,05/11/2005 (20),€250k,2005,250.0,53,57,40,53
+Israel,Ligat ha'Al,Maccabi Petah Tikva,-,Eloge Yao,Right-Back,20/01/1996 (30),€200k,1996,200.0,53,43,58,40
+Israel,Ligat ha'Al,Maccabi Petah Tikva,20,Ido Cohen,Defensive Midfield,17/02/2005 (21),€800k,2005,800.0,60,52,56,53
+Israel,Ligat ha'Al,Maccabi Petah Tikva,21,Ibrahima Soumah,Defensive Midfield,12/09/2003 (23),€175k,2003,175.0,51,29,36,55
+Israel,Ligat ha'Al,Maccabi Petah Tikva,99,Eyal Inbrum,Defensive Midfield,03/09/2001 (25),€150k,2001,150.0,50,37,55,58
+Israel,Ligat ha'Al,Maccabi Petah Tikva,-,Lee-Yam Dan,Defensive Midfield,01/03/2005 (21),€100k,2005,100.0,47,47,51,50
+Israel,Ligat ha'Al,Maccabi Petah Tikva,-,Lior Kassa,Central Midfield,27/09/2005 (20),€1.30m,2005,1300.0,63,48,62,60
+Israel,Ligat ha'Al,Maccabi Petah Tikva,53,Liran Hazan,Attacking Midfield,10/05/2006 (20),€1.50m,2006,1500.0,64,54,60,47
+Israel,Ligat ha'Al,Maccabi Petah Tikva,7,Kyle Spence,Left Winger,14/01/1997 (29),€500k,1997,500.0,59,65,53,47
+Israel,Ligat ha'Al,Maccabi Petah Tikva,10,Ariel Lugassy,Left Winger,24/11/2004 (21),€125k,2004,125.0,49,52,53,45
+Israel,Ligat ha'Al,Maccabi Petah Tikva,9,Samuel Owusu,Right Winger,28/03/1996 (30),€300k,1996,300.0,55,51,61,42
+Israel,Ligat ha'Al,Maccabi Petah Tikva,-,Yoav Koren,Right Winger,14/11/2005 (20),€200k,2005,200.0,51,50,46,42
+Israel,Ligat ha'Al,Maccabi Petah Tikva,15,Adar Ratner,Right Winger,10/12/2002 (23),€200k,2002,200.0,52,52,50,43
+Israel,Ligat ha'Al,Maccabi Petah Tikva,-,Marko Rakonjac,Centre-Forward,25/04/2000 (26),€450k,2000,450.0,58,44,62,63
+Israel,Ligat ha'Al,Maccabi Petah Tikva,77,José Cortés,Centre-Forward,08/09/1994 (32),€225k,1994,225.0,54,48,52,51

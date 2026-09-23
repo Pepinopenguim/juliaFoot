@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Real Sociedad,1,Álex Remiro,Goalkeeper,24/03/1995 (31),€9.00m,1995,9000.0,78,49,57,85
+Spain,LaLiga,Real Sociedad,13,Unai Marrero,Goalkeeper,09/10/2001 (24),€1.00m,2001,1000.0,63,34,44,76
+Spain,LaLiga,Real Sociedad,6,Jon Martín,Centre-Back,23/04/2006 (20),€25.00m,2006,25000.0,83,67,65,89
+Spain,LaLiga,Real Sociedad,19,Mamadou Sarr,Centre-Back,29/08/2005 (21),€22.00m,2005,22000.0,83,61,74,77
+Spain,LaLiga,Real Sociedad,5,Igor Zubeldia,Centre-Back,30/03/1997 (29),€6.00m,1997,6000.0,75,53,65,74
+Spain,LaLiga,Real Sociedad,16,Jon Pacheco,Centre-Back,08/01/2001 (25),€5.00m,2001,5000.0,73,59,64,67
+Spain,LaLiga,Real Sociedad,17,Sergio Gómez,Left-Back,04/09/2000 (26),€15.00m,2000,15000.0,81,77,71,61
+Spain,LaLiga,Real Sociedad,3,Aihen Muñoz,Left-Back,16/08/1997 (29),€2.50m,1997,2500.0,69,76,59,54
+Spain,LaLiga,Real Sociedad,2,Jon Aramburu,Right-Back,23/07/2002 (24),€15.00m,2002,15000.0,81,76,72,66
+Spain,LaLiga,Real Sociedad,22,Héctor Fort,Right-Back,02/08/2006 (20),€12.00m,2006,12000.0,78,73,77,64
+Spain,LaLiga,Real Sociedad,20,Álvaro Odriozola,Right-Back,14/12/1995 (30),€800k,1995,800.0,62,67,58,48
+Spain,LaLiga,Real Sociedad,4,Jon Gorrotxategi,Defensive Midfield,02/02/2002 (24),€25.00m,2002,25000.0,85,64,70,84
+Spain,LaLiga,Real Sociedad,8,Beñat Turrientes,Central Midfield,31/01/2002 (24),€10.00m,2002,10000.0,78,72,80,75
+Spain,LaLiga,Real Sociedad,24,Luka Sucic,Central Midfield,08/09/2002 (24),€10.00m,2002,10000.0,78,65,73,62
+Spain,LaLiga,Real Sociedad,18,Carlos Soler,Central Midfield,02/01/1997 (29),€7.00m,1997,7000.0,76,67,77,66
+Spain,LaLiga,Real Sociedad,21,Yangel Herrera,Central Midfield,07/01/1998 (28),€6.00m,1998,6000.0,75,70,67,62
+Spain,LaLiga,Real Sociedad,23,Arsen Zakharyan,Attacking Midfield,26/05/2003 (23),€9.00m,2003,9000.0,77,66,76,51
+Spain,LaLiga,Real Sociedad,15,Pablo Marín,Attacking Midfield,03/07/2003 (23),€7.00m,2003,7000.0,76,70,76,58
+Spain,LaLiga,Real Sociedad,7,Ander Barrenetxea,Left Winger,27/12/2001 (24),€18.00m,2001,18000.0,82,74,83,58
+Spain,LaLiga,Real Sociedad,11,Gonçalo Guedes,Left Winger,29/11/1996 (29),€6.00m,1996,6000.0,75,73,73,67
+Spain,LaLiga,Real Sociedad,14,Takefusa Kubo,Right Winger,04/06/2001 (25),€20.00m,2001,20000.0,83,92,83,64
+Spain,LaLiga,Real Sociedad,12,Job Ochieng,Right Winger,17/01/2003 (23),€2.00m,2003,2000.0,67,69,65,59
+Spain,LaLiga,Real Sociedad,10,Mikel Oyarzabal,Centre-Forward,21/04/1997 (29),€25.00m,1997,25000.0,85,70,66,91
+Spain,LaLiga,Real Sociedad,9,Orri Óskarsson,Centre-Forward,29/08/2004 (22),€20.00m,2004,20000.0,82,60,81,82

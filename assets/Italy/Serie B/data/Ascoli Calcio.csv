@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,Ascoli Calcio,1,Samuele Vitale,Goalkeeper,10/08/2002 (24),€500k,2002,500.0,58,39,52,57
+Italy,Serie B,Ascoli Calcio,45,Gian Marco Crespi,Goalkeeper,28/06/2001 (25),€200k,2001,200.0,52,30,53,53
+Italy,Serie B,Ascoli Calcio,-,Matteo Raffaelli,Goalkeeper,09/01/2005 (21),€75k,2005,75.0,45,30,36,44
+Italy,Serie B,Ascoli Calcio,41,Rok Bržan,Goalkeeper,23/11/2003 (22),€25k,2003,25.0,40,27,38,38
+Italy,Serie B,Ascoli Calcio,32,Federico Gattoni,Centre-Back,16/02/1999 (27),€800k,1999,800.0,61,46,55,63
+Italy,Serie B,Ascoli Calcio,30,Marcos Curado,Centre-Back,09/05/1995 (31),€400k,1995,400.0,57,42,50,55
+Italy,Serie B,Ascoli Calcio,3,Manuel Nicoletti,Centre-Back,09/12/1998 (27),€200k,1998,200.0,53,39,41,56
+Italy,Serie B,Ascoli Calcio,33,Nicholas Rizzo,Centre-Back,11/03/2000 (26),€200k,2000,200.0,52,48,38,61
+Italy,Serie B,Ascoli Calcio,-,Damiano Menna,Centre-Back,27/04/1995 (31),€100k,1995,100.0,49,39,36,50
+Italy,Serie B,Ascoli Calcio,19,Abdoul Guiebre,Left-Back,17/07/1997 (29),€500k,1997,500.0,59,56,60,38
+Italy,Serie B,Ascoli Calcio,23,Manuel Alagna,Right-Back,23/03/2002 (24),€400k,2002,400.0,57,56,57,45
+Italy,Serie B,Ascoli Calcio,4,Samuele Damiani,Defensive Midfield,30/01/1998 (28),€500k,1998,500.0,58,43,59,59
+Italy,Serie B,Ascoli Calcio,8,Giovanni Corradini,Defensive Midfield,12/11/2002 (23),€300k,2002,300.0,55,33,45,61
+Italy,Serie B,Ascoli Calcio,27,Matteo Ricci,Defensive Midfield,27/05/1994 (32),€250k,1994,250.0,54,32,48,60
+Italy,Serie B,Ascoli Calcio,62,Tommaso Milanese,Central Midfield,31/07/2002 (24),€600k,2002,600.0,59,67,51,59
+Italy,Serie B,Ascoli Calcio,13,Gennaro Acampora,Central Midfield,29/03/1994 (32),€250k,1994,250.0,54,49,58,56
+Italy,Serie B,Ascoli Calcio,18,Luca Lo Scalzo,Central Midfield,02/02/2007 (19),€200k,2007,200.0,50,47,55,47
+Italy,Serie B,Ascoli Calcio,14,Andrea Oliveri,Right Midfield,14/01/2003 (23),€750k,2003,750.0,60,60,53,50
+Italy,Serie B,Ascoli Calcio,11,Sergiu Perciun,Attacking Midfield,23/04/2006 (20),€1.50m,2006,1500.0,64,56,63,58
+Italy,Serie B,Ascoli Calcio,15,Simone D'Uffizi,Left Winger,15/09/2004 (22),€600k,2004,600.0,59,63,57,51
+Italy,Serie B,Ascoli Calcio,21,Giacomo De Pieri,Right Winger,29/12/2006 (19),€1.30m,2006,1300.0,63,53,61,55
+Italy,Serie B,Ascoli Calcio,7,Andrea Silipo,Right Winger,17/04/2001 (25),€300k,2001,300.0,55,64,55,53
+Italy,Serie B,Ascoli Calcio,77,Don Bolsius,Right Winger,29/11/1998 (27),€150k,1998,150.0,51,46,46,40
+Italy,Serie B,Ascoli Calcio,99,Matteo Brunori,Centre-Forward,01/11/1994 (31),€1.80m,1994,1800.0,67,54,65,69
+Italy,Serie B,Ascoli Calcio,35,Gabriele Gori,Centre-Forward,13/02/1999 (27),€600k,1999,600.0,59,39,44,57
+Italy,Serie B,Ascoli Calcio,9,Mohammed Amine Chakir,Centre-Forward,29/10/2000 (25),€200k,2000,200.0,52,42,53,56

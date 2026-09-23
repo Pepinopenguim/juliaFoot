@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,2. Bundesliga,Hannover 96,1,Pascal Loretz,Goalkeeper,01/06/2003 (23),€2.00m,2003,2000.0,67,54,47,58
+Germany,2. Bundesliga,Hannover 96,30,Leo Weinkauf,Goalkeeper,07/07/1996 (30),€250k,1996,250.0,54,37,40,49
+Germany,2. Bundesliga,Hannover 96,40,Jonas Schwanke,Goalkeeper,24/09/2006 (19),€150k,2006,150.0,49,35,38,56
+Germany,2. Bundesliga,Hannover 96,20,Ime Okon,Centre-Back,20/02/2004 (22),€3.50m,2004,3500.0,70,51,61,65
+Germany,2. Bundesliga,Hannover 96,5,Virgil Ghiță,Centre-Back,04/06/1998 (28),€2.00m,1998,2000.0,68,61,61,70
+Germany,2. Bundesliga,Hannover 96,3,Boris Tomiak,Centre-Back,11/09/1998 (28),€1.70m,1998,1700.0,66,55,52,71
+Germany,2. Bundesliga,Hannover 96,4,Jean Hugonet,Centre-Back,24/11/1999 (26),€1.20m,1999,1200.0,64,57,44,72
+Germany,2. Bundesliga,Hannover 96,17,Bastian Allgeier,Centre-Back,18/02/2002 (24),€800k,2002,800.0,61,56,55,65
+Germany,2. Bundesliga,Hannover 96,35,Joschua Siewert,Centre-Back,24/05/2009 (17),€250k,2009,250.0,51,33,37,53
+Germany,2. Bundesliga,Hannover 96,22,Noah Engelbreth,Defensive Midfield,12/06/2005 (21),€175k,2005,175.0,50,40,46,49
+Germany,2. Bundesliga,Hannover 96,32,Asuma Ikari,Defensive Midfield,27/07/2005 (21),€100k,2005,100.0,47,39,43,49
+Germany,2. Bundesliga,Hannover 96,10,Marcel Hartel,Central Midfield,19/01/1996 (30),€4.00m,1996,4000.0,72,66,66,62
+Germany,2. Bundesliga,Hannover 96,8,Waniss Taïbi,Central Midfield,07/03/2002 (24),€1.20m,2002,1200.0,64,47,60,57
+Germany,2. Bundesliga,Hannover 96,23,Stefán Teitur Thórdarson,Central Midfield,16/10/1998 (27),€1.20m,1998,1200.0,64,57,63,47
+Germany,2. Bundesliga,Hannover 96,13,Franz Roggow,Central Midfield,14/07/2002 (24),€400k,2002,400.0,57,49,59,48
+Germany,2. Bundesliga,Hannover 96,38,Jasper Reinhold,Central Midfield,16/06/2008 (18),€200k,2008,200.0,50,46,43,45
+Germany,2. Bundesliga,Hannover 96,21,Mwisho Mhango,Central Midfield,15/09/2007 (19),-,2007,107.0,47,54,41,42
+Germany,2. Bundesliga,Hannover 96,27,Hayate Matsuda,Right Midfield,02/10/2003 (22),€2.00m,2003,2000.0,67,64,66,56
+Germany,2. Bundesliga,Hannover 96,33,Maurice Neubauer,Right Midfield,29/04/1996 (30),€900k,1996,900.0,62,54,61,48
+Germany,2. Bundesliga,Hannover 96,29,Kolja Oudenne,Left Midfield,11/11/2001 (24),€1.50m,2001,1500.0,65,65,61,62
+Germany,2. Bundesliga,Hannover 96,16,Karl Steinmann,Left Midfield,13/12/2005 (20),€150k,2005,150.0,49,49,50,36
+Germany,2. Bundesliga,Hannover 96,25,Lars Gindorf,Attacking Midfield,13/08/2001 (25),€1.00m,2001,1000.0,63,62,67,48
+Germany,2. Bundesliga,Hannover 96,37,Alexander Vogel,Attacking Midfield,13/01/2006 (20),€175k,2006,175.0,50,49,51,46
+Germany,2. Bundesliga,Hannover 96,14,Husseyn Chakroun,Left Winger,10/11/2004 (21),€1.80m,2004,1800.0,66,62,64,54
+Germany,2. Bundesliga,Hannover 96,24,Yunus Ünal,Left Winger,12/05/2008 (18),€200k,2008,200.0,50,45,47,39
+Germany,2. Bundesliga,Hannover 96,39,Taycan Kurt,Left Winger,18/05/2008 (18),€125k,2008,125.0,47,55,54,42
+Germany,2. Bundesliga,Hannover 96,44,Emir Sahiti,Right Winger,29/11/1998 (27),€1.70m,1998,1700.0,66,62,67,44
+Germany,2. Bundesliga,Hannover 96,7,Mustapha Bundu,Right Winger,28/02/1997 (29),€1.00m,1997,1000.0,63,64,65,40
+Germany,2. Bundesliga,Hannover 96,9,Benjamin Källman,Centre-Forward,17/06/1998 (28),€4.00m,1998,4000.0,72,57,54,77
+Germany,2. Bundesliga,Hannover 96,11,Benedikt Pichler,Centre-Forward,20/07/1997 (29),€900k,1997,900.0,62,51,63,71
+Germany,2. Bundesliga,Hannover 96,26,Tom Hobrecht,Centre-Forward,27/11/2006 (19),€250k,2006,250.0,52,26,49,49
+Germany,2. Bundesliga,Hannover 96,28,Taycan Etcibasi,Centre-Forward,21/05/2007 (19),€250k,2007,250.0,52,42,47,45

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,2. Liga,First Vienna FC,1,Bernhard Unger,Goalkeeper,23/04/1999 (27),€200k,1999,200.0,52,35,38,52
+Austria,2. Liga,First Vienna FC,33,Kilian Kretschmer,Goalkeeper,10/04/2001 (25),€150k,2001,150.0,50,33,36,42
+Austria,2. Liga,First Vienna FC,99,Moritz Loschy,Goalkeeper,26/09/2007 (18),-,2007,115.0,47,37,36,51
+Austria,2. Liga,First Vienna FC,22,Tobias Gruber,Centre-Back,10/01/2005 (21),€250k,2005,250.0,53,45,45,57
+Austria,2. Liga,First Vienna FC,23,Marco Gantschnig,Centre-Back,08/10/1997 (28),€250k,1997,250.0,54,33,44,60
+Austria,2. Liga,First Vienna FC,25,Jürgen Bauer,Centre-Back,07/07/1998 (28),€250k,1998,250.0,54,37,53,60
+Austria,2. Liga,First Vienna FC,32,Felix Luckeneder,Centre-Back,21/03/1994 (32),€200k,1994,200.0,53,52,35,50
+Austria,2. Liga,First Vienna FC,4,Philipp Breit,Centre-Back,02/06/2003 (23),€175k,2003,175.0,51,49,43,43
+Austria,2. Liga,First Vienna FC,17,Benjamin Rosenberger,Left-Back,15/06/1996 (30),€250k,1996,250.0,54,59,43,45
+Austria,2. Liga,First Vienna FC,3,Marlon Winter,Left-Back,05/09/2005 (21),€125k,2005,125.0,48,51,43,47
+Austria,2. Liga,First Vienna FC,24,Raul Marte,Right-Back,23/03/2002 (24),€200k,2002,200.0,52,48,44,55
+Austria,2. Liga,First Vienna FC,6,Filip Mrzljak,Defensive Midfield,16/04/1993 (33),€350k,1993,350.0,57,43,59,66
+Austria,2. Liga,First Vienna FC,20,Felix Nagele,Defensive Midfield,02/04/2007 (19),€200k,2007,200.0,50,50,45,37
+Austria,2. Liga,First Vienna FC,21,Max Mergner,Defensive Midfield,20/04/2006 (20),€75k,2006,75.0,45,45,48,38
+Austria,2. Liga,First Vienna FC,19,Florian Prohart,Central Midfield,12/01/1999 (27),€250k,1999,250.0,54,39,52,49
+Austria,2. Liga,First Vienna FC,8,Bernhard Luxbacher,Central Midfield,18/11/1994 (31),€225k,1994,225.0,54,40,52,47
+Austria,2. Liga,First Vienna FC,66,David Ungar,Central Midfield,17/03/2000 (26),€150k,2000,150.0,51,48,46,44
+Austria,2. Liga,First Vienna FC,9,In-gyom Jung,Attacking Midfield,25/04/2004 (22),€75k,2004,75.0,46,32,47,35
+Austria,2. Liga,First Vienna FC,77,Luca Edelhofer,Left Winger,10/03/2001 (25),€150k,2001,150.0,50,59,47,39
+Austria,2. Liga,First Vienna FC,11,Youssouf Soukouna,Right Winger,08/02/2000 (26),€300k,2000,300.0,55,55,57,43
+Austria,2. Liga,First Vienna FC,10,Tobias Anselm,Centre-Forward,24/02/2000 (26),€300k,2000,300.0,55,51,56,65
+Austria,2. Liga,First Vienna FC,18,Bernhard Zimmermann,Centre-Forward,15/02/2002 (24),€300k,2002,300.0,55,51,52,69
+Austria,2. Liga,First Vienna FC,26,Maximilian Fillafer,Centre-Forward,26/12/2004 (21),€300k,2004,300.0,54,54,42,43
+Austria,2. Liga,First Vienna FC,7,Christoph Monschein,Centre-Forward,22/10/1992 (33),€125k,1992,125.0,50,33,50,47
+Austria,2. Liga,First Vienna FC,29,Moritz Jerabek,Centre-Forward,05/04/2007 (19),€75k,2007,75.0,44,33,31,53

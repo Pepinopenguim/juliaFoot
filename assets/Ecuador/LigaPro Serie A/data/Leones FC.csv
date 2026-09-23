@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,Leones FC,45,Leonel Nazareno,Goalkeeper,05/08/1994 (32),€200k,1994,200.0,53,36,53,55
+Ecuador,LigaPro Serie A,Leones FC,1,Jordán Congo,Goalkeeper,11/04/1996 (30),€75k,1996,75.0,47,40,28,46
+Ecuador,LigaPro Serie A,Leones FC,22,Jeferson Arroyo,Goalkeeper,19/04/2003 (23),€25k,2003,25.0,40,42,27,43
+Ecuador,LigaPro Serie A,Leones FC,23,Nicolás Monserrat,Centre-Back,08/09/1996 (30),€300k,1996,300.0,55,43,48,64
+Ecuador,LigaPro Serie A,Leones FC,25,Brian Kreiman,Centre-Back,02/10/2002 (23),€200k,2002,200.0,52,40,33,46
+Ecuador,LigaPro Serie A,Leones FC,3,Frixon Vargas,Centre-Back,30/05/2002 (24),€25k,2002,25.0,40,39,29,35
+Ecuador,LigaPro Serie A,Leones FC,34,Segundo Portocarrero,Left-Back,15/10/1996 (29),€500k,1996,500.0,59,54,50,52
+Ecuador,LigaPro Serie A,Leones FC,50,Miguel Caicedo,Left-Back,29/09/2000 (25),€200k,2000,200.0,52,52,50,37
+Ecuador,LigaPro Serie A,Leones FC,16,Maiky de la Cruz,Left-Back,13/08/2004 (22),€150k,2004,150.0,50,51,47,51
+Ecuador,LigaPro Serie A,Leones FC,2,Jordan Morán,Right-Back,17/03/2002 (24),€500k,2002,500.0,58,49,45,53
+Ecuador,LigaPro Serie A,Leones FC,4,Ronaldo Arroyo,Right-Back,10/10/2002 (23),€500k,2002,500.0,58,49,55,48
+Ecuador,LigaPro Serie A,Leones FC,7,Mauro Luque,Right-Back,27/05/1999 (27),€150k,1999,150.0,51,45,44,26
+Ecuador,LigaPro Serie A,Leones FC,8,Charles Vélez,Defensive Midfield,26/12/1992 (33),€350k,1992,350.0,57,38,50,57
+Ecuador,LigaPro Serie A,Leones FC,5,Tobías Coppo,Defensive Midfield,16/12/2000 (25),€300k,2000,300.0,55,37,45,51
+Ecuador,LigaPro Serie A,Leones FC,32,Ariel Aguas,Defensive Midfield,06/04/1999 (27),€250k,1999,250.0,54,52,44,64
+Ecuador,LigaPro Serie A,Leones FC,29,Patricio Madero,Defensive Midfield,15/12/1998 (27),€150k,1998,150.0,51,40,50,45
+Ecuador,LigaPro Serie A,Leones FC,55,Ronny Borja,Defensive Midfield,10/06/2005 (21),€150k,2005,150.0,49,32,47,47
+Ecuador,LigaPro Serie A,Leones FC,13,Jorge Cabeza,Midfielder,03/12/2002 (23),€100k,2002,100.0,48,39,56,28
+Ecuador,LigaPro Serie A,Leones FC,8,Ariel Borja,Midfielder,05/04/2005 (21),€25k,2005,25.0,39,30,40,28
+Ecuador,LigaPro Serie A,Leones FC,20,Mayer Méndez,Midfielder,01/03/2001 (25),-,2001,91.0,47,42,45,33
+Ecuador,LigaPro Serie A,Leones FC,-,Esteban Chacon,Midfielder,27/04/2002 (24),-,2002,107.0,48,43,47,46
+Ecuador,LigaPro Serie A,Leones FC,33,Andrés Chacón,Midfielder,14/09/1996 (30),-,1996,93.0,48,48,46,47
+Ecuador,LigaPro Serie A,Leones FC,6,Emiliano Griffa,Central Midfield,11/06/1999 (27),€600k,1999,600.0,59,54,63,47
+Ecuador,LigaPro Serie A,Leones FC,11,Martin Caramuto,Left Midfield,13/08/2000 (26),€250k,2000,250.0,54,46,44,46
+Ecuador,LigaPro Serie A,Leones FC,19,Elian Pepinos,Attacking Midfield,03/10/2001 (24),€300k,2001,300.0,55,50,49,47
+Ecuador,LigaPro Serie A,Leones FC,70,Darío Pazmiño,Attacking Midfield,26/05/2000 (26),€300k,2000,300.0,55,51,57,50
+Ecuador,LigaPro Serie A,Leones FC,99,Cristhian Solano,Left Winger,08/02/1999 (27),€350k,1999,350.0,56,50,50,40
+Ecuador,LigaPro Serie A,Leones FC,10,Agustín Mansilla,Second Striker,09/03/1998 (28),€100k,1998,100.0,48,44,45,34
+Ecuador,LigaPro Serie A,Leones FC,40,Juan Anangonó,Centre-Forward,13/04/1989 (37),€100k,1989,100.0,49,44,52,54
+Ecuador,LigaPro Serie A,Leones FC,17,Thomas Amilivia,Centre-Forward,13/07/1998 (28),€75k,1998,75.0,47,40,48,42
+Ecuador,LigaPro Serie A,Leones FC,9,Santiago Arrieta,Centre-Forward,25/10/2006 (19),€50k,2006,50.0,42,35,48,40

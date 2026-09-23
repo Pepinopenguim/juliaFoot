@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ukraine,Premier Liga,Shakhtar Donetsk,31,Dmytro Riznyk,Goalkeeper,30/01/1999 (27),€8.00m,1999,8000.0,77,57,61,78
+Ukraine,Premier Liga,Shakhtar Donetsk,23,Kiril Fesyun,Goalkeeper,07/08/2002 (24),€1.50m,2002,1500.0,65,47,47,50
+Ukraine,Premier Liga,Shakhtar Donetsk,48,Denys Tvardovskyi,Goalkeeper,13/06/2003 (23),€400k,2003,400.0,56,36,43,54
+Ukraine,Premier Liga,Shakhtar Donetsk,-,Tymur Puzankov,Goalkeeper,04/03/2003 (23),€100k,2003,100.0,48,33,48,41
+Ukraine,Premier Liga,Shakhtar Donetsk,22,Mykola Matvienko,Centre-Back,02/05/1996 (30),€12.00m,1996,12000.0,80,65,64,84
+Ukraine,Premier Liga,Shakhtar Donetsk,5,Valeriy Bondar,Centre-Back,27/02/1999 (27),€8.00m,1999,8000.0,77,60,62,71
+Ukraine,Premier Liga,Shakhtar Donetsk,28,Alan Matturro,Centre-Back,11/10/2004 (21),€4.00m,2004,4000.0,71,53,59,69
+Ukraine,Premier Liga,Shakhtar Donetsk,4,Marlon,Centre-Back,07/09/1995 (31),€2.50m,1995,2500.0,69,55,52,68
+Ukraine,Premier Liga,Shakhtar Donetsk,18,Alaa Ghram,Centre-Back,24/07/2001 (25),€1.50m,2001,1500.0,65,48,53,70
+Ukraine,Premier Liga,Shakhtar Donetsk,13,Pedro Henrique,Left-Back,11/07/2002 (24),€8.00m,2002,8000.0,77,73,64,70
+Ukraine,Premier Liga,Shakhtar Donetsk,16,Irakli Azarovi,Left-Back,21/02/2002 (24),€2.50m,2002,2500.0,69,67,61,57
+Ukraine,Premier Liga,Shakhtar Donetsk,-,Viktor Korniyenko,Left-Back,14/02/1999 (27),€300k,1999,300.0,55,51,53,49
+Ukraine,Premier Liga,Shakhtar Donetsk,17,Vinícius Tobias,Right-Back,23/02/2004 (22),€6.00m,2004,6000.0,74,74,71,67
+Ukraine,Premier Liga,Shakhtar Donetsk,20,Oleksandr Karavaev,Right-Back,02/06/1992 (34),€1.00m,1992,1000.0,64,60,58,63
+Ukraine,Premier Liga,Shakhtar Donetsk,6,Marlon Gomes,Central Midfield,14/12/2003 (22),€12.00m,2003,12000.0,79,75,81,63
+Ukraine,Premier Liga,Shakhtar Donetsk,8,Dmytro Kryskiv,Central Midfield,06/10/2000 (25),€4.00m,2000,4000.0,72,50,69,58
+Ukraine,Premier Liga,Shakhtar Donetsk,29,Yegor Nazaryna,Central Midfield,10/07/1997 (29),€2.50m,1997,2500.0,69,56,68,59
+Ukraine,Premier Liga,Shakhtar Donetsk,24,Viktor Tsukanov,Central Midfield,04/02/2006 (20),€500k,2006,500.0,57,53,62,58
+Ukraine,Premier Liga,Shakhtar Donetsk,14,Isaque,Attacking Midfield,24/02/2007 (19),€11.00m,2007,11000.0,77,57,86,60
+Ukraine,Premier Liga,Shakhtar Donetsk,27,Oleg Ocheretko,Attacking Midfield,25/05/2003 (23),€7.00m,2003,7000.0,76,57,77,64
+Ukraine,Premier Liga,Shakhtar Donetsk,11,Newerton,Left Winger,03/06/2005 (21),€7.00m,2005,7000.0,75,83,72,58
+Ukraine,Premier Liga,Shakhtar Donetsk,7,Eguinaldo,Left Winger,09/08/2004 (22),€5.00m,2004,5000.0,73,69,72,57
+Ukraine,Premier Liga,Shakhtar Donetsk,71,Ryan Roberto,Left Winger,05/03/2008 (18),€4.00m,2008,4000.0,69,66,64,58
+Ukraine,Premier Liga,Shakhtar Donetsk,77,Gleiker Mendoza,Left Winger,08/12/2001 (24),€3.00m,2001,3000.0,70,68,75,52
+Ukraine,Premier Liga,Shakhtar Donetsk,30,Alisson,Right Winger,21/09/2005 (21),€13.00m,2005,13000.0,79,78,79,58
+Ukraine,Premier Liga,Shakhtar Donetsk,25,Gabriel Carvalho,Right Winger,17/08/2007 (19),€12.00m,2007,12000.0,77,78,70,61
+Ukraine,Premier Liga,Shakhtar Donetsk,10,Pedrinho,Right Winger,13/04/1998 (28),€10.00m,1998,10000.0,79,81,71,66
+Ukraine,Premier Liga,Shakhtar Donetsk,37,Lucas Ferreira,Right Winger,28/04/2006 (20),€7.00m,2006,7000.0,74,78,66,51
+Ukraine,Premier Liga,Shakhtar Donetsk,99,Bruninho,Right Winger,16/08/2008 (18),€7.00m,2008,7000.0,73,69,73,56
+Ukraine,Premier Liga,Shakhtar Donetsk,68,Prosper Obah,Right Winger,24/11/2003 (22),€4.00m,2003,4000.0,72,63,78,45
+Ukraine,Premier Liga,Shakhtar Donetsk,-,Maryan Shved,Right Winger,16/07/1997 (29),€800k,1997,800.0,62,59,68,46
+Ukraine,Premier Liga,Shakhtar Donetsk,9,Kauã Elias,Centre-Forward,28/03/2006 (20),€15.00m,2006,15000.0,79,69,73,76
+Ukraine,Premier Liga,Shakhtar Donetsk,49,Luca Meirelles,Centre-Forward,15/03/2007 (19),€10.00m,2007,10000.0,76,73,68,76
+Ukraine,Premier Liga,Shakhtar Donetsk,2,Lassina Traoré,Centre-Forward,12/01/2001 (25),€7.00m,2001,7000.0,76,57,65,66

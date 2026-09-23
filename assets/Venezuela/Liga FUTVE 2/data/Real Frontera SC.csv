@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Venezuela,Liga FUTVE 2,Real Frontera SC,12,Sergio Fernández,Goalkeeper,21/02/1999 (27),-,1999,112.0,49,32,33,48
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,Rafael Marquez,Goalkeeper,20/05/2005 (21),-,2005,119.0,48,37,40,50
+Venezuela,Liga FUTVE 2,Real Frontera SC,4,Jesús Moreno,Centre-Back,20/02/2006 (20),€75k,2006,75.0,45,24,41,44
+Venezuela,Liga FUTVE 2,Real Frontera SC,33,Andriu Leal,Centre-Back,24/08/2005 (21),€75k,2005,75.0,45,35,37,42
+Venezuela,Liga FUTVE 2,Real Frontera SC,90,Jhoandri Duran,Centre-Back,19/10/2007 (18),€50k,2007,50.0,42,28,28,48
+Venezuela,Liga FUTVE 2,Real Frontera SC,29,Rodrigo Romero,Centre-Back,22/09/2001 (25),-,2001,67.0,46,37,53,39
+Venezuela,Liga FUTVE 2,Real Frontera SC,30,Adriano Sanabria,Left-Back,12/08/2008 (18),€100k,2008,100.0,46,45,45,49
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,Jhohiner Alviarez,Left-Back,22/08/2010 (16),-,2010,94.0,45,46,46,42
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,Cristofer Mosquera,Right-Back,09/08/2008 (18),€50k,2008,50.0,42,36,40,27
+Venezuela,Liga FUTVE 2,Real Frontera SC,28,Abyair Torres,Right-Back,22/02/2006 (20),€25k,2006,25.0,39,43,38,36
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,Kendry Mendoza,Central Midfield,27/08/2003 (23),€150k,2003,150.0,50,39,49,49
+Venezuela,Liga FUTVE 2,Real Frontera SC,8,Wilkeson Martinez,Central Midfield,03/12/2007 (18),€125k,2007,125.0,47,40,49,39
+Venezuela,Liga FUTVE 2,Real Frontera SC,74,Diego Guillén,Central Midfield,04/03/2001 (25),€75k,2001,75.0,46,43,43,40
+Venezuela,Liga FUTVE 2,Real Frontera SC,20,Wilker Martinez,Central Midfield,(-),€50k,False,50.0,45,37,46,50
+Venezuela,Liga FUTVE 2,Real Frontera SC,21,Andrés Aldana,Central Midfield,21/06/2005 (21),€50k,2005,50.0,43,36,42,37
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,Juan Martínez,Central Midfield,02/07/2005 (21),€10k,2005,10.0,34,20,40,35
+Venezuela,Liga FUTVE 2,Real Frontera SC,14,Victor Vega,Central Midfield,07/03/1998 (28),€10k,1998,10.0,35,29,37,35
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,Juan Thomas,Central Midfield,07/01/2007 (19),-,2007,61.0,43,38,44,42
+Venezuela,Liga FUTVE 2,Real Frontera SC,10,Josmar Zambrano,Right Midfield,09/06/1992 (34),€25k,1992,25.0,41,38,27,27
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,Marlon Fernández,Attacking Midfield,16/01/1986 (40),€25k,1986,25.0,41,33,38,41
+Venezuela,Liga FUTVE 2,Real Frontera SC,66,Stiven Carrillo,Attacking Midfield,27/09/2007 (18),-,2007,67.0,44,43,45,37
+Venezuela,Liga FUTVE 2,Real Frontera SC,11,Johandry Hidalgo,Left Winger,21/09/2000 (26),€100k,2000,100.0,48,52,42,43
+Venezuela,Liga FUTVE 2,Real Frontera SC,13,Sleyder Flores,Left Winger,19/01/2006 (20),€25k,2006,25.0,39,42,41,30
+Venezuela,Liga FUTVE 2,Real Frontera SC,80,Paul Duran,Right Winger,15/06/2005 (21),€125k,2005,125.0,48,54,51,32
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,José Reyes,Right Winger,25/03/2000 (26),€100k,2000,100.0,48,60,50,34
+Venezuela,Liga FUTVE 2,Real Frontera SC,16,Osmar Morales,Right Winger,09/07/2000 (26),€10k,2000,10.0,35,38,36,21
+Venezuela,Liga FUTVE 2,Real Frontera SC,17,Franyer Contreras,Centre-Forward,03/01/2009 (17),€75k,2009,75.0,44,36,37,46
+Venezuela,Liga FUTVE 2,Real Frontera SC,18,Romer Revilla,Centre-Forward,30/05/2007 (19),€75k,2007,75.0,44,38,38,30
+Venezuela,Liga FUTVE 2,Real Frontera SC,18,Juan Villasmil,Centre-Forward,01/04/2004 (22),€50k,2004,50.0,43,35,44,38
+Venezuela,Liga FUTVE 2,Real Frontera SC,28,Diego Alarcon,Centre-Forward,14/03/2008 (18),€50k,2008,50.0,42,43,34,46
+Venezuela,Liga FUTVE 2,Real Frontera SC,-,Carlos Espinoza,Centre-Forward,25/06/1992 (34),-,1992,91.0,48,40,40,53
+Venezuela,Liga FUTVE 2,Real Frontera SC,19,Angel Rosales,Centre-Forward,12/05/2006 (20),-,2006,79.0,45,39,37,52

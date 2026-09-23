@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone B,Forlì FC,22,Luca Martelli,Goalkeeper,25/04/2005 (21),€300k,2005,300.0,54,34,45,55
+Italy,Serie C - Girone B,Forlì FC,12,Daniel Theiner,Goalkeeper,26/02/2004 (22),€100k,2004,100.0,47,33,42,56
+Italy,Serie C - Girone B,Forlì FC,34,Giulio Veliaj,Goalkeeper,01/04/2005 (21),€50k,2005,50.0,43,32,32,32
+Italy,Serie C - Girone B,Forlì FC,1,Alessandro Tagliaferri,Goalkeeper,17/04/2007 (19),-,2007,100.0,46,35,34,36
+Italy,Serie C - Girone B,Forlì FC,14,Gioele Locatelli,Defender,30/03/2008 (18),-,2008,80.0,44,41,27,41
+Italy,Serie C - Girone B,Forlì FC,25,Luca Cappelli,Defender,03/10/2008 (17),-,2008,105.0,46,32,41,38
+Italy,Serie C - Girone B,Forlì FC,95,Luca Munaretti,Centre-Back,23/06/2002 (24),€175k,2002,175.0,51,40,41,53
+Italy,Serie C - Girone B,Forlì FC,26,Luigi Palomba,Centre-Back,17/04/2003 (23),€150k,2003,150.0,50,42,40,46
+Italy,Serie C - Girone B,Forlì FC,36,Matteo Onofri,Centre-Back,15/03/2004 (22),€150k,2004,150.0,50,36,48,52
+Italy,Serie C - Girone B,Forlì FC,15,Federico Valentini,Centre-Back,04/04/2005 (21),€125k,2005,125.0,48,46,46,54
+Italy,Serie C - Girone B,Forlì FC,35,Saer Diop,Centre-Back,13/01/2005 (21),€100k,2005,100.0,47,31,54,38
+Italy,Serie C - Girone B,Forlì FC,17,Alessandro Spinelli,Left-Back,06/11/2007 (18),€100k,2007,100.0,46,51,48,48
+Italy,Serie C - Girone B,Forlì FC,33,Diego Rossi,Left-Back,08/07/2005 (21),€75k,2005,75.0,45,33,36,44
+Italy,Serie C - Girone B,Forlì FC,-,Filippo Ercolani,Left-Back,18/03/2003 (23),€50k,2003,50.0,44,45,33,42
+Italy,Serie C - Girone B,Forlì FC,2,Nicola Mandrelli,Right-Back,30/04/2004 (22),€75k,2004,75.0,46,36,43,41
+Italy,Serie C - Girone B,Forlì FC,4,Filippo Valentini,Defensive Midfield,04/04/2005 (21),€75k,2005,75.0,45,30,35,43
+Italy,Serie C - Girone B,Forlì FC,8,Manuel Rosetti,Central Midfield,07/03/2005 (21),€300k,2005,300.0,54,48,44,51
+Italy,Serie C - Girone B,Forlì FC,21,Giovanni Mattioli,Central Midfield,23/01/2006 (20),€200k,2006,200.0,51,45,45,39
+Italy,Serie C - Girone B,Forlì FC,6,Carlo De Risio,Central Midfield,03/06/1991 (35),€125k,1991,125.0,50,39,68,43
+Italy,Serie C - Girone B,Forlì FC,5,Riccardo Gaiola,Central Midfield,01/04/1996 (30),€100k,1996,100.0,48,33,45,48
+Italy,Serie C - Girone B,Forlì FC,30,Gabriele Perretta,Right Midfield,14/01/2000 (26),€250k,2000,250.0,54,46,49,53
+Italy,Serie C - Girone B,Forlì FC,10,Davide Macrì,Attacking Midfield,18/09/1996 (30),€250k,1996,250.0,54,53,59,43
+Italy,Serie C - Girone B,Forlì FC,24,Matteo Attasi,Attacking Midfield,28/11/2007 (18),€125k,2007,125.0,47,38,48,37
+Italy,Serie C - Girone B,Forlì FC,23,Jacopo Scaccabarozzi,Attacking Midfield,18/11/1994 (31),€100k,1994,100.0,49,43,54,37
+Italy,Serie C - Girone B,Forlì FC,11,Nicola Farinelli,Left Winger,01/05/2001 (25),€200k,2001,200.0,52,56,49,39
+Italy,Serie C - Girone B,Forlì FC,77,Patrizio Zerbo,Right Winger,20/11/2005 (20),-,2005,57.0,44,45,45,40
+Italy,Serie C - Girone B,Forlì FC,9,Valentino Coveri,Second Striker,18/03/2005 (21),€150k,2005,150.0,49,43,33,36
+Italy,Serie C - Girone B,Forlì FC,19,Tommaso Gabellini,Centre-Forward,21/10/2006 (19),€800k,2006,800.0,60,53,58,66
+Italy,Serie C - Girone B,Forlì FC,7,Elia Petrelli,Centre-Forward,15/08/2001 (25),€250k,2001,250.0,54,46,48,45
+Italy,Serie C - Girone B,Forlì FC,18,Giovanni Perini,Centre-Forward,16/04/2005 (21),€150k,2005,150.0,49,41,36,44
+Italy,Serie C - Girone B,Forlì FC,99,Nicolò Tordiglione,Centre-Forward,13/06/2006 (20),€100k,2006,100.0,47,42,41,52

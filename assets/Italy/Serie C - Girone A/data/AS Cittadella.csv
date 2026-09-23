@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone A,AS Cittadella,69,Alessandro Zanellati,Goalkeeper,23/09/1999 (26),€300k,1999,300.0,55,44,42,43
+Italy,Serie C - Girone A,AS Cittadella,2,Luca Maniero,Goalkeeper,12/06/1995 (31),€150k,1995,150.0,51,42,44,45
+Italy,Serie C - Girone A,AS Cittadella,22,Cesare Sommacal,Goalkeeper,09/11/2008 (17),-,2008,99.0,46,43,38,43
+Italy,Serie C - Girone A,AS Cittadella,55,Alex Redolfi,Centre-Back,20/01/1994 (32),€300k,1994,300.0,56,46,50,53
+Italy,Serie C - Girone A,AS Cittadella,4,Francesco Toffanin,Centre-Back,05/04/2003 (23),€225k,2003,225.0,53,33,46,46
+Italy,Serie C - Girone A,AS Cittadella,36,Andrea Zilio,Centre-Back,23/03/2006 (20),€200k,2006,200.0,51,40,36,52
+Italy,Serie C - Girone A,AS Cittadella,25,Andrea Cecchetto,Centre-Back,13/02/2003 (23),€75k,2003,75.0,46,34,43,47
+Italy,Serie C - Girone A,AS Cittadella,24,Michele Gobbato,Centre-Back,29/05/2007 (19),-,2007,108.0,47,45,40,54
+Italy,Serie C - Girone A,AS Cittadella,87,Bruno Martella,Left-Back,14/08/1992 (34),€200k,1992,200.0,53,52,45,43
+Italy,Serie C - Girone A,AS Cittadella,14,Carlo Crialese,Left-Back,14/11/1992 (33),€150k,1992,150.0,51,48,51,41
+Italy,Serie C - Girone A,AS Cittadella,20,Mattia Sangalli,Defensive Midfield,27/02/2002 (24),€175k,2002,175.0,51,34,51,61
+Italy,Serie C - Girone A,AS Cittadella,8,Francesco Amatucci,Central Midfield,15/06/2001 (25),€500k,2001,500.0,58,55,58,46
+Italy,Serie C - Girone A,AS Cittadella,23,Lorenzo Paolucci,Central Midfield,01/10/1996 (29),€300k,1996,300.0,55,56,60,48
+Italy,Serie C - Girone A,AS Cittadella,33,Giulio Frisenna,Central Midfield,06/04/2002 (24),€200k,2002,200.0,52,50,49,50
+Italy,Serie C - Girone A,AS Cittadella,5,Andrea Barberis,Central Midfield,11/12/1993 (32),€100k,1993,100.0,49,40,39,46
+Italy,Serie C - Girone A,AS Cittadella,19,Francesco D'Alessio,Right Midfield,21/02/2004 (22),€400k,2004,400.0,56,48,50,45
+Italy,Serie C - Girone A,AS Cittadella,43,Angelo Ndreçka,Left Midfield,24/09/2001 (24),€200k,2001,200.0,52,53,59,54
+Italy,Serie C - Girone A,AS Cittadella,10,Mirko Antonucci,Attacking Midfield,11/03/1999 (27),€500k,1999,500.0,58,46,57,47
+Italy,Serie C - Girone A,AS Cittadella,18,Eduard Ihnatov,Attacking Midfield,18/11/2006 (19),€50k,2006,50.0,42,35,53,37
+Italy,Serie C - Girone A,AS Cittadella,7,Emanuele Anastasia,Left Winger,19/01/1996 (30),€250k,1996,250.0,54,62,56,39
+Italy,Serie C - Girone A,AS Cittadella,71,Andrea Ceccarelli,Right Winger,22/01/2006 (20),€10k,2006,10.0,34,41,41,23
+Italy,Serie C - Girone A,AS Cittadella,11,Diego Falcinelli,Centre-Forward,26/06/1991 (35),€175k,1991,175.0,52,39,39,43
+Italy,Serie C - Girone A,AS Cittadella,9,Davis Mensah,Centre-Forward,02/08/1991 (35),€150k,1991,150.0,51,44,45,46
+Italy,Serie C - Girone A,AS Cittadella,16,Joseph Ekuban,Centre-Forward,02/01/2000 (26),€150k,2000,150.0,51,43,45,53
+Italy,Serie C - Girone A,AS Cittadella,99,Michael Fabbro,Centre-Forward,10/05/1996 (30),€125k,1996,125.0,50,43,54,45

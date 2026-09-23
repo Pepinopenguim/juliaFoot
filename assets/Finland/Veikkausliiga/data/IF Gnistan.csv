@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Veikkausliiga,IF Gnistan,95,Matej Juricka,Goalkeeper,11/08/2005 (21),€275k,2005,275.0,53,49,41,43
+Finland,Veikkausliiga,IF Gnistan,-,Otso Virtanen,Goalkeeper,03/04/1994 (32),€150k,1994,150.0,51,43,44,51
+Finland,Veikkausliiga,IF Gnistan,13,Oskar Lyberopoulos,Goalkeeper,26/06/2002 (24),€50k,2002,50.0,44,20,43,48
+Finland,Veikkausliiga,IF Gnistan,3,Ruxi,Centre-Back,11/04/1995 (31),€300k,1995,300.0,55,37,48,59
+Finland,Veikkausliiga,IF Gnistan,24,Rachide Gnanou,Centre-Back,16/11/2004 (21),€300k,2004,300.0,54,48,38,51
+Finland,Veikkausliiga,IF Gnistan,67,Ayo Obileye,Centre-Back,02/09/1994 (32),€200k,1994,200.0,53,49,35,63
+Finland,Veikkausliiga,IF Gnistan,4,Marcelo Costa,Centre-Back,02/09/2001 (25),€100k,2001,100.0,48,36,25,54
+Finland,Veikkausliiga,IF Gnistan,40,Juhani Ojala,Centre-Back,19/06/1989 (37),€25k,1989,25.0,41,43,29,38
+Finland,Veikkausliiga,IF Gnistan,25,Noah Rossi,Centre-Back,19/08/2008 (18),-,2008,105.0,46,34,35,44
+Finland,Veikkausliiga,IF Gnistan,12,Edmund Arko-Mensah,Left-Back,09/09/2001 (25),€200k,2001,200.0,52,50,44,49
+Finland,Veikkausliiga,IF Gnistan,2,Benjamin Dahlström,Left-Back,08/08/2003 (23),€25k,2003,25.0,40,26,29,39
+Finland,Veikkausliiga,IF Gnistan,19,Bogdan Milovanov,Right-Back,19/04/1998 (28),€350k,1998,350.0,56,54,57,57
+Finland,Veikkausliiga,IF Gnistan,20,Max Bjurström,Right-Back,26/01/2006 (20),€50k,2006,50.0,42,40,33,45
+Finland,Veikkausliiga,IF Gnistan,33,Samuel Heikari,Right-Back,01/06/2009 (17),-,2009,74.0,44,44,33,28
+Finland,Veikkausliiga,IF Gnistan,15,Gabriel Europaeus,Central Midfield,14/05/2005 (21),€200k,2005,200.0,51,46,47,44
+Finland,Veikkausliiga,IF Gnistan,14,Sergey Eremenko,Central Midfield,06/01/1999 (27),€150k,1999,150.0,51,53,52,46
+Finland,Veikkausliiga,IF Gnistan,31,Adam Jouhi,Central Midfield,20/09/2006 (20),€100k,2006,100.0,47,38,56,35
+Finland,Veikkausliiga,IF Gnistan,44,Evgeniy Bashkirov,Central Midfield,06/07/1991 (35),€100k,1991,100.0,49,47,61,42
+Finland,Veikkausliiga,IF Gnistan,27,Otto Hannula,Central Midfield,29/09/2005 (20),€50k,2005,50.0,43,29,41,40
+Finland,Veikkausliiga,IF Gnistan,50,Jeff Selenge,Central Midfield,07/11/2009 (16),-,2009,64.0,43,40,52,37
+Finland,Veikkausliiga,IF Gnistan,10,Joakim Latonen,Attacking Midfield,24/02/1998 (28),€250k,1998,250.0,54,45,44,45
+Finland,Veikkausliiga,IF Gnistan,26,Roman Eremenko,Attacking Midfield,19/03/1987 (39),€100k,1987,100.0,49,37,45,38
+Finland,Veikkausliiga,IF Gnistan,11,Danny Pérez,Left Winger,23/01/2000 (26),€200k,2000,200.0,52,40,54,38
+Finland,Veikkausliiga,IF Gnistan,23,Saku Ylätupa,Right Winger,04/08/1999 (27),€200k,1999,200.0,52,43,56,38
+Finland,Veikkausliiga,IF Gnistan,7,Artur Atarah,Centre-Forward,06/02/2005 (21),€100k,2005,100.0,47,33,45,46
+Finland,Veikkausliiga,IF Gnistan,45,Kosmo Launiala,Centre-Forward,04/03/2010 (16),-,2010,98.0,46,41,48,35

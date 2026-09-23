@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,FC Andorra,13,Pau López,Goalkeeper,13/12/1994 (31),€2.50m,1994,2500.0,69,48,49,68
+Spain,LaLiga2,FC Andorra,25,Jesús Owono,Goalkeeper,01/03/2001 (25),€900k,2001,900.0,62,42,58,68
+Spain,LaLiga2,FC Andorra,1,Nico Ratti,Goalkeeper,18/09/1993 (33),€200k,1993,200.0,53,35,32,66
+Spain,LaLiga2,FC Andorra,4,Gael Alonso,Centre-Back,22/07/2002 (24),€1.00m,2002,1000.0,62,52,49,64
+Spain,LaLiga2,FC Andorra,5,Marc Bombardó,Centre-Back,23/11/2005 (20),€700k,2005,700.0,59,45,52,53
+Spain,LaLiga2,FC Andorra,23,Diego Alende,Centre-Back,25/08/1997 (29),€500k,1997,500.0,59,46,46,66
+Spain,LaLiga2,FC Andorra,3,Lautaro Spatz,Centre-Back,19/10/2001 (24),€400k,2001,400.0,57,53,48,56
+Spain,LaLiga2,FC Andorra,18,Andoni López,Left-Back,05/04/1996 (30),€250k,1996,250.0,54,57,56,43
+Spain,LaLiga2,FC Andorra,20,Martí Vilà,Left-Back,26/05/1999 (27),€200k,1999,200.0,52,47,56,52
+Spain,LaLiga2,FC Andorra,17,Thomas Carrique,Right-Back,26/02/1999 (27),€800k,1999,800.0,61,49,57,57
+Spain,LaLiga2,FC Andorra,2,Juan Sebastián,Right-Back,07/02/2002 (24),€300k,2002,300.0,55,48,45,45
+Spain,LaLiga2,FC Andorra,8,Efe Akman,Defensive Midfield,20/03/2006 (20),€800k,2006,800.0,60,54,56,60
+Spain,LaLiga2,FC Andorra,10,Marc Doménech,Central Midfield,01/11/2002 (23),€700k,2002,700.0,60,58,58,53
+Spain,LaLiga2,FC Andorra,14,Sergio Molina,Central Midfield,18/02/1996 (30),€500k,1996,500.0,59,48,59,50
+Spain,LaLiga2,FC Andorra,24,Théo Le Normand,Central Midfield,08/08/2000 (26),€400k,2000,400.0,57,47,50,45
+Spain,LaLiga2,FC Andorra,6,Hugo Solozábal,Central Midfield,07/02/2003 (23),€200k,2003,200.0,52,45,56,36
+Spain,LaLiga2,FC Andorra,16,Randy Schneider,Attacking Midfield,27/08/2001 (25),€400k,2001,400.0,57,42,57,40
+Spain,LaLiga2,FC Andorra,19,Nacho Quintana,Attacking Midfield,23/02/2001 (25),€400k,2001,400.0,57,44,62,47
+Spain,LaLiga2,FC Andorra,22,Diego Díaz,Attacking Midfield,31/05/2005 (21),€250k,2005,250.0,53,41,49,45
+Spain,LaLiga2,FC Andorra,12,Enes Sali,Left Winger,23/02/2006 (20),€900k,2006,900.0,60,57,63,49
+Spain,LaLiga2,FC Andorra,15,Jordi Cano,Left Winger,01/04/1995 (31),€500k,1995,500.0,59,69,62,52
+Spain,LaLiga2,FC Andorra,7,Álex Calvo,Right Winger,20/02/2004 (22),€400k,2004,400.0,56,54,59,41
+Spain,LaLiga2,FC Andorra,11,Lautaro de León,Centre-Forward,09/02/2001 (25),€1.00m,2001,1000.0,63,54,50,60
+Spain,LaLiga2,FC Andorra,29,Hugo López,Centre-Forward,04/03/2007 (19),€1.00m,2007,1000.0,61,55,56,56
+Spain,LaLiga2,FC Andorra,9,Julian Rijkhoff,Centre-Forward,25/01/2005 (21),€750k,2005,750.0,60,42,53,59
+Spain,LaLiga2,FC Andorra,21,Moró Sidibe,Centre-Forward,24/12/2001 (24),€100k,2001,100.0,48,33,38,37
+Spain,LaLiga2,FC Andorra,27,Stefan Golubovic,Centre-Forward,17/07/2006 (20),-,2006,110.0,47,36,43,53

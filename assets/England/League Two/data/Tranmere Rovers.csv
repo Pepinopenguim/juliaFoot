@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,Tranmere Rovers,1,Luke McGee,Goalkeeper,02/09/1995 (31),€75k,1995,75.0,47,37,33,38
+England,League Two,Tranmere Rovers,13,Coniah Boyce-Clarke,Goalkeeper,01/03/2003 (23),-,2003,102.0,48,37,36,37
+England,League Two,Tranmere Rovers,12,Harrison Male,Goalkeeper,13/09/2000 (26),-,2000,56.0,45,38,27,34
+England,League Two,Tranmere Rovers,30,George Nevett,Centre-Back,14/02/2006 (20),€350k,2006,350.0,54,45,46,51
+England,League Two,Tranmere Rovers,5,Nathan Smith,Centre-Back,03/04/1996 (30),€275k,1996,275.0,55,51,49,55
+England,League Two,Tranmere Rovers,4,Jordan Turnbull,Centre-Back,30/10/1994 (31),€150k,1994,150.0,51,50,43,43
+England,League Two,Tranmere Rovers,16,Bobby Faulkner,Centre-Back,05/08/2004 (22),€125k,2004,125.0,49,37,38,43
+England,League Two,Tranmere Rovers,28,Jack McEvilly,Centre-Back,28/09/2006 (19),-,2006,76.0,45,34,31,42
+England,League Two,Tranmere Rovers,3,Jacob Slater,Left-Back,05/10/2004 (21),€150k,2004,150.0,50,59,51,42
+England,League Two,Tranmere Rovers,23,Patrick Brough,Left-Back,20/02/1996 (30),€150k,1996,150.0,51,59,49,47
+England,League Two,Tranmere Rovers,14,Olly Scott,Left-Back,22/10/2000 (25),-,2000,64.0,45,36,42,44
+England,League Two,Tranmere Rovers,22,Lee O'Connor,Right-Back,28/07/2000 (26),€200k,2000,200.0,52,53,47,50
+England,League Two,Tranmere Rovers,2,Joel Senior,Right-Back,24/06/1999 (27),€150k,1999,150.0,51,40,48,44
+England,League Two,Tranmere Rovers,6,Will Vaulks,Defensive Midfield,13/09/1993 (33),€400k,1993,400.0,57,45,48,65
+England,League Two,Tranmere Rovers,-,Ryan Watson,Defensive Midfield,07/07/1993 (33),€50k,1993,50.0,45,29,46,53
+England,League Two,Tranmere Rovers,25,Lewis Warrington,Central Midfield,10/10/2002 (23),€250k,2002,250.0,54,52,57,44
+England,League Two,Tranmere Rovers,11,Tom Conlon,Central Midfield,03/02/1996 (30),€150k,1996,150.0,51,50,57,44
+England,League Two,Tranmere Rovers,15,Jordan Davies,Central Midfield,18/08/1998 (28),€150k,1998,150.0,51,45,56,40
+England,League Two,Tranmere Rovers,8,Sam Finley,Central Midfield,04/08/1992 (34),€75k,1992,75.0,47,41,42,43
+England,League Two,Tranmere Rovers,20,Charlie Veevers,Central Midfield,13/02/2005 (21),-,2005,61.0,44,23,40,43
+England,League Two,Tranmere Rovers,26,James Plant,Left Midfield,03/11/2004 (21),€175k,2004,175.0,51,51,57,47
+England,League Two,Tranmere Rovers,7,Charlie Whitaker,Attacking Midfield,16/09/2003 (23),€250k,2003,250.0,53,53,62,44
+England,League Two,Tranmere Rovers,10,Tom Ince,Right Winger,30/01/1992 (34),€300k,1992,300.0,56,57,58,51
+England,League Two,Tranmere Rovers,17,Zane Okoro,Right Winger,07/05/2007 (19),€150k,2007,150.0,49,53,43,36
+England,League Two,Tranmere Rovers,9,Joe Ironside,Centre-Forward,16/10/1993 (32),€150k,1993,150.0,51,44,49,51
+England,League Two,Tranmere Rovers,19,Courtney Baker-Richardson,Centre-Forward,05/12/1995 (30),€125k,1995,125.0,50,41,43,56
+England,League Two,Tranmere Rovers,24,David Kamara,Centre-Forward,04/01/2006 (20),€100k,2006,100.0,47,43,39,48
+England,League Two,Tranmere Rovers,18,Connor Jennings,Centre-Forward,29/10/1991 (34),€50k,1991,50.0,45,34,44,43
+England,League Two,Tranmere Rovers,29,Dylan Jones,Centre-Forward,03/01/2005 (21),€50k,2005,50.0,43,41,33,47
+England,League Two,Tranmere Rovers,27,Sam Mann,Centre-Forward,13/09/2007 (19),-,2007,110.0,47,47,41,48

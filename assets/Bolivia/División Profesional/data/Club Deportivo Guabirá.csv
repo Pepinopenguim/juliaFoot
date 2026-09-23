@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bolivia,División Profesional,Club Deportivo Guabirá,32,Gastón Gómez,Goalkeeper,04/03/1996 (30),€250k,1996,250.0,54,30,46,64
+Bolivia,División Profesional,Club Deportivo Guabirá,1,Manuel Ferrel,Goalkeeper,23/09/2001 (25),€225k,2001,225.0,53,35,45,49
+Bolivia,División Profesional,Club Deportivo Guabirá,13,Jorge Araúz,Goalkeeper,20/06/1994 (32),€150k,1994,150.0,51,34,39,45
+Bolivia,División Profesional,Club Deportivo Guabirá,8,Andrés Moreno,Centre-Back,09/10/2002 (23),€275k,2002,275.0,54,39,46,60
+Bolivia,División Profesional,Club Deportivo Guabirá,2,Joaquín Barro,Centre-Back,09/03/2001 (25),€225k,2001,225.0,53,41,37,47
+Bolivia,División Profesional,Club Deportivo Guabirá,27,Rafael Corrales,Centre-Back,29/10/2004 (21),€200k,2004,200.0,52,38,41,57
+Bolivia,División Profesional,Club Deportivo Guabirá,21,Milciades Portillo,Centre-Back,21/02/1992 (34),€125k,1992,125.0,50,46,35,50
+Bolivia,División Profesional,Club Deportivo Guabirá,19,Jorge Flores,Left-Back,01/02/1994 (32),€175k,1994,175.0,52,51,57,50
+Bolivia,División Profesional,Club Deportivo Guabirá,97,Sergio Gil,Right-Back,23/06/1997 (29),€275k,1997,275.0,55,47,42,41
+Bolivia,División Profesional,Club Deportivo Guabirá,16,Pablo Melgar,Midfielder,21/10/2006 (19),€200k,2006,200.0,51,43,44,43
+Bolivia,División Profesional,Club Deportivo Guabirá,18,Matias Aguilera,Midfielder,20/05/2005 (21),€50k,2005,50.0,43,43,40,30
+Bolivia,División Profesional,Club Deportivo Guabirá,4,Andrés Ruiz,Midfielder,23/02/2007 (19),-,2007,89.0,45,45,44,40
+Bolivia,División Profesional,Club Deportivo Guabirá,29,Nicolas Masskooni,Central Midfield,25/08/2003 (23),€400k,2003,400.0,56,53,56,46
+Bolivia,División Profesional,Club Deportivo Guabirá,37,Thiago Chávez,Central Midfield,01/11/2007 (18),€200k,2007,200.0,50,48,52,33
+Bolivia,División Profesional,Club Deportivo Guabirá,14,Juan Parada,Central Midfield,20/12/1996 (29),€150k,1996,150.0,51,51,50,46
+Bolivia,División Profesional,Club Deportivo Guabirá,88,Luciano Ursino,Central Midfield,31/10/1988 (37),€75k,1988,75.0,47,34,51,36
+Bolivia,División Profesional,Club Deportivo Guabirá,77,Thiago Ribeiro,Central Midfield,23/01/1985 (41),€25k,1985,25.0,41,33,35,36
+Bolivia,División Profesional,Club Deportivo Guabirá,40,Pablo Luján,Right Midfield,26/02/2003 (23),€150k,2003,150.0,50,36,41,26
+Bolivia,División Profesional,Club Deportivo Guabirá,17,Milton Maciel,Attacking Midfield,13/09/1999 (27),€275k,1999,275.0,54,42,56,36
+Bolivia,División Profesional,Club Deportivo Guabirá,28,Yuto Baigorria,Attacking Midfield,18/08/2006 (20),€200k,2006,200.0,51,42,42,42
+Bolivia,División Profesional,Club Deportivo Guabirá,15,Rafinha,Attacking Midfield,20/12/1991 (34),€100k,1991,100.0,49,39,38,37
+Bolivia,División Profesional,Club Deportivo Guabirá,22,Makerlo Tellez,Left Winger,22/10/2002 (23),€275k,2002,275.0,54,56,58,42
+Bolivia,División Profesional,Club Deportivo Guabirá,35,Dener Da Silva,Left Winger,11/09/2005 (21),€150k,2005,150.0,49,51,54,38
+Bolivia,División Profesional,Club Deportivo Guabirá,7,Gustavo Peredo,Right Winger,07/04/2000 (26),€450k,2000,450.0,58,51,52,47
+Bolivia,División Profesional,Club Deportivo Guabirá,6,Carlos Añez,Right Winger,06/07/1995 (31),€375k,1995,375.0,57,57,60,48
+Bolivia,División Profesional,Club Deportivo Guabirá,33,Denilso Fernandez,Right Winger,06/07/2002 (24),€200k,2002,200.0,52,49,52,39
+Bolivia,División Profesional,Club Deportivo Guabirá,11,Samuel Garzón,Centre-Forward,12/05/1999 (27),€350k,1999,350.0,56,47,50,60
+Bolivia,División Profesional,Club Deportivo Guabirá,99,Pedro,Centre-Forward,26/03/1999 (27),€300k,1999,300.0,55,49,46,51
+Bolivia,División Profesional,Club Deportivo Guabirá,91,Víctor Ábrego,Centre-Forward,11/02/1997 (29),€275k,1997,275.0,55,39,58,59

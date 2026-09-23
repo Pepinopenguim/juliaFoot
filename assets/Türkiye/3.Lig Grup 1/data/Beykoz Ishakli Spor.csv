@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,1,Boran Güngör,Goalkeeper,01/01/2000 (26),€10k,2000,10.0,35,22,26,44
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Ege Kulbilge,Goalkeeper,15/01/2007 (19),-,2007,73.0,44,22,47,38
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Diyar Bertan,Goalkeeper,06/10/2005 (20),-,2005,109.0,48,38,37,43
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,81,Serkan Polat,Goalkeeper,28/04/2002 (24),-,2002,85.0,47,43,40,44
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Emir Yazıcı,Centre-Back,24/06/2002 (24),€10k,2002,10.0,35,23,34,32
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,34,Kadir Mert Örentepe,Centre-Back,19/03/1993 (33),-,1993,74.0,47,30,33,59
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,3,Ender Alkan,Centre-Back,21/11/2001 (24),-,2001,55.0,44,42,36,41
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Furkan Yılgın,Left-Back,09/06/1998 (28),-,1998,118.0,49,44,34,44
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,5,Emirhan Verep,Left-Back,10/11/2006 (19),-,2006,100.0,47,46,47,45
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,61,Taha Çavdaroğlu,Left-Back,24/03/2006 (20),-,2006,64.0,44,51,38,31
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Kerem Kılıç,Right-Back,01/10/2000 (25),-,2000,56.0,45,41,43,26
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,77,Yiğit Canguru,Right-Back,17/03/2003 (23),-,2003,76.0,46,47,40,38
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,2,Ege Ketahte,Right-Back,22/10/2008 (17),-,2008,126.0,47,44,39,43
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,44,Ahmet Efe Şimşek,Defensive Midfield,04/11/2006 (19),-,2006,123.0,48,35,44,49
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,6,Onur Akdoğan,Defensive Midfield,21/09/2002 (24),-,2002,130.0,49,28,55,53
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,8,Ada Eseller,Defensive Midfield,20/11/2003 (22),-,2003,91.0,47,39,44,35
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Muhammed Duha Aydın,Central Midfield,06/02/2007 (19),-,2007,83.0,45,35,47,41
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,17,Mert Altınöz,Central Midfield,28/05/2002 (24),-,2002,90.0,47,35,39,37
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,20,Selim Kayacı,Central Midfield,20/03/1995 (31),-,1995,69.0,46,39,48,42
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Mustafa Gökdeniz Tost,Central Midfield,16/05/2005 (21),-,2005,118.0,48,40,50,37
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Erk Eseller,Central Midfield,11/01/2007 (19),-,2007,85.0,45,48,39,50
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,11,Ömer Salihoğlu,Attacking Midfield,04/08/2002 (24),-,2002,77.0,46,31,50,40
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,10,Yiğit Can Korkmaz,Attacking Midfield,14/08/2006 (20),-,2006,97.0,46,45,56,36
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Muhammed Tayyip Şahin,Left Winger,11/08/2005 (21),€10k,2005,10.0,34,35,32,27
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,9,Abdurrahman Emek,Left Winger,01/01/2001 (25),-,2001,67.0,46,47,44,38
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Semih Kaan Toker,Left Winger,25/04/2006 (20),-,2006,124.0,48,60,51,33
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,19,Enes Alp,Left Winger,24/02/2006 (20),-,2006,107.0,47,41,42,42
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,60,Ümit Kurt,Left Winger,01/01/2006 (20),-,2006,104.0,47,44,45,50
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Recep Gül,Right Winger,05/11/2000 (25),€10k,2000,10.0,35,40,31,28
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,41,İsa Nalbant,Right Winger,05/01/2002 (24),-,2002,118.0,49,53,37,34
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,35,Ozan Tanaydın,Right Winger,24/12/2003 (22),-,2003,118.0,49,47,58,27
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,-,Seymen Adalı,Centre-Forward,16/10/2003 (22),-,2003,76.0,46,31,41,55
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,40,Enes Dilekli,Centre-Forward,03/01/2006 (20),-,2006,86.0,46,39,32,45
+Türkiye,3.Lig Grup 1,Beykoz Ishakli Spor,70,Buğra Usta,Striker,26/09/2007 (18),-,2007,109.0,47,34,53,39

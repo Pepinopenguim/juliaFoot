@@ -1,0 +1,40 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Torneo DIMAYOR I,Orsomarso SC,12,Héctor Arango,Goalkeeper,15/07/2002 (24),€150k,2002,150.0,50,34,41,42
+Colombia,Torneo DIMAYOR I,Orsomarso SC,12,Johan Grisales,Goalkeeper,13/08/2004 (22),€50k,2004,50.0,43,28,33,55
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Iker Blanco,Goalkeeper,25/04/2006 (20),-,2006,67.0,44,25,29,36
+Colombia,Torneo DIMAYOR I,Orsomarso SC,2,Nawer Vargas,Defender,05/11/2004 (21),€50k,2004,50.0,43,47,33,51
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Luis Mosquera,Defender,(-),-,False,77.0,48,35,43,53
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Yodany Valencia,Defender,27/04/2004 (22),-,2004,121.0,49,34,48,40
+Colombia,Torneo DIMAYOR I,Orsomarso SC,5,Deivi Barrios,Centre-Back,30/03/2004 (22),€200k,2004,200.0,52,39,35,59
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Juan Salinas,Centre-Back,14/03/2007 (19),€150k,2007,150.0,49,38,49,46
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Juan Hernandez,Centre-Back,10/08/2008 (18),€100k,2008,100.0,46,35,38,51
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Kevin Gomez,Centre-Back,20/01/1996 (30),-,1996,83.0,47,38,41,53
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Jerson Balanta,Centre-Back,27/01/2009 (17),-,2009,62.0,43,44,42,42
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Javier Torres,Centre-Back,24/10/2009 (16),-,2009,88.0,45,34,32,41
+Colombia,Torneo DIMAYOR I,Orsomarso SC,13,Jhon Barreiro,Left-Back,24/06/2005 (21),€150k,2005,150.0,49,41,44,31
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Samuel Gonzalez,Left-Back,25/04/2004 (22),€25k,2004,25.0,39,31,33,32
+Colombia,Torneo DIMAYOR I,Orsomarso SC,6,Santiago Agámez,Right-Back,14/03/2005 (21),€100k,2005,100.0,47,48,46,45
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Álvaro Montaño,Defensive Midfield,14/09/2000 (26),€100k,2000,100.0,48,38,36,53
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Kevin Cortés,Midfielder,06/08/2003 (23),€50k,2003,50.0,44,43,32,38
+Colombia,Torneo DIMAYOR I,Orsomarso SC,8,Jhonier Zarante,Defensive Midfield,24/06/2007 (19),€50k,2007,50.0,42,30,45,36
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Guillermo Benavides,Defensive Midfield,23/04/2005 (21),€25k,2005,25.0,39,35,35,42
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Jader Contreras,Midfielder,08/04/2007 (19),-,2007,49.0,42,49,38,33
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Deivid Castro,Central Midfield,29/03/2006 (20),€50k,2006,50.0,42,43,42,31
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Yeiner Valoyes,Central Midfield,01/01/2006 (20),-,2006,50.0,42,33,40,39
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Royner Benítez,Attacking Midfield,21/06/2005 (21),€200k,2005,200.0,51,48,43,45
+Colombia,Torneo DIMAYOR I,Orsomarso SC,23,Johan Parra,Attacking Midfield,24/09/2004 (21),€75k,2004,75.0,46,40,41,38
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Brayan Campaz,Attacking Midfield,02/10/2004 (21),-,2004,66.0,45,35,33,28
+Colombia,Torneo DIMAYOR I,Orsomarso SC,10,Andres Ruíz,Left Winger,10/12/2004 (21),€150k,2004,150.0,50,50,49,39
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Yeminson Urrutia,Left Winger,09/01/2008 (18),€50k,2008,50.0,42,56,43,41
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Johan Muñoz,Left Winger,22/07/2004 (22),€25k,2004,25.0,39,40,36,37
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Joao Salazar,Left Winger,30/10/2006 (19),€25k,2006,25.0,39,35,37,30
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Josué Villarreal,Left Winger,04/11/2006 (19),-,2006,118.0,48,51,52,34
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Maicol Preciado,Left Winger,10/04/2005 (21),-,2005,90.0,46,54,43,31
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Bayron Caicedo,Centre-Forward,10/03/2005 (21),€150k,2005,150.0,49,44,42,44
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Santiago Arrechea,Centre-Forward,20/01/2007 (19),€75k,2007,75.0,44,36,39,41
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Ancizar Aragón,Centre-Forward,19/05/2003 (23),€25k,2003,25.0,40,29,43,39
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Sergio Martinez,Striker,(-),€25k,False,25.0,41,40,34,35
+Colombia,Torneo DIMAYOR I,Orsomarso SC,19,Carlos Lara,Striker,09/08/2006 (20),€25k,2006,25.0,39,39,27,40
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Dilmer Tobar,Centre-Forward,14/05/2002 (24),€10k,2002,10.0,35,19,40,37
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Daniel Lourido,Striker,04/04/2004 (22),-,2004,124.0,49,32,47,44
+Colombia,Torneo DIMAYOR I,Orsomarso SC,-,Dennis Matamba,Striker,15/11/2005 (20),-,2005,58.0,44,38,47,42

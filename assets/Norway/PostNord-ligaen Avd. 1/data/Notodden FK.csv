@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,PostNord-ligaen Avd. 1,Notodden FK,1,Sondre Solås,Goalkeeper,12/06/2002 (24),-,2002,90.0,47,39,40,45
+Norway,PostNord-ligaen Avd. 1,Notodden FK,12,Jan Bergesen,Goalkeeper,20/04/2004 (22),-,2004,79.0,46,40,40,42
+Norway,PostNord-ligaen Avd. 1,Notodden FK,31,Sondre Johan Straand,Goalkeeper,30/09/2004 (21),-,2004,84.0,46,40,42,44
+Norway,PostNord-ligaen Avd. 1,Notodden FK,2,Noah Jacobsen,Centre-Back,28/02/2004 (22),-,2004,111.0,48,36,37,48
+Norway,PostNord-ligaen Avd. 1,Notodden FK,3,Henrik Hatlen Osen,Centre-Back,07/01/2001 (25),-,2001,68.0,46,33,30,46
+Norway,PostNord-ligaen Avd. 1,Notodden FK,5,Mahmud Mustafa Ahmed,Left-Back,20/06/2000 (26),-,2000,69.0,46,47,49,48
+Norway,PostNord-ligaen Avd. 1,Notodden FK,2,Julian Lerato Gunnerød,Right-Back,15/09/2004 (22),€200k,2004,200.0,52,49,45,42
+Norway,PostNord-ligaen Avd. 1,Notodden FK,-,Noah Umbach Bertelsen,Right-Back,08/05/2006 (20),-,2006,59.0,43,33,35,29
+Norway,PostNord-ligaen Avd. 1,Notodden FK,4,Jone Bjerkan Hammerli,Right-Back,10/05/1998 (28),-,1998,94.0,48,45,34,42
+Norway,PostNord-ligaen Avd. 1,Notodden FK,3,Siver Haugen Murtnes,Midfielder,28/07/2006 (20),-,2006,81.0,45,35,41,40
+Norway,PostNord-ligaen Avd. 1,Notodden FK,6,Sondre Lindgren Larsen,Midfielder,21/11/1995 (30),-,1995,115.0,49,50,47,41
+Norway,PostNord-ligaen Avd. 1,Notodden FK,17,Andreas Kalstad,Central Midfield,09/06/2006 (20),-,2006,122.0,48,44,39,49
+Norway,PostNord-ligaen Avd. 1,Notodden FK,8,Sebastian Rønningen Jørgensen,Central Midfield,24/12/2003 (22),-,2003,105.0,48,41,38,52
+Norway,PostNord-ligaen Avd. 1,Notodden FK,10,Andreas Pettersen,Right Midfield,16/10/2001 (24),-,2001,62.0,45,50,36,24
+Norway,PostNord-ligaen Avd. 1,Notodden FK,27,Marcus Solhaug Wenneberg,Right Midfield,20/07/2002 (24),-,2002,68.0,46,50,46,40
+Norway,PostNord-ligaen Avd. 1,Notodden FK,22,Tor André Nordbø,Attacking Midfield,27/04/2006 (20),-,2006,95.0,46,46,51,37
+Norway,PostNord-ligaen Avd. 1,Notodden FK,14,Trym Foss-Erstad,Left Winger,03/01/2007 (19),-,2007,74.0,44,52,39,34
+Norway,PostNord-ligaen Avd. 1,Notodden FK,-,Jørgen Galta,Right Winger,29/08/2005 (21),-,2005,69.0,45,49,47,35
+Norway,PostNord-ligaen Avd. 1,Notodden FK,23,Anders Ryste,Centre-Forward,28/05/2005 (21),-,2005,91.0,46,35,47,38
+Norway,PostNord-ligaen Avd. 1,Notodden FK,-,Erik Leandersson,Centre-Forward,28/11/2003 (22),-,2003,114.0,49,38,40,50
+Norway,PostNord-ligaen Avd. 1,Notodden FK,11,Hans Torjus Gampedalen,Centre-Forward,11/09/2007 (19),-,2007,84.0,45,34,37,56
+Norway,PostNord-ligaen Avd. 1,Notodden FK,20,Balder Bjerkan,Striker,23/03/2006 (20),-,2006,76.0,45,37,36,38
+Norway,PostNord-ligaen Avd. 1,Notodden FK,26,Bjørnar Tobiassen,Striker,(-),-,False,96.0,49,29,45,50

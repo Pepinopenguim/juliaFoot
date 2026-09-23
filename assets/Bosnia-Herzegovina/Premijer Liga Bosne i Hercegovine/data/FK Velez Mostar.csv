@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,95,Emil Velic,Goalkeeper,06/02/1995 (31),€175k,1995,175.0,52,36,34,42
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,1,Faris Ribic,Goalkeeper,09/03/2003 (23),€50k,2003,50.0,44,35,26,39
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,13,Anes Omerovic,Centre-Back,20/05/1998 (28),€300k,1998,300.0,55,43,41,59
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,55,Adin Bajric,Centre-Back,22/07/2003 (23),€300k,2003,300.0,55,45,48,54
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,92,Benjamin Zulovic,Centre-Back,12/04/2008 (18),-,2008,109.0,46,41,36,53
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,23,Armin Imamovic,Left-Back,17/02/2000 (26),€150k,2000,150.0,51,54,45,43
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,7,Ajdin Nukic,Right-Back,26/11/1997 (28),€300k,1997,300.0,55,55,50,52
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,18,Said Duranovic,Right-Back,06/07/2005 (21),€300k,2005,300.0,54,45,41,49
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,5,Mohamed Abdallah,Right-Back,11/04/1999 (27),€200k,1999,200.0,52,55,40,43
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,66,Faruk Setic,Right-Back,01/10/2006 (19),€50k,2006,50.0,42,34,47,41
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,77,Armin Besagic,Defensive Midfield,01/10/1998 (27),€250k,1998,250.0,54,38,55,55
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,8,Ante Hrkac,Defensive Midfield,11/03/1992 (34),€100k,1992,100.0,49,41,44,53
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,17,Ayham Shhade,Defensive Midfield,15/12/2000 (25),€100k,2000,100.0,48,44,43,58
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,6,Rafidine Abdullah,Defensive Midfield,15/01/1994 (32),€50k,1994,50.0,45,29,37,49
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,20,Damir Halilovic,Defensive Midfield,13/07/2005 (21),€50k,2005,50.0,43,34,42,43
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,49,Birsen Lekovic,Defensive Midfield,25/11/2007 (18),-,2007,79.0,45,35,37,46
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,10,Dani Salcin,Attacking Midfield,19/03/2000 (26),€300k,2000,300.0,55,52,60,44
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,83,Mahir Besic,Attacking Midfield,23/03/2007 (19),€100k,2007,100.0,46,40,44,33
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,38,Dzenan Puce,Attacking Midfield,14/08/2005 (21),€50k,2005,50.0,43,35,50,37
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,45,Kenan Djuliman,Attacking Midfield,04/06/2006 (20),€50k,2006,50.0,42,38,46,29
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,11,Aldin Mesic,Left Winger,04/02/2004 (22),€300k,2004,300.0,54,48,52,46
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,80,Nino Stojanovic,Left Winger,04/06/2001 (25),€250k,2001,250.0,54,52,62,38
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,47,Vedad Abidovic,Left Winger,22/01/2007 (19),€125k,2007,125.0,47,47,42,31
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,14,Beni Redzic,Left Winger,26/09/2002 (23),-,2002,129.0,49,50,53,38
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,-,Faris Puce,Left Winger,04/10/2007 (18),-,2007,127.0,48,40,46,43
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,-,Moonga Simba,Right Winger,08/05/2000 (26),€300k,2000,300.0,55,64,49,52
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,88,Leonid Ignatov,Right Winger,04/01/2002 (24),€100k,2002,100.0,48,48,44,38
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,19,Mahir Rahimic,Centre-Forward,20/06/2005 (21),€300k,2005,300.0,54,45,50,53
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,91,Carlo Matekovic,Centre-Forward,01/09/2003 (23),€50k,2003,50.0,44,35,35,38
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Velez Mostar,24,Faris Dzevahiric,Centre-Forward,16/03/2007 (19),-,2007,98.0,46,40,49,43

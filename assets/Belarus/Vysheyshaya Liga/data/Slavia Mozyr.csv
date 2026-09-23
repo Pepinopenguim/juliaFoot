@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Vysheyshaya Liga,Slavia Mozyr,16,Evgeniy Abramovich,Goalkeeper,17/09/1995 (31),€300k,1995,300.0,55,43,45,48
+Belarus,Vysheyshaya Liga,Slavia Mozyr,-,Vladislav Ignatjev,Goalkeeper,13/02/2003 (23),€100k,2003,100.0,48,27,37,43
+Belarus,Vysheyshaya Liga,Slavia Mozyr,1,Konstantin Veretynskiy,Goalkeeper,23/03/2006 (20),€50k,2006,50.0,42,31,33,47
+Belarus,Vysheyshaya Liga,Slavia Mozyr,18,Nikita Melnikov,Centre-Back,24/09/1999 (26),€350k,1999,350.0,56,54,38,65
+Belarus,Vysheyshaya Liga,Slavia Mozyr,4,Ilya Rashchenya,Centre-Back,27/05/1997 (29),€200k,1997,200.0,53,46,31,56
+Belarus,Vysheyshaya Liga,Slavia Mozyr,88,Dmitriy Yashin,Centre-Back,25/04/1993 (33),€150k,1993,150.0,51,46,30,53
+Belarus,Vysheyshaya Liga,Slavia Mozyr,2,Andrey Shemruk,Left-Back,27/04/1994 (32),€100k,1994,100.0,49,37,43,38
+Belarus,Vysheyshaya Liga,Slavia Mozyr,3,Ricky Ngatchou,Left-Back,05/01/2002 (24),€100k,2002,100.0,48,47,46,49
+Belarus,Vysheyshaya Liga,Slavia Mozyr,27,Pavel Chikida,Right-Back,21/06/1995 (31),€200k,1995,200.0,53,44,52,46
+Belarus,Vysheyshaya Liga,Slavia Mozyr,6,Yuliy Kuznetsov,Defensive Midfield,02/08/2003 (23),€100k,2003,100.0,48,38,35,42
+Belarus,Vysheyshaya Liga,Slavia Mozyr,30,Vitaliy Likhtin,Defensive Midfield,30/07/1995 (31),€100k,1995,100.0,49,37,42,47
+Belarus,Vysheyshaya Liga,Slavia Mozyr,14,Denis Fedorenko,Defensive Midfield,11/06/2003 (23),€75k,2003,75.0,46,40,50,52
+Belarus,Vysheyshaya Liga,Slavia Mozyr,19,Aleksandr Derzhinskiy,Defensive Midfield,06/03/2007 (19),€75k,2007,75.0,44,34,31,48
+Belarus,Vysheyshaya Liga,Slavia Mozyr,9,Oleksandr Batyshchev,Defensive Midfield,14/09/1991 (35),€50k,1991,50.0,45,37,43,51
+Belarus,Vysheyshaya Liga,Slavia Mozyr,21,Evgeniy Shevchenko,Central Midfield,06/06/1996 (30),€350k,1996,350.0,56,46,56,52
+Belarus,Vysheyshaya Liga,Slavia Mozyr,9,Valeriy Senko,Central Midfield,07/04/1998 (28),€100k,1998,100.0,48,45,61,39
+Belarus,Vysheyshaya Liga,Slavia Mozyr,20,Ilya Verenich,Central Midfield,28/03/2008 (18),€75k,2008,75.0,44,38,47,28
+Belarus,Vysheyshaya Liga,Slavia Mozyr,8,Ilya Kukharchik,Right Midfield,10/03/1997 (29),€150k,1997,150.0,51,49,50,51
+Belarus,Vysheyshaya Liga,Slavia Mozyr,49,Aleksandr Dzhigero,Left Midfield,15/04/1996 (30),€250k,1996,250.0,54,44,54,47
+Belarus,Vysheyshaya Liga,Slavia Mozyr,7,Nikita Romanov,Left Midfield,14/04/2007 (19),-,2007,70.0,44,38,43,33
+Belarus,Vysheyshaya Liga,Slavia Mozyr,17,Kirill Chernook,Attacking Midfield,02/01/2003 (23),€75k,2003,75.0,46,40,38,37
+Belarus,Vysheyshaya Liga,Slavia Mozyr,11,Aleksey Antilevskiy,Right Winger,02/02/2002 (24),€250k,2002,250.0,54,57,55,40
+Belarus,Vysheyshaya Liga,Slavia Mozyr,31,Andrey Solovey,Centre-Forward,13/12/1994 (31),€350k,1994,350.0,57,44,58,60
+Belarus,Vysheyshaya Liga,Slavia Mozyr,-,Anatoliy Yarmolich,Centre-Forward,22/02/2005 (21),€75k,2005,75.0,45,45,39,48
+Belarus,Vysheyshaya Liga,Slavia Mozyr,44,Terentiy Lutsevich,Centre-Forward,19/04/1991 (35),€50k,1991,50.0,45,37,48,39

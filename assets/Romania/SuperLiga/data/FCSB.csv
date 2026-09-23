@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,SuperLiga,FCSB,32,Ștefan Târnovanu,Goalkeeper,09/05/2000 (26),€2.30m,2000,2300.0,68,46,57,65
+Romania,SuperLiga,FCSB,13,Matei Popa,Goalkeeper,29/04/2007 (19),€300k,2007,300.0,53,41,51,35
+Romania,SuperLiga,FCSB,34,Mihai Udrea,Goalkeeper,20/07/2001 (25),€50k,2001,50.0,44,29,29,45
+Romania,SuperLiga,FCSB,5,Joyskim Dawa,Centre-Back,09/04/1996 (30),€1.80m,1996,1800.0,67,54,49,72
+Romania,SuperLiga,FCSB,30,Siyabonga Ngezana,Centre-Back,15/07/1997 (29),€1.70m,1997,1700.0,67,62,62,58
+Romania,SuperLiga,FCSB,3,André Duarte,Centre-Back,12/09/1997 (29),€700k,1997,700.0,61,51,41,67
+Romania,SuperLiga,FCSB,17,Mihai Popescu,Centre-Back,07/05/1993 (33),€650k,1993,650.0,61,55,44,59
+Romania,SuperLiga,FCSB,21,Dylan Batubinsika,Centre-Back,15/02/1996 (30),€600k,1996,600.0,60,43,44,56
+Romania,SuperLiga,FCSB,6,Andrei Dăncuș,Centre-Back,20/01/2009 (17),-,2009,88.0,45,35,40,43
+Romania,SuperLiga,FCSB,4,Ricardo Pădurariu,Left-Back,23/05/2007 (19),€700k,2007,700.0,58,49,55,52
+Romania,SuperLiga,FCSB,33,Risto Radunovic,Left-Back,04/05/1992 (34),€400k,1992,400.0,58,60,51,40
+Romania,SuperLiga,FCSB,77,Luca Stancu,Right-Back,09/05/2005 (21),€300k,2005,300.0,54,48,41,39
+Romania,SuperLiga,FCSB,97,Ronny Labonne,Right-Back,14/09/1997 (29),€250k,1997,250.0,54,55,41,41
+Romania,SuperLiga,FCSB,2,Valentin Crețu,Right-Back,02/01/1989 (37),€100k,1989,100.0,49,55,46,45
+Romania,SuperLiga,FCSB,73,Karlo Muhar,Defensive Midfield,17/01/1996 (30),€1.20m,1996,1200.0,64,43,54,48
+Romania,SuperLiga,FCSB,18,João Paulo,Defensive Midfield,26/05/1998 (28),€1.00m,1998,1000.0,63,48,59,51
+Romania,SuperLiga,FCSB,15,Ofri Arad,Defensive Midfield,11/09/1998 (28),€900k,1998,900.0,62,50,47,60
+Romania,SuperLiga,FCSB,8,Eddy Gnahoré,Defensive Midfield,14/11/1993 (32),€600k,1993,600.0,60,40,59,61
+Romania,SuperLiga,FCSB,31,Juri Cisotti,Central Midfield,05/05/1993 (33),€700k,1993,700.0,61,55,62,56
+Romania,SuperLiga,FCSB,22,Mihai Toma,Left Midfield,17/02/2007 (19),€500k,2007,500.0,56,51,57,44
+Romania,SuperLiga,FCSB,7,Meriton Korenica,Left Winger,15/12/1996 (29),€2.50m,1996,2500.0,69,64,65,54
+Romania,SuperLiga,FCSB,20,Dennis Politic,Left Winger,05/03/2000 (26),€650k,2000,650.0,60,60,52,46
+Romania,SuperLiga,FCSB,11,David Miculescu,Right Winger,02/05/2001 (25),€2.30m,2001,2300.0,68,79,60,49
+Romania,SuperLiga,FCSB,28,Aymen Boutoutaou,Right Winger,18/02/2001 (25),€800k,2001,800.0,61,63,63,46
+Romania,SuperLiga,FCSB,98,David Popa,Right Winger,13/03/2007 (19),€150k,2007,150.0,49,47,53,42
+Romania,SuperLiga,FCSB,10,Denis Drăguș,Centre-Forward,06/07/1999 (27),€2.00m,1999,2000.0,67,50,61,66
+Romania,SuperLiga,FCSB,14,Arnold Garita,Centre-Forward,18/06/1995 (31),€700k,1995,700.0,61,61,60,62
+Romania,SuperLiga,FCSB,90,Alexandru Stoian,Centre-Forward,15/12/2007 (18),€550k,2007,550.0,57,53,53,70
+Romania,SuperLiga,FCSB,19,David Avram,Centre-Forward,01/02/2010 (16),-,2010,97.0,45,29,31,36

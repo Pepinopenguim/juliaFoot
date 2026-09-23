@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Serbia,Super liga Srbije,FK Novi Pazar,1,Bogdan Matijasevic,Goalkeeper,27/05/2004 (22),€150k,2004,150.0,50,32,31,50
+Serbia,Super liga Srbije,FK Novi Pazar,12,Miloje Prekovic,Goalkeeper,07/06/1991 (35),€50k,1991,50.0,45,27,47,43
+Serbia,Super liga Srbije,FK Novi Pazar,25,Haris Alic,Goalkeeper,20/07/2008 (18),-,2008,106.0,46,34,35,47
+Serbia,Super liga Srbije,FK Novi Pazar,4,Ahmed Hadzimujovic,Centre-Back,17/08/2007 (19),€4.00m,2007,4000.0,70,49,56,68
+Serbia,Super liga Srbije,FK Novi Pazar,23,Jovan Marinkovic,Centre-Back,12/09/1996 (30),€500k,1996,500.0,59,48,37,61
+Serbia,Super liga Srbije,FK Novi Pazar,5,Stefan Melentijevic,Centre-Back,20/03/2004 (22),€200k,2004,200.0,52,30,46,48
+Serbia,Super liga Srbije,FK Novi Pazar,27,Hamad Sacirovic,Centre-Back,21/12/2008 (17),-,2008,67.0,43,38,30,46
+Serbia,Super liga Srbije,FK Novi Pazar,44,Max Bilac,Centre-Back,14/05/2007 (19),-,2007,126.0,48,30,48,49
+Serbia,Super liga Srbije,FK Novi Pazar,3,Veljko Mirosavic,Left-Back,15/06/2005 (21),€400k,2005,400.0,56,47,53,44
+Serbia,Super liga Srbije,FK Novi Pazar,50,Tomislav Dadic,Left-Back,15/12/1997 (28),€200k,1997,200.0,53,47,41,40
+Serbia,Super liga Srbije,FK Novi Pazar,32,Bojan Adzic,Right-Back,01/12/2003 (22),€650k,2003,650.0,60,59,48,53
+Serbia,Super liga Srbije,FK Novi Pazar,2,Aleksandar Miljkovic,Right-Back,26/02/1990 (36),€75k,1990,75.0,47,48,49,41
+Serbia,Super liga Srbije,FK Novi Pazar,15,Bakir Bilalovic,Right-Back,11/04/2008 (18),-,2008,76.0,44,49,37,44
+Serbia,Super liga Srbije,FK Novi Pazar,8,Skima Togbe,Defensive Midfield,15/06/2006 (20),€1.30m,2006,1300.0,63,45,68,62
+Serbia,Super liga Srbije,FK Novi Pazar,14,Nikola Stankovic,Defensive Midfield,23/03/2003 (23),€200k,2003,200.0,52,41,44,53
+Serbia,Super liga Srbije,FK Novi Pazar,36,Hamza Doljanac,Defensive Midfield,17/09/2008 (18),-,2008,121.0,47,36,52,47
+Serbia,Super liga Srbije,FK Novi Pazar,70,Dimitrije Jankovic,Central Midfield,27/02/2006 (20),€500k,2006,500.0,57,48,63,52
+Serbia,Super liga Srbije,FK Novi Pazar,6,Papa Amady Gadio,Central Midfield,19/10/2001 (24),€450k,2001,450.0,57,54,57,48
+Serbia,Super liga Srbije,FK Novi Pazar,24,Ivan Davidovic,Central Midfield,23/01/1996 (30),€400k,1996,400.0,57,47,51,39
+Serbia,Super liga Srbije,FK Novi Pazar,10,Dominic Sadi,Attacking Midfield,02/09/2003 (23),€1.20m,2003,1200.0,64,42,56,53
+Serbia,Super liga Srbije,FK Novi Pazar,22,Adem Ljajic,Attacking Midfield,29/09/1991 (34),€300k,1991,300.0,56,44,61,40
+Serbia,Super liga Srbije,FK Novi Pazar,11,Nikola Skrobonja,Attacking Midfield,16/08/2005 (21),€250k,2005,250.0,53,46,46,38
+Serbia,Super liga Srbije,FK Novi Pazar,21,Mihajlo Petrovic,Attacking Midfield,21/09/2005 (21),€75k,2005,75.0,45,47,41,34
+Serbia,Super liga Srbije,FK Novi Pazar,19,Ersan Mavric,Attacking Midfield,10/02/2007 (19),-,2007,49.0,42,32,41,28
+Serbia,Super liga Srbije,FK Novi Pazar,34,Faris Redzovic,Attacking Midfield,09/10/2008 (17),-,2008,122.0,47,45,46,35
+Serbia,Super liga Srbije,FK Novi Pazar,7,Jonny Robert,Left Winger,18/05/1998 (28),€200k,1998,200.0,53,52,56,36
+Serbia,Super liga Srbije,FK Novi Pazar,9,Vieiri Kotzebue,Left Winger,31/08/2002 (24),€200k,2002,200.0,52,61,46,49
+Serbia,Super liga Srbije,FK Novi Pazar,35,Faris Osmanovic,Left Winger,04/04/2008 (18),-,2008,85.0,45,41,39,27
+Serbia,Super liga Srbije,FK Novi Pazar,17,Matija Malekinusic,Right Winger,27/01/1999 (27),€450k,1999,450.0,58,67,51,53
+Serbia,Super liga Srbije,FK Novi Pazar,26,Johnson Dauda,Right Winger,04/05/2007 (19),€200k,2007,200.0,50,47,44,34
+Serbia,Super liga Srbije,FK Novi Pazar,20,Kaheim Dixon,Right Winger,04/10/2004 (21),€100k,2004,100.0,47,50,47,36
+Serbia,Super liga Srbije,FK Novi Pazar,16,Ahmed Ljajic,Right Winger,22/10/2008 (17),-,2008,49.0,41,44,40,31
+Serbia,Super liga Srbije,FK Novi Pazar,99,Fejsal Mulic,Centre-Forward,03/10/1994 (31),€350k,1994,350.0,57,46,49,54
+Serbia,Super liga Srbije,FK Novi Pazar,18,Haris Kadric,Centre-Forward,16/03/2000 (26),€300k,2000,300.0,55,48,52,55

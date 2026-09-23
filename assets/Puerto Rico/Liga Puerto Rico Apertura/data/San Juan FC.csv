@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,1,James Anderson,Goalkeeper,(-),-,False,63,47,41,37,45
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,50,Juan Bustamante,Goalkeeper,21/06/2001 (25),-,2001,65,45,40,48,43
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,55,Julián Sandoval,Goalkeeper,(-),-,False,63,47,43,44,49
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,16,Andrés Bartolomei,Centre-Back,06/08/2003 (23),-,2003,98,48,33,36,50
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,22,William Fatzinger,Centre-Back,30/04/2004 (22),-,2004,103,48,45,42,57
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,30,José Vázquez,Centre-Back,02/11/2007 (18),-,2007,64,43,27,41,41
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,2,Daniel Morales,Left-Back,28/08/1997 (29),-,1997,122,50,38,53,39
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,6,Alexis Chaparro,Left-Back,04/05/1999 (27),-,1999,130,50,50,43,44
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,24,Lucas Martínez,Right-Back,15/03/2000 (26),-,2000,115,49,45,42,45
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,4,Jorge Rosa,Midfielder,03/09/1997 (29),-,1997,71,46,38,38,38
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,5,Enrique Torres,Defensive Midfield,20/03/2002 (24),-,2002,95,48,35,52,48
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,8,John Curte,Midfielder,16/07/2002 (24),-,2002,80,47,48,53,43
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,21,Steven Vélez,Defensive Midfield,31/10/1997 (28),-,1997,101,48,38,51,45
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,10,Adrián Prado,Central Midfield,26/04/2006 (20),-,2006,91,46,43,35,42
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,12,Alejandro Vivoni,Central Midfield,09/12/2001 (24),-,2001,75,46,38,53,34
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,17,Carter Laatsch,Central Midfield,02/07/2004 (22),-,2004,100,47,29,50,39
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,11,Ian Rodríguez,Attacking Midfield,22/10/2003 (22),-,2003,132,49,34,60,42
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,31,Jan Mateo,Left Winger,31/01/2003 (23),-,2003,105,48,50,38,35
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,13,Jeremy Roldán,Left Winger,02/12/2000 (25),-,2000,66,46,46,46,42
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,19,Javier Hopgood,Left Winger,10/09/2007 (19),-,2007,61,43,37,40,31
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,7,Carlos Matos,Right Winger,04/07/1998 (28),-,1998,85,47,49,48,46
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,9,Pancho  Berdasco,Right Winger,19/10/2001 (24),-,2001,92,47,45,38,38
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,23,Sergio Rodríguez,Right Winger,08/02/1999 (27),-,1999,59,45,54,40,41
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,15,Emmanuel Espinal,Striker,22/09/2003 (23),-,2003,103,48,42,49,38
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,26,Adrián Quintero,Centre-Forward,26/09/2002 (23),-,2002,117,49,38,50,48
+Puerto Rico,Liga Puerto Rico Apertura,San Juan FC,28,Diego Ramos,Striker,(-),-,False,93,49,45,43,44

@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bolivia,División Profesional,San Antonio Bulo Bulo,1,Luca Giossa,Goalkeeper,24/05/2000 (26),€500k,2000,500.0,58,46,36,56
+Bolivia,División Profesional,San Antonio Bulo Bulo,22,Lucas Galarza,Goalkeeper,18/10/2000 (25),€50k,2000,50.0,44,23,38,44
+Bolivia,División Profesional,San Antonio Bulo Bulo,12,Leonardo Guzmán,Goalkeeper,30/04/2004 (22),-,2004,53.0,44,28,46,41
+Bolivia,División Profesional,San Antonio Bulo Bulo,44,Cristian Ricaldez,Defender,03/02/2006 (20),-,2006,83.0,45,42,51,55
+Bolivia,División Profesional,San Antonio Bulo Bulo,14,Líder Yanarico,Centre-Back,01/01/2000 (26),€375k,2000,375.0,56,44,46,59
+Bolivia,División Profesional,San Antonio Bulo Bulo,25,Huberth Sánchez,Centre-Back,21/11/1997 (28),€300k,1997,300.0,55,47,36,54
+Bolivia,División Profesional,San Antonio Bulo Bulo,26,César Romero,Centre-Back,03/08/2001 (25),€225k,2001,225.0,53,38,38,58
+Bolivia,División Profesional,San Antonio Bulo Bulo,29,Hallysson Padilha,Centre-Back,11/02/1994 (32),€125k,1994,125.0,50,39,33,52
+Bolivia,División Profesional,San Antonio Bulo Bulo,5,Wagner Vidal,Centre-Back,14/11/1997 (28),-,1997,122.0,50,31,40,47
+Bolivia,División Profesional,San Antonio Bulo Bulo,4,Francisco Rodríguez,Left-Back,22/08/1994 (32),€125k,1994,125.0,50,52,45,49
+Bolivia,División Profesional,San Antonio Bulo Bulo,30,Jaime Villamíl,Left-Back,05/10/1992 (33),€125k,1992,125.0,50,35,50,37
+Bolivia,División Profesional,San Antonio Bulo Bulo,31,Ronald Bustos,Right-Back,17/03/2004 (22),€225k,2004,225.0,52,59,51,40
+Bolivia,División Profesional,San Antonio Bulo Bulo,21,Ramiro Ballivián,Right-Back,08/04/1992 (34),€100k,1992,100.0,49,47,41,36
+Bolivia,División Profesional,San Antonio Bulo Bulo,-,Ian Rodríguez,Right-Back,22/01/2009 (17),-,2009,82.0,44,41,38,36
+Bolivia,División Profesional,San Antonio Bulo Bulo,15,Cristhian Machado,Defensive Midfield,20/06/1990 (36),€75k,1990,75.0,47,42,40,40
+Bolivia,División Profesional,San Antonio Bulo Bulo,-,Andy Campos,Midfielder,23/04/1993 (33),-,1993,86.0,48,39,50,40
+Bolivia,División Profesional,San Antonio Bulo Bulo,77,Emanuel Aguilar,Midfielder,09/04/2007 (19),-,2007,125.0,47,39,40,39
+Bolivia,División Profesional,San Antonio Bulo Bulo,8,Kevin Merida,Central Midfield,17/07/2007 (19),€450k,2007,450.0,55,54,52,52
+Bolivia,División Profesional,San Antonio Bulo Bulo,45,Sergio Villamíl,Central Midfield,14/12/1994 (31),€250k,1994,250.0,54,44,58,41
+Bolivia,División Profesional,San Antonio Bulo Bulo,33,Juan Magallanes,Central Midfield,02/01/2003 (23),€150k,2003,150.0,50,48,56,38
+Bolivia,División Profesional,San Antonio Bulo Bulo,17,Saulo Guerra,Right Midfield,14/09/1992 (34),€150k,1992,150.0,51,48,47,40
+Bolivia,División Profesional,San Antonio Bulo Bulo,10,Adalid Terrazas,Attacking Midfield,25/08/2000 (26),€500k,2000,500.0,58,48,46,48
+Bolivia,División Profesional,San Antonio Bulo Bulo,11,Carlos Preciado,Left Winger,06/03/1996 (30),-,1996,67.0,46,63,42,31
+Bolivia,División Profesional,San Antonio Bulo Bulo,6,Diego Mercado,Right Winger,14/05/2006 (20),€300k,2006,300.0,53,48,56,39
+Bolivia,División Profesional,San Antonio Bulo Bulo,13,Alexi Medina,Right Winger,28/06/1995 (31),€100k,1995,100.0,49,60,42,48
+Bolivia,División Profesional,San Antonio Bulo Bulo,37,Fernando Arispe,Right Winger,08/10/2008 (17),-,2008,70.0,44,53,43,31
+Bolivia,División Profesional,San Antonio Bulo Bulo,18,Rafael Menacho,Centre-Forward,25/06/2001 (25),€250k,2001,250.0,54,50,45,57
+Bolivia,División Profesional,San Antonio Bulo Bulo,19,Marcelo De Lima,Centre-Forward,08/04/2005 (21),€200k,2005,200.0,51,49,54,57
+Bolivia,División Profesional,San Antonio Bulo Bulo,20,Rodrigo Vargas,Centre-Forward,19/10/1994 (31),€100k,1994,100.0,49,44,34,45
+Bolivia,División Profesional,San Antonio Bulo Bulo,-,Agustín Univaso,Centre-Forward,11/04/2001 (25),€25k,2001,25.0,40,29,30,38
+Bolivia,División Profesional,San Antonio Bulo Bulo,9,Jonathan Perea,Centre-Forward,02/11/2001 (24),-,2001,100.0,48,40,33,50
+Bolivia,División Profesional,San Antonio Bulo Bulo,40,João Pedro,Striker,04/01/2003 (23),-,2003,118.0,49,46,43,48

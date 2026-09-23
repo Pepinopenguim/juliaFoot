@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish Championship,Queen's Park FC,30,Jack Wills,Goalkeeper,16/10/2002 (23),€50k,2002,50.0,44,34,30,42
+Scotland,Scottish Championship,Queen's Park FC,1,David Mitchell,Goalkeeper,04/04/1990 (36),€10k,1990,10.0,36,31,26,37
+Scotland,Scottish Championship,Queen's Park FC,5,Charlie Fox,Centre-Back,26/11/1998 (27),€125k,1998,125.0,50,43,37,50
+Scotland,Scottish Championship,Queen's Park FC,4,Euan Murray,Centre-Back,20/01/1994 (32),€50k,1994,50.0,45,29,38,49
+Scotland,Scottish Championship,Queen's Park FC,5,Ricki Lamie,Centre-Back,20/06/1993 (33),€25k,1993,25.0,41,33,37,42
+Scotland,Scottish Championship,Queen's Park FC,16,Oliver Fisher,Centre-Back,14/04/2007 (19),-,2007,70.0,44,33,33,46
+Scotland,Scottish Championship,Queen's Park FC,22,Matty Shiels,Left-Back,13/09/2000 (26),€75k,2000,75.0,46,42,44,47
+Scotland,Scottish Championship,Queen's Park FC,3,Magnus MacKenzie,Left-Back,03/05/2005 (21),€25k,2005,25.0,39,37,35,29
+Scotland,Scottish Championship,Queen's Park FC,26,Ben Brannan,Right-Back,30/01/2007 (19),€400k,2007,400.0,55,46,50,35
+Scotland,Scottish Championship,Queen's Park FC,2,Zach Mauchin,Right-Back,21/05/2005 (21),€75k,2005,75.0,45,45,39,34
+Scotland,Scottish Championship,Queen's Park FC,12,Carlo Pignatiello,Right-Back,16/01/2000 (26),€50k,2000,50.0,44,40,44,30
+Scotland,Scottish Championship,Queen's Park FC,24,Aiden McCallion,Defensive Midfield,15/06/2008 (18),-,2008,107.0,46,31,49,43
+Scotland,Scottish Championship,Queen's Park FC,8,Scott Martin,Central Midfield,01/04/1997 (29),€100k,1997,100.0,48,34,52,45
+Scotland,Scottish Championship,Queen's Park FC,42,Tyrece McDonnell,Attacking Midfield,26/01/2006 (20),€135k,2006,135.0,48,43,42,44
+Scotland,Scottish Championship,Queen's Park FC,21,Ross McLean,Attacking Midfield,28/07/2006 (20),€50k,2006,50.0,42,31,42,34
+Scotland,Scottish Championship,Queen's Park FC,14,Lewis Stewart,Left Winger,27/04/2007 (19),-,2007,101.0,46,46,41,37
+Scotland,Scottish Championship,Queen's Park FC,25,Zebedee Lawson,Left Winger,18/11/2008 (17),-,2008,109.0,46,50,37,32
+Scotland,Scottish Championship,Queen's Park FC,11,Aidan Connolly,Right Winger,15/08/1995 (31),€125k,1995,125.0,50,51,49,35
+Scotland,Scottish Championship,Queen's Park FC,9,Michael Ruth,Centre-Forward,08/01/2002 (24),€200k,2002,200.0,52,40,49,46
+Scotland,Scottish Championship,Queen's Park FC,10,Jack Hamilton,Centre-Forward,30/06/2000 (26),€125k,2000,125.0,49,45,45,66
+Scotland,Scottish Championship,Queen's Park FC,27,Callum Smith,Centre-Forward,13/11/1999 (26),€125k,1999,125.0,50,34,51,61
+Scotland,Scottish Championship,Queen's Park FC,77,Nikolay Todorov,Centre-Forward,24/08/1996 (30),€75k,1996,75.0,47,40,40,54
+Scotland,Scottish Championship,Queen's Park FC,7,Louis Longridge,Centre-Forward,05/07/1991 (35),€25k,1991,25.0,41,27,35,45

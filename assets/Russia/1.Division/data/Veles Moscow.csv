@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,Veles Moscow,41,Sergey Samok,Goalkeeper,15/02/2001 (25),€200k,2001,200.0,52,38,52,47
+Russia,1.Division,Veles Moscow,76,Ilya Kuptsov,Goalkeeper,25/01/2002 (24),€100k,2002,100.0,48,28,40,44
+Russia,1.Division,Veles Moscow,13,Bogdan Markov,Goalkeeper,03/01/2007 (19),-,2007,75.0,44,32,35,38
+Russia,1.Division,Veles Moscow,3,Vladislav Volkov,Centre-Back,18/05/2000 (26),€300k,2000,300.0,55,42,44,46
+Russia,1.Division,Veles Moscow,5,Artur Koloskov,Centre-Back,24/12/2001 (24),€200k,2001,200.0,52,38,42,52
+Russia,1.Division,Veles Moscow,80,Mikhail Rybalko,Centre-Back,16/03/2001 (25),€175k,2001,175.0,51,33,45,51
+Russia,1.Division,Veles Moscow,70,Matvey Zakharzhevskiy,Centre-Back,19/04/2006 (20),-,2006,97.0,46,39,33,57
+Russia,1.Division,Veles Moscow,17,Pavel Kotov,Left-Back,21/06/1995 (31),€300k,1995,300.0,55,46,45,49
+Russia,1.Division,Veles Moscow,23,Kirill Skvortsov,Left-Back,22/03/2007 (19),€150k,2007,150.0,49,47,48,41
+Russia,1.Division,Veles Moscow,40,Aleksandr Bezchasnyuk,Right-Back,11/07/2002 (24),€150k,2002,150.0,50,47,38,38
+Russia,1.Division,Veles Moscow,18,Dmitriy Sergeev,Defensive Midfield,03/04/2000 (26),€200k,2000,200.0,52,27,40,49
+Russia,1.Division,Veles Moscow,6,Islam Melikov,Defensive Midfield,03/01/2006 (20),€125k,2006,125.0,48,31,39,56
+Russia,1.Division,Veles Moscow,21,Ionafan Sapozhnikov,Defensive Midfield,03/08/2005 (21),€50k,2005,50.0,43,29,40,45
+Russia,1.Division,Veles Moscow,88,Dmitriy Sadov,Central Midfield,21/03/1997 (29),€400k,1997,400.0,57,43,56,53
+Russia,1.Division,Veles Moscow,97,Aleksandr Shubin,Central Midfield,25/03/2003 (23),€300k,2003,300.0,55,45,57,54
+Russia,1.Division,Veles Moscow,22,Yuriy Zavezen,Central Midfield,28/01/1996 (30),€200k,1996,200.0,53,45,54,47
+Russia,1.Division,Veles Moscow,87,Ivan Nikin,Central Midfield,09/02/2004 (22),€125k,2004,125.0,49,48,53,43
+Russia,1.Division,Veles Moscow,11,Kirill Korolkov,Left Midfield,01/08/2001 (25),€175k,2001,175.0,51,48,43,45
+Russia,1.Division,Veles Moscow,10,Muslim Bammatgereev,Attacking Midfield,15/01/1996 (30),€350k,1996,350.0,56,48,58,40
+Russia,1.Division,Veles Moscow,99,Nuri Abdokov,Attacking Midfield,16/07/2000 (26),€200k,2000,200.0,52,44,60,39
+Russia,1.Division,Veles Moscow,94,Dmitriy Kuchugura,Attacking Midfield,21/10/2004 (21),€175k,2004,175.0,51,52,48,43
+Russia,1.Division,Veles Moscow,7,Artur Murza,Left Winger,13/07/2000 (26),€350k,2000,350.0,56,64,47,42
+Russia,1.Division,Veles Moscow,77,Oleg Smirnov,Right Winger,30/08/2001 (25),€225k,2001,225.0,53,57,50,43
+Russia,1.Division,Veles Moscow,90,Vladislav Galkin,Right Winger,03/04/2002 (24),€225k,2002,225.0,53,48,42,35
+Russia,1.Division,Veles Moscow,8,Zakhar Tarasenko,Centre-Forward,12/10/1997 (28),€250k,1997,250.0,54,41,56,53
+Russia,1.Division,Veles Moscow,9,Karim Giraev,Centre-Forward,14/06/1997 (29),€150k,1997,150.0,51,51,46,51

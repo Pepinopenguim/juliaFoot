@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Premier League,Brentford FC,1,Caoimhín Kelleher,Goalkeeper,23/11/1998 (27),€28.00m,1998,28000.0,86,56,54,90
+England,Premier League,Brentford FC,12,Hákon Valdimarsson,Goalkeeper,13/10/2001 (24),€2.50m,2001,2500.0,69,44,56,71
+England,Premier League,Brentford FC,31,Ellery Balcombe,Goalkeeper,15/10/1999 (26),€400k,1999,400.0,57,31,49,48
+England,Premier League,Brentford FC,4,Sepp van den Berg,Centre-Back,20/12/2001 (24),€32.00m,2001,32000.0,86,70,69,84
+England,Premier League,Brentford FC,22,Nathan Collins,Centre-Back,30/04/2001 (25),€30.00m,2001,30000.0,86,71,82,78
+England,Premier League,Brentford FC,20,Kristoffer Ajer,Centre-Back,17/04/1998 (28),€22.00m,1998,22000.0,84,60,71,82
+England,Premier League,Brentford FC,44,Jannik Schuster,Centre-Back,16/05/2006 (20),€18.00m,2006,18000.0,81,61,66,81
+England,Premier League,Brentford FC,36,Ji-soo Kim,Centre-Back,24/12/2004 (21),€1.80m,2004,1800.0,66,51,53,70
+England,Premier League,Brentford FC,48,Benjamin Fredrick,Centre-Back,28/05/2005 (21),€600k,2005,600.0,58,48,41,54
+England,Premier League,Brentford FC,25,El Hadji Malick Diouf,Left-Back,29/12/2004 (21),€28.00m,2004,28000.0,85,76,79,73
+England,Premier League,Brentford FC,3,Rico Henry,Left-Back,08/07/1997 (29),€13.00m,1997,13000.0,81,78,67,68
+England,Premier League,Brentford FC,33,Michael Kayode,Right-Back,10/07/2004 (22),€40.00m,2004,40000.0,87,83,73,77
+England,Premier League,Brentford FC,2,Aaron Hickey,Right-Back,10/06/2002 (24),€16.00m,2002,16000.0,81,84,77,76
+England,Premier League,Brentford FC,27,Vitaly Janelt,Defensive Midfield,10/05/1998 (28),€16.00m,1998,16000.0,82,71,73,89
+England,Premier League,Brentford FC,18,Mamadou Sangaré,Central Midfield,26/06/2002 (24),€40.00m,2002,40000.0,88,68,91,84
+England,Premier League,Brentford FC,6,Yegor Yarmolyuk,Central Midfield,01/03/2004 (22),€32.00m,2004,32000.0,86,72,89,81
+England,Premier League,Brentford FC,8,Mathias Jensen,Central Midfield,01/01/1996 (30),€10.00m,1996,10000.0,79,64,72,63
+England,Premier League,Brentford FC,10,Josh Dasilva,Central Midfield,23/10/1998 (27),€1.50m,1998,1500.0,66,53,57,51
+England,Premier League,Brentford FC,23,Keane Lewis-Potter,Left Midfield,22/02/2001 (25),€25.00m,2001,25000.0,85,75,83,60
+England,Premier League,Brentford FC,24,Mikkel Damsgaard,Attacking Midfield,03/07/2000 (26),€30.00m,2000,30000.0,86,79,94,57
+England,Premier League,Brentford FC,17,Antoni Milambo,Attacking Midfield,03/04/2005 (21),€15.00m,2005,15000.0,80,71,85,58
+England,Premier League,Brentford FC,14,Fábio Carvalho,Attacking Midfield,30/08/2002 (24),€8.00m,2002,8000.0,77,60,75,63
+England,Premier League,Brentford FC,7,Kevin Schade,Left Winger,27/11/2001 (24),€35.00m,2001,35000.0,87,91,83,63
+England,Premier League,Brentford FC,19,Jaidon Anthony,Left Winger,01/12/1999 (26),€20.00m,1999,20000.0,83,89,85,58
+England,Premier League,Brentford FC,39,Gustavo Nunes,Left Winger,20/11/2005 (20),€8.00m,2005,8000.0,76,76,79,56
+England,Premier League,Brentford FC,11,Dango Ouattara,Right Winger,11/02/2002 (24),€35.00m,2002,35000.0,87,92,75,72
+England,Premier League,Brentford FC,9,Igor Thiago,Centre-Forward,26/06/2001 (25),€65.00m,2001,65000.0,92,60,81,100
+England,Premier League,Brentford FC,47,Kaye Furo,Centre-Forward,06/02/2007 (19),€8.00m,2007,8000.0,75,62,61,80
+England,Premier League,Brentford FC,13,Callum Wilson,Centre-Forward,27/02/1992 (34),€4.00m,1992,4000.0,73,52,71,67

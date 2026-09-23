@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,1,Tim Kips,Goalkeeper,01/11/2000 (25),€100k,2000,100.0,48,20,26,48
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,32,Christopher Barkmann,Goalkeeper,15/07/2003 (23),-,2003,119.0,49,36,51,50
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,3,Jannes Vollert,Centre-Back,21/01/1998 (28),€125k,1998,125.0,50,34,44,49
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,27,Avid Krogmann,Centre-Back,17/07/2007 (19),€75k,2007,75.0,44,37,32,40
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,4,Karim Hüneburg,Centre-Back,25/02/2005 (21),€50k,2005,50.0,43,35,36,50
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,30,Daniel Haritonov,Left-Back,14/04/2000 (26),€75k,2000,75.0,46,49,36,38
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,22,Philippe Markvoort,Left-Back,16/01/2004 (22),€25k,2004,25.0,39,48,27,41
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,5,Joshua Krüger,Right-Back,17/05/2004 (22),€100k,2004,100.0,47,48,41,36
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,28,Jannis Farr,Right-Back,01/12/1999 (26),€100k,1999,100.0,48,47,47,44
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,2,Louis Grobauer,Right-Back,20/02/2006 (20),€10k,2006,10.0,34,33,32,34
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,6,Michel Dammeier,Defensive Midfield,30/04/2004 (22),€100k,2004,100.0,47,29,39,46
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,8,Fabio Maiolo,Defensive Midfield,10/02/1997 (29),€100k,1997,100.0,48,42,47,49
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,18,Omar Rahimic,Central Midfield,11/07/2007 (19),€100k,2007,100.0,46,34,48,42
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,14,Moritz Kretzer,Central Midfield,27/11/1997 (28),€75k,1997,75.0,47,52,46,46
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,20,Christen Mensah,Central Midfield,20/12/2006 (19),€25k,2006,25.0,39,35,40,35
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,19,Julian Boccaccio,Attacking Midfield,21/06/2000 (26),€125k,2000,125.0,49,45,59,38
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,7,Julius Kliti,Attacking Midfield,18/04/2004 (22),€50k,2004,50.0,43,40,47,30
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,21,Mika Meyer,Attacking Midfield,19/07/2005 (21),€25k,2005,25.0,39,33,43,36
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,10,Jonathan Stöver,Left Winger,22/06/1999 (27),€125k,1999,125.0,50,51,48,43
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,13,Julian Markvoort,Left Winger,10/08/2001 (25),€75k,2001,75.0,46,46,45,30
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,17,Miguel Fernandes,Left Winger,13/01/1997 (29),€75k,1997,75.0,47,49,39,32
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,80,Ousman Touray,Left Winger,25/07/1999 (27),€75k,1999,75.0,46,46,44,38
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,11,Anton Ihde,Right Winger,23/04/2003 (23),€75k,2003,75.0,46,45,43,34
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,24,Benjamin Luis,Right Winger,05/08/1999 (27),€75k,1999,75.0,46,47,44,37
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,23,Kilian Skolik,Centre-Forward,17/05/2003 (23),€75k,2003,75.0,46,45,45,35
+Germany,Regionalliga Nord,1.FC Phönix Lübeck,12,Lennard Luth,Centre-Forward,29/10/2007 (18),-,2007,54.0,42,35,24,47

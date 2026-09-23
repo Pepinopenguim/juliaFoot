@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,1,Joel García,Goalkeeper,12/04/1998 (28),€75k,1998,75.0,47,35,41,50
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,13,Gerardo Ruiz,Goalkeeper,05/09/1985 (41),€25k,1985,25.0,41,35,41,37
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,12,Alan Flores,Goalkeeper,23/02/2001 (25),-,2001,84.0,47,31,40,48
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,23,Roberto Elicerio,Goalkeeper,05/01/2004 (22),-,2004,83.0,46,26,42,31
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,26,Óscar Manzanárez,Centre-Back,24/04/1995 (31),€600k,1995,600.0,60,31,49,62
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,2,Luciano Bocco,Centre-Back,27/10/2000 (25),€175k,2000,175.0,52,44,40,66
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,4,Alberto Ríos,Centre-Back,18/04/2002 (24),€75k,2002,75.0,46,39,32,48
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,6,José López González,Centre-Back,28/08/2000 (26),€75k,2000,75.0,46,41,37,41
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,25,Axl Padilla,Left-Back,23/11/2000 (25),€400k,2000,400.0,57,62,55,59
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,17,Ian Ramírez,Left-Back,28/01/2004 (22),-,2004,92.0,47,49,35,50
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,22,Néstor Arriaga,Left-Back,10/10/2003 (22),-,2003,75.0,46,35,37,33
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,3,Ricardo Peña,Right-Back,27/05/1992 (34),€300k,1992,300.0,56,58,57,53
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,20,Jonathan Tovar,Right-Back,20/08/2001 (25),€125k,2001,125.0,49,45,45,47
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,33,Sebastián Martínez,Defensive Midfield,25/04/2003 (23),-,2003,122.0,49,41,42,42
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,177,Owen Méndez,Midfielder,13/05/2005 (21),-,2005,54.0,43,41,39,37
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,5,Iván Ochoa,Central Midfield,13/08/1996 (30),€200k,1996,200.0,53,46,54,38
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,18,Aldo Serna,Central Midfield,05/07/2001 (25),-,2001,67.0,46,45,52,37
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,10,Édson Torres,Attacking Midfield,30/06/1998 (28),€800k,1998,800.0,61,52,62,54
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,7,Deivoon Magaña,Attacking Midfield,20/01/2000 (26),€750k,2000,750.0,61,53,65,45
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,8,Ronaldo González,Attacking Midfield,22/09/1999 (27),€550k,1999,550.0,59,43,60,42
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,11,Cristian Cruz,Attacking Midfield,12/02/1998 (28),€375k,1998,375.0,57,45,58,43
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,14,Néstor Corona,Attacking Midfield,07/02/1999 (27),€200k,1999,200.0,52,48,44,47
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,21,Francisco López,Left Winger,18/03/1997 (29),€450k,1997,450.0,58,64,53,38
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,16,Jonathan Martínez,Right Winger,18/02/1998 (28),€450k,1998,450.0,58,67,47,53
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,9,Jesús Ocejo,Centre-Forward,16/06/1998 (28),€1.20m,1998,1200.0,64,50,55,71
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,19,Daniel López,Centre-Forward,14/03/2000 (26),€700k,2000,700.0,60,47,55,53
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,15,Marioni Ham,Centre-Forward,29/05/2004 (22),-,2004,129.0,49,39,40,51
+Mexico,Liga de Expansión MX Apertura,Tampico Madero,27,Eduardo Escalante,Centre-Forward,13/10/2006 (19),-,2006,100.0,47,31,49,39

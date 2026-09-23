@@ -1,0 +1,43 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Latvia,Futbola Pirmā līga,Rezeknes FA,1,Vladislavs Karzinins,Goalkeeper,07/06/2003 (23),-,2003,96,48,29,40,41
+Latvia,Futbola Pirmā līga,Rezeknes FA,16,Aleksejs Maslobojevs,Goalkeeper,10/07/1986 (40),-,1986,92,49,40,41,43
+Latvia,Futbola Pirmā līga,Rezeknes FA,16,Gints Silkans,Goalkeeper,14/10/2009 (16),-,2009,78,44,29,30,42
+Latvia,Futbola Pirmā līga,Rezeknes FA,23,Artis Kucans,Goalkeeper,03/03/2009 (17),-,2009,115,46,34,43,49
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Vladislavs Marjuscenko,Defender,09/08/2010 (16),-,2010,103,46,30,33,54
+Latvia,Futbola Pirmā līga,Rezeknes FA,3,Raivis Hscanovics,Centre-Back,15/02/1987 (39),-,1987,95,49,35,33,43
+Latvia,Futbola Pirmā līga,Rezeknes FA,7,Nikita Jelagovs,Centre-Back,04/04/2003 (23),-,2003,113,49,40,41,52
+Latvia,Futbola Pirmā līga,Rezeknes FA,15,Peteris Ivenkovs,Centre-Back,22/12/2000 (25),-,2000,78,47,34,36,50
+Latvia,Futbola Pirmā līga,Rezeknes FA,25,Adrians Skrebels,Centre-Back,17/02/2006 (20),-,2006,103,47,31,44,59
+Latvia,Futbola Pirmā līga,Rezeknes FA,29,Egils Rivcs,Centre-Back,03/07/2009 (17),-,2009,65,43,34,45,53
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Kristers Zencenko,Left-Back,22/11/2007 (18),-,2007,104,46,57,41,37
+Latvia,Futbola Pirmā līga,Rezeknes FA,6,Artjoms Kedrins,Left-Back,01/08/2008 (18),-,2008,116,47,32,38,34
+Latvia,Futbola Pirmā līga,Rezeknes FA,8,Renars Plotka,Left-Back,27/03/2009 (17),-,2009,118,47,47,46,41
+Latvia,Futbola Pirmā līga,Rezeknes FA,30,Nikita Bovkuns,Left-Back,07/11/1998 (27),-,1998,97,48,45,37,39
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Endijs Romanovs,Right-Back,12/12/1995 (30),-,1995,68,46,46,38,41
+Latvia,Futbola Pirmā līga,Rezeknes FA,4,Alens Bogdanovs,Right-Back,24/07/2008 (18),-,2008,84,45,40,48,39
+Latvia,Futbola Pirmā līga,Rezeknes FA,20,Artjoms Veksa,Right-Back,08/08/2008 (18),-,2008,104,46,46,37,46
+Latvia,Futbola Pirmā līga,Rezeknes FA,22,Gustavs Timofejevs,Right-Back,04/06/2006 (20),-,2006,103,47,45,34,40
+Latvia,Futbola Pirmā līga,Rezeknes FA,22,Kristians Valeniks,Right-Back,27/02/2004 (22),-,2004,84,46,47,44,41
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Abdel Ramane Mfonka,Midfielder,02/04/2007 (19),-,2007,71,44,33,44,37
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Ervins Jemeljanovs,Midfielder,26/10/2006 (19),-,2006,102,47,36,43,39
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Ruslans Malejevs,Midfielder,03/08/2007 (19),-,2007,80,45,36,40,37
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Ulrich Kamga Souop,Midfielder,03/11/2007 (18),-,2007,65,44,31,45,39
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Eduards Galajs,Midfielder,30/11/2010 (15),-,2010,100,46,34,37,36
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Viktors Kovalkovs,Midfielder,03/10/2010 (15),-,2010,51,42,31,36,33
+Latvia,Futbola Pirmā līga,Rezeknes FA,24,Romans Samuilics,Midfielder,28/05/2008 (18),-,2008,117,47,47,41,39
+Latvia,Futbola Pirmā līga,Rezeknes FA,34,Michael Tunde,Defensive Midfield,15/12/2007 (18),-,2007,111,47,33,42,46
+Latvia,Futbola Pirmā līga,Rezeknes FA,11,Abdulrazak Shehu,Central Midfield,10/11/2007 (18),-,2007,88,45,34,38,40
+Latvia,Futbola Pirmā līga,Rezeknes FA,14,Daniels Visnakovs,Central Midfield,10/03/2009 (17),-,2009,56,42,41,28,32
+Latvia,Futbola Pirmā līga,Rezeknes FA,8,Andrejs Kovalovs,Right Midfield,23/03/1989 (37),-,1989,112,50,52,45,41
+Latvia,Futbola Pirmā līga,Rezeknes FA,11,Jegors Karpovs,Right Midfield,20/01/2010 (16),-,2010,119,47,37,44,47
+Latvia,Futbola Pirmā līga,Rezeknes FA,17,Nikita Zurna,Right Midfield,12/03/2009 (17),-,2009,46,41,41,44,34
+Latvia,Futbola Pirmā līga,Rezeknes FA,4,Edgars Karnilovs,Left Midfield,31/05/2010 (16),-,2010,72,44,43,45,28
+Latvia,Futbola Pirmā līga,Rezeknes FA,13,Ronalds Jierkis,Left Midfield,18/06/2003 (23),-,2003,79,46,47,42,38
+Latvia,Futbola Pirmā līga,Rezeknes FA,10,Antons Petrovs,Attacking Midfield,21/11/2003 (22),-,2003,106,48,39,46,35
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Arturs Raudovics,Attacking Midfield,09/07/2004 (22),-,2004,126,49,36,53,38
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Rodions Timofejevs,Left Winger,03/04/2002 (24),-,2002,121,49,55,42,40
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Godwin Segla,Right Winger,15/06/2001 (25),-,2001,119,49,51,59,39
+Latvia,Futbola Pirmā līga,Rezeknes FA,24,Andrejs Sokolovs,Right Winger,09/06/2006 (20),-,2006,118,48,50,57,27
+Latvia,Futbola Pirmā līga,Rezeknes FA,18,Armans Galajs,Centre-Forward,09/02/2002 (24),-,2002,73,46,29,47,41
+Latvia,Futbola Pirmā līga,Rezeknes FA,-,Vladlens Aborkins,Centre-Forward,03/01/2007 (19),-,2007,91,46,33,43,57
+Latvia,Futbola Pirmā līga,Rezeknes FA,19,Dainis Zukovs,Centre-Forward,15/05/2006 (20),-,2006,122,48,42,50,57

@@ -1,0 +1,38 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,94,Joseph Anang,Goalkeeper,08/06/2000 (26),€350k,2000,350.0,56,31,46,53
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,1,Danny Rogers,Goalkeeper,23/03/1994 (32),€100k,1994,100.0,49,33,36,42
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,49,Sean Molloy,Goalkeeper,02/08/2004 (22),-,2004,97.0,47,39,39,39
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,43,Darragh Brunton,Goalkeeper,01/06/2009 (17),-,2009,119.0,47,25,39,41
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,44,Luke Cullen,Goalkeeper,10/12/2008 (17),-,2008,126.0,47,34,43,50
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,4,Joe Redmond,Centre-Back,23/01/2000 (26),€350k,2000,350.0,56,45,49,57
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,24,Luke Turner,Centre-Back,20/05/2002 (24),€225k,2002,225.0,53,36,46,62
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,2,Sean Hoare,Centre-Back,15/03/1994 (32),€150k,1994,150.0,51,47,45,57
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,33,Sean McHale,Centre-Back,26/03/2005 (21),€125k,2005,125.0,48,38,36,50
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,30,Josh O'Connor,Centre-Back,09/06/2009 (17),-,2009,78.0,44,36,44,50
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,39,Sam Steward,Centre-Back,13/02/2008 (18),-,2008,101.0,46,33,43,49
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,3,Anto Breslin,Left-Back,13/02/1997 (29),€150k,1997,150.0,51,44,38,42
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,23,James Brown,Right-Back,04/06/1998 (28),€250k,1998,250.0,54,54,42,47
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,15,Ronan Boyce,Right-Back,12/05/2001 (25),€175k,2001,175.0,51,52,49,40
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,32,Billy Canny,Right-Back,28/05/2008 (18),-,2008,48.0,41,36,41,35
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,6,Jamie Lennon,Defensive Midfield,09/05/1998 (28),€250k,1998,250.0,54,37,42,54
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,34,Kian Quigley,Defensive Midfield,28/02/2009 (17),-,2009,115.0,46,40,43,54
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,17,Romal Palmer,Central Midfield,30/09/1998 (27),€250k,1998,250.0,54,52,58,53
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,16,Darragh Nugent,Central Midfield,01/03/2001 (25),€150k,2001,150.0,50,38,41,44
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,19,Barry Baggley,Central Midfield,11/01/2002 (24),€150k,2002,150.0,50,44,49,41
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,8,Chris Forrester,Central Midfield,17/12/1992 (33),€100k,1992,100.0,49,46,51,37
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,46,Niall Sullivan,Central Midfield,11/02/2009 (17),-,2009,117.0,47,41,61,40
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,25,Simon Power,Right Midfield,13/05/1998 (28),€150k,1998,150.0,51,46,46,43
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,37,Joe Carroll-Byrne,Right Midfield,03/08/2009 (17),-,2009,89.0,45,44,43,41
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,11,Jason McClelland,Left Midfield,05/03/1997 (29),€150k,1997,150.0,51,52,50,37
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,10,Kian Leavy,Attacking Midfield,21/03/2002 (24),€250k,2002,250.0,54,41,47,52
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,36,Luke Kehir,Attacking Midfield,02/02/2006 (20),-,2006,84.0,46,43,49,30
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,48,Ryan Sheridan,Attacking Midfield,31/03/2009 (17),-,2009,66.0,43,31,45,39
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,31,Billy Hayes,Left Winger,06/06/2008 (18),-,2008,72.0,44,46,46,23
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,7,Zack Elbouzedi,Right Winger,05/04/1998 (28),€225k,1998,225.0,53,58,42,43
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,47,Samuel Ogungbe,Right Winger,28/04/2009 (17),-,2009,114.0,46,49,50,37
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,21,Anthony Olusanya,Centre-Forward,01/02/2000 (26),€400k,2000,400.0,57,49,50,53
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,27,Ryan Edmondson,Centre-Forward,20/05/2001 (25),€325k,2001,325.0,55,48,48,55
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,9,Aidan Keena,Centre-Forward,25/04/1999 (27),€250k,1999,250.0,54,46,45,67
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,18,Max Mata,Centre-Forward,10/07/2000 (26),€250k,2000,250.0,54,38,43,48
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,22,Yssouf Soro,Striker,08/10/2006 (19),-,2006,58.0,43,37,37,30
+Ireland,League of Ireland Premier Division,St. Patrick's Athletic,35,Sam Rooney,Centre-Forward,24/11/2008 (17),-,2008,60.0,43,33,47,36

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,Mushuc Runa SC,25,Rodrigo Formento,Goalkeeper,25/09/1999 (26),€400k,1999,400.0,57,37,45,64
+Ecuador,LigaPro Serie A,Mushuc Runa SC,42,Adonnis Pabón,Goalkeeper,11/09/1995 (31),€100k,1995,100.0,49,31,41,49
+Ecuador,LigaPro Serie A,Mushuc Runa SC,4,Ronny Biojó,Centre-Back,20/07/1999 (27),€650k,1999,650.0,60,42,50,71
+Ecuador,LigaPro Serie A,Mushuc Runa SC,50,Jeremy Cusme,Centre-Back,02/01/2004 (22),€350k,2004,350.0,55,41,44,57
+Ecuador,LigaPro Serie A,Mushuc Runa SC,2,José Flor,Centre-Back,05/04/1998 (28),€300k,1998,300.0,55,54,46,64
+Ecuador,LigaPro Serie A,Mushuc Runa SC,12,Franklin Carabalí,Centre-Back,27/06/1996 (30),€300k,1996,300.0,55,36,47,52
+Ecuador,LigaPro Serie A,Mushuc Runa SC,37,José Luis Quiñones,Centre-Back,13/06/2002 (24),€50k,2002,50.0,44,35,27,36
+Ecuador,LigaPro Serie A,Mushuc Runa SC,28,Miguel Perea,Left-Back,18/12/1999 (26),€300k,1999,300.0,55,52,57,53
+Ecuador,LigaPro Serie A,Mushuc Runa SC,33,José Hernández,Left-Back,18/12/1996 (29),€200k,1996,200.0,53,48,48,38
+Ecuador,LigaPro Serie A,Mushuc Runa SC,99,Cristopher Angulo,Right-Back,09/10/2000 (25),€500k,2000,500.0,58,54,50,48
+Ecuador,LigaPro Serie A,Mushuc Runa SC,26,Kevin Peralta,Right-Back,01/05/1997 (29),€250k,1997,250.0,54,52,51,41
+Ecuador,LigaPro Serie A,Mushuc Runa SC,5,Nicolás Davila,Defensive Midfield,07/02/1996 (30),€350k,1996,350.0,56,54,49,59
+Ecuador,LigaPro Serie A,Mushuc Runa SC,19,Bryan Corozo,Defensive Midfield,19/08/2000 (26),€300k,2000,300.0,55,37,42,50
+Ecuador,LigaPro Serie A,Mushuc Runa SC,23,Lucas Lemos,Defensive Midfield,26/02/2000 (26),€300k,2000,300.0,55,35,47,54
+Ecuador,LigaPro Serie A,Mushuc Runa SC,8,Arnaldo Zambrano,Defensive Midfield,22/12/2001 (24),€125k,2001,125.0,49,47,40,41
+Ecuador,LigaPro Serie A,Mushuc Runa SC,18,Jackson González,Central Midfield,29/06/1999 (27),€200k,1999,200.0,52,44,56,47
+Ecuador,LigaPro Serie A,Mushuc Runa SC,-,Jhon Shulqui,Attacking Midfield,07/09/2004 (22),-,2004,68.0,45,49,38,38
+Ecuador,LigaPro Serie A,Mushuc Runa SC,61,Jefferson Caicedo,Left Winger,05/12/1994 (31),€25k,1994,25.0,40,36,49,28
+Ecuador,LigaPro Serie A,Mushuc Runa SC,10,Freddy Mina,Right Winger,24/07/1998 (28),€300k,1998,300.0,55,52,53,45
+Ecuador,LigaPro Serie A,Mushuc Runa SC,30,Renato Ibarra,Right Winger,20/01/1991 (35),€225k,1991,225.0,54,65,49,29
+Ecuador,LigaPro Serie A,Mushuc Runa SC,7,Tomson Minda,Right Winger,07/12/2000 (25),€150k,2000,150.0,51,43,46,42
+Ecuador,LigaPro Serie A,Mushuc Runa SC,14,Elian Caicedo,Centre-Forward,06/03/2005 (21),€350k,2005,350.0,55,43,49,56
+Ecuador,LigaPro Serie A,Mushuc Runa SC,11,Nazareno Bazán,Centre-Forward,08/03/1999 (27),€175k,1999,175.0,52,46,45,48
+Ecuador,LigaPro Serie A,Mushuc Runa SC,9,Renso Tufiño,Centre-Forward,03/11/1999 (26),-,1999,80.0,47,29,45,40

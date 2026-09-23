@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Vysheyshaya Liga,Dynamo Brest,1,Maksim Belov,Goalkeeper,23/04/1999 (27),€300k,1999,300.0,55,43,54,54
+Belarus,Vysheyshaya Liga,Dynamo Brest,35,Igor Malashchitskiy,Goalkeeper,06/06/2002 (24),€200k,2002,200.0,52,49,35,49
+Belarus,Vysheyshaya Liga,Dynamo Brest,21,Aleksandr Nechaev,Goalkeeper,21/04/1994 (32),€100k,1994,100.0,49,30,43,28
+Belarus,Vysheyshaya Liga,Dynamo Brest,18,Nikita Stepanov,Centre-Back,06/04/1996 (30),€400k,1996,400.0,57,35,43,59
+Belarus,Vysheyshaya Liga,Dynamo Brest,3,Kirill Glushchenkov,Centre-Back,05/02/2000 (26),€250k,2000,250.0,54,37,32,57
+Belarus,Vysheyshaya Liga,Dynamo Brest,22,Aleksandr Pavlovets,Centre-Back,13/08/1996 (30),€250k,1996,250.0,54,39,48,57
+Belarus,Vysheyshaya Liga,Dynamo Brest,5,Maksim Kovel,Centre-Back,12/01/1999 (27),€150k,1999,150.0,51,38,27,58
+Belarus,Vysheyshaya Liga,Dynamo Brest,55,Aleksey Lavrik,Centre-Back,07/08/2000 (26),-,2000,76.0,46,34,34,44
+Belarus,Vysheyshaya Liga,Dynamo Brest,36,Guilherme Guedes,Left-Back,18/05/1999 (27),€350k,1999,350.0,56,40,49,53
+Belarus,Vysheyshaya Liga,Dynamo Brest,11,Denis Levitskiy,Left-Back,05/02/1997 (29),€200k,1997,200.0,53,49,46,48
+Belarus,Vysheyshaya Liga,Dynamo Brest,23,Vladislav Lyakh,Left-Back,13/08/1999 (27),€125k,1999,125.0,50,50,40,42
+Belarus,Vysheyshaya Liga,Dynamo Brest,77,Roman Yuzepchuk,Right-Back,24/07/1997 (29),€400k,1997,400.0,57,37,51,52
+Belarus,Vysheyshaya Liga,Dynamo Brest,6,Egor Khralenkov,Right-Back,11/11/2005 (20),€50k,2005,50.0,43,47,45,40
+Belarus,Vysheyshaya Liga,Dynamo Brest,44,Aleksey Butarevich,Defensive Midfield,12/01/1997 (29),€350k,1997,350.0,56,44,47,56
+Belarus,Vysheyshaya Liga,Dynamo Brest,99,Ivan Zenkov,Central Midfield,02/09/2003 (23),€350k,2003,350.0,56,47,47,44
+Belarus,Vysheyshaya Liga,Dynamo Brest,19,Denis Grechikho,Central Midfield,22/05/1999 (27),€300k,1999,300.0,55,52,56,50
+Belarus,Vysheyshaya Liga,Dynamo Brest,42,Nikita Burak,Central Midfield,13/05/2004 (22),€150k,2004,150.0,50,43,59,42
+Belarus,Vysheyshaya Liga,Dynamo Brest,2,Andrey Rylach,Right Midfield,05/06/2002 (24),€250k,2002,250.0,54,56,40,35
+Belarus,Vysheyshaya Liga,Dynamo Brest,4,Zarko Popovic,Attacking Midfield,11/10/1999 (26),€350k,1999,350.0,56,48,54,42
+Belarus,Vysheyshaya Liga,Dynamo Brest,24,Egor Kortsov,Right Winger,10/01/2000 (26),€1.00m,2000,1000.0,63,58,72,50
+Belarus,Vysheyshaya Liga,Dynamo Brest,25,Vladislav Lozhkin,Centre-Forward,25/03/2002 (24),€250k,2002,250.0,54,49,52,54
+Belarus,Vysheyshaya Liga,Dynamo Brest,88,Denis Kovalevich,Centre-Forward,29/03/2003 (23),€250k,2003,250.0,53,37,46,54
+Belarus,Vysheyshaya Liga,Dynamo Brest,7,Dusan Bakic,Centre-Forward,23/02/1999 (27),€200k,1999,200.0,52,40,51,43
+Belarus,Vysheyshaya Liga,Dynamo Brest,17,Roman Gritskevich,Centre-Forward,13/08/2008 (18),-,2008,49.0,41,31,35,39

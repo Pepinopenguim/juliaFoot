@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,19,Daniel Tenenbaum,Goalkeeper,19/04/1995 (31),€250k,1995,250.0,54,39,52,50
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,1,Nikola Djurkovic,Goalkeeper,15/02/2002 (24),€125k,2002,125.0,49,35,43,48
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,-,Tomer Alon,Goalkeeper,24/09/2003 (22),-,2003,60.0,45,34,34,38
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,26,Nemanja Ljubisavljevic,Centre-Back,26/11/1996 (29),€500k,1996,500.0,59,44,54,56
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,32,Shay Ben David,Centre-Back,19/07/1997 (29),€350k,1997,350.0,56,37,53,58
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,-,Shon Edri,Centre-Back,24/10/2003 (22),€225k,2003,225.0,53,36,50,54
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,4,Amit Glazer,Centre-Back,30/05/2000 (26),€150k,2000,150.0,51,42,37,54
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,-,Shay Sabah,Left-Back,06/12/2004 (21),€150k,2004,150.0,50,41,45,48
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,91,Bilal Shaheen,Left-Back,27/03/2003 (23),€150k,2003,150.0,50,43,43,42
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,17,Itzik Sholmyster,Left-Back,31/10/1997 (28),€125k,1997,125.0,50,53,52,42
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,14,Harel Goldenberg,Left-Back,07/04/2005 (21),€100k,2005,100.0,47,49,41,50
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,20,Ovadia Darwish,Right-Back,24/09/1998 (27),€300k,1998,300.0,55,51,53,45
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,28,Ido Vaier,Right-Back,10/10/1996 (29),€75k,1996,75.0,47,47,38,41
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,6,Ofir Benbenishti,Defensive Midfield,08/08/2000 (26),€200k,2000,200.0,52,42,44,56
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,-,Nadav Markovich,Defensive Midfield,18/04/2004 (22),€100k,2004,100.0,47,45,46,41
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,-,Talles Costa,Central Midfield,02/08/2002 (24),€900k,2002,900.0,62,61,68,48
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,63,Alex Sola,Central Midfield,14/12/2003 (22),€300k,2003,300.0,55,47,54,41
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,29,Yehonatan Malka,Central Midfield,06/02/2007 (19),-,2007,107.0,47,41,45,38
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,15,Ariel Sheratzky,Attacking Midfield,24/09/2001 (24),€225k,2001,225.0,53,33,57,44
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,30,Awajo Asefa,Left Winger,16/03/1999 (27),€75k,1999,75.0,46,55,52,34
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,7,Amadou Sagna,Right Winger,10/06/1999 (27),€700k,1999,700.0,60,57,41,53
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,21,Rüfat Abdullazada,Right Winger,17/01/2001 (25),€450k,2001,450.0,57,60,52,50
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,-,Mor Siman Tov,Right Winger,02/09/2003 (23),€125k,2003,125.0,49,53,42,48
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,-,Alexandru Pop,Centre-Forward,01/02/2000 (26),€900k,2000,900.0,62,49,60,66
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,12,Jwan Halabi,Centre-Forward,16/01/2005 (21),€125k,2005,125.0,48,35,46,40
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,39,Niv Gabay,Centre-Forward,15/07/2007 (19),€125k,2007,125.0,47,38,48,43
+Israel,Ligat ha'Al,Ironi Kiryat Shmona,18,Ori Shnaper,Centre-Forward,07/06/2004 (22),-,2004,115.0,48,35,40,57

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Premier League,FC Sardarapat,39,Gor Matinyan,Goalkeeper,23/06/2004 (22),€150k,2004,150.0,50,36,49,58
+Armenia,Premier League,FC Sardarapat,1,Sergey Mikaelyan,Goalkeeper,21/07/2002 (24),€50k,2002,50.0,44,41,33,46
+Armenia,Premier League,FC Sardarapat,31,Vache Gabrielyan,Goalkeeper,12/03/2007 (19),€25k,2007,25.0,38,25,33,38
+Armenia,Premier League,FC Sardarapat,16,Esayi Baghramyan,Defender,16/07/2008 (18),€10k,2008,10.0,33,27,24,29
+Armenia,Premier League,FC Sardarapat,4,Armen Sargsyan,Centre-Back,20/02/2004 (22),€150k,2004,150.0,50,35,44,54
+Armenia,Premier League,FC Sardarapat,5,Ousmane Konaté,Centre-Back,15/03/2005 (21),€125k,2005,125.0,48,38,31,50
+Armenia,Premier League,FC Sardarapat,3,Vayanga Doumbia,Centre-Back,21/10/2005 (20),€100k,2005,100.0,47,34,39,47
+Armenia,Premier League,FC Sardarapat,25,Christ Yann Lago,Centre-Back,23/12/2004 (21),€100k,2004,100.0,47,37,34,44
+Armenia,Premier League,FC Sardarapat,19,Jean Quiñónez,Left-Back,01/12/2001 (24),€150k,2001,150.0,50,45,45,38
+Armenia,Premier League,FC Sardarapat,2,Hayk Hovhannisyan,Left-Back,05/02/2003 (23),€10k,2003,10.0,35,27,42,26
+Armenia,Premier League,FC Sardarapat,22,Sergey Kochkanyan,Right-Back,05/05/2003 (23),€150k,2003,150.0,50,43,49,47
+Armenia,Premier League,FC Sardarapat,44,Artur Danielyan,Right-Back,09/02/1998 (28),€100k,1998,100.0,48,49,41,40
+Armenia,Premier League,FC Sardarapat,17,Tigran Ayunts,Right-Back,15/03/2000 (26),€75k,2000,75.0,46,45,42,38
+Armenia,Premier League,FC Sardarapat,99,Arman Mkrtchyan,Right-Back,09/07/1999 (27),€75k,1999,75.0,46,49,43,42
+Armenia,Premier League,FC Sardarapat,14,Florian Seri,Defensive Midfield,17/09/2006 (20),€25k,2006,25.0,39,29,31,41
+Armenia,Premier League,FC Sardarapat,10,Yuriy Budagyan,Central Midfield,20/05/2002 (24),€175k,2002,175.0,51,40,53,50
+Armenia,Premier League,FC Sardarapat,77,Gor Abrahamyan,Central Midfield,07/12/2005 (20),€125k,2005,125.0,48,42,48,41
+Armenia,Premier League,FC Sardarapat,13,Suleiman Alabi,Central Midfield,05/12/2005 (20),€25k,2005,25.0,39,36,40,29
+Armenia,Premier League,FC Sardarapat,7,Hovhannes Kirakosyan,Central Midfield,10/01/2004 (22),€10k,2004,10.0,34,32,39,35
+Armenia,Premier League,FC Sardarapat,21,Serob Galstyan,Right Midfield,23/09/2002 (23),€125k,2002,125.0,49,47,40,49
+Armenia,Premier League,FC Sardarapat,23,Misak Hakobyan,Left Winger,11/06/2004 (22),€150k,2004,150.0,50,44,49,40
+Armenia,Premier League,FC Sardarapat,11,Robert Potinyan,Left Winger,01/01/2004 (22),€50k,2004,50.0,43,37,39,33
+Armenia,Premier League,FC Sardarapat,8,Levon Petrosyan,Right Winger,24/03/2004 (22),€175k,2004,175.0,51,58,58,33
+Armenia,Premier League,FC Sardarapat,27,Janik Davtyan,Right Winger,04/09/2008 (18),€50k,2008,50.0,42,48,38,23
+Armenia,Premier League,FC Sardarapat,9,Levon Vardanyan,Centre-Forward,02/11/2003 (22),€175k,2003,175.0,51,42,48,64
+Armenia,Premier League,FC Sardarapat,28,Hamlet Minasyan,Centre-Forward,15/01/2003 (23),€150k,2003,150.0,50,46,46,52

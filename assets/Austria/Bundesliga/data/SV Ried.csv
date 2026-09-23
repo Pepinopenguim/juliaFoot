@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,Bundesliga,SV Ried,-,Hidajet Hankic,Goalkeeper,29/06/1994 (32),€250k,1994,250.0,54,32,47,54
+Austria,Bundesliga,SV Ried,1,Andreas Leitner,Goalkeeper,25/03/1994 (32),€250k,1994,250.0,54,40,46,49
+Austria,Bundesliga,SV Ried,77,Felix Wimmer,Goalkeeper,17/08/1998 (28),€150k,1998,150.0,51,43,44,49
+Austria,Bundesliga,SV Ried,34,Dominik Stöger,Goalkeeper,22/09/2006 (20),€10k,2006,10.0,34,24,21,31
+Austria,Bundesliga,SV Ried,5,Dejan Radonjic,Centre-Back,25/09/2005 (20),€600k,2005,600.0,58,54,52,68
+Austria,Bundesliga,SV Ried,30,Oliver Steurer,Centre-Back,06/01/1995 (31),€400k,1995,400.0,57,45,51,58
+Austria,Bundesliga,SV Ried,28,Samuel Chukwudi,Centre-Back,25/06/2003 (23),€300k,2003,300.0,55,36,51,53
+Austria,Bundesliga,SV Ried,29,Luka Capan,Centre-Back,06/04/1995 (31),€100k,1995,100.0,49,47,42,51
+Austria,Bundesliga,SV Ried,33,Alessandro Goiginger,Centre-Back,11/01/2009 (17),-,2009,99.0,46,45,33,42
+Austria,Bundesliga,SV Ried,7,Oliver Sorg,Left-Back,31/07/2007 (19),€400k,2007,400.0,55,53,46,47
+Austria,Bundesliga,SV Ried,4,Lukas Malicsek,Right-Back,06/06/1999 (27),€300k,1999,300.0,55,56,52,52
+Austria,Bundesliga,SV Ried,6,Yusuf Maart,Central Midfield,17/07/1995 (31),€500k,1995,500.0,59,53,68,48
+Austria,Bundesliga,SV Ried,22,Stefan Schwab,Central Midfield,27/09/1990 (35),€300k,1990,300.0,56,41,49,40
+Austria,Bundesliga,SV Ried,8,Martin Rasner,Central Midfield,18/05/1995 (31),€250k,1995,250.0,54,42,56,45
+Austria,Bundesliga,SV Ried,40,Leonit Zeqiri,Central Midfield,22/10/2008 (17),€100k,2008,100.0,46,41,46,45
+Austria,Bundesliga,SV Ried,38,Nermin Mesic,Central Midfield,23/01/2006 (20),-,2006,78.0,45,38,47,42
+Austria,Bundesliga,SV Ried,72,Conrad Scholl,Central Midfield,27/07/2007 (19),-,2007,82.0,45,40,40,43
+Austria,Bundesliga,SV Ried,12,Ante Bajic,Right Midfield,22/08/1995 (31),€400k,1995,400.0,57,49,55,44
+Austria,Bundesliga,SV Ried,18,Fabian Rossdorfer,Left Midfield,09/11/2005 (20),€500k,2005,500.0,57,54,54,53
+Austria,Bundesliga,SV Ried,17,Philipp Pomer,Left Midfield,12/08/1997 (29),€400k,1997,400.0,57,61,55,48
+Austria,Bundesliga,SV Ried,42,Fabian Lechner,Left Midfield,26/01/2006 (20),€125k,2006,125.0,48,49,45,29
+Austria,Bundesliga,SV Ried,10,Jussef Nasrawe,Attacking Midfield,22/03/2007 (19),€400k,2007,400.0,55,43,61,41
+Austria,Bundesliga,SV Ried,11,Jaedin Rhodes,Left Winger,11/04/2003 (23),€300k,2003,300.0,55,54,53,34
+Austria,Bundesliga,SV Ried,15,Joris Boguo,Right Winger,17/10/2007 (18),€400k,2007,400.0,55,58,53,37
+Austria,Bundesliga,SV Ried,19,Tobias Lund Jensen,Right Winger,10/02/2006 (20),€400k,2006,400.0,55,47,48,47
+Austria,Bundesliga,SV Ried,92,Isaac Kiese Thelin,Centre-Forward,24/06/1992 (34),€850k,1992,850.0,62,59,66,54
+Austria,Bundesliga,SV Ried,21,Tino Kusanovic,Centre-Forward,08/03/2008 (18),€300k,2008,300.0,52,38,46,46
+Austria,Bundesliga,SV Ried,47,Evan Eghosa Aisowieren,Centre-Forward,20/08/2005 (21),€300k,2005,300.0,54,33,38,59
+Austria,Bundesliga,SV Ried,9,Pape Sissoko,Centre-Forward,16/12/2005 (20),€100k,2005,100.0,47,35,45,44
+Austria,Bundesliga,SV Ried,24,Sefiwu Abubakar,Centre-Forward,12/10/2004 (21),-,2004,72.0,45,46,38,41
+Austria,Bundesliga,SV Ried,48,Raphael Pesu,Centre-Forward,18/10/2008 (17),-,2008,64.0,43,30,42,46

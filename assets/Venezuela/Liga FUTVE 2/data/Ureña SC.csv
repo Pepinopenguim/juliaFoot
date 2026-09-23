@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Venezuela,Liga FUTVE 2,Ureña SC,1,Yilber García,Goalkeeper,18/08/2005 (21),€125k,2005,125.0,48,32,38,47
+Venezuela,Liga FUTVE 2,Ureña SC,12,Jeison Beltran,Goalkeeper,12/10/2001 (24),€75k,2001,75.0,46,23,44,42
+Venezuela,Liga FUTVE 2,Ureña SC,12,Santiago Bracho,Goalkeeper,18/07/2008 (18),-,2008,84.0,45,38,31,47
+Venezuela,Liga FUTVE 2,Ureña SC,2,Ottoniel Medina,Centre-Back,30/08/1999 (27),-,1999,116.0,49,50,41,54
+Venezuela,Liga FUTVE 2,Ureña SC,4,David Sanchez,Centre-Back,31/08/2005 (21),-,2005,121.0,48,32,41,44
+Venezuela,Liga FUTVE 2,Ureña SC,31,Hendry Vasquez,Centre-Back,(-),-,False,90.0,49,43,42,40
+Venezuela,Liga FUTVE 2,Ureña SC,13,Cristhian Contreras,Left-Back,29/09/1999 (26),€125k,1999,125.0,50,45,41,40
+Venezuela,Liga FUTVE 2,Ureña SC,21,Juan Angulo,Left-Back,28/08/2005 (21),€75k,2005,75.0,45,42,35,37
+Venezuela,Liga FUTVE 2,Ureña SC,6,Marcos Gafaro,Right-Back,21/01/2004 (22),€100k,2004,100.0,47,55,50,41
+Venezuela,Liga FUTVE 2,Ureña SC,29,Christian Soler,Right-Back,04/02/2004 (22),€50k,2004,50.0,43,33,40,35
+Venezuela,Liga FUTVE 2,Ureña SC,-,Jose Silva,Right-Back,03/12/2003 (22),€25k,2003,25.0,40,35,40,29
+Venezuela,Liga FUTVE 2,Ureña SC,26,Abdid Muñoz,Right-Back,07/07/2003 (23),-,2003,96.0,48,50,38,29
+Venezuela,Liga FUTVE 2,Ureña SC,-,Faver Marulanda,Midfielder,23/04/1997 (29),€25k,1997,25.0,40,36,30,34
+Venezuela,Liga FUTVE 2,Ureña SC,-,Cristian Mendoza,Central Midfield,07/05/2002 (24),€175k,2002,175.0,51,45,55,48
+Venezuela,Liga FUTVE 2,Ureña SC,-,Joseph Moreno,Central Midfield,27/04/2001 (25),€150k,2001,150.0,50,32,46,32
+Venezuela,Liga FUTVE 2,Ureña SC,5,Sebastian Grueso,Central Midfield,30/06/2003 (23),€125k,2003,125.0,49,43,53,40
+Venezuela,Liga FUTVE 2,Ureña SC,16,Miguel Amaya,Central Midfield,19/02/2005 (21),€50k,2005,50.0,43,39,42,42
+Venezuela,Liga FUTVE 2,Ureña SC,32,Juan Mora,Central Midfield,09/06/2008 (18),€50k,2008,50.0,42,37,38,34
+Venezuela,Liga FUTVE 2,Ureña SC,33,Brandon Cruz,Central Midfield,04/09/2008 (18),€50k,2008,50.0,42,29,44,35
+Venezuela,Liga FUTVE 2,Ureña SC,27,Edinson Peniche,Central Midfield,05/01/2005 (21),-,2005,89.0,46,45,43,44
+Venezuela,Liga FUTVE 2,Ureña SC,30,Euiser Sanabria,Central Midfield,06/11/2003 (22),-,2003,58.0,45,40,49,35
+Venezuela,Liga FUTVE 2,Ureña SC,11,Angel Belmonte,Left Winger,17/01/2003 (23),€100k,2003,100.0,48,48,49,37
+Venezuela,Liga FUTVE 2,Ureña SC,-,Leonel Medina,Left Winger,(-),-,False,41.0,44,51,46,31
+Venezuela,Liga FUTVE 2,Ureña SC,25,Eifer Lupi,Right Winger,29/05/2003 (23),€50k,2003,50.0,44,46,48,34
+Venezuela,Liga FUTVE 2,Ureña SC,-,Cristian Gaviola,Right Winger,(-),-,False,36.0,43,39,46,28
+Venezuela,Liga FUTVE 2,Ureña SC,44,Jesus Colina,Centre-Forward,04/04/2007 (19),€150k,2007,150.0,49,40,41,44
+Venezuela,Liga FUTVE 2,Ureña SC,-,Carlos Navarro,Centre-Forward,20/11/2007 (18),€50k,2007,50.0,42,39,44,43
+Venezuela,Liga FUTVE 2,Ureña SC,10,Yonser Parra,Centre-Forward,19/05/2004 (22),€50k,2004,50.0,43,45,26,36
+Venezuela,Liga FUTVE 2,Ureña SC,36,Ruybert Henríquez,Centre-Forward,03/04/2005 (21),€50k,2005,50.0,43,28,35,38
+Venezuela,Liga FUTVE 2,Ureña SC,9,Ray Montaño,Centre-Forward,17/07/1991 (35),€25k,1991,25.0,41,28,37,45

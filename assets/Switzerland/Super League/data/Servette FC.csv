@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Switzerland,Super League,Servette FC,1,Edvinas Gertmonas,Goalkeeper,01/06/1996 (30),€1.40m,1996,1400.0,65,47,57,57
+Switzerland,Super League,Servette FC,78,Léo Besson,Goalkeeper,27/10/2002 (23),€150k,2002,150.0,50,32,40,49
+Switzerland,Super League,Servette FC,32,Jérémy Frick,Goalkeeper,08/03/1993 (33),€125k,1993,125.0,50,40,34,40
+Switzerland,Super League,Servette FC,44,Louis Rieder,Goalkeeper,13/06/2003 (23),-,2003,97.0,48,27,46,57
+Switzerland,Super League,Servette FC,15,Marco Burch,Centre-Back,19/10/2000 (25),€1.00m,2000,1000.0,63,38,55,62
+Switzerland,Super League,Servette FC,19,Yoan Severin,Centre-Back,24/01/1997 (29),€600k,1997,600.0,60,37,43,53
+Switzerland,Super League,Servette FC,25,Dylan Bronn,Centre-Back,19/06/1995 (31),€600k,1995,600.0,60,44,45,55
+Switzerland,Super League,Servette FC,34,Téo Allix,Centre-Back,05/07/2004 (22),€400k,2004,400.0,56,42,40,62
+Switzerland,Super League,Servette FC,4,Steve Rouiller,Centre-Back,10/07/1990 (36),€150k,1990,150.0,52,37,49,50
+Switzerland,Super League,Servette FC,14,Lilian Njoh,Left-Back,22/11/2001 (24),€1.50m,2001,1500.0,65,60,62,48
+Switzerland,Super League,Servette FC,18,Bradley Mazikou,Left-Back,02/06/1996 (30),€800k,1996,800.0,62,68,65,51
+Switzerland,Super League,Servette FC,37,Sylvain Djoho,Left-Back,05/08/2007 (19),€150k,2007,150.0,49,48,48,37
+Switzerland,Super League,Servette FC,23,Quentin Maceiras,Right-Back,10/10/1995 (30),€800k,1995,800.0,62,61,61,48
+Switzerland,Super League,Servette FC,17,Houboulang Mendes,Right-Back,04/05/1998 (28),€700k,1998,700.0,61,59,56,58
+Switzerland,Super League,Servette FC,6,Pedro Naressi,Defensive Midfield,10/01/1998 (28),€1.20m,1998,1200.0,64,50,46,64
+Switzerland,Super League,Servette FC,11,Lamine Fomba,Defensive Midfield,26/01/1998 (28),€600k,1998,600.0,60,51,56,58
+Switzerland,Super League,Servette FC,28,David Douline,Defensive Midfield,28/05/1993 (33),€150k,1993,150.0,51,41,44,50
+Switzerland,Super League,Servette FC,8,Timothé Cognat,Central Midfield,25/01/1998 (28),€2.00m,1998,2000.0,68,54,67,53
+Switzerland,Super League,Servette FC,20,Jarell Njiké Simo,Central Midfield,12/01/2004 (22),€250k,2004,250.0,53,38,65,49
+Switzerland,Super League,Servette FC,35,Alonzo Vincent,Central Midfield,06/10/2008 (17),€150k,2008,150.0,48,42,49,44
+Switzerland,Super League,Servette FC,36,Thomas Lopes,Right Midfield,27/01/2007 (19),€800k,2007,800.0,59,54,61,56
+Switzerland,Super League,Servette FC,30,Ablie Jallow,Right Midfield,14/11/1998 (27),€400k,1998,400.0,57,55,52,43
+Switzerland,Super League,Servette FC,9,Miroslav Stevanovic,Right Midfield,29/07/1990 (36),€250k,1990,250.0,55,54,45,43
+Switzerland,Super League,Servette FC,42,Ivan Izquierdo,Left Midfield,03/03/2009 (17),€200k,2009,200.0,50,41,44,36
+Switzerland,Super League,Servette FC,21,Jesper Karlsson,Left Winger,25/07/1998 (28),€3.00m,1998,3000.0,70,67,66,54
+Switzerland,Super League,Servette FC,77,Tiemoko Ouattara,Left Winger,25/05/2005 (21),€600k,2005,600.0,58,58,60,45
+Switzerland,Super League,Servette FC,41,Tristan Nunez,Left Winger,02/06/2009 (17),€150k,2009,150.0,48,38,54,36
+Switzerland,Super League,Servette FC,38,Benoît Sida,Right Winger,24/09/2007 (18),€250k,2007,250.0,52,56,49,40
+Switzerland,Super League,Servette FC,7,Kingstone Mutandwa,Centre-Forward,05/01/2003 (23),€3.50m,2003,3500.0,71,63,66,72
+Switzerland,Super League,Servette FC,27,David Datro Fofana,Centre-Forward,22/12/2002 (23),€2.50m,2002,2500.0,69,70,77,73
+Switzerland,Super League,Servette FC,22,Mathis Lambourde,Centre-Forward,09/01/2006 (20),€800k,2006,800.0,60,55,56,54
+Switzerland,Super League,Servette FC,90,Samuel Mráz,Centre-Forward,13/05/1997 (29),€700k,1997,700.0,61,60,54,60

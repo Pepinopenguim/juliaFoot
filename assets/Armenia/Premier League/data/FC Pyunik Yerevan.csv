@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Premier League,FC Pyunik Yerevan,16,Henri Avagyan,Goalkeeper,16/01/1996 (30),€300k,1996,300.0,55,44,46,55
+Armenia,Premier League,FC Pyunik Yerevan,71,Stanislav Buchnev,Goalkeeper,17/07/1990 (36),€75k,1990,75.0,47,37,36,44
+Armenia,Premier League,FC Pyunik Yerevan,76,Filipe Almeida,Centre-Back,05/07/1997 (29),€600k,1997,600.0,60,48,51,63
+Armenia,Premier League,FC Pyunik Yerevan,79,Sergiy Vakulenko,Centre-Back,07/09/1993 (33),€250k,1993,250.0,54,34,41,53
+Armenia,Premier League,FC Pyunik Yerevan,4,Erik Simonyan,Centre-Back,12/06/2003 (23),€200k,2003,200.0,52,47,51,66
+Armenia,Premier League,FC Pyunik Yerevan,-,Abdoul Fatha Tinde Teribe,Centre-Back,04/06/2007 (19),-,2007,80.0,45,38,38,34
+Armenia,Premier League,FC Pyunik Yerevan,15,Mikhail Kovalenko,Left-Back,25/01/1995 (31),€250k,1995,250.0,54,50,41,48
+Armenia,Premier League,FC Pyunik Yerevan,5,James,Left-Back,15/07/1995 (31),€225k,1995,225.0,54,58,48,44
+Armenia,Premier League,FC Pyunik Yerevan,3,Nikolaos Kenourgios,Left-Back,08/09/1998 (28),€175k,1998,175.0,52,46,48,47
+Armenia,Premier League,FC Pyunik Yerevan,88,Robert Darbinyan,Right-Back,04/10/1995 (30),€150k,1995,150.0,51,42,47,37
+Armenia,Premier League,FC Pyunik Yerevan,25,Daniil Kulikov,Defensive Midfield,24/06/1998 (28),€600k,1998,600.0,60,40,59,64
+Armenia,Premier League,FC Pyunik Yerevan,11,Hovhannes Harutyunyan,Central Midfield,25/05/1999 (27),€300k,1999,300.0,55,42,57,50
+Armenia,Premier League,FC Pyunik Yerevan,22,Sead Islamovic,Central Midfield,24/09/1999 (26),€300k,1999,300.0,55,52,59,54
+Armenia,Premier League,FC Pyunik Yerevan,44,Hayk Tatosyan,Central Midfield,17/08/2004 (22),€125k,2004,125.0,49,35,43,47
+Armenia,Premier League,FC Pyunik Yerevan,9,Artak Dashyan,Central Midfield,20/11/1989 (36),€75k,1989,75.0,47,34,52,49
+Armenia,Premier League,FC Pyunik Yerevan,17,Vyacheslav Afyan,Right Midfield,28/10/2005 (20),€175k,2005,175.0,50,45,54,44
+Armenia,Premier League,FC Pyunik Yerevan,-,Davit Hakobyan,Attacking Midfield,09/08/2005 (21),€150k,2005,150.0,49,38,46,46
+Armenia,Premier League,FC Pyunik Yerevan,-,Alisher Rakhimov,Attacking Midfield,08/04/2002 (24),-,2002,101.0,48,40,48,43
+Armenia,Premier League,FC Pyunik Yerevan,23,Witi,Left Winger,26/08/1996 (30),€400k,1996,400.0,57,56,55,41
+Armenia,Premier League,FC Pyunik Yerevan,8,Gevorg Tarakhchyan,Left Winger,15/03/2002 (24),€250k,2002,250.0,54,54,55,44
+Armenia,Premier League,FC Pyunik Yerevan,7,Edgar Malakyan,Left Winger,22/09/1990 (36),€75k,1990,75.0,47,45,42,31
+Armenia,Premier League,FC Pyunik Yerevan,10,Iman Griffith,Right Winger,02/12/2001 (24),€250k,2001,250.0,54,51,55,48
+Armenia,Premier League,FC Pyunik Yerevan,29,Iasonas Pikis,Centre-Forward,11/11/2000 (25),€325k,2000,325.0,55,41,47,57
+Armenia,Premier League,FC Pyunik Yerevan,19,Sargis Metoyan,Centre-Forward,06/09/1997 (29),€125k,1997,125.0,50,30,42,38

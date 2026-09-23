@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone D,Sant'Angelo,1,Simone Maglieri,Goalkeeper,21/04/2004 (22),€50k,2004,50.0,43,41,34,37
+Italy,Serie D - Girone D,Sant'Angelo,12,Riccardo Leoni,Goalkeeper,10/06/1998 (28),€50k,1998,50.0,44,45,40,37
+Italy,Serie D - Girone D,Sant'Angelo,22,Paolo Domenico Cattaneo,Goalkeeper,22/01/2007 (19),€50k,2007,50.0,42,35,37,46
+Italy,Serie D - Girone D,Sant'Angelo,12,Alex Cigolini,Goalkeeper,26/08/2001 (25),-,2001,129.0,50,38,41,55
+Italy,Serie D - Girone D,Sant'Angelo,-,Gustavo Morandi,Defender,22/04/2006 (20),-,2006,129.0,48,37,38,56
+Italy,Serie D - Girone D,Sant'Angelo,2,Samuele Spairani,Defender,20/07/2007 (19),-,2007,112.0,47,40,44,43
+Italy,Serie D - Girone D,Sant'Angelo,5,Tommaso Rigo,Centre-Back,03/08/2005 (21),€100k,2005,100.0,47,31,37,57
+Italy,Serie D - Girone D,Sant'Angelo,-,Riccardo Bignami,Centre-Back,04/05/2000 (26),€75k,2000,75.0,46,37,27,45
+Italy,Serie D - Girone D,Sant'Angelo,3,Ismaila Diop,Centre-Back,19/12/1999 (26),€50k,1999,50.0,44,38,36,43
+Italy,Serie D - Girone D,Sant'Angelo,4,Lorenzo Bosia,Centre-Back,06/12/2004 (21),€50k,2004,50.0,43,39,39,44
+Italy,Serie D - Girone D,Sant'Angelo,17,Gabriele Premoli,Centre-Back,12/03/1998 (28),€50k,1998,50.0,44,29,40,43
+Italy,Serie D - Girone D,Sant'Angelo,27,Niccolò Cottarelli,Centre-Back,10/01/1998 (28),€50k,1998,50.0,44,25,45,53
+Italy,Serie D - Girone D,Sant'Angelo,15,Filip Nechita,Centre-Back,11/05/2007 (19),-,2007,124.0,47,32,28,41
+Italy,Serie D - Girone D,Sant'Angelo,28,Andrea Adamo,Centre-Back,06/08/2007 (19),-,2007,52.0,42,48,32,50
+Italy,Serie D - Girone D,Sant'Angelo,6,Davide Bernardini,Left-Back,23/12/2002 (23),€75k,2002,75.0,46,38,34,41
+Italy,Serie D - Girone D,Sant'Angelo,19,Ludovico Pizzi,Left-Back,31/05/2008 (18),-,2008,46.0,41,41,45,34
+Italy,Serie D - Girone D,Sant'Angelo,29,Luca Voceri,Midfielder,29/08/2008 (18),-,2008,83.0,45,40,51,31
+Italy,Serie D - Girone D,Sant'Angelo,10,Serafino Grandinetti,Central Midfield,09/11/2005 (20),€100k,2005,100.0,47,42,44,45
+Italy,Serie D - Girone D,Sant'Angelo,16,Loukas Mavrommatis,Central Midfield,04/07/2006 (20),€100k,2006,100.0,47,47,47,33
+Italy,Serie D - Girone D,Sant'Angelo,8,Luca Prinelli,Central Midfield,15/02/2003 (23),€50k,2003,50.0,44,48,41,41
+Italy,Serie D - Girone D,Sant'Angelo,23,Zakaria Daqoune,Central Midfield,13/11/2000 (25),€50k,2000,50.0,44,32,45,31
+Italy,Serie D - Girone D,Sant'Angelo,30,Riccardo Pavesi,Central Midfield,19/10/2006 (19),€50k,2006,50.0,42,21,46,38
+Italy,Serie D - Girone D,Sant'Angelo,23,Francesco Ceola,Central Midfield,19/09/2006 (20),€25k,2006,25.0,39,38,30,28
+Italy,Serie D - Girone D,Sant'Angelo,24,Davide Garatti,Central Midfield,31/01/2008 (18),-,2008,117.0,47,52,53,37
+Italy,Serie D - Girone D,Sant'Angelo,20,Sergio Guerrini,Attacking Midfield,28/04/1999 (27),€50k,1999,50.0,44,46,48,27
+Italy,Serie D - Girone D,Sant'Angelo,7,Eros Rao,Attacking Midfield,10/05/2001 (25),€25k,2001,25.0,40,36,38,38
+Italy,Serie D - Girone D,Sant'Angelo,26,Nicolò Albertoli,Left Winger,14/03/2008 (18),-,2008,103.0,46,52,46,35
+Italy,Serie D - Girone D,Sant'Angelo,24,Simone Bramante,Right Winger,09/05/1998 (28),€50k,1998,50.0,44,37,42,35
+Italy,Serie D - Girone D,Sant'Angelo,27,Luca Lois Niculae,Right Winger,11/05/2007 (19),€25k,2007,25.0,38,43,42,22
+Italy,Serie D - Girone D,Sant'Angelo,9,Andrea Toldo,Second Striker,01/09/2005 (21),€100k,2005,100.0,47,44,56,36
+Italy,Serie D - Girone D,Sant'Angelo,7,Martino Cominetti,Centre-Forward,19/12/1998 (27),€100k,1998,100.0,48,46,45,49
+Italy,Serie D - Girone D,Sant'Angelo,21,Emanuele Maltoni,Centre-Forward,14/05/2001 (25),€100k,2001,100.0,48,46,42,51
+Italy,Serie D - Girone D,Sant'Angelo,11,Tommaso Dalcerri,Centre-Forward,24/04/2005 (21),€10k,2005,10.0,34,28,35,21
+Italy,Serie D - Girone D,Sant'Angelo,30,Doudou Mangni,Centre-Forward,29/03/1993 (33),€10k,1993,10.0,35,27,35,30
+Italy,Serie D - Girone D,Sant'Angelo,18,Davide Passerini,Striker,01/08/2007 (19),-,2007,57.0,43,39,47,42

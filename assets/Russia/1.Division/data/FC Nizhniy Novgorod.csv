@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,FC Nizhniy Novgorod,30,Nikita Medvedev,Goalkeeper,17/12/1994 (31),€750k,1994,750.0,61,49,47,64
+Russia,1.Division,FC Nizhniy Novgorod,98,Islam Imamov,Goalkeeper,15/05/2001 (25),€450k,2001,450.0,57,36,47,58
+Russia,1.Division,FC Nizhniy Novgorod,25,Sven Karic,Centre-Back,07/03/1998 (28),€1.20m,1998,1200.0,64,55,52,64
+Russia,1.Division,FC Nizhniy Novgorod,2,Viktor Aleksandrov,Centre-Back,14/02/2002 (24),€900k,2002,900.0,62,50,47,64
+Russia,1.Division,FC Nizhniy Novgorod,24,Edgardo Fariña,Centre-Back,19/10/2001 (24),€900k,2001,900.0,62,44,52,54
+Russia,1.Division,FC Nizhniy Novgorod,4,Roman Evgenjev,Centre-Back,23/02/1999 (27),€800k,1999,800.0,61,46,49,71
+Russia,1.Division,FC Nizhniy Novgorod,22,Nikita Kakkoev,Centre-Back,22/08/1999 (27),€800k,1999,800.0,61,43,47,68
+Russia,1.Division,FC Nizhniy Novgorod,66,Yan Gudkov,Left-Back,05/03/2002 (24),€500k,2002,500.0,58,53,46,52
+Russia,1.Division,FC Nizhniy Novgorod,17,Gleb Shilnikov,Left-Back,28/08/2003 (23),€300k,2003,300.0,55,55,42,48
+Russia,1.Division,FC Nizhniy Novgorod,3,Yuriy Koledin,Right-Back,10/12/2004 (21),€750k,2004,750.0,60,61,59,60
+Russia,1.Division,FC Nizhniy Novgorod,32,Vadim Pigas,Right-Back,08/08/2001 (25),€700k,2001,700.0,60,49,45,49
+Russia,1.Division,FC Nizhniy Novgorod,15,Aleksandr Ektov,Right-Back,30/01/1996 (30),€600k,1996,600.0,60,55,53,47
+Russia,1.Division,FC Nizhniy Novgorod,8,Mamadou Maiga,Defensive Midfield,10/02/1995 (31),€700k,1995,700.0,61,46,51,67
+Russia,1.Division,FC Nizhniy Novgorod,94,Artem Timofeev,Defensive Midfield,12/01/1994 (32),€600k,1994,600.0,60,51,49,48
+Russia,1.Division,FC Nizhniy Novgorod,78,Nikolay Kalinskiy,Defensive Midfield,22/09/1993 (33),€400k,1993,400.0,57,44,46,51
+Russia,1.Division,FC Nizhniy Novgorod,77,Andrey Ivlev,Attacking Midfield,21/11/2006 (19),€1.20m,2006,1200.0,62,45,57,49
+Russia,1.Division,FC Nizhniy Novgorod,19,Nikita Ermakov,Attacking Midfield,19/01/2003 (23),€500k,2003,500.0,58,50,58,60
+Russia,1.Division,FC Nizhniy Novgorod,18,Artem Sokolov,Attacking Midfield,01/04/2003 (23),€400k,2003,400.0,56,53,55,42
+Russia,1.Division,FC Nizhniy Novgorod,80,Valeriy Tsarukyan,Attacking Midfield,12/11/2001 (24),€250k,2001,250.0,54,39,61,42
+Russia,1.Division,FC Nizhniy Novgorod,72,Timofey Komissarov,Left Winger,24/04/2006 (20),€400k,2006,400.0,55,61,59,45
+Russia,1.Division,FC Nizhniy Novgorod,11,Gleb Popolitov,Right Winger,13/08/2007 (19),€700k,2007,700.0,58,54,50,44
+Russia,1.Division,FC Nizhniy Novgorod,7,Ivan Bober,Right Winger,07/01/2006 (20),€600k,2006,600.0,58,57,50,35
+Russia,1.Division,FC Nizhniy Novgorod,27,Vyacheslav Grulev,Centre-Forward,23/03/1999 (27),€800k,1999,800.0,61,47,52,60
+Russia,1.Division,FC Nizhniy Novgorod,9,Vladislav Sarveli,Centre-Forward,01/10/1997 (28),€700k,1997,700.0,61,48,58,53
+Russia,1.Division,FC Nizhniy Novgorod,91,Vladimir Ignatenko,Centre-Forward,12/05/2006 (20),€400k,2006,400.0,55,43,55,60
+Russia,1.Division,FC Nizhniy Novgorod,93,Stanislav Lapinskiy,Centre-Forward,15/02/2005 (21),€50k,2005,50.0,43,23,37,49

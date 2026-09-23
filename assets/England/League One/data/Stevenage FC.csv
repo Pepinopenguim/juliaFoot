@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Stevenage FC,1,Tommy Setford,Goalkeeper,13/03/2006 (20),€500k,2006,500.0,57,31,55,62
+England,League One,Stevenage FC,12,Daniel Barden,Goalkeeper,02/01/2001 (25),€100k,2001,100.0,48,22,35,45
+England,League One,Stevenage FC,39,Max Woodford,Goalkeeper,05/05/2008 (18),-,2008,91.0,45,33,27,42
+England,League One,Stevenage FC,16,Kaelan Casey,Centre-Back,28/10/2004 (21),€900k,2004,900.0,61,51,51,75
+England,League One,Stevenage FC,15,Terence Vancooten,Centre-Back,29/12/1997 (28),€325k,1997,325.0,56,43,43,67
+England,League One,Stevenage FC,5,Carl Piergianni,Centre-Back,03/05/1992 (34),€75k,1992,75.0,47,40,37,48
+England,League One,Stevenage FC,6,Lewis Freestone,Left-Back,26/10/1999 (26),€300k,1999,300.0,55,61,47,45
+England,League One,Stevenage FC,14,Saxon Earley,Left-Back,11/10/2002 (23),€225k,2002,225.0,53,58,50,34
+England,League One,Stevenage FC,2,Luther James-Wildin,Right-Back,03/12/1997 (28),€550k,1997,550.0,59,52,49,51
+England,League One,Stevenage FC,17,Jasper Pattenden,Right-Back,15/04/2002 (24),€200k,2002,200.0,52,57,48,40
+England,League One,Stevenage FC,4,Jordan Houghton,Defensive Midfield,05/11/1995 (30),€750k,1995,750.0,61,46,62,56
+England,League One,Stevenage FC,7,Terry Taylor,Defensive Midfield,29/06/2001 (25),€300k,2001,300.0,55,42,47,54
+England,League One,Stevenage FC,8,Daniel Phillips,Defensive Midfield,18/01/2001 (25),€250k,2001,250.0,54,43,44,45
+England,League One,Stevenage FC,24,Matt Smith,Central Midfield,05/10/2000 (25),€325k,2000,325.0,55,48,55,47
+England,League One,Stevenage FC,23,Louis Thompson,Central Midfield,19/12/1994 (31),€150k,1994,150.0,51,55,50,34
+England,League One,Stevenage FC,11,Jordan Roberts,Left Midfield,05/01/1994 (32),€150k,1994,150.0,51,49,52,40
+England,League One,Stevenage FC,10,Dan Kemp,Attacking Midfield,11/01/1999 (27),€550k,1999,550.0,59,49,60,49
+England,League One,Stevenage FC,20,Chem Campbell,Left Winger,30/12/2002 (23),€1.00m,2002,1000.0,62,67,61,55
+England,League One,Stevenage FC,27,Ben Broggio,Left Winger,29/01/2007 (19),€400k,2007,400.0,55,47,53,45
+England,League One,Stevenage FC,44,Phoenix Patterson,Left Winger,01/09/2000 (26),€275k,2000,275.0,54,56,56,36
+England,League One,Stevenage FC,-,Wanya Marçal,Right Winger,19/10/2002 (23),€200k,2002,200.0,52,37,65,38
+England,League One,Stevenage FC,-,Tuğra Turhan,Centre-Forward,09/08/2007 (19),€500k,2007,500.0,56,49,60,56
+England,League One,Stevenage FC,28,Michael Mellon,Centre-Forward,05/12/2003 (22),€250k,2003,250.0,53,41,52,49
+England,League One,Stevenage FC,9,Josh Magennis,Centre-Forward,15/08/1990 (36),€50k,1990,50.0,45,27,40,43
+England,League One,Stevenage FC,18,Oliver Sanderson,Centre-Forward,30/12/2003 (22),-,2003,129.0,49,36,43,37

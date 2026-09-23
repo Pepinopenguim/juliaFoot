@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,SuperLiga,CFR Cluj,31,Octavian Vâlceanu,Goalkeeper,13/10/1996 (29),€350k,1996,350.0,56,48,40,55
+Romania,SuperLiga,CFR Cluj,96,Árpád Tordai,Goalkeeper,11/03/1997 (29),€150k,1997,150.0,51,35,53,54
+Romania,SuperLiga,CFR Cluj,1,Rareș Gal,Goalkeeper,25/01/2001 (25),€50k,2001,50.0,44,33,38,42
+Romania,SuperLiga,CFR Cluj,21,Cristian Ignat,Centre-Back,29/01/2003 (23),€700k,2003,700.0,60,55,47,70
+Romania,SuperLiga,CFR Cluj,3,Iva Gelashvili,Centre-Back,08/04/2001 (25),€500k,2001,500.0,58,41,39,59
+Romania,SuperLiga,CFR Cluj,42,Renato Pantalon,Centre-Back,27/10/1997 (28),€500k,1997,500.0,59,49,45,66
+Romania,SuperLiga,CFR Cluj,40,Leo Saca,Centre-Back,06/01/2007 (19),€300k,2007,300.0,53,49,42,59
+Romania,SuperLiga,CFR Cluj,41,Anton Kresic,Centre-Back,29/01/1996 (30),€300k,1996,300.0,55,44,31,61
+Romania,SuperLiga,CFR Cluj,4,Ilija Masic,Centre-Back,08/04/1999 (27),€200k,1999,200.0,52,35,45,49
+Romania,SuperLiga,CFR Cluj,14,Simão Rocha,Left-Back,13/12/2000 (25),€700k,2000,700.0,60,63,50,52
+Romania,SuperLiga,CFR Cluj,45,Mário Camora,Left-Back,10/11/1986 (39),€125k,1986,125.0,51,48,44,48
+Romania,SuperLiga,CFR Cluj,33,Rion Zejnullahu,Left-Back,17/08/2003 (23),-,2003,88.0,47,48,47,37
+Romania,SuperLiga,CFR Cluj,86,Viktor Kun,Right-Back,18/07/2004 (22),€400k,2004,400.0,56,67,53,38
+Romania,SuperLiga,CFR Cluj,20,Alexandru Țîrlea,Right-Back,28/03/2000 (26),€150k,2000,150.0,51,54,43,46
+Romania,SuperLiga,CFR Cluj,47,Christopher Braun,Right-Back,15/07/1991 (35),€150k,1991,150.0,51,45,44,35
+Romania,SuperLiga,CFR Cluj,66,Cristian Perea,Defensive Midfield,17/08/2005 (21),€500k,2005,500.0,57,45,57,51
+Romania,SuperLiga,CFR Cluj,18,Ervin Omic,Defensive Midfield,20/01/2003 (23),€300k,2003,300.0,55,47,54,56
+Romania,SuperLiga,CFR Cluj,6,Ovidiu Perianu,Defensive Midfield,16/04/2002 (24),€250k,2002,250.0,54,36,57,43
+Romania,SuperLiga,CFR Cluj,8,Alin Fică,Central Midfield,14/06/2001 (25),€900k,2001,900.0,62,47,68,59
+Romania,SuperLiga,CFR Cluj,10,Adrian Păun,Central Midfield,01/04/1995 (31),€600k,1995,600.0,60,49,66,52
+Romania,SuperLiga,CFR Cluj,5,Francisco Barrios,Central Midfield,19/02/2002 (24),€300k,2002,300.0,55,46,66,41
+Romania,SuperLiga,CFR Cluj,23,Amin Ziblim,Central Midfield,08/02/2006 (20),€75k,2006,75.0,45,39,42,36
+Romania,SuperLiga,CFR Cluj,-,Alex Nădășanu,Central Midfield,06/06/2006 (20),-,2006,82.0,45,25,39,27
+Romania,SuperLiga,CFR Cluj,22,Mateo Miclăuș,Right Midfield,20/10/2008 (17),€50k,2008,50.0,42,40,35,32
+Romania,SuperLiga,CFR Cluj,7,Adi Nalic,Attacking Midfield,01/12/1997 (28),€400k,1997,400.0,57,50,58,43
+Romania,SuperLiga,CFR Cluj,26,Răzvan Gligor,Attacking Midfield,30/09/2006 (19),€50k,2006,50.0,42,36,49,34
+Romania,SuperLiga,CFR Cluj,70,Denis Crișan,Attacking Midfield,25/01/2007 (19),-,2007,53.0,42,41,48,27
+Romania,SuperLiga,CFR Cluj,77,Andres Sfait,Left Winger,09/12/2004 (21),€400k,2004,400.0,56,40,55,31
+Romania,SuperLiga,CFR Cluj,11,Andrei Cordea,Right Winger,24/06/1999 (27),€3.00m,1999,3000.0,70,66,71,59
+Romania,SuperLiga,CFR Cluj,17,Lorenzo Biliboc,Right Winger,22/10/2006 (19),€1.50m,2006,1500.0,64,65,51,57
+Romania,SuperLiga,CFR Cluj,80,Cosmin Matei,Right Winger,20/05/2009 (17),€25k,2009,25.0,38,44,42,24
+Romania,SuperLiga,CFR Cluj,99,Jelani Dumas,Centre-Forward,22/03/2005 (21),€400k,2005,400.0,56,47,53,55
+Romania,SuperLiga,CFR Cluj,9,Stefan Drazic,Centre-Forward,14/08/1992 (34),€275k,1992,275.0,55,61,37,52
+Romania,SuperLiga,CFR Cluj,19,Sergiu Buș,Centre-Forward,02/11/1992 (33),€175k,1992,175.0,52,41,45,54
+Romania,SuperLiga,CFR Cluj,29,Billel Omrani,Centre-Forward,02/06/1993 (33),€75k,1993,75.0,47,43,41,47
+Romania,SuperLiga,CFR Cluj,98,Nicolae Sula,Centre-Forward,16/05/2006 (20),-,2006,115.0,47,47,33,51

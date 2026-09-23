@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Ykkösliiga,SJK Seinäjoki II,60,Samuel Friday James,Goalkeeper,05/04/2006 (20),€25k,2006,25.0,39,30,25,37
+Finland,Ykkösliiga,SJK Seinäjoki II,25,Niki Hasselman,Goalkeeper,25/02/2008 (18),€10k,2008,10.0,33,26,33,30
+Finland,Ykkösliiga,SJK Seinäjoki II,5,Eero Lehto,Centre-Back,24/06/2006 (20),€25k,2006,25.0,39,29,33,41
+Finland,Ykkösliiga,SJK Seinäjoki II,14,Cauet Werner,Centre-Back,01/10/2002 (23),€25k,2002,25.0,40,30,33,42
+Finland,Ykkösliiga,SJK Seinäjoki II,15,Eerik Salmivuori,Centre-Back,08/11/2008 (17),€25k,2008,25.0,38,23,22,41
+Finland,Ykkösliiga,SJK Seinäjoki II,20,Souleimane Bagayogo,Centre-Back,06/10/2006 (19),€25k,2006,25.0,39,35,30,46
+Finland,Ykkösliiga,SJK Seinäjoki II,24,Akim Sairinen,Centre-Back,22/05/1994 (32),€25k,1994,25.0,40,32,32,47
+Finland,Ykkösliiga,SJK Seinäjoki II,36,Iiro Kangasniemi,Centre-Back,29/11/2009 (16),€25k,2009,25.0,38,27,40,37
+Finland,Ykkösliiga,SJK Seinäjoki II,26,Adam Zahedi,Centre-Back,01/01/2007 (19),€10k,2007,10.0,33,28,21,45
+Finland,Ykkösliiga,SJK Seinäjoki II,3,Oskari Raiski,Left-Back,29/05/2006 (20),€25k,2006,25.0,39,38,37,37
+Finland,Ykkösliiga,SJK Seinäjoki II,14,Emmanuel Terribaya,Left-Back,22/12/2007 (18),€10k,2007,10.0,33,32,28,28
+Finland,Ykkösliiga,SJK Seinäjoki II,2,Topi Mustonen,Right-Back,12/12/2008 (17),€25k,2008,25.0,38,38,39,30
+Finland,Ykkösliiga,SJK Seinäjoki II,23,Topias Töllinen,Right-Back,16/12/2008 (17),€25k,2008,25.0,38,29,22,30
+Finland,Ykkösliiga,SJK Seinäjoki II,6,Nikola Vuksanovic,Defensive Midfield,26/04/2002 (24),-,2002,78.0,46,37,39,32
+Finland,Ykkösliiga,SJK Seinäjoki II,6,Eze Onuoha,Central Midfield,19/12/2008 (17),€50k,2008,50.0,42,40,46,28
+Finland,Ykkösliiga,SJK Seinäjoki II,22,Taavi Kangaskokko,Central Midfield,27/11/2006 (19),€25k,2006,25.0,39,34,40,32
+Finland,Ykkösliiga,SJK Seinäjoki II,27,Jore Nikkilä,Central Midfield,04/03/2006 (20),€25k,2006,25.0,39,21,40,36
+Finland,Ykkösliiga,SJK Seinäjoki II,-,Philip Kodzo Asare,Central Midfield,(-),-,False,86.0,48,33,50,38
+Finland,Ykkösliiga,SJK Seinäjoki II,28,Guto,Central Midfield,04/10/2006 (19),-,2006,59.0,43,30,41,42
+Finland,Ykkösliiga,SJK Seinäjoki II,11,Elari Hautamäki,Attacking Midfield,11/05/2004 (22),€25k,2004,25.0,39,38,46,40
+Finland,Ykkösliiga,SJK Seinäjoki II,29,Noah Rantasalmi,Attacking Midfield,13/07/2008 (18),€10k,2008,10.0,33,35,37,23
+Finland,Ykkösliiga,SJK Seinäjoki II,39,Elohim Nzoko,Attacking Midfield,24/06/2007 (19),-,2007,118.0,47,38,47,34
+Finland,Ykkösliiga,SJK Seinäjoki II,4,Oskar Pihlaja,Left Winger,29/12/2000 (25),€25k,2000,25.0,40,43,38,33
+Finland,Ykkösliiga,SJK Seinäjoki II,49,Akseli Aaltonen,Left Winger,13/04/2007 (19),€10k,2007,10.0,33,27,35,19
+Finland,Ykkösliiga,SJK Seinäjoki II,17,Momo Cissé,Left Winger,17/10/2002 (23),-,2002,73.0,46,55,45,41
+Finland,Ykkösliiga,SJK Seinäjoki II,10,Ilyes Berjali,Left Winger,09/10/2007 (18),-,2007,107.0,47,48,42,43
+Finland,Ykkösliiga,SJK Seinäjoki II,19,Ange Achi,Left Winger,26/09/2007 (18),-,2007,61.0,43,41,33,41
+Finland,Ykkösliiga,SJK Seinäjoki II,7,Abdu Muchipay,Right Winger,05/03/2008 (18),€10k,2008,10.0,33,35,26,24
+Finland,Ykkösliiga,SJK Seinäjoki II,38,Aatu Piiroinen,Right Winger,(-),€10k,False,10.0,36,40,39,34
+Finland,Ykkösliiga,SJK Seinäjoki II,16,Haralds Silagailis,Centre-Forward,12/03/2005 (21),€75k,2005,75.0,45,32,45,48
+Finland,Ykkösliiga,SJK Seinäjoki II,9,Lawrence Ouma,Centre-Forward,10/07/2005 (21),€25k,2005,25.0,39,35,38,39

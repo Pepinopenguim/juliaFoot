@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Premier League,Ipswich Town,37,Kjell Scherpen,Goalkeeper,23/01/2000 (26),€8.00m,2000,8000.0,77,51,63,70
+England,Premier League,Ipswich Town,28,Christian Walton,Goalkeeper,09/11/1995 (30),€2.50m,1995,2500.0,69,62,67,61
+England,Premier League,Ipswich Town,1,Alex Palmer,Goalkeeper,10/08/1996 (30),€1.00m,1996,1000.0,63,41,52,55
+England,Premier League,Ipswich Town,27,David Button,Goalkeeper,27/02/1989 (37),€50k,1989,50.0,45,33,35,40
+England,Premier League,Ipswich Town,26,Dara O'Shea,Centre-Back,04/03/1999 (27),€16.00m,1999,16000.0,82,62,64,88
+England,Premier League,Ipswich Town,24,Jacob Greaves,Centre-Back,12/09/2000 (26),€14.00m,2000,14000.0,81,60,63,76
+England,Premier League,Ipswich Town,6,Issa Diop,Centre-Back,09/01/1997 (29),€8.00m,1997,8000.0,77,62,61,79
+England,Premier League,Ipswich Town,4,Cédric Kipré,Centre-Back,09/12/1996 (29),€2.00m,1996,2000.0,68,58,59,73
+England,Premier League,Ipswich Town,3,Leif Davis,Left-Back,31/12/1999 (26),€20.00m,1999,20000.0,83,74,77,68
+England,Premier League,Ipswich Town,42,Abdoul Ouattara,Right-Back,22/10/2005 (20),€15.00m,2005,15000.0,80,87,71,62
+England,Premier League,Ipswich Town,2,Darnell Furlong,Right-Back,31/10/1995 (30),€2.50m,1995,2500.0,69,63,53,61
+England,Premier League,Ipswich Town,12,Florentino,Defensive Midfield,19/08/1999 (27),€16.00m,1999,16000.0,82,65,81,73
+England,Premier League,Ipswich Town,5,Azor Matusiwa,Defensive Midfield,28/04/1998 (28),€12.00m,1998,12000.0,80,63,73,82
+England,Premier League,Ipswich Town,25,Exequiel Palacios,Central Midfield,05/10/1998 (27),€25.00m,1998,25000.0,85,72,84,75
+England,Premier League,Ipswich Town,32,Marcelino Núñez,Central Midfield,01/03/2000 (26),€14.00m,2000,14000.0,81,73,79,63
+England,Premier League,Ipswich Town,23,Saša Lukić,Central Midfield,13/08/1996 (30),€10.00m,1996,10000.0,79,68,87,74
+England,Premier League,Ipswich Town,14,Jack Taylor,Central Midfield,23/06/1998 (28),€3.00m,1998,3000.0,70,52,83,64
+England,Premier League,Ipswich Town,20,Kasey McAteer,Right Midfield,22/11/2001 (24),€10.00m,2001,10000.0,78,65,83,57
+England,Premier League,Ipswich Town,10,Julio Enciso,Attacking Midfield,23/01/2004 (22),€25.00m,2004,25000.0,84,67,88,64
+England,Premier League,Ipswich Town,33,Anis Mehmeti,Attacking Midfield,09/01/2001 (25),€15.00m,2001,15000.0,81,70,78,67
+England,Premier League,Ipswich Town,11,Jaden Philogene,Left Winger,08/02/2002 (24),€20.00m,2002,20000.0,83,83,80,61
+England,Premier League,Ipswich Town,47,Jack Clarke,Left Winger,23/11/2000 (25),€20.00m,2000,20000.0,83,89,92,71
+England,Premier League,Ipswich Town,38,Daizen Maeda,Left Winger,20/10/1997 (28),€13.00m,1997,13000.0,81,78,87,57
+England,Premier League,Ipswich Town,7,Abdul Fatawu,Right Winger,08/03/2004 (22),€20.00m,2004,20000.0,82,86,80,61
+England,Premier League,Ipswich Town,8,Sindre Walle Egeli,Right Winger,21/06/2006 (20),€15.00m,2006,15000.0,79,73,70,68
+England,Premier League,Ipswich Town,9,Zian Flemming,Centre-Forward,01/08/1998 (28),€12.00m,1998,12000.0,80,60,77,79
+England,Premier League,Ipswich Town,19,Emersonn,Centre-Forward,16/07/2004 (22),€8.00m,2004,8000.0,76,66,70,75
+England,Premier League,Ipswich Town,29,Chuba Akpom,Centre-Forward,09/10/1995 (30),€3.50m,1995,3500.0,72,64,70,68

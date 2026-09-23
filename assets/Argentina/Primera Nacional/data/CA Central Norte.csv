@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,CA Central Norte,-,Enzo Vázquez,Goalkeeper,07/09/2000 (26),€125k,2000,125.0,49,37,41,43
+Argentina,Primera Nacional,CA Central Norte,-,Fabricio Hass,Goalkeeper,27/03/1998 (28),€25k,1998,25.0,40,34,36,38
+Argentina,Primera Nacional,CA Central Norte,-,Agustín Lamosa,Centre-Back,17/10/2001 (24),€225k,2001,225.0,53,40,42,45
+Argentina,Primera Nacional,CA Central Norte,-,Elías Calderón,Centre-Back,04/02/2001 (25),€175k,2001,175.0,51,39,47,54
+Argentina,Primera Nacional,CA Central Norte,-,Maximiliano Padilla,Centre-Back,29/08/1994 (32),€75k,1994,75.0,47,36,35,55
+Argentina,Primera Nacional,CA Central Norte,-,Leonardo Felissia,Centre-Back,27/07/2001 (25),€75k,2001,75.0,46,33,42,50
+Argentina,Primera Nacional,CA Central Norte,-,Arián Pucheta,Centre-Back,08/03/1995 (31),€25k,1995,25.0,40,35,20,46
+Argentina,Primera Nacional,CA Central Norte,-,Gonzalo Castilla,Centre-Back,24/01/2003 (23),€25k,2003,25.0,40,28,38,45
+Argentina,Primera Nacional,CA Central Norte,-,Ramiro Enríquez,Centre-Back,18/03/2004 (22),€10k,2004,10.0,34,15,24,36
+Argentina,Primera Nacional,CA Central Norte,-,Agustín Aleo,Left-Back,20/05/1998 (28),€125k,1998,125.0,50,51,48,48
+Argentina,Primera Nacional,CA Central Norte,-,Pedro Sanz,Left-Back,04/06/2000 (26),€100k,2000,100.0,48,41,46,35
+Argentina,Primera Nacional,CA Central Norte,-,Mauricio Rosales,Right-Back,10/03/1992 (34),€75k,1992,75.0,47,39,42,42
+Argentina,Primera Nacional,CA Central Norte,-,Matías Villarreal,Defensive Midfield,16/01/1992 (34),€100k,1992,100.0,49,40,44,36
+Argentina,Primera Nacional,CA Central Norte,-,Tomás Castro,Central Midfield,03/09/2002 (24),€125k,2002,125.0,49,44,51,46
+Argentina,Primera Nacional,CA Central Norte,-,Gianluca Mancuso,Central Midfield,03/02/1998 (28),€75k,1998,75.0,47,40,47,35
+Argentina,Primera Nacional,CA Central Norte,-,Maximiliano Ribero,Central Midfield,22/12/1997 (28),€75k,1997,75.0,47,37,45,50
+Argentina,Primera Nacional,CA Central Norte,-,Matías Moravec,Central Midfield,12/04/2001 (25),€75k,2001,75.0,46,39,43,32
+Argentina,Primera Nacional,CA Central Norte,-,Agustín Bustinduy,Central Midfield,08/04/2005 (21),€25k,2005,25.0,39,26,42,35
+Argentina,Primera Nacional,CA Central Norte,-,Sergio Quiroga,Attacking Midfield,07/06/1994 (32),€125k,1994,125.0,50,34,45,44
+Argentina,Primera Nacional,CA Central Norte,-,Gonzalo Álvez,Attacking Midfield,23/11/2003 (22),€100k,2003,100.0,48,36,52,32
+Argentina,Primera Nacional,CA Central Norte,-,Kevin Isa Luna,Left Winger,18/04/2001 (25),€25k,2001,25.0,40,37,42,34
+Argentina,Primera Nacional,CA Central Norte,-,Franco Vedoya,Right Winger,08/04/2001 (25),€125k,2001,125.0,49,48,50,36
+Argentina,Primera Nacional,CA Central Norte,-,Patricio Vidal,Right Winger,08/04/1992 (34),-,1992,102.0,49,49,53,40
+Argentina,Primera Nacional,CA Central Norte,-,Joaquin Mateo,Second Striker,05/08/1997 (29),€100k,1997,100.0,48,50,33,34
+Argentina,Primera Nacional,CA Central Norte,-,Érik Bodencer,Centre-Forward,08/03/2000 (26),€50k,2000,50.0,44,41,41,46
+Argentina,Primera Nacional,CA Central Norte,-,Francisco Borda,Centre-Forward,09/12/2001 (24),€25k,2001,25.0,40,29,39,36
+Argentina,Primera Nacional,CA Central Norte,-,Tiago Taobas,Centre-Forward,10/04/2005 (21),€25k,2005,25.0,39,33,45,35
+Argentina,Primera Nacional,CA Central Norte,-,Ramiro Costa,Centre-Forward,21/08/1992 (34),€10k,1992,10.0,36,39,37,43

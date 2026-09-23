@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,Walsall FC,1,Jed Ward,Goalkeeper,20/05/2003 (23),€200k,2003,200.0,52,36,40,58
+England,League Two,Walsall FC,21,Jenson Kilroy,Goalkeeper,12/10/2006 (19),-,2006,82.0,45,34,44,47
+England,League Two,Walsall FC,31,Tom Wooster,Goalkeeper,30/03/2005 (21),-,2005,98.0,47,28,43,52
+England,League Two,Walsall FC,4,James Connolly,Centre-Back,02/11/2001 (24),€375k,2001,375.0,56,49,44,60
+England,League Two,Walsall FC,2,Rico Browne,Centre-Back,28/12/2003 (22),€150k,2003,150.0,50,35,41,50
+England,League Two,Walsall FC,26,Ryan Leak,Centre-Back,28/02/1998 (28),€125k,1998,125.0,50,41,39,62
+England,League Two,Walsall FC,5,Harrison Burke,Centre-Back,13/09/2002 (24),€100k,2002,100.0,48,48,31,51
+England,League Two,Walsall FC,24,Harry Williams,Centre-Back,15/08/2002 (24),€100k,2002,100.0,48,29,49,38
+England,League Two,Walsall FC,25,Declan Skura,Centre-Back,09/04/2002 (24),€75k,2002,75.0,46,47,34,45
+England,League Two,Walsall FC,3,Mason Hancock,Left-Back,10/02/2003 (23),€225k,2003,225.0,53,43,54,53
+England,League Two,Walsall FC,29,James Furlong,Left-Back,07/06/2002 (24),€100k,2002,100.0,48,47,43,38
+England,League Two,Walsall FC,20,Roman Dixon,Right-Back,26/12/2004 (21),€125k,2004,125.0,49,46,51,46
+England,League Two,Walsall FC,22,Elicha Ahui,Right-Back,28/12/2003 (22),€50k,2003,50.0,44,44,32,34
+England,League Two,Walsall FC,8,Charlie Crew,Defensive Midfield,15/06/2006 (20),€150k,2006,150.0,49,45,44,54
+England,League Two,Walsall FC,15,Isaac Moore,Defensive Midfield,15/04/2006 (20),-,2006,123.0,48,38,40,57
+England,League Two,Walsall FC,23,Alex Pattison,Central Midfield,06/09/1997 (29),€250k,1997,250.0,54,39,56,54
+England,League Two,Walsall FC,6,Sven Sprangler,Central Midfield,27/03/1995 (31),€100k,1995,100.0,49,44,41,38
+England,League Two,Walsall FC,10,Lewis Simper,Central Midfield,03/09/2001 (25),-,2001,73.0,46,39,43,41
+England,League Two,Walsall FC,17,Courtney Clarke,Right Midfield,20/04/2003 (23),€150k,2003,150.0,50,52,47,34
+England,League Two,Walsall FC,16,Ronan Maher,Left Midfield,30/12/2004 (21),€75k,2004,75.0,46,42,49,40
+England,League Two,Walsall FC,14,Antony Evans,Attacking Midfield,23/09/1998 (27),€400k,1998,400.0,57,41,58,49
+England,League Two,Walsall FC,11,Reece Smith,Left Winger,28/04/2002 (24),€150k,2002,150.0,50,53,51,43
+England,League Two,Walsall FC,37,Albert Adomah,Right Winger,13/12/1987 (38),€25k,1987,25.0,41,45,34,33
+England,League Two,Walsall FC,19,Aaron Pressley,Centre-Forward,07/11/2001 (24),€300k,2001,300.0,55,56,41,55
+England,League Two,Walsall FC,9,Andy Dallas,Centre-Forward,22/07/1999 (27),€100k,1999,100.0,48,43,48,49
+England,League Two,Walsall FC,7,Tai Sodje,Centre-Forward,20/09/2003 (23),-,2003,126.0,49,43,48,43

@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Eliteserien,Molde FK,22,Albert Posiadala,Goalkeeper,25/02/2003 (23),€800k,2003,800.0,61,37,44,58
+Norway,Eliteserien,Molde FK,1,Mads Kikkenborg,Goalkeeper,07/10/1999 (26),€400k,1999,400.0,57,38,46,51
+Norway,Eliteserien,Molde FK,12,Peder Hoel Lervik,Goalkeeper,24/04/2005 (21),€100k,2005,100.0,47,35,42,51
+Norway,Eliteserien,Molde FK,51,Mads Eikrem Myklebust,Goalkeeper,31/07/2007 (19),-,2007,66.0,44,27,35,56
+Norway,Eliteserien,Molde FK,4,Sivert Sira Hansen,Centre-Back,30/05/2002 (24),€3.00m,2002,3000.0,70,58,45,73
+Norway,Eliteserien,Molde FK,33,Birk Risa,Centre-Back,13/02/1998 (28),€1.50m,1998,1500.0,66,52,63,72
+Norway,Eliteserien,Molde FK,19,Eirik Haugan,Centre-Back,27/08/1997 (29),€600k,1997,600.0,60,46,37,58
+Norway,Eliteserien,Molde FK,27,Fredrik Kristensen Dahl,Centre-Back,30/01/1999 (27),€600k,1999,600.0,59,42,49,63
+Norway,Eliteserien,Molde FK,8,Mathias Løvik,Left-Back,06/12/2003 (22),€3.50m,2003,3500.0,71,66,63,52
+Norway,Eliteserien,Molde FK,26,Samukele Kabini,Left-Back,15/03/2004 (22),€2.50m,2004,2500.0,68,67,58,55
+Norway,Eliteserien,Molde FK,25,Martin Linnes,Right-Back,20/09/1991 (35),€200k,1991,200.0,53,47,40,40
+Norway,Eliteserien,Molde FK,15,Vebjørn Hoff,Defensive Midfield,13/02/1996 (30),€450k,1996,450.0,58,50,49,58
+Norway,Eliteserien,Molde FK,27,Daniel Daga,Central Midfield,10/01/2007 (19),€4.00m,2007,4000.0,70,57,67,63
+Norway,Eliteserien,Molde FK,23,Sondre Granaas,Central Midfield,30/08/2006 (20),€3.00m,2006,3000.0,68,66,68,65
+Norway,Eliteserien,Molde FK,17,Mats Møller Dæhli,Central Midfield,02/03/1995 (31),€700k,1995,700.0,61,51,53,50
+Norway,Eliteserien,Molde FK,6,Niklas Ødegård,Central Midfield,29/03/2004 (22),€600k,2004,600.0,59,51,64,50
+Norway,Eliteserien,Molde FK,28,Viktor Bender,Central Midfield,12/07/2007 (19),€400k,2007,400.0,55,45,59,45
+Norway,Eliteserien,Molde FK,18,Halldor Stenevik,Right Midfield,02/02/2000 (26),€700k,2000,700.0,60,54,53,45
+Norway,Eliteserien,Molde FK,10,Emil Breivik,Attacking Midfield,11/06/2000 (26),€4.00m,2000,4000.0,72,59,71,61
+Norway,Eliteserien,Molde FK,21,Oskar Spiten,Left Winger,29/08/2007 (19),€6.00m,2007,6000.0,73,71,73,55
+Norway,Eliteserien,Molde FK,11,Caleb Zady Sery,Left Winger,20/12/1999 (26),€1.50m,1999,1500.0,66,65,58,48
+Norway,Eliteserien,Molde FK,16,Sander Kilen,Left Winger,30/05/2005 (21),€1.50m,2005,1500.0,64,63,57,34
+Norway,Eliteserien,Molde FK,24,Trent Koné-Doherty,Left Winger,30/06/2006 (20),€800k,2006,800.0,60,59,66,43
+Norway,Eliteserien,Molde FK,29,Seydina Diop,Right Winger,10/05/2005 (21),€800k,2005,800.0,60,55,51,47
+Norway,Eliteserien,Molde FK,5,Eirik Hestad,Right Winger,26/06/1995 (31),€450k,1995,450.0,58,59,51,44
+Norway,Eliteserien,Molde FK,-,Jonathan Fugelsnes,Right Winger,26/11/2007 (18),-,2007,68.0,44,50,41,35
+Norway,Eliteserien,Molde FK,9,Jalal Abdullai,Centre-Forward,05/01/2005 (21),€4.50m,2005,4500.0,72,50,65,75
+Norway,Eliteserien,Molde FK,20,Kristian Lonebu,Centre-Forward,18/02/2006 (20),€3.00m,2006,3000.0,68,56,58,77
+Norway,Eliteserien,Molde FK,44,Igor Gosik,Centre-Forward,07/02/2008 (18),€300k,2008,300.0,52,40,46,53

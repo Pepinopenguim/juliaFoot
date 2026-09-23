@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,Süper Lig,Samsunspor,1,Okan Kocuk,Goalkeeper,27/07/1995 (31),€2.00m,1995,2000.0,68,54,46,63
+Türkiye,Süper Lig,Samsunspor,25,Bilal Bayazıt,Goalkeeper,08/04/1999 (27),€1.80m,1999,1800.0,67,39,62,67
+Türkiye,Süper Lig,Samsunspor,-,Efe Berat Töruz,Goalkeeper,08/09/2006 (20),-,2006,86.0,46,45,47,45
+Türkiye,Süper Lig,Samsunspor,13,Efe Yiğit Üstün,Goalkeeper,07/05/2008 (18),-,2008,60.0,43,39,36,50
+Türkiye,Süper Lig,Samsunspor,16,Strahinja Erakovic,Centre-Back,22/01/2001 (25),€7.00m,2001,7000.0,76,53,61,78
+Türkiye,Süper Lig,Samsunspor,34,Gabriele Guarino,Centre-Back,14/04/2004 (22),€3.50m,2004,3500.0,70,43,53,74
+Türkiye,Süper Lig,Samsunspor,3,Igor Drapiński,Centre-Back,31/05/2004 (22),€1.50m,2004,1500.0,65,45,52,69
+Türkiye,Süper Lig,Samsunspor,22,Yunus Emre Çift,Centre-Back,01/09/2003 (23),€600k,2003,600.0,59,42,44,54
+Türkiye,Süper Lig,Samsunspor,96,Bedirhan Çetin,Centre-Back,29/06/2006 (20),€100k,2006,100.0,47,46,35,53
+Türkiye,Süper Lig,Samsunspor,-,Kerem Fidan,Centre-Back,07/04/2006 (20),-,2006,116.0,47,37,47,51
+Türkiye,Süper Lig,Samsunspor,17,Logi Tómasson,Left-Back,13/09/2000 (26),€3.00m,2000,3000.0,70,74,69,49
+Türkiye,Süper Lig,Samsunspor,23,Enes Albak,Left-Back,16/05/2005 (21),€150k,2005,150.0,49,54,53,42
+Türkiye,Süper Lig,Samsunspor,2,Joe Mendes,Right-Back,31/12/2002 (23),€2.50m,2002,2500.0,69,57,59,54
+Türkiye,Süper Lig,Samsunspor,29,Mustafa Tan,Right-Back,27/04/2005 (21),€175k,2005,175.0,50,49,48,41
+Türkiye,Süper Lig,Samsunspor,4,Elliot Watt,Defensive Midfield,11/03/2000 (26),€2.00m,2000,2000.0,67,55,57,63
+Türkiye,Süper Lig,Samsunspor,42,Antoine Sekongo,Central Midfield,13/06/2004 (22),€4.00m,2004,4000.0,71,56,72,55
+Türkiye,Süper Lig,Samsunspor,20,Yalçın Kayan,Central Midfield,30/01/1999 (27),€1.00m,1999,1000.0,63,48,70,62
+Türkiye,Süper Lig,Samsunspor,5,Celil Yüksel,Central Midfield,01/01/1998 (28),€800k,1998,800.0,61,50,65,55
+Türkiye,Süper Lig,Samsunspor,8,Samed Onur,Central Midfield,15/07/2002 (24),€700k,2002,700.0,60,50,66,45
+Türkiye,Süper Lig,Samsunspor,77,Afonso Sousa,Attacking Midfield,03/05/2000 (26),€2.50m,2000,2500.0,69,65,68,57
+Türkiye,Süper Lig,Samsunspor,15,Jaurès Assoumou,Left Winger,17/10/2002 (23),€2.00m,2002,2000.0,67,71,70,51
+Türkiye,Süper Lig,Samsunspor,11,Emre Kılınç,Left Winger,23/08/1994 (32),€1.00m,1994,1000.0,63,60,57,59
+Türkiye,Süper Lig,Samsunspor,19,Oskar Øhlenschlæger,Right Winger,19/04/2004 (22),€2.30m,2004,2300.0,68,77,70,54
+Türkiye,Süper Lig,Samsunspor,7,Elayis Tavsan,Right Winger,30/04/2001 (25),€1.50m,2001,1500.0,65,62,68,59
+Türkiye,Süper Lig,Samsunspor,10,Tanguy Coulibaly,Right Winger,18/02/2001 (25),€1.20m,2001,1200.0,64,71,66,45
+Türkiye,Süper Lig,Samsunspor,30,Saikuba Jarju,Right Winger,09/12/2007 (18),€1.00m,2007,1000.0,61,54,59,52
+Türkiye,Süper Lig,Samsunspor,18,Mohamed Bayo,Centre-Forward,04/06/1998 (28),€4.50m,1998,4500.0,73,58,66,71
+Türkiye,Süper Lig,Samsunspor,14,Fatih Kaya,Centre-Forward,13/11/1999 (26),€500k,1999,500.0,58,44,55,60

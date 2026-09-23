@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,League of Ireland Premier Division,Bohemian Football Club,1,Kacper Chorazka,Goalkeeper,18/03/1999 (27),€200k,1999,200.0,52,39,45,57
+Ireland,League of Ireland Premier Division,Bohemian Football Club,25,Paul Walters,Goalkeeper,11/04/2004 (22),€100k,2004,100.0,47,41,33,30
+Ireland,League of Ireland Premier Division,Bohemian Football Club,30,Finn McDonnell,Goalkeeper,10/01/2008 (18),-,2008,102.0,46,33,29,58
+Ireland,League of Ireland Premier Division,Bohemian Football Club,12,Patrick Hickey,Centre-Back,02/07/1998 (28),€275k,1998,275.0,55,43,46,58
+Ireland,League of Ireland Premier Division,Bohemian Football Club,15,Senan Mullen,Centre-Back,28/02/2005 (21),€275k,2005,275.0,53,44,44,54
+Ireland,League of Ireland Premier Division,Bohemian Football Club,22,Sam Todd,Centre-Back,28/04/1998 (28),€175k,1998,175.0,52,46,39,45
+Ireland,League of Ireland Premier Division,Bohemian Football Club,24,Cian Byrne,Centre-Back,31/01/2003 (23),€125k,2003,125.0,49,37,33,46
+Ireland,League of Ireland Premier Division,Bohemian Football Club,6,Jordan Flores,Left-Back,04/10/1995 (30),€200k,1995,200.0,53,45,50,45
+Ireland,League of Ireland Premier Division,Bohemian Football Club,3,Ryan Burke,Left-Back,23/11/2000 (25),€125k,2000,125.0,49,45,39,36
+Ireland,League of Ireland Premier Division,Bohemian Football Club,16,Darragh Power,Right-Back,29/12/2000 (25),€175k,2000,175.0,52,58,50,47
+Ireland,League of Ireland Premier Division,Bohemian Football Club,4,Niall Morahan,Right-Back,30/05/2000 (26),€150k,2000,150.0,51,54,44,41
+Ireland,League of Ireland Premier Division,Bohemian Football Club,5,Sadou Diallo,Defensive Midfield,10/06/1999 (27),€200k,1999,200.0,52,43,51,48
+Ireland,League of Ireland Premier Division,Bohemian Football Club,10,Dawson Devoy,Central Midfield,20/11/2001 (24),€350k,2001,350.0,56,44,49,51
+Ireland,League of Ireland Premier Division,Bohemian Football Club,26,Ross Tierney,Central Midfield,06/03/2001 (25),€325k,2001,325.0,55,46,54,50
+Ireland,League of Ireland Premier Division,Bohemian Football Club,17,Adam McDonnell,Central Midfield,14/05/1997 (29),€125k,1997,125.0,50,46,49,50
+Ireland,League of Ireland Premier Division,Bohemian Football Club,8,Harry Vaughan,Attacking Midfield,06/04/2004 (22),€400k,2004,400.0,56,43,51,45
+Ireland,League of Ireland Premier Division,Bohemian Football Club,21,Josh Adam,Attacking Midfield,03/02/2004 (22),€150k,2004,150.0,50,42,62,40
+Ireland,League of Ireland Premier Division,Bohemian Football Club,32,Markuss Strods,Attacking Midfield,05/10/2006 (19),€150k,2006,150.0,49,41,60,41
+Ireland,League of Ireland Premier Division,Bohemian Football Club,33,Christopher Conlon,Attacking Midfield,21/04/2007 (19),-,2007,64.0,43,35,44,51
+Ireland,League of Ireland Premier Division,Bohemian Football Club,11,Dayle Rooney,Left Winger,24/02/1998 (28),€200k,1998,200.0,53,52,49,45
+Ireland,League of Ireland Premier Division,Bohemian Football Club,7,Connor Parsons,Left Winger,26/10/2000 (25),€125k,2000,125.0,49,44,40,38
+Ireland,League of Ireland Premier Division,Bohemian Football Club,23,Zane Myers,Right Winger,11/08/2005 (21),€150k,2005,150.0,49,58,48,31
+Ireland,League of Ireland Premier Division,Bohemian Football Club,9,Colm Whelan,Centre-Forward,29/06/2000 (26),€225k,2000,225.0,53,40,43,54
+Ireland,League of Ireland Premier Division,Bohemian Football Club,18,Douglas James-Taylor,Centre-Forward,18/11/2001 (24),€175k,2001,175.0,51,35,59,50
+Ireland,League of Ireland Premier Division,Bohemian Football Club,41,Paddy Madden,Centre-Forward,04/03/1990 (36),€25k,1990,25.0,41,36,43,37
+Ireland,League of Ireland Premier Division,Bohemian Football Club,28,Hugh Martin,Centre-Forward,01/01/2010 (16),-,2010,113.0,46,33,44,45

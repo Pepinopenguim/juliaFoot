@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Faroe Islands,Meistaradeildin,07 Vestur,1,Sebastian Wille,Goalkeeper,06/02/2005 (21),€50k,2005,50.0,43,29,33,41
+Faroe Islands,Meistaradeildin,07 Vestur,12,Sámal á Steig,Goalkeeper,02/12/2006 (19),€25k,2006,25.0,39,27,26,34
+Faroe Islands,Meistaradeildin,07 Vestur,18,Jónas Prior,Centre-Back,24/05/2006 (20),€50k,2006,50.0,42,30,33,51
+Faroe Islands,Meistaradeildin,07 Vestur,30,Oliver Klemensen,Centre-Back,01/03/2006 (20),€50k,2006,50.0,42,33,32,52
+Faroe Islands,Meistaradeildin,07 Vestur,-,Sonni Nattestad,Centre-Back,05/08/1994 (32),€25k,1994,25.0,40,29,44,43
+Faroe Islands,Meistaradeildin,07 Vestur,-,Dann Fródason,Centre-Back,27/04/2000 (26),€10k,2000,10.0,35,28,27,26
+Faroe Islands,Meistaradeildin,07 Vestur,-,Nóa Eydsteinsson,Centre-Back,05/04/2005 (21),€10k,2005,10.0,34,26,29,31
+Faroe Islands,Meistaradeildin,07 Vestur,4,Eiler Fróðason,Centre-Back,24/04/2003 (23),€10k,2003,10.0,35,25,28,31
+Faroe Islands,Meistaradeildin,07 Vestur,8,Høgni Nielsen,Centre-Back,29/04/1997 (29),€10k,1997,10.0,35,32,28,42
+Faroe Islands,Meistaradeildin,07 Vestur,23,Jóannis á Steig,Left-Back,21/03/1997 (29),€25k,1997,25.0,40,40,42,29
+Faroe Islands,Meistaradeildin,07 Vestur,-,Sölvi Egilsson,Left-Back,24/01/1995 (31),€10k,1995,10.0,35,34,35,24
+Faroe Islands,Meistaradeildin,07 Vestur,11,Casper Gedsted,Right-Back,04/02/2002 (24),€75k,2002,75.0,46,43,52,40
+Faroe Islands,Meistaradeildin,07 Vestur,22,Ola Arntsen,Right-Back,01/04/2002 (24),€25k,2002,25.0,40,36,38,36
+Faroe Islands,Meistaradeildin,07 Vestur,19,Jón í Horni Nielsen,Defensive Midfield,22/04/2005 (21),€25k,2005,25.0,39,31,39,35
+Faroe Islands,Meistaradeildin,07 Vestur,52,Magnus Jacobsen,Defensive Midfield,23/05/2000 (26),€25k,2000,25.0,40,31,36,41
+Faroe Islands,Meistaradeildin,07 Vestur,2,Rói Olsen,Defensive Midfield,03/03/1997 (29),€10k,1997,10.0,35,26,27,32
+Faroe Islands,Meistaradeildin,07 Vestur,24,Edvin Jakobsen,Midfielder,12/04/1991 (35),€10k,1991,10.0,36,30,37,33
+Faroe Islands,Meistaradeildin,07 Vestur,15,Rasmus Helgason,Central Midfield,18/04/2008 (18),€50k,2008,50.0,42,37,37,38
+Faroe Islands,Meistaradeildin,07 Vestur,-,Oddur Petersen,Central Midfield,01/02/2001 (25),€10k,2001,10.0,35,32,34,32
+Faroe Islands,Meistaradeildin,07 Vestur,-,Jónatan Nattestad,Central Midfield,29/06/2006 (20),€10k,2006,10.0,34,29,38,34
+Faroe Islands,Meistaradeildin,07 Vestur,20,Jónas Nordendal,Right Midfield,03/11/2007 (18),€25k,2007,25.0,38,45,26,29
+Faroe Islands,Meistaradeildin,07 Vestur,-,Teitur Olsen,Right Midfield,11/07/1998 (28),€10k,1998,10.0,35,38,38,33
+Faroe Islands,Meistaradeildin,07 Vestur,17,Paulo Vitor,Right Midfield,09/02/2006 (20),-,2006,121.0,48,45,37,40
+Faroe Islands,Meistaradeildin,07 Vestur,14,Hjalmar Gudmundsen,Left Midfield,15/06/2006 (20),€10k,2006,10.0,34,28,30,35
+Faroe Islands,Meistaradeildin,07 Vestur,17,Julian Mouritsen,Attacking Midfield,10/10/2005 (20),€25k,2005,25.0,39,40,34,26
+Faroe Islands,Meistaradeildin,07 Vestur,10,Janus Samuelsen,Attacking Midfield,27/09/1998 (27),-,1998,57.0,45,50,36,41
+Faroe Islands,Meistaradeildin,07 Vestur,7,Jasper Van Der Heyden,Right Winger,03/07/1995 (31),€50k,1995,50.0,44,47,42,31
+Faroe Islands,Meistaradeildin,07 Vestur,9,Jonathan Flensborg,Centre-Forward,23/02/2001 (25),€25k,2001,25.0,40,38,38,45
+Faroe Islands,Meistaradeildin,07 Vestur,28,Lucas Gardar,Striker,01/03/2006 (20),€25k,2006,25.0,39,34,35,38
+Faroe Islands,Meistaradeildin,07 Vestur,-,Albert Theis Nielsen,Centre-Forward,18/09/1999 (27),€10k,1999,10.0,35,33,42,34
+Faroe Islands,Meistaradeildin,07 Vestur,-,Jákup Henriksen,Striker,22/11/2007 (18),€10k,2007,10.0,33,18,32,37
+Faroe Islands,Meistaradeildin,07 Vestur,-,Tobias Giusti,Striker,06/09/2004 (22),€10k,2004,10.0,34,21,31,34
+Faroe Islands,Meistaradeildin,07 Vestur,21,Elvar Petersen,Centre-Forward,21/11/2006 (19),-,2006,56.0,43,45,32,37

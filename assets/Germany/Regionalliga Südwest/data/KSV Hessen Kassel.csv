@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Südwest,KSV Hessen Kassel,1,Jonas Nickisch,Goalkeeper,21/05/2004 (22),€125k,2004,125.0,49,34,40,46
+Germany,Regionalliga Südwest,KSV Hessen Kassel,12,Nicolas Gröteke,Goalkeeper,08/04/2001 (25),€75k,2001,75.0,46,32,44,50
+Germany,Regionalliga Südwest,KSV Hessen Kassel,34,Finn Sauer,Goalkeeper,11/08/2007 (19),€50k,2007,50.0,42,33,36,36
+Germany,Regionalliga Südwest,KSV Hessen Kassel,39,Luke Schneider,Goalkeeper,11/04/2006 (20),-,2006,93.0,46,38,38,50
+Germany,Regionalliga Südwest,KSV Hessen Kassel,3,Joshua Kopf,Centre-Back,26/01/2005 (21),€100k,2005,100.0,47,41,40,49
+Germany,Regionalliga Südwest,KSV Hessen Kassel,4,Tim Knipping,Centre-Back,24/11/1992 (33),€100k,1992,100.0,49,27,45,53
+Germany,Regionalliga Südwest,KSV Hessen Kassel,5,Tyron Duah,Centre-Back,27/06/2003 (23),€100k,2003,100.0,48,42,36,45
+Germany,Regionalliga Südwest,KSV Hessen Kassel,31,Maurice Springfeld,Centre-Back,13/05/1998 (28),€100k,1998,100.0,48,45,35,43
+Germany,Regionalliga Südwest,KSV Hessen Kassel,27,Tobias Boche,Left-Back,09/08/2000 (26),€125k,2000,125.0,49,48,38,41
+Germany,Regionalliga Südwest,KSV Hessen Kassel,6,Aaron Liesche Prieto,Left-Back,17/11/2005 (20),€50k,2005,50.0,43,41,30,41
+Germany,Regionalliga Südwest,KSV Hessen Kassel,26,Luis Podolski,Right-Back,21/06/2004 (22),€100k,2004,100.0,47,44,35,35
+Germany,Regionalliga Südwest,KSV Hessen Kassel,32,Nael Najjar,Right-Back,23/06/1996 (30),€100k,1996,100.0,48,44,42,49
+Germany,Regionalliga Südwest,KSV Hessen Kassel,24,Cemal Kaymaz,Defensive Midfield,07/12/1997 (28),€75k,1997,75.0,47,43,59,45
+Germany,Regionalliga Südwest,KSV Hessen Kassel,33,Nick Rothweiler,Central Midfield,16/06/2006 (20),€250k,2006,250.0,52,38,53,41
+Germany,Regionalliga Südwest,KSV Hessen Kassel,20,Mirnes Pepic,Central Midfield,19/12/1995 (30),€200k,1995,200.0,53,42,56,49
+Germany,Regionalliga Südwest,KSV Hessen Kassel,22,Dildar Diego Suleyman,Central Midfield,19/09/2007 (19),-,2007,97.0,46,41,40,50
+Germany,Regionalliga Südwest,KSV Hessen Kassel,23,Finn Bindbeutel,Right Midfield,01/08/2003 (23),€25k,2003,25.0,40,30,49,40
+Germany,Regionalliga Südwest,KSV Hessen Kassel,17,Adrian Bravo Sanchez,Attacking Midfield,28/10/1993 (32),€125k,1993,125.0,50,49,49,42
+Germany,Regionalliga Südwest,KSV Hessen Kassel,18,Silas Hagemann,Attacking Midfield,28/07/2002 (24),-,2002,66.0,45,43,56,34
+Germany,Regionalliga Südwest,KSV Hessen Kassel,19,Eric Fuchs,Attacking Midfield,01/01/2004 (22),-,2004,86.0,46,37,44,38
+Germany,Regionalliga Südwest,KSV Hessen Kassel,11,Phinees Bonianga,Left Winger,05/08/2001 (25),€150k,2001,150.0,50,46,42,24
+Germany,Regionalliga Südwest,KSV Hessen Kassel,37,Joel Richter,Left Winger,03/12/1998 (27),€100k,1998,100.0,48,42,44,42
+Germany,Regionalliga Südwest,KSV Hessen Kassel,13,Leon Damer,Right Winger,31/01/2000 (26),€100k,2000,100.0,48,51,42,38
+Germany,Regionalliga Südwest,KSV Hessen Kassel,7,Emre Böyükata,Right Winger,18/04/2005 (21),€75k,2005,75.0,45,55,43,38
+Germany,Regionalliga Südwest,KSV Hessen Kassel,29,Cemal Sezer,Centre-Forward,27/02/1996 (30),€75k,1996,75.0,47,39,53,53
+Germany,Regionalliga Südwest,KSV Hessen Kassel,10,Sercan Sararer,Centre-Forward,27/11/1989 (36),€50k,1989,50.0,45,27,53,41

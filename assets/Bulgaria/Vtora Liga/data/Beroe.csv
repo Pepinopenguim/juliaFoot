@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bulgaria,Vtora Liga,Beroe,1,Ivan Goshev,Goalkeeper,17/06/2000 (26),€125k,2000,125.0,49,32,37,47
+Bulgaria,Vtora Liga,Beroe,12,Andrean Argirov,Goalkeeper,02/11/2009 (16),-,2009,64.0,43,26,38,45
+Bulgaria,Vtora Liga,Beroe,13,Kristiyan Filipov,Goalkeeper,08/08/2005 (21),-,2005,104.0,47,34,36,38
+Bulgaria,Vtora Liga,Beroe,4,Denis Dinev,Centre-Back,18/02/2004 (22),€150k,2004,150.0,50,40,34,51
+Bulgaria,Vtora Liga,Beroe,17,Georgi Valchev,Centre-Back,05/02/2000 (26),€125k,2000,125.0,49,49,42,51
+Bulgaria,Vtora Liga,Beroe,3,Kaloyan Rusenov,Centre-Back,01/04/2008 (18),-,2008,123.0,47,40,42,45
+Bulgaria,Vtora Liga,Beroe,5,Martin Hristov,Centre-Back,06/11/2008 (17),-,2008,113.0,46,45,41,39
+Bulgaria,Vtora Liga,Beroe,24,Hristo Mitev,Left-Back,30/11/1999 (26),€150k,1999,150.0,51,49,45,51
+Bulgaria,Vtora Liga,Beroe,6,Ivaylo Mitev,Left-Back,19/07/2006 (20),€25k,2006,25.0,39,44,42,24
+Bulgaria,Vtora Liga,Beroe,2,Lachezar Mihaylov,Right-Back,12/06/2007 (19),€10k,2007,10.0,33,34,26,34
+Bulgaria,Vtora Liga,Beroe,21,Nikola Bandev,Defensive Midfield,17/02/2006 (20),€75k,2006,75.0,45,43,41,31
+Bulgaria,Vtora Liga,Beroe,8,Wesley Dual,Central Midfield,15/01/2006 (20),€50k,2006,50.0,42,32,54,32
+Bulgaria,Vtora Liga,Beroe,18,Stilyan Rusenov,Central Midfield,27/09/2005 (20),€25k,2005,25.0,39,23,46,27
+Bulgaria,Vtora Liga,Beroe,19,Daniel Yanev,Attacking Midfield,21/03/2008 (18),€10k,2008,10.0,33,31,27,27
+Bulgaria,Vtora Liga,Beroe,23,Hamza El Yahyaoui,Attacking Midfield,11/08/2004 (22),€10k,2004,10.0,34,25,27,33
+Bulgaria,Vtora Liga,Beroe,22,Giuliano Bertino,Left Winger,02/12/2000 (25),€50k,2000,50.0,44,42,50,33
+Bulgaria,Vtora Liga,Beroe,20,Zapro Dinev,Right Winger,25/09/1999 (26),€350k,1999,350.0,56,65,52,48
+Bulgaria,Vtora Liga,Beroe,10,Ismael Ferrer,Right Winger,25/06/2003 (23),€300k,2003,300.0,55,54,56,35
+Bulgaria,Vtora Liga,Beroe,7,Simeon Veshev,Right Winger,12/07/1994 (32),€175k,1994,175.0,52,62,54,46
+Bulgaria,Vtora Liga,Beroe,9,Cheikh Diamanka,Centre-Forward,20/01/2001 (25),€150k,2001,150.0,50,36,40,49
+Bulgaria,Vtora Liga,Beroe,30,Ivo Kazakov,Centre-Forward,30/01/2002 (24),€150k,2002,150.0,50,37,36,50
+Bulgaria,Vtora Liga,Beroe,11,Miroslav Georgiev,Centre-Forward,21/06/2007 (19),€25k,2007,25.0,38,37,46,49

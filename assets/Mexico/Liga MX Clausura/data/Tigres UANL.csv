@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Clausura,Tigres UANL,1,Nahuel Guzmán,Goalkeeper,10/02/1986 (40),€200k,1986,200.0,54,33,51,56
+Mexico,Liga MX Clausura,Tigres UANL,25,Felipe Rodríguez,Goalkeeper,03/04/1989 (37),€100k,1989,100.0,49,29,41,54
+Mexico,Liga MX Clausura,Tigres UANL,13,Antonio Carrera,Goalkeeper,15/03/2004 (22),€25k,2004,25.0,39,23,42,50
+Mexico,Liga MX Clausura,Tigres UANL,28,Joaquim,Centre-Back,28/12/1998 (27),€7.00m,1998,7000.0,76,51,60,82
+Mexico,Liga MX Clausura,Tigres UANL,15,Alan Franco,Centre-Back,11/10/1996 (29),€4.00m,1996,4000.0,72,48,55,77
+Mexico,Liga MX Clausura,Tigres UANL,27,Jesús Angulo,Centre-Back,30/01/1998 (28),€4.00m,1998,4000.0,72,61,54,73
+Mexico,Liga MX Clausura,Tigres UANL,33,Rafael Guerrero,Centre-Back,13/01/2003 (23),€1.00m,2003,1000.0,62,48,49,60
+Mexico,Liga MX Clausura,Tigres UANL,2,Francisco Reyes,Centre-Back,04/10/1998 (27),€800k,1998,800.0,61,47,49,61
+Mexico,Liga MX Clausura,Tigres UANL,3,Marco Farfán,Left-Back,12/11/1998 (27),€2.00m,1998,2000.0,68,65,69,54
+Mexico,Liga MX Clausura,Tigres UANL,35,Osvaldo Rodríguez,Left-Back,10/09/1996 (30),€1.50m,1996,1500.0,66,61,65,53
+Mexico,Liga MX Clausura,Tigres UANL,26,Fernando Ordóñez,Left-Back,02/06/2001 (25),€200k,2001,200.0,52,53,46,46
+Mexico,Liga MX Clausura,Tigres UANL,14,Jesús Garza,Right-Back,06/06/2000 (26),€5.00m,2000,5000.0,74,71,68,70
+Mexico,Liga MX Clausura,Tigres UANL,32,Vladímir Loroña,Right-Back,16/11/1998 (27),€1.20m,1998,1200.0,64,63,58,51
+Mexico,Liga MX Clausura,Tigres UANL,23,Rômulo,Defensive Midfield,01/03/2000 (26),€6.00m,2000,6000.0,75,62,63,69
+Mexico,Liga MX Clausura,Tigres UANL,5,César Araújo,Defensive Midfield,02/04/2001 (25),€4.00m,2001,4000.0,72,48,67,72
+Mexico,Liga MX Clausura,Tigres UANL,34,Henrique Simeone,Defensive Midfield,12/06/2007 (19),€25k,2007,25.0,38,20,40,34
+Mexico,Liga MX Clausura,Tigres UANL,8,Fernando Gorriarán,Central Midfield,27/11/1994 (31),€3.50m,1994,3500.0,72,64,82,64
+Mexico,Liga MX Clausura,Tigres UANL,6,Juan Pablo Vigón,Central Midfield,20/07/1991 (35),€450k,1991,450.0,58,57,54,54
+Mexico,Liga MX Clausura,Tigres UANL,11,Juan Brunetta,Attacking Midfield,12/05/1997 (29),€9.00m,1997,9000.0,78,65,78,63
+Mexico,Liga MX Clausura,Tigres UANL,20,Marcelo Flores,Left Winger,01/10/2003 (22),€4.50m,2003,4500.0,72,82,69,61
+Mexico,Liga MX Clausura,Tigres UANL,30,Diego Sánchez,Left Winger,12/04/2005 (21),€1.00m,2005,1000.0,62,64,56,44
+Mexico,Liga MX Clausura,Tigres UANL,19,Mauro Laínez,Left Winger,09/05/1996 (30),€550k,1996,550.0,59,62,47,47
+Mexico,Liga MX Clausura,Tigres UANL,29,Jaidyn Contreras,Left Winger,26/09/2007 (18),-,2007,56.0,43,47,49,37
+Mexico,Liga MX Clausura,Tigres UANL,16,Diego Lainez,Right Winger,09/06/2000 (26),€7.00m,2000,7000.0,76,77,74,58
+Mexico,Liga MX Clausura,Tigres UANL,77,Ozziel Herrera,Right Winger,23/05/2001 (25),€6.50m,2001,6500.0,75,80,83,61
+Mexico,Liga MX Clausura,Tigres UANL,9,Emiliano Gómez,Second Striker,18/09/2001 (25),€2.50m,2001,2500.0,69,67,68,57
+Mexico,Liga MX Clausura,Tigres UANL,17,Rodrigo Aguirre,Centre-Forward,01/10/1994 (31),€2.30m,1994,2300.0,69,52,60,75
+Mexico,Liga MX Clausura,Tigres UANL,21,Ricardo Monreal,Centre-Forward,10/02/2001 (25),€1.50m,2001,1500.0,65,52,58,64
+Mexico,Liga MX Clausura,Tigres UANL,22,Guillermo Martínez,Centre-Forward,15/03/1995 (31),€1.50m,1995,1500.0,66,57,42,58

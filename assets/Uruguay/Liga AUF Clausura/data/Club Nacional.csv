@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Clausura,Club Nacional,25,Ignacio Suárez,Goalkeeper,05/02/2002 (24),€250k,2002,250.0,54,34,41,46
+Uruguay,Liga AUF Clausura,Club Nacional,1,Luis Mejía,Goalkeeper,16/03/1991 (35),€150k,1991,150.0,51,34,39,43
+Uruguay,Liga AUF Clausura,Club Nacional,22,Alexis Martín Arias,Goalkeeper,04/07/1992 (34),€150k,1992,150.0,51,34,45,44
+Uruguay,Liga AUF Clausura,Club Nacional,5,Francisco Calvo,Centre-Back,08/07/1992 (34),€400k,1992,400.0,58,51,38,65
+Uruguay,Liga AUF Clausura,Club Nacional,32,Tomás Viera,Centre-Back,18/03/2006 (20),€350k,2006,350.0,54,41,43,56
+Uruguay,Liga AUF Clausura,Club Nacional,2,Agustín Rogel,Centre-Back,17/10/1997 (28),€300k,1997,300.0,55,44,38,55
+Uruguay,Liga AUF Clausura,Club Nacional,4,Sebastián Coates,Centre-Back,07/10/1990 (35),€250k,1990,250.0,55,33,47,53
+Uruguay,Liga AUF Clausura,Club Nacional,24,Benjamín Núñez,Left-Back,13/01/2003 (23),€375k,2003,375.0,56,53,53,46
+Uruguay,Liga AUF Clausura,Club Nacional,21,Camilo Cándido,Left-Back,02/06/1995 (31),€300k,1995,300.0,55,49,41,56
+Uruguay,Liga AUF Clausura,Club Nacional,15,Gastón Martirena,Right-Back,05/01/2000 (26),€4.00m,2000,4000.0,72,68,71,62
+Uruguay,Liga AUF Clausura,Club Nacional,13,Emiliano Ancheta,Right-Back,09/06/1999 (27),€1.00m,1999,1000.0,63,58,56,51
+Uruguay,Liga AUF Clausura,Club Nacional,7,Nicolás Rodríguez,Right-Back,22/07/1991 (35),€150k,1991,150.0,51,48,43,40
+Uruguay,Liga AUF Clausura,Club Nacional,36,Bruno Zuculini,Defensive Midfield,02/04/1993 (33),€250k,1993,250.0,54,37,48,52
+Uruguay,Liga AUF Clausura,Club Nacional,56,Juan Ignacio García,Defensive Midfield,25/06/2006 (20),€150k,2006,150.0,49,34,42,41
+Uruguay,Liga AUF Clausura,Club Nacional,6,Luciano Boggio,Central Midfield,10/03/1999 (27),€1.20m,1999,1200.0,64,46,68,52
+Uruguay,Liga AUF Clausura,Club Nacional,8,Santiago Silva,Central Midfield,20/08/2004 (22),€800k,2004,800.0,61,61,72,48
+Uruguay,Liga AUF Clausura,Club Nacional,10,Agustín Dos Santos,Central Midfield,09/02/2008 (18),€450k,2008,450.0,55,45,57,55
+Uruguay,Liga AUF Clausura,Club Nacional,23,Lucas Rodríguez,Central Midfield,08/05/1993 (33),€250k,1993,250.0,54,41,60,49
+Uruguay,Liga AUF Clausura,Club Nacional,39,Luciano Gonzalez,Central Midfield,07/03/2008 (18),€50k,2008,50.0,42,37,45,39
+Uruguay,Liga AUF Clausura,Club Nacional,20,Rubén Botta,Attacking Midfield,31/01/1990 (36),€100k,1990,100.0,49,43,53,41
+Uruguay,Liga AUF Clausura,Club Nacional,19,Juan Cruz de los Santos,Left Winger,22/02/2003 (23),€600k,2003,600.0,59,61,59,39
+Uruguay,Liga AUF Clausura,Club Nacional,14,Alejandro Martínez,Left Winger,12/07/1997 (29),€500k,1997,500.0,59,58,57,42
+Uruguay,Liga AUF Clausura,Club Nacional,31,Rodrigo Martínez,Left Winger,22/03/2008 (18),€300k,2008,300.0,52,54,64,37
+Uruguay,Liga AUF Clausura,Club Nacional,27,Tomás Verón Lupi,Right Winger,03/09/2000 (26),€900k,2000,900.0,62,65,59,53
+Uruguay,Liga AUF Clausura,Club Nacional,77,Nahuel Gelos,Right Winger,24/04/2005 (21),€150k,2005,150.0,49,50,34,33
+Uruguay,Liga AUF Clausura,Club Nacional,9,Maxi Gómez,Centre-Forward,14/08/1996 (30),€2.00m,1996,2000.0,68,54,53,67
+Uruguay,Liga AUF Clausura,Club Nacional,11,Maximiliano Silvera,Centre-Forward,05/09/1997 (29),€1.70m,1997,1700.0,67,52,68,66
+Uruguay,Liga AUF Clausura,Club Nacional,29,Tiziano Correa,Centre-Forward,31/08/2004 (22),€450k,2004,450.0,57,57,58,60
+Uruguay,Liga AUF Clausura,Club Nacional,18,Pavel Núñez,Centre-Forward,04/02/2006 (20),€300k,2006,300.0,53,31,44,64

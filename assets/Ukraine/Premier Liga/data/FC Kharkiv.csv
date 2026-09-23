@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ukraine,Premier Liga,FC Kharkiv,1,Georgiy Yermakov,Goalkeeper,28/03/2002 (24),€3.00m,2002,3000.0,70,49,54,73
+Ukraine,Premier Liga,FC Kharkiv,30,Danylo Varakuta,Goalkeeper,04/11/2001 (24),€800k,2001,800.0,61,33,44,65
+Ukraine,Premier Liga,FC Kharkiv,23,Yaroslav Protsenko,Goalkeeper,19/01/2002 (24),€150k,2002,150.0,50,19,50,32
+Ukraine,Premier Liga,FC Kharkiv,18,Yevgen Pavlyuk,Centre-Back,18/08/2002 (24),€1.50m,2002,1500.0,65,44,54,69
+Ukraine,Premier Liga,FC Kharkiv,13,Volodymyr Salyuk,Centre-Back,25/06/2002 (24),€1.00m,2002,1000.0,62,52,47,63
+Ukraine,Premier Liga,FC Kharkiv,37,Valeriy Dubko,Centre-Back,22/03/2001 (25),€500k,2001,500.0,58,47,46,62
+Ukraine,Premier Liga,FC Kharkiv,31,Artem Shabanov,Centre-Back,07/03/1992 (34),€200k,1992,200.0,53,51,39,53
+Ukraine,Premier Liga,FC Kharkiv,24,Oleksandr Martynyuk,Left-Back,25/11/2001 (24),€1.50m,2001,1500.0,65,59,61,58
+Ukraine,Premier Liga,FC Kharkiv,29,Artem Smolyakov,Left-Back,29/05/2003 (23),€1.50m,2003,1500.0,65,64,56,66
+Ukraine,Premier Liga,FC Kharkiv,27,Ilya Krupskyi,Right-Back,02/10/2004 (21),€2.00m,2004,2000.0,67,60,63,62
+Ukraine,Premier Liga,FC Kharkiv,6,Rafael Profini,Defensive Midfield,09/09/2003 (23),€2.00m,2003,2000.0,67,58,56,58
+Ukraine,Premier Liga,FC Kharkiv,16,Nicolás Arévalo,Defensive Midfield,13/01/2003 (23),€900k,2003,900.0,62,57,70,58
+Ukraine,Premier Liga,FC Kharkiv,5,Ivan Kalyuzhnyi,Central Midfield,21/01/1998 (28),€2.00m,1998,2000.0,68,61,65,54
+Ukraine,Premier Liga,FC Kharkiv,8,Oleksandr Yatsyk,Central Midfield,03/01/2003 (23),€1.80m,2003,1800.0,66,54,67,59
+Ukraine,Premier Liga,FC Kharkiv,25,Igor Kogut,Central Midfield,07/03/1996 (30),€400k,1996,400.0,57,49,46,47
+Ukraine,Premier Liga,FC Kharkiv,91,Matviy Panchenko,Central Midfield,04/02/2006 (20),€200k,2006,200.0,51,47,46,49
+Ukraine,Premier Liga,FC Kharkiv,77,Cauan Baptistella,Attacking Midfield,30/10/2007 (18),€1.00m,2007,1000.0,61,56,66,39
+Ukraine,Premier Liga,FC Kharkiv,19,Ermir Rashica,Left Winger,24/03/2004 (22),€1.20m,2004,1200.0,63,45,62,45
+Ukraine,Premier Liga,FC Kharkiv,11,Sebastián Castillo,Left Winger,06/05/2005 (21),€700k,2005,700.0,59,56,64,47
+Ukraine,Premier Liga,FC Kharkiv,7,Baton Zabergja,Right Winger,18/04/2001 (25),€1.50m,2001,1500.0,65,70,63,52
+Ukraine,Premier Liga,FC Kharkiv,14,Ramik Gadzhyev,Right Winger,14/08/2005 (21),€1.50m,2005,1500.0,64,65,59,57
+Ukraine,Premier Liga,FC Kharkiv,9,Denys Antyukh,Right Winger,30/07/1997 (29),€1.00m,1997,1000.0,63,74,59,39
+Ukraine,Premier Liga,FC Kharkiv,98,Peter Itodo,Centre-Forward,01/07/2003 (23),€2.50m,2003,2500.0,68,46,51,73
+Ukraine,Premier Liga,FC Kharkiv,10,Carlos Paraco,Centre-Forward,27/10/2003 (22),€1.50m,2003,1500.0,65,54,62,65

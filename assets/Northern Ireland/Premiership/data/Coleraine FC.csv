@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Northern Ireland,Premiership,Coleraine FC,1,Ryan Schofield,Goalkeeper,11/12/1999 (26),€100k,1999,100.0,48,36,41,46
+Northern Ireland,Premiership,Coleraine FC,12,Lewis Webb,Goalkeeper,12/09/2001 (25),€10k,2001,10.0,35,6,37,34
+Northern Ireland,Premiership,Coleraine FC,5,Cameron Stewart,Centre-Back,20/02/2003 (23),€150k,2003,150.0,50,38,38,51
+Northern Ireland,Premiership,Coleraine FC,19,Rob Slevin,Centre-Back,14/07/1998 (28),€150k,1998,150.0,51,38,49,58
+Northern Ireland,Premiership,Coleraine FC,16,Aidan Wilson,Centre-Back,02/01/1999 (27),€50k,1999,50.0,44,28,43,38
+Northern Ireland,Premiership,Coleraine FC,15,Levi Ives,Left-Back,28/07/1997 (29),€225k,1997,225.0,53,47,56,44
+Northern Ireland,Premiership,Coleraine FC,23,Ben Doherty,Left-Back,24/03/1997 (29),€150k,1997,150.0,51,54,47,37
+Northern Ireland,Premiership,Coleraine FC,3,Dean Jarvis,Left-Back,01/06/1992 (34),€75k,1992,75.0,47,44,50,41
+Northern Ireland,Premiership,Coleraine FC,2,Lyndon Kane,Right-Back,15/02/1997 (29),€125k,1997,125.0,50,50,49,47
+Northern Ireland,Premiership,Coleraine FC,32,Finn Tonks,Right-Back,25/02/2005 (21),-,2005,83.0,46,41,42,46
+Northern Ireland,Premiership,Coleraine FC,4,Dylan Boyle,Defensive Midfield,15/01/2002 (24),€225k,2002,225.0,53,40,45,46
+Northern Ireland,Premiership,Coleraine FC,21,Rowan McDonald,Defensive Midfield,20/10/2001 (24),€100k,2001,100.0,48,45,43,44
+Northern Ireland,Premiership,Coleraine FC,8,Will Patching,Central Midfield,18/10/1998 (27),€300k,1998,300.0,55,46,54,46
+Northern Ireland,Premiership,Coleraine FC,42,Joe Thomson,Central Midfield,14/01/1997 (29),€100k,1997,100.0,48,42,38,46
+Northern Ireland,Premiership,Coleraine FC,14,Mark Coyle,Central Midfield,13/02/1997 (29),€75k,1997,75.0,47,35,55,43
+Northern Ireland,Premiership,Coleraine FC,20,Senan Devine,Left Midfield,12/01/2007 (19),€50k,2007,50.0,42,31,32,34
+Northern Ireland,Premiership,Coleraine FC,22,Ben Wylie,Attacking Midfield,29/06/2002 (24),€100k,2002,100.0,48,45,60,43
+Northern Ireland,Premiership,Coleraine FC,28,Oli Devlin,Attacking Midfield,18/06/2008 (18),-,2008,67.0,43,36,44,29
+Northern Ireland,Premiership,Coleraine FC,11,Joel Cooper,Left Winger,29/02/1996 (30),€275k,1996,275.0,55,61,52,49
+Northern Ireland,Premiership,Coleraine FC,10,Connor Murray,Left Winger,24/04/1997 (29),€10k,1997,10.0,35,33,38,35
+Northern Ireland,Premiership,Coleraine FC,7,Lewis McGregor,Right Winger,12/04/2004 (22),€100k,2004,100.0,47,46,42,30
+Northern Ireland,Premiership,Coleraine FC,17,Jay Henderson,Right Winger,21/02/2002 (24),€100k,2002,100.0,48,39,44,38
+Northern Ireland,Premiership,Coleraine FC,9,Matthew Shevlin,Centre-Forward,07/12/1998 (27),€300k,1998,300.0,55,57,54,56
+Northern Ireland,Premiership,Coleraine FC,18,Adam Brooks,Centre-Forward,09/02/2004 (22),€150k,2004,150.0,50,37,44,46
+Northern Ireland,Premiership,Coleraine FC,25,James Akintunde,Centre-Forward,29/03/1996 (30),€50k,1996,50.0,44,37,37,43

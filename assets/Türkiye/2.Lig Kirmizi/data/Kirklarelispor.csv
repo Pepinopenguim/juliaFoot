@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,2.Lig Kirmizi,Kirklarelispor,1,Hayrullah Akyüz,Goalkeeper,02/10/1993 (32),€75k,1993,75.0,47,31,34,53
+Türkiye,2.Lig Kirmizi,Kirklarelispor,58,Enes Sarı,Goalkeeper,08/06/2000 (26),-,2000,133.0,50,41,40,38
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Seyfi Eroğlu,Goalkeeper,30/04/2007 (19),-,2007,71.0,44,32,47,38
+Türkiye,2.Lig Kirmizi,Kirklarelispor,35,Ulaş Zengin,Centre-Back,25/06/1997 (29),€100k,1997,100.0,48,42,41,54
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Utku Eriş,Centre-Back,19/07/2006 (20),€50k,2006,50.0,42,29,40,36
+Türkiye,2.Lig Kirmizi,Kirklarelispor,67,Onur Karakabak,Left-Back,08/04/1992 (34),€100k,1992,100.0,49,52,55,34
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Berkay Sizer,Left-Back,18/06/1999 (27),-,1999,128.0,50,41,42,38
+Türkiye,2.Lig Kirmizi,Kirklarelispor,22,Berke Can Özsoy,Left-Back,15/07/2005 (21),-,2005,113.0,48,41,36,37
+Türkiye,2.Lig Kirmizi,Kirklarelispor,13,Serdar Cansu,Right-Back,10/12/1991 (34),€75k,1991,75.0,47,43,45,42
+Türkiye,2.Lig Kirmizi,Kirklarelispor,34,Koray Tekin Bulman,Right-Back,19/09/2003 (23),€25k,2003,25.0,40,43,40,35
+Türkiye,2.Lig Kirmizi,Kirklarelispor,19,Şükür Toğrak,Defensive Midfield,08/10/2006 (19),€150k,2006,150.0,49,46,48,38
+Türkiye,2.Lig Kirmizi,Kirklarelispor,6,Semih Üstün,Defensive Midfield,26/03/1999 (27),€50k,1999,50.0,44,49,40,43
+Türkiye,2.Lig Kirmizi,Kirklarelispor,94,Zihni Temelci,Defensive Midfield,11/01/1999 (27),€50k,1999,50.0,44,34,40,28
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Caner Koca,Defensive Midfield,14/04/1996 (30),€10k,1996,10.0,35,23,28,37
+Türkiye,2.Lig Kirmizi,Kirklarelispor,4,Ömer Faruk Yücel,Central Midfield,04/07/2000 (26),€75k,2000,75.0,46,30,42,42
+Türkiye,2.Lig Kirmizi,Kirklarelispor,18,Hozan Harman,Central Midfield,24/06/2003 (23),€50k,2003,50.0,44,49,44,52
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Serhat Taşdemir,Central Midfield,21/07/2000 (26),€25k,2000,25.0,40,39,42,34
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Ahmet Emre Uzun,Central Midfield,12/08/2008 (18),€25k,2008,25.0,38,25,42,28
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Caner Karakaş,Central Midfield,22/03/2004 (22),€10k,2004,10.0,34,26,36,16
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Tarık Taha Tarlak,Central Midfield,05/05/2008 (18),-,2008,82.0,44,36,37,40
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Emin Şentürk,Central Midfield,22/02/2008 (18),-,2008,110.0,46,36,53,53
+Türkiye,2.Lig Kirmizi,Kirklarelispor,25,Yusuf Kaan Arslanboğa,Central Midfield,06/09/2006 (20),-,2006,95.0,46,46,50,34
+Türkiye,2.Lig Kirmizi,Kirklarelispor,7,Massis Gülük,Attacking Midfield,31/12/2002 (23),€100k,2002,100.0,48,42,47,46
+Türkiye,2.Lig Kirmizi,Kirklarelispor,10,İbrahim Can Köse,Left Winger,28/10/1998 (27),€150k,1998,150.0,51,46,48,41
+Türkiye,2.Lig Kirmizi,Kirklarelispor,17,Furkan Güneş,Left Winger,04/07/1999 (27),€100k,1999,100.0,48,48,47,47
+Türkiye,2.Lig Kirmizi,Kirklarelispor,70,Arda Kılıç,Left Winger,04/01/2005 (21),€50k,2005,50.0,43,46,43,30
+Türkiye,2.Lig Kirmizi,Kirklarelispor,66,Şener Kaya,Left Winger,01/01/2003 (23),€25k,2003,25.0,40,40,43,24
+Türkiye,2.Lig Kirmizi,Kirklarelispor,95,Anıl Koç,Right Winger,29/01/1995 (31),€75k,1995,75.0,47,42,44,42
+Türkiye,2.Lig Kirmizi,Kirklarelispor,54,Ahmet Emir Çarktan,Right Winger,18/11/2004 (21),-,2004,83.0,46,43,50,32
+Türkiye,2.Lig Kirmizi,Kirklarelispor,11,Muhammet Akpınar,Centre-Forward,06/02/2002 (24),€125k,2002,125.0,49,53,31,51
+Türkiye,2.Lig Kirmizi,Kirklarelispor,99,Berk Can Yıldızlı,Centre-Forward,19/06/2005 (21),€50k,2005,50.0,43,41,45,43
+Türkiye,2.Lig Kirmizi,Kirklarelispor,-,Ahmet Ege Evsan,Centre-Forward,03/07/2007 (19),-,2007,128.0,48,41,33,57

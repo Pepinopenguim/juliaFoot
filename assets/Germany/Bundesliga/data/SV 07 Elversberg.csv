@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Bundesliga,SV 07 Elversberg,20,Nicolas Kristof,Goalkeeper,20/12/1999 (26),€2.50m,1999,2500.0,69,44,47,63
+Germany,Bundesliga,SV 07 Elversberg,28,Tim Boss,Goalkeeper,28/06/1993 (33),€200k,1993,200.0,53,32,47,43
+Germany,Bundesliga,SV 07 Elversberg,1,Frank Lehmann,Goalkeeper,29/04/1989 (37),€100k,1989,100.0,49,37,40,46
+Germany,Bundesliga,SV 07 Elversberg,12,Elias Etringer,Goalkeeper,24/11/2007 (18),-,2007,127.0,48,38,43,44
+Germany,Bundesliga,SV 07 Elversberg,19,Lukas Pinckert,Centre-Back,22/01/2000 (26),€2.50m,2000,2500.0,69,52,47,71
+Germany,Bundesliga,SV 07 Elversberg,26,Luca Sirch,Centre-Back,14/06/1999 (27),€2.20m,1999,2200.0,68,50,53,63
+Germany,Bundesliga,SV 07 Elversberg,31,Maximilian Rohr,Centre-Back,27/06/1995 (31),€800k,1995,800.0,62,50,53,73
+Germany,Bundesliga,SV 07 Elversberg,3,Florian Le Joncour,Centre-Back,03/02/1995 (31),€500k,1995,500.0,59,42,57,58
+Germany,Bundesliga,SV 07 Elversberg,4,Luis Seifert,Centre-Back,26/01/2004 (22),€200k,2004,200.0,52,33,42,47
+Germany,Bundesliga,SV 07 Elversberg,21,Lasse Günther,Left-Back,21/03/2003 (23),€2.50m,2003,2500.0,68,72,60,52
+Germany,Bundesliga,SV 07 Elversberg,2,Nicholas Mickelson,Left-Back,24/07/1999 (27),€1.00m,1999,1000.0,63,62,52,54
+Germany,Bundesliga,SV 07 Elversberg,30,Jan Gyamerah,Right-Back,18/06/1995 (31),€700k,1995,700.0,61,62,52,60
+Germany,Bundesliga,SV 07 Elversberg,8,Lukasz Poreba,Defensive Midfield,13/03/2000 (26),€2.50m,2000,2500.0,69,58,60,76
+Germany,Bundesliga,SV 07 Elversberg,43,Felix Keidel,Defensive Midfield,14/06/2003 (23),€1.20m,2003,1200.0,64,50,64,70
+Germany,Bundesliga,SV 07 Elversberg,6,Amara Condé,Defensive Midfield,06/01/1997 (29),€900k,1997,900.0,62,48,61,60
+Germany,Bundesliga,SV 07 Elversberg,17,Frederik Schmahl,Central Midfield,21/12/2002 (23),€750k,2002,750.0,61,55,65,54
+Germany,Bundesliga,SV 07 Elversberg,40,Francis Onyeka,Attacking Midfield,29/04/2007 (19),€10.00m,2007,10000.0,76,69,79,67
+Germany,Bundesliga,SV 07 Elversberg,10,Noah Darvich,Attacking Midfield,25/09/2006 (19),€4.00m,2006,4000.0,70,66,74,61
+Germany,Bundesliga,SV 07 Elversberg,7,Maurice Krattenmacher,Left Winger,11/08/2005 (21),€3.00m,2005,3000.0,69,73,70,45
+Germany,Bundesliga,SV 07 Elversberg,29,Tom Zimmerschied,Left Winger,22/09/1998 (28),€1.50m,1998,1500.0,66,71,60,53
+Germany,Bundesliga,SV 07 Elversberg,39,Cole Campbell,Right Winger,20/02/2006 (20),€5.00m,2006,5000.0,72,71,71,59
+Germany,Bundesliga,SV 07 Elversberg,25,Lukas Petkov,Right Winger,01/11/2000 (25),€3.00m,2000,3000.0,70,66,68,47
+Germany,Bundesliga,SV 07 Elversberg,15,Raif Adam,Right Winger,07/09/2005 (21),€500k,2005,500.0,57,58,55,45
+Germany,Bundesliga,SV 07 Elversberg,9,Noel Futkeu,Centre-Forward,06/12/2002 (23),€7.50m,2002,7500.0,76,58,71,78
+Germany,Bundesliga,SV 07 Elversberg,42,David Mokwa,Centre-Forward,03/05/2004 (22),€4.00m,2004,4000.0,71,58,66,68
+Germany,Bundesliga,SV 07 Elversberg,16,Luca Pfeiffer,Centre-Forward,20/08/1996 (30),€500k,1996,500.0,59,46,55,61
+Germany,Bundesliga,SV 07 Elversberg,24,Luca Schnellbacher,Centre-Forward,06/05/1994 (32),€500k,1994,500.0,59,51,46,46

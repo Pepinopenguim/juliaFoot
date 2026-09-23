@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,1.Lig,Kayserispor,16,Deniz Dönmezer,Goalkeeper,21/09/2008 (18),€1.00m,2008,1000.0,60,33,52,66
+Türkiye,1.Lig,Kayserispor,35,Gökhan Değirmenci,Goalkeeper,21/03/1989 (37),€50k,1989,50.0,45,38,38,31
+Türkiye,1.Lig,Kayserispor,12,Hasan Kaan Yalçı,Goalkeeper,03/07/2007 (19),-,2007,120.0,47,35,45,51
+Türkiye,1.Lig,Kayserispor,3,Jemal Tabidze,Centre-Back,18/03/1996 (30),€1.00m,1996,1000.0,63,62,55,55
+Türkiye,1.Lig,Kayserispor,4,Semih Güler,Centre-Back,30/11/1994 (31),€800k,1994,800.0,62,43,53,54
+Türkiye,1.Lig,Kayserispor,18,Fethi Özer,Centre-Back,04/10/1996 (29),€200k,1996,200.0,53,38,36,64
+Türkiye,1.Lig,Kayserispor,5,Kayra Cihan,Centre-Back,30/09/2007 (18),€100k,2007,100.0,46,32,39,46
+Türkiye,1.Lig,Kayserispor,23,Abdulsamet Burak,Centre-Back,13/05/1996 (30),-,1996,101.0,49,39,39,48
+Türkiye,1.Lig,Kayserispor,30,Aras Çelik,Centre-Back,22/01/2010 (16),-,2010,44.0,41,33,30,40
+Türkiye,1.Lig,Kayserispor,77,Cenk Şen,Left-Back,02/10/2000 (25),€800k,2000,800.0,61,55,56,52
+Türkiye,1.Lig,Kayserispor,17,Mert Göckan,Left-Back,29/04/2001 (25),€200k,2001,200.0,52,40,44,37
+Türkiye,1.Lig,Kayserispor,14,Muhammed Eren Arıkan,Left-Back,29/01/2005 (21),-,2005,74.0,45,45,41,34
+Türkiye,1.Lig,Kayserispor,20,Joshua Brenet,Right-Back,20/03/1994 (32),€1.00m,1994,1000.0,63,58,60,45
+Türkiye,1.Lig,Kayserispor,7,Murat Uçar,Right-Back,01/08/1991 (35),€125k,1991,125.0,50,51,41,44
+Türkiye,1.Lig,Kayserispor,8,Sinan Kurt,Defensive Midfield,02/03/1995 (31),€450k,1995,450.0,58,56,58,62
+Türkiye,1.Lig,Kayserispor,88,Marco Dulca,Defensive Midfield,11/05/1999 (27),€400k,1999,400.0,57,37,56,49
+Türkiye,1.Lig,Kayserispor,61,Görkem Sağlam,Central Midfield,11/04/1998 (28),€800k,1998,800.0,61,55,61,51
+Türkiye,1.Lig,Kayserispor,6,Murat Cem Akpınar,Central Midfield,24/01/1999 (27),€550k,1999,550.0,59,49,67,55
+Türkiye,1.Lig,Kayserispor,11,Ensar Kemaloğlu,Central Midfield,05/10/1998 (27),€200k,1998,200.0,53,51,53,45
+Türkiye,1.Lig,Kayserispor,-,Yiğit Emre Çeltik,Central Midfield,07/04/2003 (23),€50k,2003,50.0,44,40,44,19
+Türkiye,1.Lig,Kayserispor,-,João Mendes,Attacking Midfield,21/10/1994 (31),€1.00m,1994,1000.0,63,57,70,46
+Türkiye,1.Lig,Kayserispor,28,Mamadi Camará,Attacking Midfield,31/12/2003 (22),€200k,2003,200.0,52,50,55,40
+Türkiye,1.Lig,Kayserispor,19,Malik Hayvali,Attacking Midfield,10/06/2005 (21),-,2005,53.0,43,32,49,30
+Türkiye,1.Lig,Kayserispor,-,Burak Erkan,Left Winger,01/01/2007 (19),-,2007,95.0,46,52,53,36
+Türkiye,1.Lig,Kayserispor,38,Ataol Taylan Karapınar,Left Winger,09/07/2008 (18),-,2008,87.0,45,48,48,37
+Türkiye,1.Lig,Kayserispor,22,Denis Radu,Right Winger,25/03/2003 (23),€800k,2003,800.0,61,69,44,50
+Türkiye,1.Lig,Kayserispor,10,Benhur Keser,Right Winger,29/10/1996 (29),€700k,1996,700.0,61,61,50,39
+Türkiye,1.Lig,Kayserispor,71,Oğulcan Çağlayan,Right Winger,22/03/1996 (30),€600k,1996,600.0,60,67,43,50
+Türkiye,1.Lig,Kayserispor,27,Daniel Moreno,Right Winger,17/01/1995 (31),€400k,1995,400.0,57,69,58,44
+Türkiye,1.Lig,Kayserispor,97,Taulant Seferi,Centre-Forward,15/11/1996 (29),€1.40m,1996,1400.0,65,44,56,70
+Türkiye,1.Lig,Kayserispor,9,Florent Hasani,Centre-Forward,30/03/1997 (29),€900k,1997,900.0,62,53,57,58
+Türkiye,1.Lig,Kayserispor,99,Talha Sarıarslan,Centre-Forward,18/01/2004 (22),€500k,2004,500.0,57,57,57,55

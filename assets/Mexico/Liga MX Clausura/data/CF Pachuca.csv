@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Clausura,CF Pachuca,25,Carlos Moreno,Goalkeeper,29/01/1998 (28),€3.50m,1998,3500.0,71,55,58,60
+Mexico,Liga MX Clausura,CF Pachuca,31,José Eulogio,Goalkeeper,11/02/2004 (22),€200k,2004,200.0,52,33,36,51
+Mexico,Liga MX Clausura,CF Pachuca,2,Sergio Barreto,Centre-Back,24/04/1999 (27),€3.00m,1999,3000.0,70,52,68,83
+Mexico,Liga MX Clausura,CF Pachuca,4,Eduardo Bauermann,Centre-Back,13/02/1996 (30),€1.50m,1996,1500.0,66,57,52,72
+Mexico,Liga MX Clausura,CF Pachuca,13,Jorge Berlanga,Centre-Back,18/07/2003 (23),€1.50m,2003,1500.0,65,50,58,60
+Mexico,Liga MX Clausura,CF Pachuca,32,Pedro Budib,Centre-Back,07/04/2004 (22),€100k,2004,100.0,47,37,37,47
+Mexico,Liga MX Clausura,CF Pachuca,15,Francisco Venegas,Left-Back,16/07/1998 (28),€1.50m,1998,1500.0,66,59,59,62
+Mexico,Liga MX Clausura,CF Pachuca,6,Mauricio Isaís,Left-Back,09/04/2001 (25),€1.20m,2001,1200.0,64,60,64,58
+Mexico,Liga MX Clausura,CF Pachuca,14,Carlos Sánchez,Right-Back,13/04/2002 (24),€3.00m,2002,3000.0,70,61,52,55
+Mexico,Liga MX Clausura,CF Pachuca,12,Sebastián Santos,Right-Back,21/01/2003 (23),€1.50m,2003,1500.0,65,63,55,51
+Mexico,Liga MX Clausura,CF Pachuca,16,Christian Rivera,Defensive Midfield,14/01/1996 (30),€1.50m,1996,1500.0,66,48,65,61
+Mexico,Liga MX Clausura,CF Pachuca,30,Lenin Rodríguez,Defensive Midfield,31/01/2004 (22),-,2004,102.0,48,42,48,44
+Mexico,Liga MX Clausura,CF Pachuca,26,Alán Bautista,Attacking Midfield,11/06/2002 (24),€3.50m,2002,3500.0,71,64,69,60
+Mexico,Liga MX Clausura,CF Pachuca,28,Andrés Arroyo,Attacking Midfield,20/01/2002 (24),€1.20m,2002,1200.0,64,52,62,55
+Mexico,Liga MX Clausura,CF Pachuca,7,Rodolfo Pizarro,Attacking Midfield,15/02/1994 (32),€800k,1994,800.0,62,47,64,40
+Mexico,Liga MX Clausura,CF Pachuca,11,Oussama Idrissi,Left Winger,26/02/1996 (30),€6.00m,1996,6000.0,75,70,85,58
+Mexico,Liga MX Clausura,CF Pachuca,29,Kenedy,Left Winger,08/02/1996 (30),€700k,1996,700.0,61,59,56,33
+Mexico,Liga MX Clausura,CF Pachuca,8,Alexéi Domínguez,Right Winger,03/01/2005 (21),€6.00m,2005,6000.0,74,77,73,56
+Mexico,Liga MX Clausura,CF Pachuca,21,Nicolás Vallejo,Right Winger,03/01/2004 (22),€1.50m,2004,1500.0,65,68,50,57
+Mexico,Liga MX Clausura,CF Pachuca,9,Adrián Alcaraz,Centre-Forward,28/09/1999 (26),€1.00m,1999,1000.0,63,42,68,70
+Mexico,Liga MX Clausura,CF Pachuca,19,Illian Hernández,Centre-Forward,12/04/2000 (26),€550k,2000,550.0,59,45,58,60
+Mexico,Liga MX Clausura,CF Pachuca,23,Salomón Rondón,Centre-Forward,16/09/1989 (37),€350k,1989,350.0,57,46,57,60

@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,Bologna FC 1909,25,Massimo Pessina,Goalkeeper,25/12/2007 (18),€4.50m,2007,4500.0,71,44,61,83
+Italy,Serie A,Bologna FC 1909,1,Lukasz Skorupski,Goalkeeper,05/05/1991 (35),€2.00m,1991,2000.0,68,53,52,72
+Italy,Serie A,Bologna FC 1909,72,Ukko Happonen,Goalkeeper,13/03/2007 (19),€50k,2007,50.0,42,27,32,44
+Italy,Serie A,Bologna FC 1909,3,Arthur Theate,Centre-Back,25/05/2000 (26),€15.00m,2000,15000.0,81,63,63,75
+Italy,Serie A,Bologna FC 1909,14,Torbjørn Heggem,Centre-Back,12/01/1999 (27),€15.00m,1999,15000.0,81,63,68,89
+Italy,Serie A,Bologna FC 1909,41,Martin Vitík,Centre-Back,21/01/2003 (23),€13.00m,2003,13000.0,80,69,71,76
+Italy,Serie A,Bologna FC 1909,5,Eivind Helland,Centre-Back,25/04/2005 (21),€8.00m,2005,8000.0,76,52,56,81
+Italy,Serie A,Bologna FC 1909,16,Nicolò Casale,Centre-Back,14/02/1998 (28),€3.80m,1998,3800.0,72,41,57,72
+Italy,Serie A,Bologna FC 1909,33,Juan Miranda,Left-Back,19/01/2000 (26),€15.00m,2000,15000.0,81,75,83,63
+Italy,Serie A,Bologna FC 1909,23,Rahim Alhassane,Left-Back,01/01/2002 (24),€3.50m,2002,3500.0,71,81,64,59
+Italy,Serie A,Bologna FC 1909,2,Emil Holm,Right-Back,13/05/2000 (26),€10.00m,2000,10000.0,78,66,66,63
+Italy,Serie A,Bologna FC 1909,20,Nadir Zortea,Right-Back,19/06/1999 (27),€7.00m,1999,7000.0,76,74,62,74
+Italy,Serie A,Bologna FC 1909,29,Lorenzo De Silvestri,Right-Back,23/05/1988 (38),€600k,1988,600.0,61,55,60,55
+Italy,Serie A,Bologna FC 1909,6,Nikola Moro,Defensive Midfield,12/03/1998 (28),€7.00m,1998,7000.0,76,68,77,66
+Italy,Serie A,Bologna FC 1909,17,Oussama El Azzouzi,Defensive Midfield,29/05/2001 (25),€1.80m,2001,1800.0,67,57,54,73
+Italy,Serie A,Bologna FC 1909,19,Lewis Ferguson,Central Midfield,24/08/1999 (27),€14.00m,1999,14000.0,81,63,82,77
+Italy,Serie A,Bologna FC 1909,8,Mikel Amondarain,Central Midfield,06/01/2005 (21),€8.50m,2005,8500.0,76,72,80,63
+Italy,Serie A,Bologna FC 1909,4,Tommaso Pobega,Central Midfield,15/07/1999 (27),€8.00m,1999,8000.0,77,68,81,69
+Italy,Serie A,Bologna FC 1909,18,Marco Libra,Central Midfield,21/03/2008 (18),€1.50m,2008,1500.0,63,55,69,56
+Italy,Serie A,Bologna FC 1909,21,Jens Odgaard,Attacking Midfield,31/03/1999 (27),€12.00m,1999,12000.0,80,68,74,64
+Italy,Serie A,Bologna FC 1909,28,Nicolò Cambiaghi,Left Winger,28/12/2000 (25),€14.00m,2000,14000.0,81,77,73,72
+Italy,Serie A,Bologna FC 1909,11,Samuel Mbangula,Left Winger,16/01/2004 (22),€8.00m,2004,8000.0,76,79,70,70
+Italy,Serie A,Bologna FC 1909,7,Riccardo Orsolini,Right Winger,24/01/1997 (29),€15.00m,1997,15000.0,82,76,78,57
+Italy,Serie A,Bologna FC 1909,10,Federico Bernardeschi,Right Winger,16/02/1994 (32),€3.50m,1994,3500.0,72,71,77,61
+Italy,Serie A,Bologna FC 1909,91,Roberto Piccoli,Centre-Forward,27/01/2001 (25),€16.00m,2001,16000.0,82,63,65,83
+Italy,Serie A,Bologna FC 1909,9,Artem Dovbyk,Centre-Forward,21/06/1997 (29),€15.00m,1997,15000.0,82,64,72,77
+Italy,Serie A,Bologna FC 1909,22,Jay Enem,Centre-Forward,11/03/2003 (23),€6.00m,2003,6000.0,74,61,75,74

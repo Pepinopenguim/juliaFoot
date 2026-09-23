@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,Västerås SK,34,Elis Jäger,Goalkeeper,23/08/2005 (21),€550k,2005,550.0,58,33,38,60
+Sweden,Allsvenskan,Västerås SK,1,Anton Fagerström,Goalkeeper,06/12/1991 (34),€125k,1991,125.0,50,36,50,37
+Sweden,Allsvenskan,Västerås SK,25,André Bernardini,Goalkeeper,21/02/1996 (30),€100k,1996,100.0,48,41,41,43
+Sweden,Allsvenskan,Västerås SK,18,Frédéric Nsabiyumva,Centre-Back,26/04/1995 (31),€750k,1995,750.0,61,45,59,59
+Sweden,Allsvenskan,Västerås SK,4,Philip Bonde,Centre-Back,08/12/2003 (22),€500k,2003,500.0,58,42,38,51
+Sweden,Allsvenskan,Västerås SK,2,Herman Magnusson,Centre-Back,21/02/1998 (28),€400k,1998,400.0,57,50,51,63
+Sweden,Allsvenskan,Västerås SK,23,Peter Amoran,Centre-Back,22/05/2004 (22),€300k,2004,300.0,54,44,48,55
+Sweden,Allsvenskan,Västerås SK,24,Jack Tagesson,Centre-Back,01/01/2005 (21),€250k,2005,250.0,53,43,49,54
+Sweden,Allsvenskan,Västerås SK,28,Madiou Keita,Centre-Back,29/08/2004 (22),€250k,2004,250.0,53,51,41,47
+Sweden,Allsvenskan,Västerås SK,21,Victor Wernersson,Centre-Back,06/07/1995 (31),€225k,1995,225.0,54,33,47,51
+Sweden,Allsvenskan,Västerås SK,3,Marcus Baggesen,Left-Back,17/07/2003 (23),€400k,2003,400.0,56,54,50,50
+Sweden,Allsvenskan,Västerås SK,15,Jonathan Karlsson,Right-Back,27/11/2003 (22),€275k,2003,275.0,54,52,42,41
+Sweden,Allsvenskan,Västerås SK,32,Musab Abdi Mohamud,Midfielder,04/05/2006 (20),-,2006,76.0,45,48,53,40
+Sweden,Allsvenskan,Västerås SK,5,Karl Gunnarsson,Central Midfield,01/10/2005 (20),€900k,2005,900.0,61,60,59,57
+Sweden,Allsvenskan,Västerås SK,8,Mamadou Ousmane Diagne,Central Midfield,14/09/2003 (23),€700k,2003,700.0,60,54,55,48
+Sweden,Allsvenskan,Västerås SK,14,Ismet Lushaku,Central Midfield,22/09/2000 (26),€700k,2000,700.0,60,46,61,48
+Sweden,Allsvenskan,Västerås SK,10,Jonathan Ring,Central Midfield,05/12/1991 (34),€250k,1991,250.0,55,54,54,52
+Sweden,Allsvenskan,Västerås SK,30,Mattias Hellisdal,Central Midfield,21/01/2006 (20),€250k,2006,250.0,52,50,52,44
+Sweden,Allsvenskan,Västerås SK,36,Levi Hansas,Central Midfield,26/01/2010 (16),-,2010,47.0,41,34,32,41
+Sweden,Allsvenskan,Västerås SK,17,Axel Sountonoma Taonsa,Attacking Midfield,07/02/2004 (22),€650k,2004,650.0,59,48,59,48
+Sweden,Allsvenskan,Västerås SK,19,Jens Magnusson,Attacking Midfield,06/12/2004 (21),€150k,2004,150.0,50,42,52,29
+Sweden,Allsvenskan,Västerås SK,7,Abdelrahman Boudah,Left Winger,13/08/1999 (27),€650k,1999,650.0,60,59,54,54
+Sweden,Allsvenskan,Västerås SK,11,Simon Gefvert,Right Winger,28/03/1997 (29),€800k,1997,800.0,62,66,62,43
+Sweden,Allsvenskan,Västerås SK,20,Melvin Ljungqvist,Right Winger,16/11/2007 (18),€50k,2007,50.0,42,44,43,30
+Sweden,Allsvenskan,Västerås SK,16,Bonaventure Lendambi,Centre-Forward,14/11/2005 (20),€175k,2005,175.0,50,38,40,45
+Sweden,Allsvenskan,Västerås SK,27,Moussa Diallo,Centre-Forward,27/03/2007 (19),€150k,2007,150.0,49,40,50,47
+Sweden,Allsvenskan,Västerås SK,9,Casper Risbjerg,Centre-Forward,04/04/2007 (19),€100k,2007,100.0,46,41,42,51

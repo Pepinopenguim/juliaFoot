@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish Premiership,Aberdeen FC,27,Marius Müller,Goalkeeper,12/07/1993 (33),€700k,1993,700.0,61,46,44,47
+Scotland,Scottish Premiership,Aberdeen FC,30,Daniel Klein,Goalkeeper,13/03/2001 (25),€150k,2001,150.0,50,36,36,39
+Scotland,Scottish Premiership,Aberdeen FC,13,Nick Suman,Goalkeeper,28/02/2000 (26),-,2000,121.0,49,36,40,46
+Scotland,Scottish Premiership,Aberdeen FC,22,Jack Milne,Centre-Back,10/02/2003 (23),€1.50m,2003,1500.0,65,48,60,64
+Scotland,Scottish Premiership,Aberdeen FC,4,Kristers Tobers,Centre-Back,13/12/2000 (25),€800k,2000,800.0,61,45,38,62
+Scotland,Scottish Premiership,Aberdeen FC,5,Mats Knoester,Centre-Back,19/11/1998 (27),€600k,1998,600.0,60,38,43,62
+Scotland,Scottish Premiership,Aberdeen FC,21,Gavin Molloy,Centre-Back,19/10/2001 (24),€600k,2001,600.0,59,41,49,64
+Scotland,Scottish Premiership,Aberdeen FC,23,Lewis Mayo,Centre-Back,19/03/2000 (26),€600k,2000,600.0,59,42,38,69
+Scotland,Scottish Premiership,Aberdeen FC,26,Dan Happe,Centre-Back,28/09/1998 (27),€300k,1998,300.0,55,44,38,54
+Scotland,Scottish Premiership,Aberdeen FC,3,Mitchel Frame,Left-Back,25/01/2006 (20),€300k,2006,300.0,53,52,51,43
+Scotland,Scottish Premiership,Aberdeen FC,24,Nesta Guinness-Walker,Left-Back,14/09/1999 (27),€300k,1999,300.0,55,61,43,51
+Scotland,Scottish Premiership,Aberdeen FC,77,Emmanuel Gyamfi,Left-Back,23/07/2004 (22),€200k,2004,200.0,52,39,49,39
+Scotland,Scottish Premiership,Aberdeen FC,28,Chris Cadden,Right-Back,19/09/1996 (30),€500k,1996,500.0,59,56,47,44
+Scotland,Scottish Premiership,Aberdeen FC,2,Nicky Devlin,Right-Back,17/10/1993 (32),€200k,1993,200.0,53,48,38,47
+Scotland,Scottish Premiership,Aberdeen FC,10,Alexander Briedl,Defensive Midfield,21/04/2002 (24),€700k,2002,700.0,60,52,56,54
+Scotland,Scottish Premiership,Aberdeen FC,18,Ante Palaversa,Defensive Midfield,06/04/2000 (26),€550k,2000,550.0,59,51,56,59
+Scotland,Scottish Premiership,Aberdeen FC,32,Afeez Aremu,Defensive Midfield,03/10/1999 (26),€500k,1999,500.0,58,45,45,71
+Scotland,Scottish Premiership,Aberdeen FC,25,Connor Ronan,Central Midfield,06/03/1998 (28),€1.20m,1998,1200.0,64,49,65,57
+Scotland,Scottish Premiership,Aberdeen FC,8,Brad Lyons,Central Midfield,26/05/1997 (29),€350k,1997,350.0,56,48,57,48
+Scotland,Scottish Premiership,Aberdeen FC,17,Stuart Armstrong,Central Midfield,30/03/1992 (34),€200k,1992,200.0,53,42,57,52
+Scotland,Scottish Premiership,Aberdeen FC,40,Findlay Marshall,Central Midfield,17/04/2006 (20),€200k,2006,200.0,51,41,57,40
+Scotland,Scottish Premiership,Aberdeen FC,11,Lewis Smith,Right Midfield,16/03/2000 (26),€500k,2000,500.0,58,59,53,48
+Scotland,Scottish Premiership,Aberdeen FC,7,Tony Yogane,Left Winger,24/09/2005 (20),€200k,2005,200.0,51,56,52,44
+Scotland,Scottish Premiership,Aberdeen FC,14,Hicham Mahou,Right Winger,02/07/1999 (27),€1.00m,1999,1000.0,63,55,56,49
+Scotland,Scottish Premiership,Aberdeen FC,15,Kevin Nisbet,Centre-Forward,08/03/1997 (29),€1.20m,1997,1200.0,64,47,66,64
+Scotland,Scottish Premiership,Aberdeen FC,9,Ayoub Mouloua,Centre-Forward,30/09/2002 (23),€750k,2002,750.0,61,52,54,64
+Scotland,Scottish Premiership,Aberdeen FC,20,Toyosi Olusanya,Centre-Forward,14/10/1997 (28),€500k,1997,500.0,59,51,50,60
+Scotland,Scottish Premiership,Aberdeen FC,31,Mitchy Ntelo,Centre-Forward,04/05/2001 (25),€300k,2001,300.0,55,44,43,56

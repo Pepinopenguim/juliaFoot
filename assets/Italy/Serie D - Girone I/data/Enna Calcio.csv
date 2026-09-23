@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone I,Enna Calcio,-,Giorgio Caputo,Goalkeeper,28/08/2005 (21),-,2005,61.0,44,31,37,45
+Italy,Serie D - Girone I,Enna Calcio,-,Mario Sciarrino,Goalkeeper,07/08/2006 (20),-,2006,87.0,46,33,51,41
+Italy,Serie D - Girone I,Enna Calcio,-,Andrea Cucinotta,Goalkeeper,27/07/2005 (21),-,2005,91.0,46,29,41,44
+Italy,Serie D - Girone I,Enna Calcio,-,Salvatore Polifrone,Defender,01/01/2009 (17),-,2009,99.0,46,31,40,46
+Italy,Serie D - Girone I,Enna Calcio,-,Niccolò Gabrieli,Centre-Back,07/02/2002 (24),€50k,2002,50.0,44,32,37,29
+Italy,Serie D - Girone I,Enna Calcio,-,Alessio Mazzone,Centre-Back,24/02/2005 (21),-,2005,122.0,48,29,45,52
+Italy,Serie D - Girone I,Enna Calcio,-,Samuele Berto,Centre-Back,23/06/2006 (20),-,2006,60.0,44,36,29,41
+Italy,Serie D - Girone I,Enna Calcio,-,Davide Caggianello,Centre-Back,30/04/2007 (19),-,2007,84.0,45,36,35,43
+Italy,Serie D - Girone I,Enna Calcio,23,Lemuel Ntalu,Centre-Back,22/11/2001 (24),-,2001,56.0,45,33,29,42
+Italy,Serie D - Girone I,Enna Calcio,-,Alessio Pedicone,Left-Back,25/09/2002 (23),€75k,2002,75.0,46,44,43,33
+Italy,Serie D - Girone I,Enna Calcio,-,Leonardo Basso,Left-Back,28/10/2007 (18),€10k,2007,10.0,33,37,25,16
+Italy,Serie D - Girone I,Enna Calcio,-,Alessandro Mannino,Midfielder,26/08/2006 (20),€10k,2006,10.0,34,29,37,32
+Italy,Serie D - Girone I,Enna Calcio,-,Simone Licata,Midfielder,01/01/2009 (17),-,2009,102.0,46,44,46,48
+Italy,Serie D - Girone I,Enna Calcio,-,Gabriele Marte,Midfielder,01/01/2007 (19),-,2007,104.0,46,32,48,40
+Italy,Serie D - Girone I,Enna Calcio,-,Alessandro Lucenti,Midfielder,01/01/2008 (18),-,2008,50.0,42,43,35,32
+Italy,Serie D - Girone I,Enna Calcio,-,Gabriel Rossitto,Central Midfield,14/06/2003 (23),€50k,2003,50.0,44,46,35,31
+Italy,Serie D - Girone I,Enna Calcio,-,Angelo Curcio,Central Midfield,03/07/2007 (19),-,2007,88.0,45,38,48,37
+Italy,Serie D - Girone I,Enna Calcio,4,Agustin Risso,Central Midfield,12/04/2002 (24),-,2002,78.0,46,38,47,42
+Italy,Serie D - Girone I,Enna Calcio,-,Guglielmo Floridia,Attacking Midfield,02/12/2004 (21),€10k,2004,10.0,34,33,37,29
+Italy,Serie D - Girone I,Enna Calcio,-,Gennaro Casacchia,Left Winger,05/10/2006 (19),-,2006,51.0,43,45,45,40
+Italy,Serie D - Girone I,Enna Calcio,-,Tommaso Di Dio,Left Winger,01/01/2009 (17),-,2009,50.0,42,46,39,32
+Italy,Serie D - Girone I,Enna Calcio,-,Jordan Amore,Right Winger,14/02/2003 (23),€25k,2003,25.0,40,31,37,32
+Italy,Serie D - Girone I,Enna Calcio,-,Alessio Scozzari,Right Winger,14/05/2004 (22),-,2004,107.0,48,51,44,32
+Italy,Serie D - Girone I,Enna Calcio,-,Riccardo Tamiozzo,Centre-Forward,04/08/2005 (21),-,2005,96.0,47,38,40,53
+Italy,Serie D - Girone I,Enna Calcio,-,Christian Sturniolo,Centre-Forward,31/12/2007 (18),-,2007,116.0,47,40,43,51
+Italy,Serie D - Girone I,Enna Calcio,-,Alessandro Salvi,Striker,08/07/2009 (17),-,2009,99.0,46,35,46,48
+Italy,Serie D - Girone I,Enna Calcio,-,Francesco Canfora,Striker,08/01/2009 (17),-,2009,109.0,46,39,36,41
+Italy,Serie D - Girone I,Enna Calcio,-,Mahammadou Sow,Striker,01/01/1998 (28),-,1998,94.0,48,40,42,50
+Italy,Serie D - Girone I,Enna Calcio,-,Ivan Yakam,Striker,(-),-,False,79.0,48,50,52,43

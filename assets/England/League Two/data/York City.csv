@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,York City,31,George Sykes-Kenworthy,Goalkeeper,01/10/1999 (26),-,1999,124.0,50,27,34,42
+England,League Two,York City,1,Alfie McNally,Goalkeeper,22/12/2004 (21),-,2004,74.0,46,38,35,43
+England,League Two,York City,4,Zech Medley,Centre-Back,09/07/2000 (26),€325k,2000,325.0,55,46,34,55
+England,League Two,York City,33,Charlie McArthur,Centre-Back,12/05/2005 (21),€100k,2005,100.0,47,42,28,52
+England,League Two,York City,5,Zak Johnson,Centre-Back,30/07/2004 (22),€75k,2004,75.0,46,28,31,40
+England,League Two,York City,3,Mark Kitching,Centre-Back,04/09/1995 (31),-,1995,63.0,46,37,39,50
+England,League Two,York City,6,Ashley Palmer,Centre-Back,09/11/1992 (33),-,1992,128.0,50,41,39,60
+England,League Two,York City,24,Morgan Williams,Centre-Back,30/08/1999 (27),-,1999,110.0,49,34,31,59
+England,League Two,York City,2,Ryan Fallowfield,Centre-Back,03/01/1996 (30),-,1996,124.0,50,33,40,44
+England,League Two,York City,32,Jack Hunt,Right-Back,06/12/1990 (35),€50k,1990,50.0,45,48,43,43
+England,League Two,York City,23,Joe Felix,Right-Back,29/09/1999 (26),-,1999,126.0,50,47,44,42
+England,League Two,York City,16,Arthur Read,Defensive Midfield,03/11/1999 (26),€350k,1999,350.0,56,39,53,60
+England,League Two,York City,26,Ethan Stiver,Midfielder,12/01/2008 (18),-,2008,69.0,43,32,42,40
+England,League Two,York City,8,Alex Hunt,Central Midfield,29/05/2000 (26),-,2000,102.0,48,33,55,43
+England,League Two,York City,21,Hiram Boateng,Central Midfield,08/01/1996 (30),-,1996,100.0,48,38,42,38
+England,League Two,York City,28,Ollie Banks,Central Midfield,21/09/1992 (34),-,1992,52.0,45,29,45,45
+England,League Two,York City,15,Jeff King,Right Midfield,19/12/1995 (30),-,1995,129.0,50,52,41,39
+England,League Two,York City,12,Harry Boyes,Left Midfield,02/11/2001 (24),-,2001,78.0,46,43,48,43
+England,League Two,York City,17,Craig Hewitt,Left Midfield,28/09/2003 (22),-,2003,54.0,44,30,38,41
+England,League Two,York City,7,Joe Grey,Attacking Midfield,04/05/2003 (23),-,2003,89.0,47,51,50,35
+England,League Two,York City,30,Alex Newby,Attacking Midfield,21/11/1995 (30),-,1995,53.0,45,40,43,38
+England,League Two,York City,11,Frankie Maguire,Attacking Midfield,29/07/2003 (23),-,2003,67.0,45,41,45,50
+England,League Two,York City,20,Dipo Akinyemi,Centre-Forward,10/06/1997 (29),€175k,1997,175.0,52,42,53,50
+England,League Two,York City,18,Jovan Malcolm,Centre-Forward,10/12/2002 (23),€100k,2002,100.0,48,49,41,55
+England,League Two,York City,9,Josh Stones,Centre-Forward,12/11/2003 (22),-,2003,70.0,46,46,47,45
+England,League Two,York City,10,Ollie Pearce,Centre-Forward,08/08/1995 (31),-,1995,92.0,48,37,44,45
+England,League Two,York City,25,Ben Farrar,Centre-Forward,29/08/2008 (18),-,2008,87.0,45,44,38,43

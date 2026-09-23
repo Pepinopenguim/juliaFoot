@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bulgaria,Vtora Liga,Montana,30,Vasil Simeonov,Goalkeeper,04/02/1998 (28),€300k,1998,300.0,55,36,44,48
+Bulgaria,Vtora Liga,Montana,12,Yuliyan Veskov,Goalkeeper,06/07/2000 (26),€50k,2000,50.0,44,34,42,43
+Bulgaria,Vtora Liga,Montana,1,Nikola Krastev,Goalkeeper,18/12/2005 (20),-,2005,100.0,47,32,39,41
+Bulgaria,Vtora Liga,Montana,5,Dimitar Avramov,Centre-Back,30/05/2000 (26),€200k,2000,200.0,52,36,48,55
+Bulgaria,Vtora Liga,Montana,4,Dejan Kuzmanovic,Centre-Back,18/02/2004 (22),€50k,2004,50.0,43,29,39,48
+Bulgaria,Vtora Liga,Montana,18,Mario Balakov,Centre-Back,09/07/2002 (24),€25k,2002,25.0,40,31,32,38
+Bulgaria,Vtora Liga,Montana,-,Dzhan Hasan,Left-Back,04/05/2002 (24),€100k,2002,100.0,48,39,43,41
+Bulgaria,Vtora Liga,Montana,13,Gustavo Silveira,Left-Back,15/03/2006 (20),€10k,2006,10.0,34,34,38,33
+Bulgaria,Vtora Liga,Montana,27,Matthew Kingsley,Right-Back,26/11/2006 (19),€25k,2006,25.0,39,40,32,33
+Bulgaria,Vtora Liga,Montana,6,Kristiyan Valkov,Defensive Midfield,16/03/2004 (22),€75k,2004,75.0,46,38,39,47
+Bulgaria,Vtora Liga,Montana,24,Boril Grigorov,Defensive Midfield,10/12/2008 (17),€25k,2008,25.0,38,36,39,32
+Bulgaria,Vtora Liga,Montana,20,Georgi Karakashev,Central Midfield,08/02/1999 (27),€200k,1999,200.0,52,47,63,52
+Bulgaria,Vtora Liga,Montana,8,Petar Atanasov,Central Midfield,20/06/2005 (21),€50k,2005,50.0,43,40,52,42
+Bulgaria,Vtora Liga,Montana,23,Hasan Strandzhev,Central Midfield,30/07/2007 (19),€25k,2007,25.0,38,34,38,28
+Bulgaria,Vtora Liga,Montana,10,Stefan Kаmenov,Attacking Midfield,05/12/2001 (24),€150k,2001,150.0,50,35,58,39
+Bulgaria,Vtora Liga,Montana,-,Ivelin Georgiev,Attacking Midfield,16/11/2006 (19),€75k,2006,75.0,45,49,46,41
+Bulgaria,Vtora Liga,Montana,3,Hristo Ivanov,Attacking Midfield,05/12/2000 (25),€25k,2000,25.0,40,32,38,35
+Bulgaria,Vtora Liga,Montana,25,Velislav Vasilev,Right Winger,27/03/2001 (25),€200k,2001,200.0,52,48,57,32
+Bulgaria,Vtora Liga,Montana,7,Martin Milushev,Right Winger,30/03/2002 (24),€100k,2002,100.0,48,56,39,43
+Bulgaria,Vtora Liga,Montana,22,Ibrahim Muhammad,Right Winger,03/02/2004 (22),€10k,2004,10.0,34,33,36,21
+Bulgaria,Vtora Liga,Montana,26,Radoslav Slavchev,Right Winger,27/08/2007 (19),€10k,2007,10.0,33,27,38,24
+Bulgaria,Vtora Liga,Montana,19,Vladislav Tsekov,Centre-Forward,03/02/2000 (26),€150k,2000,150.0,51,40,50,50
+Bulgaria,Vtora Liga,Montana,11,Olcay Aliev,Centre-Forward,29/07/1999 (27),€25k,1999,25.0,40,33,38,31
+Bulgaria,Vtora Liga,Montana,17,Petar Todorov,Striker,24/05/2009 (17),-,2009,49.0,41,38,43,37

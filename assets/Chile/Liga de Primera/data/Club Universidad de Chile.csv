@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,Club Universidad de Chile,25,Gabriel Castellón,Goalkeeper,08/09/1993 (33),€500k,1993,500.0,59,47,52,56
+Chile,Liga de Primera,Club Universidad de Chile,1,Cristopher Toselli,Goalkeeper,15/06/1988 (38),€50k,1988,50.0,45,29,35,47
+Chile,Liga de Primera,Club Universidad de Chile,3,Igor Lichnovsky,Centre-Back,07/03/1994 (32),€800k,1994,800.0,62,57,45,52
+Chile,Liga de Primera,Club Universidad de Chile,5,Nicolás Ramírez,Centre-Back,01/05/1997 (29),€800k,1997,800.0,62,49,54,61
+Chile,Liga de Primera,Club Universidad de Chile,31,Bianneider Tamayo,Centre-Back,13/01/2005 (21),€375k,2005,375.0,55,47,49,50
+Chile,Liga de Primera,Club Universidad de Chile,22,Matías Zaldivia,Centre-Back,22/01/1991 (35),€350k,1991,350.0,57,37,45,63
+Chile,Liga de Primera,Club Universidad de Chile,14,Marcelo Morales,Left-Back,06/06/2003 (23),€1.50m,2003,1500.0,65,67,54,61
+Chile,Liga de Primera,Club Universidad de Chile,4,Diego Vargas,Left-Back,31/08/2006 (20),€200k,2006,200.0,51,38,44,42
+Chile,Liga de Primera,Club Universidad de Chile,17,Fabián Hormazábal,Right-Back,26/04/1996 (30),€1.80m,1996,1800.0,67,63,55,48
+Chile,Liga de Primera,Club Universidad de Chile,6,Nicolás Fernández,Right-Back,03/08/1999 (27),€400k,1999,400.0,57,63,60,57
+Chile,Liga de Primera,Club Universidad de Chile,29,Lucas Barrera,Defensive Midfield,21/04/2006 (20),€400k,2006,400.0,55,48,55,54
+Chile,Liga de Primera,Club Universidad de Chile,21,Marcelo Díaz,Defensive Midfield,30/12/1986 (39),€25k,1986,25.0,41,28,41,49
+Chile,Liga de Primera,Club Universidad de Chile,8,Israel Poblete,Central Midfield,22/06/1995 (31),€750k,1995,750.0,61,54,54,48
+Chile,Liga de Primera,Club Universidad de Chile,15,Tobías Reinhart,Central Midfield,21/05/2000 (26),€700k,2000,700.0,60,52,62,53
+Chile,Liga de Primera,Club Universidad de Chile,20,Charles Aránguiz,Central Midfield,17/04/1989 (37),€300k,1989,300.0,56,47,51,50
+Chile,Liga de Primera,Club Universidad de Chile,19,Javier Altamirano,Attacking Midfield,21/08/1999 (27),€2.00m,1999,2000.0,67,53,57,51
+Chile,Liga de Primera,Club Universidad de Chile,28,Agustín Arce,Attacking Midfield,24/01/2005 (21),€1.00m,2005,1000.0,62,49,65,48
+Chile,Liga de Primera,Club Universidad de Chile,23,Ignacio Vásquez,Left Winger,22/05/2006 (20),€700k,2006,700.0,59,75,57,46
+Chile,Liga de Primera,Club Universidad de Chile,7,Maximiliano Guerrero,Right Winger,15/01/2000 (26),€1.00m,2000,1000.0,63,60,58,53
+Chile,Liga de Primera,Club Universidad de Chile,32,Gonzalo Reyna,Right Winger,23/07/2006 (20),€100k,2006,100.0,47,55,47,41
+Chile,Liga de Primera,Club Universidad de Chile,18,Juan Martín Lucero,Centre-Forward,10/10/1991 (34),€500k,1991,500.0,59,52,53,50
+Chile,Liga de Primera,Club Universidad de Chile,9,Octavio Rivero,Centre-Forward,24/01/1992 (34),€350k,1992,350.0,57,41,52,52
+Chile,Liga de Primera,Club Universidad de Chile,11,Eduardo Vargas,Centre-Forward,20/11/1989 (36),€175k,1989,175.0,53,45,44,52

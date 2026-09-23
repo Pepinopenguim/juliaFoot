@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,3. Liga,SV Meppen,44,Julius Pünt,Goalkeeper,01/04/2004 (22),€175k,2004,175.0,51,43,44,47
+Germany,3. Liga,SV Meppen,1,Noah Oberbeck,Goalkeeper,09/12/2002 (23),€50k,2002,50.0,44,33,40,45
+Germany,3. Liga,SV Meppen,30,Timo Schmitz,Goalkeeper,04/01/2007 (19),-,2007,126.0,48,33,39,40
+Germany,3. Liga,SV Meppen,5,Jonas Fedl,Centre-Back,05/02/1999 (27),€150k,1999,150.0,51,37,46,56
+Germany,3. Liga,SV Meppen,19,Luis Sprekelmeyer,Centre-Back,15/04/2002 (24),€150k,2002,150.0,50,37,38,43
+Germany,3. Liga,SV Meppen,33,Stefan Rankic,Centre-Back,13/01/2001 (25),€75k,2001,75.0,46,30,33,41
+Germany,3. Liga,SV Meppen,28,Jonas Goldenstein,Centre-Back,09/12/2006 (19),-,2006,112.0,47,43,43,59
+Germany,3. Liga,SV Meppen,39,Florian Bähr,Left-Back,18/02/2003 (23),€175k,2003,175.0,51,57,45,45
+Germany,3. Liga,SV Meppen,3,Tobias Mißner,Left-Back,17/02/2000 (26),€125k,2000,125.0,49,51,48,35
+Germany,3. Liga,SV Meppen,2,Dominique Domröse,Right-Back,12/02/2002 (24),€150k,2002,150.0,50,53,44,44
+Germany,3. Liga,SV Meppen,20,Nikell Touglo,Right-Back,20/11/2001 (24),€100k,2001,100.0,48,47,32,45
+Germany,3. Liga,SV Meppen,6,Ersin Zehir,Defensive Midfield,15/01/1998 (28),€175k,1998,175.0,52,40,60,49
+Germany,3. Liga,SV Meppen,24,Henrik Wittrock,Defensive Midfield,19/02/2007 (19),-,2007,53.0,42,38,43,40
+Germany,3. Liga,SV Meppen,4,Jona Borsum,Central Midfield,19/03/2005 (21),€125k,2005,125.0,48,38,48,41
+Germany,3. Liga,SV Meppen,23,Niclas Wessels,Central Midfield,14/11/2004 (21),€100k,2004,100.0,47,45,40,51
+Germany,3. Liga,SV Meppen,8,Erik Zenga,Central Midfield,18/01/1993 (33),€75k,1993,75.0,47,42,48,34
+Germany,3. Liga,SV Meppen,14,Thorben Deters,Attacking Midfield,20/08/1995 (31),€200k,1995,200.0,53,40,54,47
+Germany,3. Liga,SV Meppen,10,Kasra Ghawilu,Attacking Midfield,11/02/1999 (27),€150k,1999,150.0,51,35,49,33
+Germany,3. Liga,SV Meppen,40,Niclas Nadj,Attacking Midfield,24/12/2000 (25),€75k,2000,75.0,46,51,47,35
+Germany,3. Liga,SV Meppen,7,Oliver Schmitt,Left Winger,04/06/2000 (26),€250k,2000,250.0,54,55,54,32
+Germany,3. Liga,SV Meppen,22,Mika Herrmann,Left Winger,16/04/2006 (20),-,2006,112.0,47,43,44,35
+Germany,3. Liga,SV Meppen,31,Luca Prasse,Right Winger,11/06/2004 (22),€250k,2004,250.0,53,55,60,45
+Germany,3. Liga,SV Meppen,17,Jannic Ehlers,Right Winger,05/01/2003 (23),€175k,2003,175.0,51,52,59,41
+Germany,3. Liga,SV Meppen,13,Richard Meier,Centre-Forward,11/02/2004 (22),€150k,2004,150.0,50,43,49,48
+Germany,3. Liga,SV Meppen,9,Cyrill Akono,Centre-Forward,29/02/2000 (26),€75k,2000,75.0,46,38,43,52
+Germany,3. Liga,SV Meppen,11,Simon Engelmann,Centre-Forward,22/03/1989 (37),€50k,1989,50.0,45,37,46,52

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Vysheyshaya Liga,FK Vitebsk,50,Nikita Goylo,Goalkeeper,10/08/1998 (28),€200k,1998,200.0,53,35,44,54
+Belarus,Vysheyshaya Liga,FK Vitebsk,1,Ivan Novichkov,Goalkeeper,14/11/2003 (22),€100k,2003,100.0,48,38,43,50
+Belarus,Vysheyshaya Liga,FK Vitebsk,22,Semen Egorov,Centre-Back,19/10/1999 (26),€200k,1999,200.0,52,33,47,44
+Belarus,Vysheyshaya Liga,FK Vitebsk,6,Kirill Rodionov,Centre-Back,09/05/2000 (26),€175k,2000,175.0,52,37,36,58
+Belarus,Vysheyshaya Liga,FK Vitebsk,15,Maksim Kuntsevich,Centre-Back,17/01/2006 (20),€75k,2006,75.0,45,39,38,59
+Belarus,Vysheyshaya Liga,FK Vitebsk,24,Ivan Kravchenko,Centre-Back,24/05/2006 (20),-,2006,92.0,46,40,38,48
+Belarus,Vysheyshaya Liga,FK Vitebsk,4,Viktor Karzhitskiy,Left-Back,23/12/2007 (18),€50k,2007,50.0,42,41,38,37
+Belarus,Vysheyshaya Liga,FK Vitebsk,66,Aleksandr Radin,Left-Back,23/02/2008 (18),-,2008,78.0,44,52,45,38
+Belarus,Vysheyshaya Liga,FK Vitebsk,17,Evgeniy Novykh,Right-Back,14/08/2006 (20),€150k,2006,150.0,49,37,41,36
+Belarus,Vysheyshaya Liga,FK Vitebsk,91,Pavel Nazarenko,Right-Back,20/01/1995 (31),€75k,1995,75.0,47,41,40,48
+Belarus,Vysheyshaya Liga,FK Vitebsk,30,Mikhail Bashilov,Defensive Midfield,12/01/1993 (33),€125k,1993,125.0,50,28,50,56
+Belarus,Vysheyshaya Liga,FK Vitebsk,26,Sergey Tikhonovskiy,Defensive Midfield,26/06/1990 (36),€50k,1990,50.0,45,31,44,54
+Belarus,Vysheyshaya Liga,FK Vitebsk,88,Daniil Pesnyak,Central Midfield,06/03/2007 (19),€50k,2007,50.0,42,33,42,35
+Belarus,Vysheyshaya Liga,FK Vitebsk,8,Aleksandr Anufriev,Attacking Midfield,21/07/1995 (31),€250k,1995,250.0,54,50,59,42
+Belarus,Vysheyshaya Liga,FK Vitebsk,20,Evgeniy Krasnov,Attacking Midfield,09/02/1998 (28),€250k,1998,250.0,54,47,54,45
+Belarus,Vysheyshaya Liga,FK Vitebsk,7,Roman Lisovskiy,Attacking Midfield,22/11/2001 (24),€100k,2001,100.0,48,40,50,40
+Belarus,Vysheyshaya Liga,FK Vitebsk,86,Marin Zgomba,Attacking Midfield,30/05/2005 (21),€100k,2005,100.0,47,46,47,24
+Belarus,Vysheyshaya Liga,FK Vitebsk,10,Yevgen Protasov,Left Winger,23/07/1997 (29),€150k,1997,150.0,51,48,43,43
+Belarus,Vysheyshaya Liga,FK Vitebsk,11,Artem Gurenko,Right Winger,18/06/1994 (32),€200k,1994,200.0,53,48,57,44
+Belarus,Vysheyshaya Liga,FK Vitebsk,9,Ruslan Teverov,Centre-Forward,01/05/1994 (32),€150k,1994,150.0,51,35,40,48
+Belarus,Vysheyshaya Liga,FK Vitebsk,21,Aleksandr Burnos,Centre-Forward,04/01/1999 (27),€125k,1999,125.0,50,44,42,56
+Belarus,Vysheyshaya Liga,FK Vitebsk,77,Roman Minaev,Centre-Forward,24/12/1997 (28),€100k,1997,100.0,48,40,44,45
+Belarus,Vysheyshaya Liga,FK Vitebsk,-,Nikita Vekhtev,Centre-Forward,10/06/2005 (21),€75k,2005,75.0,45,38,35,46
+Belarus,Vysheyshaya Liga,FK Vitebsk,18,Vladlen Anikeev,Centre-Forward,09/02/2004 (22),€75k,2004,75.0,46,33,51,48
+Belarus,Vysheyshaya Liga,FK Vitebsk,14,Zakhar Chervyakov,Centre-Forward,30/08/2002 (24),€50k,2002,50.0,44,39,36,50
+Belarus,Vysheyshaya Liga,FK Vitebsk,23,Vladislav Pulkach,Centre-Forward,13/03/2007 (19),€25k,2007,25.0,38,22,30,42

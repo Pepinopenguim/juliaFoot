@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,Bristol Rovers,1,Brad Young,Goalkeeper,05/05/2002 (24),€200k,2002,200.0,52,33,36,37
+England,League Two,Bristol Rovers,32,Charlie Binns,Goalkeeper,28/04/2005 (21),-,2005,103.0,47,31,33,36
+England,League Two,Bristol Rovers,4,Kofi Balmer,Centre-Back,19/09/2000 (26),€300k,2000,300.0,55,53,42,56
+England,League Two,Bristol Rovers,26,Riley Harbottle,Centre-Back,26/09/2000 (25),€275k,2000,275.0,54,39,40,48
+England,League Two,Bristol Rovers,5,Alfie Kilgour,Centre-Back,18/05/1998 (28),€250k,1998,250.0,54,45,43,57
+England,League Two,Bristol Rovers,6,Clinton Mola,Centre-Back,15/03/2001 (25),€250k,2001,250.0,54,42,40,56
+England,League Two,Bristol Rovers,17,Ciarán Kelly,Centre-Back,04/07/1998 (28),€200k,1998,200.0,53,48,42,53
+England,League Two,Bristol Rovers,22,Keenan Gough,Centre-Back,28/02/2006 (20),€100k,2006,100.0,47,33,31,46
+England,League Two,Bristol Rovers,3,Jack Sparkes,Left-Back,29/09/2000 (25),€400k,2000,400.0,57,59,52,38
+England,League Two,Bristol Rovers,14,Ben Purrington,Left-Back,20/05/1996 (30),€200k,1996,200.0,53,39,52,42
+England,League Two,Bristol Rovers,2,Tom James,Right-Back,15/04/1996 (30),€300k,1996,300.0,55,59,47,40
+England,League Two,Bristol Rovers,23,Macauley Southam-Hales,Right-Back,02/02/1996 (30),€150k,1996,150.0,51,51,46,39
+England,League Two,Bristol Rovers,21,Richard Smallwood,Defensive Midfield,29/12/1990 (35),€25k,1990,25.0,41,25,38,29
+England,League Two,Bristol Rovers,33,Ryan De Havilland,Central Midfield,15/06/2001 (25),€200k,2001,200.0,52,35,58,51
+England,League Two,Bristol Rovers,8,Reiss-Alexander Russell-Denny,Central Midfield,11/05/2006 (20),-,2006,65.0,44,30,47,39
+England,League Two,Bristol Rovers,24,Tommy Leigh,Attacking Midfield,13/04/2000 (26),€350k,2000,350.0,56,56,50,51
+England,League Two,Bristol Rovers,11,Jack Aitchison,Attacking Midfield,05/03/2000 (26),€325k,2000,325.0,55,58,47,49
+England,League Two,Bristol Rovers,10,Bobby Kamwa,Left Winger,18/03/2000 (26),€175k,2000,175.0,52,58,53,37
+England,League Two,Bristol Rovers,7,Shaq Forde,Right Winger,05/05/2004 (22),€225k,2004,225.0,52,58,47,40
+England,League Two,Bristol Rovers,27,Philip Sanyaolu,Right Winger,03/11/2007 (18),-,2007,82.0,45,49,53,32
+England,League Two,Bristol Rovers,29,Fabrizio Cavegn,Centre-Forward,28/08/2002 (24),€350k,2002,350.0,56,48,52,50
+England,League Two,Bristol Rovers,9,Joe Quigley,Centre-Forward,10/12/1996 (29),€100k,1996,100.0,48,47,45,39
+England,League Two,Bristol Rovers,19,Ellis Harrison,Centre-Forward,29/01/1994 (32),€75k,1994,75.0,47,40,42,52
+England,League Two,Bristol Rovers,30,Ollie Dewsbury,Centre-Forward,22/02/2008 (18),€75k,2008,75.0,44,38,31,40

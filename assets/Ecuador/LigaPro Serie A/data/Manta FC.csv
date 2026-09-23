@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,Manta FC,12,Felix Zambrano,Goalkeeper,21/02/1997 (29),€400k,1997,400.0,57,48,46,50
+Ecuador,LigaPro Serie A,Manta FC,1,Wálter Chávez,Goalkeeper,06/04/1994 (32),€150k,1994,150.0,51,46,37,57
+Ecuador,LigaPro Serie A,Manta FC,99,Estefano Pico,Goalkeeper,18/08/2001 (25),€25k,2001,25.0,40,30,44,42
+Ecuador,LigaPro Serie A,Manta FC,16,Dagner Quintero,Centre-Back,16/04/2000 (26),€300k,2000,300.0,55,44,35,62
+Ecuador,LigaPro Serie A,Manta FC,24,Octavio Moscarelli,Centre-Back,08/01/2001 (25),€300k,2001,300.0,55,49,54,53
+Ecuador,LigaPro Serie A,Manta FC,4,Jefferson Nazareno,Centre-Back,25/03/1999 (27),€100k,1999,100.0,48,40,33,49
+Ecuador,LigaPro Serie A,Manta FC,20,Josué Chalá,Left-Back,17/09/2005 (21),€200k,2005,200.0,51,48,41,33
+Ecuador,LigaPro Serie A,Manta FC,25,José Monaga,Left-Back,29/03/1998 (28),€200k,1998,200.0,53,61,50,50
+Ecuador,LigaPro Serie A,Manta FC,31,Glendys Mina,Left-Back,25/02/1996 (30),€200k,1996,200.0,53,46,53,36
+Ecuador,LigaPro Serie A,Manta FC,23,Alexander Medina,Right-Back,11/09/1999 (27),€250k,1999,250.0,54,44,40,45
+Ecuador,LigaPro Serie A,Manta FC,14,Jeremy Mina,Right-Back,16/09/2001 (25),€200k,2001,200.0,52,44,45,51
+Ecuador,LigaPro Serie A,Manta FC,5,Braian Ramírez,Defensive Midfield,03/01/2000 (26),€350k,2000,350.0,56,41,54,50
+Ecuador,LigaPro Serie A,Manta FC,21,Mateo Ortiz,Defensive Midfield,31/01/2000 (26),€300k,2000,300.0,55,48,47,42
+Ecuador,LigaPro Serie A,Manta FC,70,Juan Nazareno,Defensive Midfield,18/08/1998 (28),€150k,1998,150.0,51,47,48,57
+Ecuador,LigaPro Serie A,Manta FC,52,Alejandro Rialpe,Midfielder,07/12/2007 (18),€100k,2007,100.0,46,35,44,31
+Ecuador,LigaPro Serie A,Manta FC,29,Luis Hurtado,Midfielder,05/02/1997 (29),-,1997,93.0,48,44,48,33
+Ecuador,LigaPro Serie A,Manta FC,6,Juan David Jiménez,Central Midfield,12/03/1994 (32),€150k,1994,150.0,51,46,59,44
+Ecuador,LigaPro Serie A,Manta FC,27,Jefferson Troya,Right Midfield,02/04/2001 (25),€100k,2001,100.0,48,45,46,36
+Ecuador,LigaPro Serie A,Manta FC,8,Maikel Valencia,Attacking Midfield,19/07/2000 (26),€300k,2000,300.0,55,52,58,46
+Ecuador,LigaPro Serie A,Manta FC,55,Joaquín Vergés,Attacking Midfield,01/06/1992 (34),€75k,1992,75.0,47,39,44,34
+Ecuador,LigaPro Serie A,Manta FC,33,Anderson Castillo,Left Winger,13/02/2004 (22),€100k,2004,100.0,47,47,31,26
+Ecuador,LigaPro Serie A,Manta FC,11,Feyiseitan Asagidigbi,Left Winger,28/01/1999 (27),€50k,1999,50.0,44,48,43,32
+Ecuador,LigaPro Serie A,Manta FC,18,Exequiel Beltramone,Left Winger,09/02/1999 (27),€25k,1999,25.0,40,41,37,28
+Ecuador,LigaPro Serie A,Manta FC,10,Robert Burbano,Right Winger,10/04/1995 (31),€350k,1995,350.0,56,59,62,42
+Ecuador,LigaPro Serie A,Manta FC,19,Jostin Alman,Centre-Forward,11/05/1995 (31),€300k,1995,300.0,55,43,45,53
+Ecuador,LigaPro Serie A,Manta FC,17,José Angulo,Centre-Forward,03/02/1995 (31),€250k,1995,250.0,54,37,49,60
+Ecuador,LigaPro Serie A,Manta FC,9,Jean Carlos Blanco,Centre-Forward,06/04/1992 (34),€200k,1992,200.0,53,54,45,59
+Ecuador,LigaPro Serie A,Manta FC,28,Ángel Ledesma,Centre-Forward,22/06/1993 (33),€125k,1993,125.0,50,47,44,38
+Ecuador,LigaPro Serie A,Manta FC,7,Wálter Chalá,Centre-Forward,24/02/1992 (34),€50k,1992,50.0,45,37,41,46

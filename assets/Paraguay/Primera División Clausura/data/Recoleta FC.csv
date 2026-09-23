@@ -1,0 +1,38 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Paraguay,Primera División Clausura,Recoleta FC,12,Nelson Ferreira,Goalkeeper,23/01/1998 (28),€250k,1998,250.0,54,39,49,52
+Paraguay,Primera División Clausura,Recoleta FC,13,Óscar Toledo,Goalkeeper,06/05/1999 (27),€125k,1999,125.0,50,36,40,49
+Paraguay,Primera División Clausura,Recoleta FC,1,Andrés Marsengo,Goalkeeper,30/04/2002 (24),€100k,2002,100.0,48,27,36,43
+Paraguay,Primera División Clausura,Recoleta FC,32,Lucas Monzón,Centre-Back,09/01/2003 (23),€350k,2003,350.0,56,41,42,54
+Paraguay,Primera División Clausura,Recoleta FC,5,Nicolás Marotta,Centre-Back,23/12/1996 (29),€225k,1996,225.0,54,26,41,49
+Paraguay,Primera División Clausura,Recoleta FC,4,Marcos Pereira,Centre-Back,26/07/2002 (24),€75k,2002,75.0,46,34,34,52
+Paraguay,Primera División Clausura,Recoleta FC,3,Luis Cardozo,Centre-Back,10/10/1988 (37),€25k,1988,25.0,41,24,38,41
+Paraguay,Primera División Clausura,Recoleta FC,23,Juan Núñez,Centre-Back,22/08/1989 (37),€25k,1989,25.0,41,21,34,40
+Paraguay,Primera División Clausura,Recoleta FC,27,Julio Domínguez,Centre-Back,07/04/1992 (34),€25k,1992,25.0,41,23,34,42
+Paraguay,Primera División Clausura,Recoleta FC,18,Pedro Rios,Left-Back,20/05/2004 (22),€350k,2004,350.0,55,56,52,36
+Paraguay,Primera División Clausura,Recoleta FC,25,Dairon Mosquera,Left-Back,23/07/1992 (34),€100k,1992,100.0,49,44,44,38
+Paraguay,Primera División Clausura,Recoleta FC,28,Luis Mendoza,Left-Back,26/06/1996 (30),€25k,1996,25.0,40,49,26,29
+Paraguay,Primera División Clausura,Recoleta FC,35,Eliezer Barreto,Left-Back,28/09/2007 (18),€25k,2007,25.0,38,36,40,37
+Paraguay,Primera División Clausura,Recoleta FC,2,Facundo Echeguren,Right-Back,24/10/2003 (22),€250k,2003,250.0,53,51,51,40
+Paraguay,Primera División Clausura,Recoleta FC,14,Claudio Figueredo,Right-Back,30/04/1999 (27),€75k,1999,75.0,46,49,43,38
+Paraguay,Primera División Clausura,Recoleta FC,15,Marcelo Medina,Right-Back,12/04/1996 (30),€50k,1996,50.0,44,53,38,39
+Paraguay,Primera División Clausura,Recoleta FC,26,Iván Piris,Right-Back,10/03/1989 (37),€50k,1989,50.0,45,44,37,36
+Paraguay,Primera División Clausura,Recoleta FC,6,José Espínola,Defensive Midfield,19/03/2001 (25),€400k,2001,400.0,57,38,53,58
+Paraguay,Primera División Clausura,Recoleta FC,16,Carlos Vera,Defensive Midfield,14/09/1988 (38),€25k,1988,25.0,41,24,36,38
+Paraguay,Primera División Clausura,Recoleta FC,38,Alexander Franco,Central Midfield,26/08/2002 (24),€400k,2002,400.0,57,46,64,42
+Paraguay,Primera División Clausura,Recoleta FC,10,Alejandro Silva,Central Midfield,04/09/1989 (37),€150k,1989,150.0,52,40,57,46
+Paraguay,Primera División Clausura,Recoleta FC,8,Fernando Galeano,Central Midfield,06/05/1999 (27),€75k,1999,75.0,46,42,45,39
+Paraguay,Primera División Clausura,Recoleta FC,21,Claudio Garay,Central Midfield,09/02/1996 (30),€50k,1996,50.0,44,37,39,50
+Paraguay,Primera División Clausura,Recoleta FC,7,Ronal Domínguez,Central Midfield,19/07/1992 (34),€25k,1992,25.0,41,35,40,31
+Paraguay,Primera División Clausura,Recoleta FC,20,Marcelo Cañete,Attacking Midfield,16/04/1990 (36),€25k,1990,25.0,41,29,42,37
+Paraguay,Primera División Clausura,Recoleta FC,37,Juan Falcón,Left Winger,04/08/2008 (18),€300k,2008,300.0,52,47,51,43
+Paraguay,Primera División Clausura,Recoleta FC,39,Giuseppe Guggiari,Left Winger,11/09/2007 (19),€300k,2007,300.0,53,41,46,38
+Paraguay,Primera División Clausura,Recoleta FC,31,Manuel Schupp,Left Winger,07/07/2006 (20),€150k,2006,150.0,49,50,40,43
+Paraguay,Primera División Clausura,Recoleta FC,19,Hector López,Right Winger,24/02/2006 (20),€200k,2006,200.0,51,54,39,35
+Paraguay,Primera División Clausura,Recoleta FC,17,Wilfrido Báez,Right Winger,18/06/1994 (32),€150k,1994,150.0,51,45,54,47
+Paraguay,Primera División Clausura,Recoleta FC,36,Brahian Ferreira,Right Winger,04/07/2002 (24),€150k,2002,150.0,50,53,47,37
+Paraguay,Primera División Clausura,Recoleta FC,22,Orlin Barreto,Right Winger,06/04/2006 (20),€100k,2006,100.0,47,43,44,39
+Paraguay,Primera División Clausura,Recoleta FC,33,Aldo González,Second Striker,28/09/1996 (29),€175k,1996,175.0,52,58,49,41
+Paraguay,Primera División Clausura,Recoleta FC,11,Kevin Parzajuk,Centre-Forward,09/09/2002 (24),€275k,2002,275.0,54,41,45,58
+Paraguay,Primera División Clausura,Recoleta FC,30,Paul Charpentier,Centre-Forward,01/05/2000 (26),€250k,2000,250.0,54,52,48,51
+Paraguay,Primera División Clausura,Recoleta FC,9,Richard Ortiz,Centre-Forward,04/01/1995 (31),€100k,1995,100.0,49,31,33,49
+Paraguay,Primera División Clausura,Recoleta FC,24,Thiago Vidal,Centre-Forward,03/02/2003 (23),€50k,2003,50.0,44,39,36,46

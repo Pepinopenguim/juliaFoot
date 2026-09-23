@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,UD Las Palmas,13,José Antonio Caro,Goalkeeper,03/05/1994 (32),€300k,1994,300.0,56,40,45,60
+Spain,LaLiga2,UD Las Palmas,35,Adri Suárez,Goalkeeper,28/05/2005 (21),-,2005,94.0,47,37,45,44
+Spain,LaLiga2,UD Las Palmas,21,Giovanni Bonfanti,Centre-Back,17/01/2003 (23),€3.80m,2003,3800.0,71,57,60,68
+Spain,LaLiga2,UD Las Palmas,3,Nicholas Opoku,Centre-Back,11/08/1997 (29),€1.50m,1997,1500.0,66,62,41,57
+Spain,LaLiga2,UD Las Palmas,15,Juanma Herzog,Centre-Back,13/05/2004 (22),€1.50m,2004,1500.0,65,60,54,76
+Spain,LaLiga2,UD Las Palmas,4,Álex Suárez,Centre-Back,18/03/1993 (33),€500k,1993,500.0,59,43,48,55
+Spain,LaLiga2,UD Las Palmas,23,Andrés Rodríguez,Centre-Back,31/05/2002 (24),€250k,2002,250.0,54,44,40,56
+Spain,LaLiga2,UD Las Palmas,5,Enrique Clemente,Left-Back,04/03/1999 (27),€2.00m,1999,2000.0,67,62,48,60
+Spain,LaLiga2,UD Las Palmas,17,Viti Rozada,Right-Back,16/09/1997 (29),€1.50m,1997,1500.0,66,70,57,54
+Spain,LaLiga2,UD Las Palmas,2,Marvin Park,Right-Back,03/07/2000 (26),€1.20m,2000,1200.0,64,66,63,53
+Spain,LaLiga2,UD Las Palmas,25,Valentín Pezzolesi,Right-Back,16/04/2007 (19),€250k,2007,250.0,52,59,39,42
+Spain,LaLiga2,UD Las Palmas,18,Edward Cedeño,Defensive Midfield,05/07/2003 (23),€300k,2003,300.0,55,45,51,64
+Spain,LaLiga2,UD Las Palmas,12,Enzo Loiodice,Central Midfield,27/11/2000 (25),€1.20m,2000,1200.0,64,62,60,49
+Spain,LaLiga2,UD Las Palmas,8,Sergio Ruiz,Central Midfield,16/12/1994 (31),€800k,1994,800.0,62,54,63,52
+Spain,LaLiga2,UD Las Palmas,26,Aboubacar Bassinga,Central Midfield,13/07/2005 (21),€300k,2005,300.0,54,33,62,34
+Spain,LaLiga2,UD Las Palmas,6,Iñaki González,Central Midfield,27/07/2004 (22),€200k,2004,200.0,52,55,56,49
+Spain,LaLiga2,UD Las Palmas,24,Iván Jaime,Attacking Midfield,26/09/2000 (25),€4.00m,2000,4000.0,72,61,70,50
+Spain,LaLiga2,UD Las Palmas,20,Kirian Rodríguez,Attacking Midfield,05/03/1996 (30),€900k,1996,900.0,62,43,64,54
+Spain,LaLiga2,UD Las Palmas,30,Iván Medina,Attacking Midfield,03/03/2004 (22),€150k,2004,150.0,50,39,45,37
+Spain,LaLiga2,UD Las Palmas,16,Mateo Acimovic,Attacking Midfield,05/10/2007 (18),€50k,2007,50.0,42,37,42,36
+Spain,LaLiga2,UD Las Palmas,9,Jeremía Recoba,Left Winger,08/10/2003 (22),€1.00m,2003,1000.0,62,55,49,48
+Spain,LaLiga2,UD Las Palmas,10,Jesé,Left Winger,26/02/1993 (33),€300k,1993,300.0,56,66,54,45
+Spain,LaLiga2,UD Las Palmas,11,Taisei Miyashiro,Right Winger,26/05/2000 (26),€2.50m,2000,2500.0,69,75,71,50
+Spain,LaLiga2,UD Las Palmas,14,Manu Fuster,Right Winger,22/10/1997 (28),€2.50m,1997,2500.0,69,76,56,53
+Spain,LaLiga2,UD Las Palmas,22,Ale García,Right Winger,19/03/2003 (23),€1.50m,2003,1500.0,65,64,59,44
+Spain,LaLiga2,UD Las Palmas,31,Adam Arvelo,Right Winger,31/05/2005 (21),€50k,2005,50.0,43,36,41,32
+Spain,LaLiga2,UD Las Palmas,32,Rafael Cruz,Right Winger,24/10/2009 (16),-,2009,58.0,42,38,38,25
+Spain,LaLiga2,UD Las Palmas,7,Jefté Betancor,Centre-Forward,06/07/1993 (33),€500k,1993,500.0,59,39,49,56
+Spain,LaLiga2,UD Las Palmas,19,Sandro Ramírez,Centre-Forward,09/07/1995 (31),€500k,1995,500.0,59,47,51,54
+Spain,LaLiga2,UD Las Palmas,29,Elías Romero,Centre-Forward,11/05/2004 (22),€150k,2004,150.0,50,42,49,47

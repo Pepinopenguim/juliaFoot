@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,Tekstilshchik Ivanovo,58,Semen Fadeev,Goalkeeper,23/08/2004 (22),€250k,2004,250.0,53,41,40,46
+Russia,1.Division,Tekstilshchik Ivanovo,95,Mikhail Volkov,Goalkeeper,10/04/2003 (23),€150k,2003,150.0,50,39,48,42
+Russia,1.Division,Tekstilshchik Ivanovo,3,Daniil Marugin,Centre-Back,03/08/1998 (28),€550k,1998,550.0,59,50,48,67
+Russia,1.Division,Tekstilshchik Ivanovo,27,Artem Krutovskikh,Centre-Back,17/04/2007 (19),€200k,2007,200.0,50,37,45,57
+Russia,1.Division,Tekstilshchik Ivanovo,74,Egor Guziev,Centre-Back,14/05/2005 (21),€200k,2005,200.0,51,50,44,55
+Russia,1.Division,Tekstilshchik Ivanovo,63,Aleksey Nikitenkov,Centre-Back,06/01/2001 (25),€100k,2001,100.0,48,34,31,42
+Russia,1.Division,Tekstilshchik Ivanovo,55,Vadim Gapeev,Centre-Back,14/08/2007 (19),€50k,2007,50.0,42,27,31,44
+Russia,1.Division,Tekstilshchik Ivanovo,23,Dmitriy Ivannikov,Left-Back,26/02/2005 (21),€100k,2005,100.0,47,48,46,43
+Russia,1.Division,Tekstilshchik Ivanovo,2,Aleksandr Gapechkin,Right-Back,16/06/2002 (24),€225k,2002,225.0,53,45,46,40
+Russia,1.Division,Tekstilshchik Ivanovo,66,Yuriy Petin,Right-Back,25/07/2005 (21),€75k,2005,75.0,45,46,44,34
+Russia,1.Division,Tekstilshchik Ivanovo,50,Danil Pyatibratov,Right-Back,11/09/2005 (21),-,2005,117.0,48,51,42,41
+Russia,1.Division,Tekstilshchik Ivanovo,21,Dmytro Ivanisenya,Defensive Midfield,11/01/1994 (32),€300k,1994,300.0,56,45,54,46
+Russia,1.Division,Tekstilshchik Ivanovo,46,Nikita Pershin,Defensive Midfield,13/01/2002 (24),€200k,2002,200.0,52,51,45,53
+Russia,1.Division,Tekstilshchik Ivanovo,19,Maksim Noskov,Defensive Midfield,31/07/2003 (23),€175k,2003,175.0,51,38,50,37
+Russia,1.Division,Tekstilshchik Ivanovo,20,Oleksandr Rosputko,Defensive Midfield,10/06/2004 (22),€100k,2004,100.0,47,53,47,35
+Russia,1.Division,Tekstilshchik Ivanovo,18,Ivan Ivanov,Defensive Midfield,29/11/2005 (20),€50k,2005,50.0,43,38,37,40
+Russia,1.Division,Tekstilshchik Ivanovo,7,Abdullo Dzhebov,Central Midfield,29/05/2004 (22),€200k,2004,200.0,52,47,52,40
+Russia,1.Division,Tekstilshchik Ivanovo,15,Denis Sabusov,Central Midfield,11/01/2002 (24),-,2002,96.0,48,45,46,46
+Russia,1.Division,Tekstilshchik Ivanovo,79,Dmitriy Kudryk,Central Midfield,17/02/2005 (21),-,2005,118.0,48,42,43,38
+Russia,1.Division,Tekstilshchik Ivanovo,30,Denis Simonov,Attacking Midfield,26/04/2005 (21),€200k,2005,200.0,51,39,47,43
+Russia,1.Division,Tekstilshchik Ivanovo,29,Kirill Nikitin,Left Winger,20/05/2003 (23),€250k,2003,250.0,53,68,53,44
+Russia,1.Division,Tekstilshchik Ivanovo,78,Artem Korneev,Left Winger,25/03/2006 (20),€250k,2006,250.0,52,52,46,37
+Russia,1.Division,Tekstilshchik Ivanovo,83,Nikolay Ishchenko,Left Winger,21/05/2004 (22),€150k,2004,150.0,50,52,53,41
+Russia,1.Division,Tekstilshchik Ivanovo,25,Egor Gulyaev,Right Winger,25/12/2007 (18),€150k,2007,150.0,49,55,55,39
+Russia,1.Division,Tekstilshchik Ivanovo,11,Maksim Kriushichev,Right Winger,01/07/2008 (18),€25k,2008,25.0,38,41,35,27
+Russia,1.Division,Tekstilshchik Ivanovo,30,Magomed Ramazanov,Right Winger,04/05/2004 (22),-,2004,58.0,44,46,38,47
+Russia,1.Division,Tekstilshchik Ivanovo,17,Artem Mikhailusov,Right Winger,30/11/2007 (18),-,2007,108.0,47,46,42,35
+Russia,1.Division,Tekstilshchik Ivanovo,91,Aleksandr Pomalyuk,Centre-Forward,30/06/2007 (19),€500k,2007,500.0,56,38,51,56
+Russia,1.Division,Tekstilshchik Ivanovo,77,Stanislav Biblik,Centre-Forward,17/08/2001 (25),€200k,2001,200.0,52,42,44,53
+Russia,1.Division,Tekstilshchik Ivanovo,87,Arseniy Filev,Centre-Forward,26/07/2007 (19),€200k,2007,200.0,50,44,47,49

@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Eliteserien,SK Brann,1,Mathias Dyngeland,Goalkeeper,07/10/1995 (30),€700k,1995,700.0,61,49,48,58
+Norway,Eliteserien,SK Brann,12,Simen Vidtun Nilsen,Goalkeeper,03/03/2000 (26),€600k,2000,600.0,59,44,45,63
+Norway,Eliteserien,SK Brann,-,Tom Bramel,Goalkeeper,24/07/2005 (21),€150k,2005,150.0,49,28,38,54
+Norway,Eliteserien,SK Brann,36,Håkon Hellesøy,Goalkeeper,01/09/2009 (17),-,2009,108.0,46,35,29,54
+Norway,Eliteserien,SK Brann,4,Nana Kwame Boakye,Centre-Back,05/12/2005 (20),€1.50m,2005,1500.0,64,56,60,74
+Norway,Eliteserien,SK Brann,21,Neraysho Kasanwirjo,Centre-Back,18/02/2002 (24),€1.50m,2002,1500.0,65,46,44,67
+Norway,Eliteserien,SK Brann,3,Fredrik Pallesen Knudsen,Centre-Back,30/08/1996 (30),€600k,1996,600.0,60,43,46,65
+Norway,Eliteserien,SK Brann,23,Thore Pedersen,Centre-Back,11/08/1996 (30),€500k,1996,500.0,59,48,41,60
+Norway,Eliteserien,SK Brann,17,Joachim Soltvedt,Left-Back,09/09/1995 (31),€600k,1995,600.0,60,64,59,48
+Norway,Eliteserien,SK Brann,20,Vetle Dragsnes,Left-Back,06/02/1994 (32),€500k,1994,500.0,59,48,51,45
+Norway,Eliteserien,SK Brann,15,Jonas Torsvik,Left-Back,24/05/2005 (21),€400k,2005,400.0,56,48,60,43
+Norway,Eliteserien,SK Brann,2,Leo Cornic,Right-Back,02/01/2001 (25),€900k,2001,900.0,62,62,53,51
+Norway,Eliteserien,SK Brann,18,Jacob Lungi Sørensen,Defensive Midfield,03/03/1998 (28),€1.50m,1998,1500.0,66,58,64,55
+Norway,Eliteserien,SK Brann,7,Kjartan Már Kjartansson,Defensive Midfield,14/07/2006 (20),€600k,2006,600.0,58,47,53,54
+Norway,Eliteserien,SK Brann,25,Niklas Jensen Wassberg,Central Midfield,12/06/2004 (22),€1.50m,2004,1500.0,65,54,74,56
+Norway,Eliteserien,SK Brann,-,Sondre Tronstad,Central Midfield,26/08/1995 (31),€1.00m,1995,1000.0,63,50,63,54
+Norway,Eliteserien,SK Brann,5,Sakarias Opsahl,Central Midfield,17/07/1999 (27),€250k,1999,250.0,54,46,43,45
+Norway,Eliteserien,SK Brann,10,Kristall Máni Ingason,Attacking Midfield,18/01/2002 (24),€2.50m,2002,2500.0,69,54,58,44
+Norway,Eliteserien,SK Brann,19,Eggert Aron Gudmundsson,Attacking Midfield,08/02/2004 (22),€1.50m,2004,1500.0,65,57,64,43
+Norway,Eliteserien,SK Brann,16,Kristian Eriksen,Attacking Midfield,18/07/1995 (31),€700k,1995,700.0,61,50,59,49
+Norway,Eliteserien,SK Brann,9,Niklas Castro,Left Winger,08/01/1996 (30),€800k,1996,800.0,62,62,56,50
+Norway,Eliteserien,SK Brann,39,Julian Lægreid,Left Winger,08/03/2007 (19),€800k,2007,800.0,59,67,51,50
+Norway,Eliteserien,SK Brann,22,Sævar Atli Magnússon,Right Winger,16/06/2000 (26),€1.50m,2000,1500.0,65,68,61,50
+Norway,Eliteserien,SK Brann,14,Ulrik Mathisen,Right Winger,18/01/1999 (27),€800k,1999,800.0,61,58,65,45
+Norway,Eliteserien,SK Brann,30,Chinedu Cyprain Ononogbo,Right Winger,09/08/2007 (19),-,2007,92.0,46,43,37,33
+Norway,Eliteserien,SK Brann,29,Noah Holm,Centre-Forward,23/05/2001 (25),€4.00m,2001,4000.0,72,67,62,73
+Norway,Eliteserien,SK Brann,11,Bård Finne,Centre-Forward,13/02/1995 (31),€700k,1995,700.0,61,43,51,60

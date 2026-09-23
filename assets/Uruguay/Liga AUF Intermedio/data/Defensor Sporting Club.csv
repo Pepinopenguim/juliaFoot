@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,1,Lucas Machado,Goalkeeper,10/04/1998 (28),€250k,1998,250.0,54,41,50,61
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,12,Kevin Dawson,Goalkeeper,08/02/1992 (34),€250k,1992,250.0,55,44,43,40
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,23,Bruno Simone,Goalkeeper,27/06/2004 (22),-,2004,95.0,47,39,30,45
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,20,Mateo Caballero,Centre-Back,26/08/2007 (19),€350k,2007,350.0,54,45,42,70
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,2,Edgar Elizalde,Centre-Back,27/02/2000 (26),€300k,2000,300.0,55,35,38,60
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,14,Francisco Sorondo,Centre-Back,14/08/2008 (18),€300k,2008,300.0,52,42,32,50
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,4,Geanfranco Rodríguez,Centre-Back,03/08/2006 (20),€150k,2006,150.0,49,38,43,45
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,3,Guillermo de los Santos,Centre-Back,15/02/1991 (35),€50k,1991,50.0,45,36,39,49
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,15,Axel Frugone,Left-Back,01/04/2005 (21),€800k,2005,800.0,60,56,52,55
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,11,Lucas Agazzi,Right-Back,02/05/2005 (21),€2.30m,2005,2300.0,67,75,65,57
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,24,Lucas Paul de los Santos,Defensive Midfield,26/07/2001 (25),€500k,2001,500.0,58,45,53,55
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,5,Germán Barrios,Central Midfield,26/01/2004 (22),€600k,2004,600.0,59,53,66,54
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,8,Nicolás Wunsch,Central Midfield,14/06/2003 (23),€500k,2003,500.0,58,45,52,45
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,55,Martín Rabuñal,Central Midfield,22/04/1994 (32),€300k,1994,300.0,56,36,60,53
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,27,Juan Manuel Jorge,Central Midfield,22/04/2004 (22),€150k,2004,150.0,50,45,49,54
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,30,Erico Cuello,Central Midfield,25/05/2005 (21),€75k,2005,75.0,45,45,50,46
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,10,Xavier Biscayzacú,Attacking Midfield,28/03/2005 (21),€800k,2005,800.0,60,59,64,54
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,29,Tomás Pozzo,Attacking Midfield,27/09/2000 (25),€250k,2000,250.0,54,51,54,48
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,16,Alex Perdomo,Right Winger,14/03/2002 (24),€325k,2002,325.0,55,59,60,42
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,22,Alan Torterolo,Right Winger,03/01/2008 (18),€300k,2008,300.0,52,64,48,43
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,77,Facundo Castro,Right Winger,22/01/1995 (31),€250k,1995,250.0,54,48,55,38
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,7,Nicolás Medina,Right Winger,05/03/2003 (23),€150k,2003,150.0,50,42,48,43
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,9,José Neris,Centre-Forward,13/03/2000 (26),€500k,2000,500.0,58,49,58,56
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,26,Brian Montenegro,Centre-Forward,10/06/1993 (33),€400k,1993,400.0,57,40,54,62
+Uruguay,Liga AUF Intermedio,Defensor Sporting Club,99,Lautaro Navarro,Centre-Forward,10/02/2008 (18),€200k,2008,200.0,50,49,37,41

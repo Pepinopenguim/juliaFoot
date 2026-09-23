@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovakia,Niké Liga,Zeleziarne Podbrezova,31,Martin Trnovsky,Goalkeeper,07/06/2000 (26),€150k,2000,150.0,51,34,36,42
+Slovakia,Niké Liga,Zeleziarne Podbrezova,70,Lukas Domanisky,Goalkeeper,09/08/2004 (22),€100k,2004,100.0,47,42,37,45
+Slovakia,Niké Liga,Zeleziarne Podbrezova,-,Ivan Rehak,Goalkeeper,27/04/2001 (25),€25k,2001,25.0,40,30,27,37
+Slovakia,Niké Liga,Zeleziarne Podbrezova,5,Rene Rantusa Lampreht,Centre-Back,22/02/2002 (24),€350k,2002,350.0,56,42,48,58
+Slovakia,Niké Liga,Zeleziarne Podbrezova,37,Jakub Luka,Centre-Back,18/08/2003 (23),€300k,2003,300.0,55,42,30,55
+Slovakia,Niké Liga,Zeleziarne Podbrezova,20,Jan Krivak,Centre-Back,10/11/1993 (32),€125k,1993,125.0,50,41,33,46
+Slovakia,Niké Liga,Zeleziarne Podbrezova,25,Radek Kejval,Centre-Back,15/10/2005 (20),€75k,2005,75.0,45,43,37,40
+Slovakia,Niké Liga,Zeleziarne Podbrezova,19,Saidy Saibo,Left-Back,11/07/2006 (20),€25k,2006,25.0,39,44,33,24
+Slovakia,Niké Liga,Zeleziarne Podbrezova,77,Peter Kovacik,Right-Back,01/12/2001 (24),€500k,2001,500.0,58,68,51,48
+Slovakia,Niké Liga,Zeleziarne Podbrezova,-,Samson Tijani,Defensive Midfield,17/05/2002 (24),€350k,2002,350.0,56,42,52,49
+Slovakia,Niké Liga,Zeleziarne Podbrezova,13,Vincent Chyla,Central Midfield,08/01/2004 (22),€450k,2004,450.0,57,40,48,48
+Slovakia,Niké Liga,Zeleziarne Podbrezova,23,Simon Fasko,Central Midfield,09/04/2006 (20),€325k,2006,325.0,54,45,55,45
+Slovakia,Niké Liga,Zeleziarne Podbrezova,15,Rene Paraj,Central Midfield,04/08/1992 (34),€100k,1992,100.0,49,47,52,34
+Slovakia,Niké Liga,Zeleziarne Podbrezova,8,Ondrej Deml,Right Midfield,20/01/2005 (21),€350k,2005,350.0,55,48,48,51
+Slovakia,Niké Liga,Zeleziarne Podbrezova,66,Matus Rusnak,Right Midfield,19/12/1999 (26),€200k,1999,200.0,52,45,47,47
+Slovakia,Niké Liga,Zeleziarne Podbrezova,26,Samuel Stefanik,Attacking Midfield,16/11/1991 (34),€75k,1991,75.0,47,49,54,30
+Slovakia,Niké Liga,Zeleziarne Podbrezova,21,Luka Silagadze,Left Winger,21/04/1999 (27),€300k,1999,300.0,55,61,58,45
+Slovakia,Niké Liga,Zeleziarne Podbrezova,18,Balsa Mrvaljevic,Left Winger,03/09/2005 (21),€175k,2005,175.0,50,48,48,27
+Slovakia,Niké Liga,Zeleziarne Podbrezova,14,Maksym Khyminets,Left Winger,15/05/2006 (20),€100k,2006,100.0,47,47,39,26
+Slovakia,Niké Liga,Zeleziarne Podbrezova,-,Alexander Amoafo,Right Winger,01/01/2007 (19),€10k,2007,10.0,33,45,33,22
+Slovakia,Niké Liga,Zeleziarne Podbrezova,27,Karlo Miljanic,Centre-Forward,02/01/2002 (24),€225k,2002,225.0,53,29,41,56
+Slovakia,Niké Liga,Zeleziarne Podbrezova,9,Martin Chrien,Centre-Forward,08/09/1995 (31),€175k,1995,175.0,52,37,36,56

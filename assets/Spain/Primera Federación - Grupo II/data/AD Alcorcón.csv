@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Primera Federación - Grupo II,AD Alcorcón,13,Miguel Bañuz,Goalkeeper,26/06/1993 (33),€200k,1993,200.0,53,35,51,57
+Spain,Primera Federación - Grupo II,AD Alcorcón,1,Oriol Martí,Goalkeeper,02/02/2000 (26),€100k,2000,100.0,48,32,40,46
+Spain,Primera Federación - Grupo II,AD Alcorcón,5,Javi Lancho,Centre-Back,08/04/2002 (24),€250k,2002,250.0,54,56,42,49
+Spain,Primera Federación - Grupo II,AD Alcorcón,3,Arnau Gaixas,Centre-Back,05/07/1998 (28),€200k,1998,200.0,53,40,39,57
+Spain,Primera Federación - Grupo II,AD Alcorcón,4,Álvaro Mayorga,Centre-Back,23/05/1999 (27),€200k,1999,200.0,52,37,43,54
+Spain,Primera Federación - Grupo II,AD Alcorcón,24,Lucas Pérez,Centre-Back,05/12/2003 (22),€100k,2003,100.0,48,39,42,57
+Spain,Primera Federación - Grupo II,AD Alcorcón,35,Diego Arcos,Centre-Back,30/01/2006 (20),-,2006,71.0,45,28,41,48
+Spain,Primera Federación - Grupo II,AD Alcorcón,17,Miguel Cuesta,Left-Back,10/10/2000 (25),€250k,2000,250.0,54,60,49,47
+Spain,Primera Federación - Grupo II,AD Alcorcón,2,Pol Domingo,Right-Back,04/11/1999 (26),€300k,1999,300.0,55,51,47,56
+Spain,Primera Federación - Grupo II,AD Alcorcón,22,Xabi Irurita,Right-Back,02/01/2002 (24),€250k,2002,250.0,54,56,41,49
+Spain,Primera Federación - Grupo II,AD Alcorcón,18,Gonzalo Melero,Central Midfield,02/01/1994 (32),€500k,1994,500.0,59,47,57,48
+Spain,Primera Federación - Grupo II,AD Alcorcón,19,Dax Palmer,Central Midfield,08/02/2007 (19),€250k,2007,250.0,52,35,60,48
+Spain,Primera Federación - Grupo II,AD Alcorcón,6,Pablo Rivera,Central Midfield,11/01/2004 (22),€200k,2004,200.0,52,46,53,49
+Spain,Primera Federación - Grupo II,AD Alcorcón,10,Luis Vacas,Central Midfield,22/06/1999 (27),€200k,1999,200.0,52,40,48,36
+Spain,Primera Federación - Grupo II,AD Alcorcón,16,Fran Manzanara,Central Midfield,12/09/1996 (30),€200k,1996,200.0,53,43,54,48
+Spain,Primera Federación - Grupo II,AD Alcorcón,8,Toni Caravaca,Central Midfield,08/01/2004 (22),€150k,2004,150.0,50,38,48,36
+Spain,Primera Federación - Grupo II,AD Alcorcón,11,Omar Ouhdadi,Left Winger,14/03/2000 (26),€250k,2000,250.0,54,51,48,30
+Spain,Primera Federación - Grupo II,AD Alcorcón,20,Miguel Berlanga,Right Winger,10/10/2000 (25),€200k,2000,200.0,52,48,52,28
+Spain,Primera Federación - Grupo II,AD Alcorcón,23,Rober Ibáñez,Right Winger,22/03/1993 (33),€100k,1993,100.0,49,50,40,43
+Spain,Primera Federación - Grupo II,AD Alcorcón,9,Davo,Centre-Forward,02/09/2000 (26),€300k,2000,300.0,55,45,40,59
+Spain,Primera Federación - Grupo II,AD Alcorcón,7,Esteban Aparicio,Centre-Forward,11/05/2001 (25),€250k,2001,250.0,54,51,53,58
+Spain,Primera Federación - Grupo II,AD Alcorcón,21,Fran Sabina,Centre-Forward,22/09/2003 (23),€250k,2003,250.0,53,40,41,50

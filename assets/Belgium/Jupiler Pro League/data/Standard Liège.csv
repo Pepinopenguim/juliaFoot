@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belgium,Jupiler Pro League,Standard Liège,1,Matthieu Epolo,Goalkeeper,15/01/2005 (21),€8.00m,2005,8000.0,76,56,60,68
+Belgium,Jupiler Pro League,Standard Liège,21,Lucas Pirard,Goalkeeper,10/03/1995 (31),€350k,1995,350.0,56,40,51,57
+Belgium,Jupiler Pro League,Standard Liège,35,Belmin Dizdarevic,Goalkeeper,09/08/2001 (25),€100k,2001,100.0,48,37,32,52
+Belgium,Jupiler Pro League,Standard Liège,25,Ibe Hautekiet,Centre-Back,13/04/2002 (24),€4.00m,2002,4000.0,72,65,57,76
+Belgium,Jupiler Pro League,Standard Liège,20,Ibrahim Karamoko,Centre-Back,23/07/2001 (25),€3.00m,2001,3000.0,70,56,54,67
+Belgium,Jupiler Pro League,Standard Liège,24,Josué Homawoo,Centre-Back,12/11/1997 (28),€2.00m,1997,2000.0,68,57,58,67
+Belgium,Jupiler Pro League,Standard Liège,4,Dimitri Lavalée,Centre-Back,13/01/1997 (29),€1.50m,1997,1500.0,66,47,52,68
+Belgium,Jupiler Pro League,Standard Liège,29,Daan Dierckx,Centre-Back,24/02/2003 (23),€1.50m,2003,1500.0,65,51,46,60
+Belgium,Jupiler Pro League,Standard Liège,34,Noah Sy,Centre-Back,25/03/2007 (19),-,2007,75.0,44,26,37,46
+Belgium,Jupiler Pro League,Standard Liège,3,Gustav Mortensen,Left-Back,19/03/2004 (22),€3.00m,2004,3000.0,69,68,56,66
+Belgium,Jupiler Pro League,Standard Liège,18,Henry Lawrence,Right-Back,21/09/2001 (25),€4.00m,2001,4000.0,72,73,63,56
+Belgium,Jupiler Pro League,Standard Liège,13,Marlon Fossey,Right-Back,09/09/1998 (28),€3.50m,1998,3500.0,71,63,71,55
+Belgium,Jupiler Pro League,Standard Liège,80,Ryan Fosso,Defensive Midfield,17/06/2002 (24),€2.00m,2002,2000.0,67,55,56,61
+Belgium,Jupiler Pro League,Standard Liège,23,Marco Ilaimaharitra,Defensive Midfield,26/07/1995 (31),€800k,1995,800.0,62,47,53,61
+Belgium,Jupiler Pro League,Standard Liège,6,Laurens Goemaere,Defensive Midfield,07/04/2006 (20),€600k,2006,600.0,58,43,48,60
+Belgium,Jupiler Pro League,Standard Liège,84,Rayan Touzghar,Central Midfield,27/10/2003 (22),€1.80m,2003,1800.0,66,59,68,56
+Belgium,Jupiler Pro League,Standard Liège,94,Casper Nielsen,Central Midfield,29/04/1994 (32),€1.50m,1994,1500.0,66,57,65,54
+Belgium,Jupiler Pro League,Standard Liège,26,Alexis Trouillet,Central Midfield,23/12/2000 (25),€800k,2000,800.0,61,51,61,42
+Belgium,Jupiler Pro League,Standard Liège,7,Tobias Mohr,Left Midfield,24/08/1995 (31),€800k,1995,800.0,62,52,44,48
+Belgium,Jupiler Pro League,Standard Liège,27,Mohammed El Hankouri,Attacking Midfield,01/07/1997 (29),€1.20m,1997,1200.0,64,52,59,48
+Belgium,Jupiler Pro League,Standard Liège,19,Sylvester Jasper,Left Winger,13/09/2001 (25),€1.80m,2001,1800.0,67,67,68,59
+Belgium,Jupiler Pro League,Standard Liège,15,Salieu Drammeh,Left Winger,28/03/2003 (23),€1.00m,2003,1000.0,62,58,59,38
+Belgium,Jupiler Pro League,Standard Liège,11,Adnane Abid,Right Winger,23/08/2003 (23),€2.50m,2003,2500.0,68,68,78,61
+Belgium,Jupiler Pro League,Standard Liège,77,Bruny Nsimba,Centre-Forward,05/04/2000 (26),€2.50m,2000,2500.0,69,54,56,81
+Belgium,Jupiler Pro League,Standard Liège,9,Andi Zeqiri,Centre-Forward,22/06/1999 (27),€2.00m,1999,2000.0,67,61,67,58
+Belgium,Jupiler Pro League,Standard Liège,10,Dennis Eckert Ayensa,Centre-Forward,09/01/1997 (29),€2.00m,1997,2000.0,68,56,72,60
+Belgium,Jupiler Pro League,Standard Liège,17,Bernard Nguene,Centre-Forward,04/08/2006 (20),€1.00m,2006,1000.0,61,50,56,63

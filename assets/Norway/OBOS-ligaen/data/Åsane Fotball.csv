@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,OBOS-ligaen,Åsane Fotball,1,Sebastian Selin,Goalkeeper,11/01/2003 (23),€200k,2003,200.0,52,40,43,41
+Norway,OBOS-ligaen,Åsane Fotball,24,Mathias Engevik Klausen,Goalkeeper,10/10/2007 (18),€100k,2007,100.0,46,27,30,49
+Norway,OBOS-ligaen,Åsane Fotball,12,Isak Reset-Kalland,Goalkeeper,22/08/2006 (20),-,2006,111.0,47,34,41,39
+Norway,OBOS-ligaen,Åsane Fotball,4,Hassou Diaby,Centre-Back,12/10/2001 (24),€200k,2001,200.0,52,39,43,45
+Norway,OBOS-ligaen,Åsane Fotball,10,Kristoffer Barmen,Centre-Back,19/08/1993 (33),€175k,1993,175.0,52,42,50,51
+Norway,OBOS-ligaen,Åsane Fotball,25,Malvin Ingebrigtsen,Centre-Back,30/05/1999 (27),€125k,1999,125.0,50,42,46,58
+Norway,OBOS-ligaen,Åsane Fotball,6,Sebastian Brudvik,Centre-Back,22/12/2000 (25),€100k,2000,100.0,48,39,39,52
+Norway,OBOS-ligaen,Åsane Fotball,16,Snorre Stavseth Furnes,Centre-Back,16/04/2006 (20),€25k,2006,25.0,39,35,27,36
+Norway,OBOS-ligaen,Åsane Fotball,15,Filip Oprea,Left-Back,27/11/2005 (20),€250k,2005,250.0,53,44,43,48
+Norway,OBOS-ligaen,Åsane Fotball,77,Knut Haga,Left-Back,14/09/1998 (28),€100k,1998,100.0,48,42,47,43
+Norway,OBOS-ligaen,Åsane Fotball,22,Dennis Møller Wolfe,Right-Back,27/07/2000 (26),€175k,2000,175.0,52,52,42,47
+Norway,OBOS-ligaen,Åsane Fotball,45,Sverre Spangelo Haga,Right-Back,11/06/2004 (22),€75k,2004,75.0,46,48,45,45
+Norway,OBOS-ligaen,Åsane Fotball,17,Tobias Luggenes Furebotn,Midfielder,02/07/2005 (21),€125k,2005,125.0,48,31,47,42
+Norway,OBOS-ligaen,Åsane Fotball,27,Luka Aaker-Saldanha,Midfielder,19/11/2008 (17),€50k,2008,50.0,42,27,41,30
+Norway,OBOS-ligaen,Åsane Fotball,21,Amund Fossum Sundsøy,Midfielder,16/02/2008 (18),€25k,2008,25.0,38,35,38,25
+Norway,OBOS-ligaen,Åsane Fotball,5,Einar Iversen,Central Midfield,06/06/2001 (25),€100k,2001,100.0,48,33,46,37
+Norway,OBOS-ligaen,Åsane Fotball,18,Breki Baldursson,Central Midfield,11/08/2006 (20),€50k,2006,50.0,42,34,42,44
+Norway,OBOS-ligaen,Åsane Fotball,27,Thomas Lotsberg,Central Midfield,22/05/2006 (20),€25k,2006,25.0,39,34,49,32
+Norway,OBOS-ligaen,Åsane Fotball,7,Herman Geelmuyden,Attacking Midfield,22/01/2002 (24),€200k,2002,200.0,52,42,53,36
+Norway,OBOS-ligaen,Åsane Fotball,8,Jesper Eikrem,Attacking Midfield,02/07/2007 (19),€150k,2007,150.0,49,40,46,49
+Norway,OBOS-ligaen,Åsane Fotball,26,Malte Fismen,Left Winger,06/04/2010 (16),€700k,2010,700.0,58,66,67,43
+Norway,OBOS-ligaen,Åsane Fotball,14,Magnus Spangelo Haga,Left Winger,09/12/2006 (19),€200k,2006,200.0,51,54,47,32
+Norway,OBOS-ligaen,Åsane Fotball,9,Emanuel Grønner,Centre-Forward,18/02/2001 (25),€250k,2001,250.0,54,47,44,54
+Norway,OBOS-ligaen,Åsane Fotball,11,Leonardo Rossi,Centre-Forward,14/07/2004 (22),€200k,2004,200.0,52,42,56,57
+Norway,OBOS-ligaen,Åsane Fotball,-,Erling Myklebust,Centre-Forward,28/05/1996 (30),€150k,1996,150.0,51,40,41,48
+Norway,OBOS-ligaen,Åsane Fotball,20,Stian Nygard,Centre-Forward,05/02/1995 (31),€25k,1995,25.0,40,35,37,36
+Norway,OBOS-ligaen,Åsane Fotball,23,Gabriel Alain Ramsay,Striker,08/01/2004 (22),-,2004,79.0,46,45,39,35

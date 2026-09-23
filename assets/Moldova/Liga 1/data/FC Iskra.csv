@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Moldova,Liga 1,FC Iskra,12,Roman Grygoryan,Goalkeeper,20/03/2005 (21),-,2005,119,48,32,43,47
+Moldova,Liga 1,FC Iskra,1,Bogdan Braga,Goalkeeper,(-),-,False,54,46,20,38,44
+Moldova,Liga 1,FC Iskra,2,Alexandru Vrabii,Defender,(-),-,False,68,47,43,40,43
+Moldova,Liga 1,FC Iskra,14,Marius Carchilan,Defender,11/09/2007 (19),-,2007,106,46,34,33,37
+Moldova,Liga 1,FC Iskra,5,David Golban,Centre-Back,12/11/2004 (21),-,2004,61,44,33,37,46
+Moldova,Liga 1,FC Iskra,19,Mihail Tiscul,Centre-Back,25/02/1997 (29),-,1997,125,50,40,43,60
+Moldova,Liga 1,FC Iskra,17,Gabriel Ursu,Left-Back,16/04/2006 (20),-,2006,129,48,48,32,50
+Moldova,Liga 1,FC Iskra,2,Dominic Moroi,Right-Back,27/06/2006 (20),-,2006,117,48,45,40,32
+Moldova,Liga 1,FC Iskra,-,Gabriel Bujor,Midfielder,31/07/2006 (20),-,2006,71,45,39,40,42
+Moldova,Liga 1,FC Iskra,15,Mihail Badan,Midfielder,06/10/2007 (18),-,2007,106,46,39,39,31
+Moldova,Liga 1,FC Iskra,20,Gleb Pavlov,Midfielder,15/04/2007 (19),-,2007,101,46,34,35,46
+Moldova,Liga 1,FC Iskra,-,Wendel,Central Midfield,01/04/2001 (25),-,2001,115,49,35,54,43
+Moldova,Liga 1,FC Iskra,4,Pavel Gurulea,Central Midfield,13/05/2005 (21),-,2005,114,48,45,43,45
+Moldova,Liga 1,FC Iskra,6,Ruslan Harb,Central Midfield,26/03/2006 (20),-,2006,80,45,43,50,31
+Moldova,Liga 1,FC Iskra,8,Artur Patras,Central Midfield,01/10/1988 (37),-,1988,113,50,50,49,44
+Moldova,Liga 1,FC Iskra,11,Ryan Matheus,Central Midfield,16/06/2003 (23),-,2003,123,49,49,39,45
+Moldova,Liga 1,FC Iskra,18,Nichita Sandetchi,Central Midfield,14/05/2005 (21),-,2005,94,47,36,47,39
+Moldova,Liga 1,FC Iskra,10,Maxim Mihaliov,Attacking Midfield,22/08/1986 (40),-,1986,97,49,35,49,40
+Moldova,Liga 1,FC Iskra,11,Nicolae Roizman,Attacking Midfield,12/10/2000 (25),-,2000,56,45,37,56,32
+Moldova,Liga 1,FC Iskra,7,Alexandru Osipov,Left Winger,30/07/2000 (26),-,2000,126,50,54,45,42
+Moldova,Liga 1,FC Iskra,3,Dumitru Galusca,Centre-Forward,14/07/2004 (22),-,2004,108,48,33,45,49
+Moldova,Liga 1,FC Iskra,20,Daniel Muntean,Centre-Forward,03/11/2003 (22),-,2003,52,44,40,41,45
+Moldova,Liga 1,FC Iskra,23,Laur Chitanu,Centre-Forward,01/09/2000 (26),-,2000,130,50,38,45,55
+Moldova,Liga 1,FC Iskra,9,Thiago Lacerda,Centre-Forward,22/01/2004 (22),-,2004,127,49,33,49,37

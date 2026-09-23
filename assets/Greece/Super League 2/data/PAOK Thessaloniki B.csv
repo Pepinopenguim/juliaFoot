@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 2,PAOK Thessaloniki B,41,Dimitrios Monastirlis,Goalkeeper,22/03/2004 (22),€250k,2004,250.0,53,40,46,53
+Greece,Super League 2,PAOK Thessaloniki B,81,Vasilios Nikolakoulis,Goalkeeper,20/05/2005 (21),€250k,2005,250.0,53,42,47,53
+Greece,Super League 2,PAOK Thessaloniki B,62,Efstathios Beleris,Goalkeeper,05/03/2007 (19),-,2007,112.0,47,31,37,42
+Greece,Super League 2,PAOK Thessaloniki B,73,Vasilios Tsintsolis,Goalkeeper,24/02/2006 (20),-,2006,88.0,46,25,41,48
+Greece,Super League 2,PAOK Thessaloniki B,15,Pavel Apetenok,Centre-Back,21/03/2007 (19),€400k,2007,400.0,55,38,48,59
+Greece,Super League 2,PAOK Thessaloniki B,90,Dimitrios Kottas,Centre-Back,14/01/2005 (21),€350k,2005,350.0,55,39,40,44
+Greece,Super League 2,PAOK Thessaloniki B,44,Georgios Sideras,Centre-Back,30/05/2002 (24),€200k,2002,200.0,52,51,42,49
+Greece,Super League 2,PAOK Thessaloniki B,97,Dimitrios Bataoulas,Centre-Back,14/03/2007 (19),€200k,2007,200.0,50,37,34,50
+Greece,Super League 2,PAOK Thessaloniki B,58,Vasilios Pasachidis,Centre-Back,29/08/2005 (21),€175k,2005,175.0,50,43,45,48
+Greece,Super League 2,PAOK Thessaloniki B,95,Alkiviadis Avrabos,Centre-Back,15/07/2006 (20),-,2006,85.0,46,27,31,48
+Greece,Super League 2,PAOK Thessaloniki B,37,Bedri Dunga,Left-Back,27/03/2007 (19),-,2007,83.0,45,40,44,38
+Greece,Super League 2,PAOK Thessaloniki B,51,Konstantinos Vyrsokinos,Left-Back,10/02/2007 (19),-,2007,112.0,47,58,43,43
+Greece,Super League 2,PAOK Thessaloniki B,78,Georgios Kosidis,Right-Back,13/06/2007 (19),€200k,2007,200.0,50,51,40,43
+Greece,Super League 2,PAOK Thessaloniki B,67,Pavlos Tsiotas,Right-Back,06/01/2007 (19),-,2007,124.0,47,49,42,40
+Greece,Super League 2,PAOK Thessaloniki B,98,Georgios Koupenos,Right-Back,26/02/2006 (20),-,2006,51.0,43,37,49,36
+Greece,Super League 2,PAOK Thessaloniki B,96,Giannis Sarris,Defensive Midfield,20/03/2007 (19),€500k,2007,500.0,56,45,55,59
+Greece,Super League 2,PAOK Thessaloniki B,42,Athanasios Leonidopoulos,Defensive Midfield,03/06/1996 (30),€250k,1996,250.0,54,48,49,64
+Greece,Super League 2,PAOK Thessaloniki B,48,Abasiekeme Ikobong,Defensive Midfield,01/12/2006 (19),€75k,2006,75.0,45,40,45,47
+Greece,Super League 2,PAOK Thessaloniki B,40,Pedro Biasotto,Defensive Midfield,24/06/2006 (20),-,2006,73.0,45,38,44,39
+Greece,Super League 2,PAOK Thessaloniki B,33,Dimitrios Tsopouroglou,Central Midfield,21/06/2002 (24),€450k,2002,450.0,57,44,56,60
+Greece,Super League 2,PAOK Thessaloniki B,45,Christos Kostoglou,Central Midfield,27/06/2009 (17),-,2009,64.0,43,41,32,40
+Greece,Super League 2,PAOK Thessaloniki B,76,Evagjelos Gjoka,Central Midfield,26/07/2008 (18),-,2008,114.0,46,38,46,43
+Greece,Super League 2,PAOK Thessaloniki B,82,Vasilios Eleftheriadis,Central Midfield,01/06/2007 (19),-,2007,107.0,47,41,51,41
+Greece,Super League 2,PAOK Thessaloniki B,38,Konstantinos Toursounidis,Attacking Midfield,13/04/2008 (18),-,2008,102.0,46,35,46,47
+Greece,Super League 2,PAOK Thessaloniki B,43,Vasilios Papageorgiou,Attacking Midfield,08/04/2006 (20),-,2006,66.0,44,42,50,38
+Greece,Super League 2,PAOK Thessaloniki B,74,Athanasios Papanikopoulos,Attacking Midfield,06/06/2007 (19),-,2007,72.0,44,35,47,28
+Greece,Super League 2,PAOK Thessaloniki B,36,Adrian Caragea,Left Winger,07/09/2005 (21),€450k,2005,450.0,56,56,55,50
+Greece,Super League 2,PAOK Thessaloniki B,39,Dimitrios Berdos,Left Winger,27/05/2008 (18),€300k,2008,300.0,52,49,45,47
+Greece,Super League 2,PAOK Thessaloniki B,88,Axel Galeano,Left Winger,08/09/2006 (20),€300k,2006,300.0,53,52,47,30
+Greece,Super League 2,PAOK Thessaloniki B,30,Hicham Kanis,Right Winger,16/08/1997 (29),€300k,1997,300.0,55,59,51,44
+Greece,Super League 2,PAOK Thessaloniki B,61,Giannis Tsifoutis,Right Winger,21/08/2007 (19),€100k,2007,100.0,46,45,41,33
+Greece,Super League 2,PAOK Thessaloniki B,49,Mark Sifneos,Centre-Forward,24/11/1996 (29),€175k,1996,175.0,52,27,46,54
+Greece,Super League 2,PAOK Thessaloniki B,70,Vangelis Gravvanis,Centre-Forward,06/07/2007 (19),€150k,2007,150.0,49,43,56,45
+Greece,Super League 2,PAOK Thessaloniki B,80,Paschalis Stylos,Centre-Forward,26/09/2007 (18),-,2007,124.0,47,38,46,44

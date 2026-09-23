@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,1,Leonardo Durán,Goalkeeper,07/07/2000 (26),€500k,2000,500.0,58,40,53,57
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,22,Julio Valenzuela,Goalkeeper,05/04/2002 (24),€25k,2002,25.0,40,25,29,43
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,3,Salvador Manríquez,Centre-Back,07/05/2000 (26),€700k,2000,700.0,60,42,48,69
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,5,Justing Cano,Centre-Back,02/03/2002 (24),€200k,2002,200.0,52,31,37,59
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,12,Luis Hernández,Centre-Back,02/02/1998 (28),€150k,1998,150.0,51,38,44,56
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,4,Diego Marmolejo,Centre-Back,30/05/2003 (23),€75k,2003,75.0,46,28,44,47
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,23,Alonso García,Left-Back,28/04/2002 (24),€100k,2002,100.0,48,42,40,51
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,20,Weymmar Castro,Left-Back,04/05/2004 (22),-,2004,93.0,47,46,30,41
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,14,Óscar Mazatán,Right-Back,23/02/2002 (24),€550k,2002,550.0,59,67,47,50
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,2,Luis Cervantes,Right-Back,09/02/2001 (25),€75k,2001,75.0,46,47,41,34
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,16,José Esquivel,Defensive Midfield,07/01/1998 (28),€1.00m,1998,1000.0,63,49,59,69
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,18,Andrés Mendoza,Defensive Midfield,26/12/1995 (30),€650k,1995,650.0,60,46,59,58
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,6,Paolo Ríos,Defensive Midfield,14/02/2000 (26),€175k,2000,175.0,52,38,55,49
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,10,José Ávila,Attacking Midfield,01/05/1998 (28),€600k,1998,600.0,60,46,58,63
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,19,Kevin Magaña,Attacking Midfield,01/02/1998 (28),€450k,1998,450.0,58,55,62,45
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,24,Pablo Padilla,Attacking Midfield,14/09/2000 (26),€200k,2000,200.0,52,43,49,53
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,7,Erick Carballo,Attacking Midfield,17/10/2002 (23),-,2002,120.0,49,46,51,42
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,25,Adrián Villalobos,Left Winger,12/11/1997 (28),€350k,1997,350.0,56,50,59,42
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,11,Alonso Sandoval,Left Winger,26/12/2004 (21),€25k,2004,25.0,39,48,30,34
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,30,Japheth Jiménez,Right Winger,28/04/1996 (30),€375k,1996,375.0,57,57,55,45
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,13,Mauro Pérez,Centre-Forward,26/02/2000 (26),€700k,2000,700.0,60,54,63,59
+Mexico,Liga de Expansión MX Clausura,Mineros de Zacatecas,9,Juan Machado,Centre-Forward,22/02/1999 (27),€350k,1999,350.0,56,33,48,60

@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,USL Championship,Orange County SC,1,Alex Rando,Goalkeeper,15/04/2001 (25),€200k,2001,200.0,52,29,50,49
+United States,USL Championship,Orange County SC,31,Tetsuya Kadono,Goalkeeper,20/10/2000 (25),€75k,2000,75.0,46,32,27,51
+United States,USL Championship,Orange County SC,33,Jack Gentile,Goalkeeper,16/04/2008 (18),-,2008,117.0,47,34,36,40
+United States,USL Championship,Orange County SC,28,Finn O'Brien,Defender,16/10/2008 (17),-,2008,59.0,43,43,41,42
+United States,USL Championship,Orange County SC,4,Nico Benalcázar,Centre-Back,06/06/2001 (25),€250k,2001,250.0,54,48,49,50
+United States,USL Championship,Orange County SC,15,Tyson Espy,Centre-Back,03/04/2009 (17),€250k,2009,250.0,51,29,35,54
+United States,USL Championship,Orange County SC,6,Garrison Tubbs,Centre-Back,17/02/2002 (24),€200k,2002,200.0,52,31,42,60
+United States,USL Championship,Orange County SC,5,Tom Brewitt,Centre-Back,11/02/1997 (29),€175k,1997,175.0,52,28,37,53
+United States,USL Championship,Orange County SC,16,Jaylin Lindsey,Left-Back,27/03/2000 (26),€300k,2000,300.0,55,55,49,41
+United States,USL Championship,Orange County SC,23,Ryan Doghman,Left-Back,14/06/1997 (29),€200k,1997,200.0,53,53,43,46
+United States,USL Championship,Orange County SC,21,Mouhamadou War,Right-Back,04/04/2000 (26),€150k,2000,150.0,51,52,49,45
+United States,USL Championship,Orange County SC,2,Grayson Doody,Right-Back,20/03/2002 (24),€125k,2002,125.0,49,57,60,37
+United States,USL Championship,Orange County SC,32,Nicola Ciotta,Right-Back,21/07/2006 (20),€100k,2006,100.0,47,46,51,44
+United States,USL Championship,Orange County SC,19,Kevin Partida,Defensive Midfield,10/03/1995 (31),€150k,1995,150.0,51,40,50,45
+United States,USL Championship,Orange County SC,25,Efren Solis,Midfielder,13/05/2008 (18),-,2008,51.0,42,37,44,35
+United States,USL Championship,Orange County SC,35,Jerome Carter Jr.,Midfielder,01/10/2008 (17),-,2008,99.0,46,50,45,46
+United States,USL Championship,Orange County SC,27,Stephen Kelly,Central Midfield,13/04/2000 (26),€275k,2000,275.0,54,45,44,40
+United States,USL Championship,Orange County SC,10,Chris Hegardt,Central Midfield,06/01/2002 (24),€250k,2002,250.0,54,43,48,49
+United States,USL Championship,Orange County SC,7,Sydney Wathuta,Central Midfield,11/06/2004 (22),-,2004,127.0,49,45,38,48
+United States,USL Championship,Orange County SC,18,Marcelo Palomino,Attacking Midfield,21/05/2001 (25),€200k,2001,200.0,52,46,50,44
+United States,USL Championship,Orange County SC,8,Ousmane Sylla,Attacking Midfield,07/08/2001 (25),€125k,2001,125.0,49,39,58,40
+United States,USL Championship,Orange County SC,11,Lyam MacKinnon,Left Winger,25/09/1999 (26),€250k,1999,250.0,54,52,45,38
+United States,USL Championship,Orange County SC,14,Brandon Cambridge,Right Winger,09/02/2002 (24),€175k,2002,175.0,51,51,48,36
+United States,USL Championship,Orange County SC,17,Jamir Johnson,Right Winger,07/07/2008 (18),€175k,2008,175.0,49,53,40,45
+United States,USL Championship,Orange County SC,20,Mataeo Bunbury,Right Winger,13/06/2005 (21),€100k,2005,100.0,47,49,41,39
+United States,USL Championship,Orange County SC,29,Elijah Nelson,Right Winger,28/12/2006 (19),-,2006,92.0,46,44,50,43
+United States,USL Championship,Orange County SC,9,Ethan Zubak,Centre-Forward,15/04/1998 (28),€225k,1998,225.0,53,33,46,40
+United States,USL Championship,Orange County SC,12,Yaniv Bazini,Centre-Forward,16/07/1999 (27),€150k,1999,150.0,51,40,48,62
+United States,USL Championship,Orange County SC,22,Apolo Marinch,Centre-Forward,28/04/2010 (16),-,2010,95.0,45,30,36,47
+United States,USL Championship,Orange County SC,30,Joaquin Castro,Striker,07/10/2008 (17),-,2008,70.0,44,35,35,36

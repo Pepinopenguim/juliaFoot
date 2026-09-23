@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 1,OFI Crete,31,Nikolaos Christogeorgos,Goalkeeper,03/01/2000 (26),€1.00m,2000,1000.0,63,36,60,64
+Greece,Super League 1,OFI Crete,1,Klidman Lilo,Goalkeeper,31/01/2003 (23),€500k,2003,500.0,58,37,40,52
+Greece,Super League 1,OFI Crete,13,Panagiotis Katsikas,Goalkeeper,10/03/1999 (27),€200k,1999,200.0,52,39,48,58
+Greece,Super League 1,OFI Crete,23,Manuel Kalafatis,Goalkeeper,23/03/2005 (21),-,2005,86.0,46,42,41,44
+Greece,Super League 1,OFI Crete,2,Kresimir Krizmanic,Centre-Back,03/07/2000 (26),€1.20m,2000,1200.0,64,48,43,67
+Greece,Super League 1,OFI Crete,5,Konstantinos Kostoulas,Centre-Back,08/02/2005 (21),€800k,2005,800.0,60,38,52,65
+Greece,Super League 1,OFI Crete,16,Christos Sielis,Centre-Back,02/02/2000 (26),€700k,2000,700.0,60,44,43,59
+Greece,Super League 1,OFI Crete,43,Dimitrios Nikolaou,Centre-Back,13/08/1998 (28),€700k,1998,700.0,61,47,43,68
+Greece,Super League 1,OFI Crete,15,Achilleas Poungouras,Centre-Back,13/12/1995 (30),€400k,1995,400.0,57,34,35,57
+Greece,Super League 1,OFI Crete,52,Konstantinos Lagoudakis,Centre-Back,15/01/2008 (18),-,2008,103.0,46,38,38,48
+Greece,Super League 1,OFI Crete,3,Nikolaos Athanasiou,Left-Back,16/03/2001 (25),€1.20m,2001,1200.0,64,65,65,48
+Greece,Super League 1,OFI Crete,90,Pavlos Kenourgiakis,Left-Back,06/03/2008 (18),€50k,2008,50.0,42,43,39,35
+Greece,Super League 1,OFI Crete,17,Borja González,Right-Back,17/11/1995 (30),€500k,1995,500.0,59,67,60,56
+Greece,Super League 1,OFI Crete,24,Lorenzo Dickmann,Right-Back,24/09/1996 (29),€500k,1996,500.0,59,56,57,46
+Greece,Super League 1,OFI Crete,4,Nikolaos Marinakis,Right-Back,12/09/1993 (33),€150k,1993,150.0,51,55,38,46
+Greece,Super League 1,OFI Crete,79,Fotis Koutsoupias,Right-Back,13/07/2006 (20),-,2006,83.0,45,40,48,37
+Greece,Super League 1,OFI Crete,6,Zisis Karachalios,Defensive Midfield,10/01/1996 (30),€600k,1996,600.0,60,48,48,55
+Greece,Super League 1,OFI Crete,21,Giannis Apostolakis,Central Midfield,24/09/2004 (21),€1.20m,2004,1200.0,63,47,57,52
+Greece,Super League 1,OFI Crete,14,Athanasios Androutsos,Central Midfield,06/05/1997 (29),€700k,1997,700.0,61,50,74,57
+Greece,Super League 1,OFI Crete,8,Georgios Kanellopoulos,Central Midfield,29/01/2000 (26),€450k,2000,450.0,58,54,60,51
+Greece,Super League 1,OFI Crete,41,Andreas Bouchalakis,Central Midfield,05/04/1993 (33),€300k,1993,300.0,56,47,53,45
+Greece,Super League 1,OFI Crete,91,Manos Chnaris,Central Midfield,24/03/2008 (18),-,2008,58.0,42,31,51,34
+Greece,Super League 1,OFI Crete,11,Taxiarchis Fountas,Left Winger,04/09/1995 (31),€1.80m,1995,1800.0,67,71,63,59
+Greece,Super League 1,OFI Crete,18,Thiago Nuss,Left Winger,02/02/2001 (25),€1.50m,2001,1500.0,65,74,57,46
+Greece,Super League 1,OFI Crete,7,Anastasios Chatzigiovanis,Left Winger,31/05/1997 (29),€750k,1997,750.0,61,61,57,53
+Greece,Super League 1,OFI Crete,46,Giannis Theodosoulakis,Left Winger,11/09/2004 (22),€700k,2004,700.0,60,63,64,50
+Greece,Super League 1,OFI Crete,71,Athanasios Sitmalidis,Left Winger,18/05/2008 (18),-,2008,117.0,47,46,47,42
+Greece,Super League 1,OFI Crete,10,Aitor Cantalapiedra,Right Winger,10/02/1996 (30),€1.80m,1996,1800.0,67,69,66,54
+Greece,Super League 1,OFI Crete,30,Thiago Romano,Right Winger,23/06/2006 (20),€200k,2006,200.0,51,48,51,40
+Greece,Super League 1,OFI Crete,19,Kenan Kodro,Centre-Forward,19/08/1993 (33),€450k,1993,450.0,58,41,57,60
+Greece,Super League 1,OFI Crete,9,Aaron Leya Iseka,Centre-Forward,15/11/1997 (28),€400k,1997,400.0,57,53,47,49

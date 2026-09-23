@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Israel,Ligat ha'Al,Beitar Jerusalem,55,Miguel Silva,Goalkeeper,07/04/1995 (31),€275k,1995,275.0,55,41,45,50
+Israel,Ligat ha'Al,Beitar Jerusalem,22,Yehonatan Ozer,Goalkeeper,20/08/2000 (26),€175k,2000,175.0,52,41,44,46
+Israel,Ligat ha'Al,Beitar Jerusalem,33,Dvir Nir,Goalkeeper,06/08/2003 (23),€10k,2003,10.0,35,27,25,38
+Israel,Ligat ha'Al,Beitar Jerusalem,44,Luka Gadrani,Centre-Back,12/04/1997 (29),€1.20m,1997,1200.0,64,50,50,62
+Israel,Ligat ha'Al,Beitar Jerusalem,4,Brayan Carabalí,Centre-Back,25/02/1999 (27),€850k,1999,850.0,62,38,55,72
+Israel,Ligat ha'Al,Beitar Jerusalem,5,Gil Cohen,Centre-Back,08/11/2000 (25),€700k,2000,700.0,60,42,37,57
+Israel,Ligat ha'Al,Beitar Jerusalem,25,Liel Deri,Centre-Back,18/09/2003 (23),€125k,2003,125.0,49,39,39,50
+Israel,Ligat ha'Al,Beitar Jerusalem,-,Yuval Shalev,Centre-Back,08/12/2005 (20),-,2005,98.0,47,33,38,50
+Israel,Ligat ha'Al,Beitar Jerusalem,16,Yarden Cohen,Left-Back,26/03/1997 (29),€550k,1997,550.0,59,54,51,51
+Israel,Ligat ha'Al,Beitar Jerusalem,91,Nevo Shedo,Left-Back,05/10/2002 (23),€175k,2002,175.0,51,36,46,41
+Israel,Ligat ha'Al,Beitar Jerusalem,2,Nana Antwi,Right-Back,10/08/2000 (26),€700k,2000,700.0,60,63,59,52
+Israel,Ligat ha'Al,Beitar Jerusalem,14,Roey Elimelech,Right-Back,03/07/2002 (24),€250k,2002,250.0,54,59,48,45
+Israel,Ligat ha'Al,Beitar Jerusalem,40,Boris Enow,Defensive Midfield,30/03/2000 (26),€1.60m,2000,1600.0,66,60,52,66
+Israel,Ligat ha'Al,Beitar Jerusalem,26,Degats Worko,Central Midfield,01/08/2004 (22),€650k,2004,650.0,59,44,59,53
+Israel,Ligat ha'Al,Beitar Jerusalem,15,Noam Muche,Central Midfield,30/07/2003 (23),€450k,2003,450.0,57,52,71,51
+Israel,Ligat ha'Al,Beitar Jerusalem,-,Alexis Serna,Central Midfield,07/12/1997 (28),€400k,1997,400.0,57,51,66,49
+Israel,Ligat ha'Al,Beitar Jerusalem,10,Adi Yona,Attacking Midfield,17/04/2004 (22),€1.80m,2004,1800.0,66,64,70,45
+Israel,Ligat ha'Al,Beitar Jerusalem,8,Ziv Ben Shimol,Attacking Midfield,27/01/2004 (22),€500k,2004,500.0,57,49,56,53
+Israel,Ligat ha'Al,Beitar Jerusalem,30,Tomer Yosefi,Attacking Midfield,02/02/1999 (27),€400k,1999,400.0,57,41,60,44
+Israel,Ligat ha'Al,Beitar Jerusalem,7,Yarden Shua,Left Winger,16/06/1999 (27),€1.80m,1999,1800.0,67,71,67,51
+Israel,Ligat ha'Al,Beitar Jerusalem,-,Ori Azo,Left Winger,17/07/2005 (21),€800k,2005,800.0,60,71,66,59
+Israel,Ligat ha'Al,Beitar Jerusalem,13,Eugene Ansah,Left Winger,16/12/1994 (31),€550k,1994,550.0,59,61,61,36
+Israel,Ligat ha'Al,Beitar Jerusalem,18,Ravid Abergil,Left Winger,20/11/2003 (22),€125k,2003,125.0,49,55,58,32
+Israel,Ligat ha'Al,Beitar Jerusalem,21,Yan Shicot,Left Winger,01/04/2007 (19),-,2007,114.0,47,45,39,30
+Israel,Ligat ha'Al,Beitar Jerusalem,77,Omer Atzili,Right Winger,27/07/1993 (33),€1.20m,1993,1200.0,65,78,68,44
+Israel,Ligat ha'Al,Beitar Jerusalem,11,Timothy Muzie,Right Winger,24/08/2001 (25),€750k,2001,750.0,61,62,52,49
+Israel,Ligat ha'Al,Beitar Jerusalem,19,Shon Weissman,Centre-Forward,14/02/1996 (30),€750k,1996,750.0,61,49,59,67
+Israel,Ligat ha'Al,Beitar Jerusalem,9,Johnbosco Samuel Kalu,Centre-Forward,10/12/1997 (28),€650k,1997,650.0,60,47,55,60

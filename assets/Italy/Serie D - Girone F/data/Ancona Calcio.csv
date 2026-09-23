@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone F,Ancona Calcio,1,Gioele Uccelletti,Goalkeeper,11/02/2006 (20),€100k,2006,100.0,47,29,43,43
+Italy,Serie D - Girone F,Ancona Calcio,12,Gioele Baldi,Goalkeeper,14/04/2007 (19),-,2007,72.0,44,37,39,37
+Italy,Serie D - Girone F,Ancona Calcio,22,Emanuele Mastrangelo,Goalkeeper,12/05/2006 (20),-,2006,92.0,46,40,43,45
+Italy,Serie D - Girone F,Ancona Calcio,4,Enrico Morri,Centre-Back,26/09/2003 (22),€100k,2003,100.0,48,32,42,47
+Italy,Serie D - Girone F,Ancona Calcio,23,Andrea Scarfò,Centre-Back,16/04/2008 (18),€75k,2008,75.0,44,43,28,38
+Italy,Serie D - Girone F,Ancona Calcio,28,Andrea Marafini,Centre-Back,28/10/2000 (25),€75k,2000,75.0,46,36,30,34
+Italy,Serie D - Girone F,Ancona Calcio,6,Luca Sbardella,Centre-Back,17/04/1993 (33),€50k,1993,50.0,45,32,38,48
+Italy,Serie D - Girone F,Ancona Calcio,14,Davide Petito,Centre-Back,05/03/2002 (24),€50k,2002,50.0,44,33,44,46
+Italy,Serie D - Girone F,Ancona Calcio,13,Christian Balestra,Centre-Back,11/04/2008 (18),-,2008,81.0,44,29,41,41
+Italy,Serie D - Girone F,Ancona Calcio,34,Alessio Calisto,Left-Back,18/02/1999 (27),€75k,1999,75.0,46,51,41,43
+Italy,Serie D - Girone F,Ancona Calcio,3,Alessio Virdis,Left-Back,11/08/2000 (26),€50k,2000,50.0,44,46,33,33
+Italy,Serie D - Girone F,Ancona Calcio,-,Gabriele Ghirotto,Right-Back,12/03/2008 (18),-,2008,112.0,46,41,44,38
+Italy,Serie D - Girone F,Ancona Calcio,29,Gabriele Manna,Right-Back,19/02/2008 (18),-,2008,70.0,44,41,35,35
+Italy,Serie D - Girone F,Ancona Calcio,19,Emanuele Menghi,Defensive Midfield,13/11/2001 (24),€75k,2001,75.0,46,36,48,38
+Italy,Serie D - Girone F,Ancona Calcio,24,Riccardo Pandolfi,Defensive Midfield,24/05/1996 (30),€75k,1996,75.0,47,31,43,47
+Italy,Serie D - Girone F,Ancona Calcio,21,Tommaso Proromo,Defensive Midfield,26/01/2006 (20),€50k,2006,50.0,42,35,41,33
+Italy,Serie D - Girone F,Ancona Calcio,48,Lorenzo Chiucchiuini,Midfielder,22/01/2007 (19),-,2007,53.0,42,38,42,35
+Italy,Serie D - Girone F,Ancona Calcio,6,Danilo Bulevardi,Central Midfield,31/01/1995 (31),€250k,1995,250.0,54,41,48,47
+Italy,Serie D - Girone F,Ancona Calcio,8,Pietro Messori,Central Midfield,29/12/2000 (25),€50k,2000,50.0,44,37,42,39
+Italy,Serie D - Girone F,Ancona Calcio,27,Pierfrancesco Gatto,Central Midfield,19/07/2007 (19),€10k,2007,10.0,33,25,29,32
+Italy,Serie D - Girone F,Ancona Calcio,20,Gabriele Amore,Central Midfield,19/09/2009 (17),-,2009,100.0,46,50,47,52
+Italy,Serie D - Girone F,Ancona Calcio,10,Cristian Pecci,Left Winger,02/10/2003 (22),€100k,2003,100.0,48,47,54,41
+Italy,Serie D - Girone F,Ancona Calcio,77,Nicholas Cocola,Left Winger,13/08/2002 (24),€100k,2002,100.0,48,53,41,39
+Italy,Serie D - Girone F,Ancona Calcio,11,Valerio Baldassi,Left Winger,17/11/1999 (26),€25k,1999,25.0,40,43,39,32
+Italy,Serie D - Girone F,Ancona Calcio,37,Iacopo Venturini,Left Winger,24/04/2009 (17),-,2009,48.0,41,39,41,36
+Italy,Serie D - Girone F,Ancona Calcio,70,Yeiner Pupo Posada,Right Winger,18/08/2003 (23),€100k,2003,100.0,48,48,38,37
+Italy,Serie D - Girone F,Ancona Calcio,7,Matteo Bertoldi,Right Winger,09/04/1995 (31),€50k,1995,50.0,44,49,35,36
+Italy,Serie D - Girone F,Ancona Calcio,79,Samuele Belmonte,Second Striker,20/03/2007 (19),-,2007,91.0,46,38,50,55
+Italy,Serie D - Girone F,Ancona Calcio,9,Francesco Manuzzi,Centre-Forward,13/09/1994 (32),€75k,1994,75.0,47,33,38,47
+Italy,Serie D - Girone F,Ancona Calcio,99,Chris Gueye,Centre-Forward,22/11/1994 (31),€75k,1994,75.0,47,39,47,44
+Italy,Serie D - Girone F,Ancona Calcio,32,Lorenzo Lombardi,Centre-Forward,12/01/2007 (19),-,2007,124.0,47,35,39,47

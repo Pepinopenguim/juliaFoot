@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,USL Championship,Pittsburgh Riverhounds SC,1,Nico Campuzano,Goalkeeper,29/01/1998 (28),€125k,1998,125.0,50,38,42,41
+United States,USL Championship,Pittsburgh Riverhounds SC,20,Mitch Budler,Goalkeeper,03/01/2003 (23),-,2003,109.0,48,25,43,48
+United States,USL Championship,Pittsburgh Riverhounds SC,24,Mike Sheridan,Goalkeeper,24/08/2001 (25),-,2001,121.0,49,38,29,55
+United States,USL Championship,Pittsburgh Riverhounds SC,16,Beto Ydrach,Centre-Back,21/05/2001 (25),€175k,2001,175.0,51,41,38,47
+United States,USL Championship,Pittsburgh Riverhounds SC,23,Guillaume Vacter,Centre-Back,13/07/2000 (26),€175k,2000,175.0,52,45,42,57
+United States,USL Championship,Pittsburgh Riverhounds SC,5,Victor Souza,Centre-Back,06/04/2001 (25),€125k,2001,125.0,49,39,41,46
+United States,USL Championship,Pittsburgh Riverhounds SC,6,Owen Mikoy,Centre-Back,11/11/2001 (24),€125k,2001,125.0,49,27,25,55
+United States,USL Championship,Pittsburgh Riverhounds SC,28,Illal Osumanu,Centre-Back,20/08/1996 (30),€125k,1996,125.0,50,41,37,52
+United States,USL Championship,Pittsburgh Riverhounds SC,4,Lasse Kelp,Centre-Back,11/02/2003 (23),€75k,2003,75.0,46,42,40,40
+United States,USL Championship,Pittsburgh Riverhounds SC,8,Brunallergene Junior Etou,Left-Back,01/06/1994 (32),€150k,1994,150.0,51,51,54,39
+United States,USL Championship,Pittsburgh Riverhounds SC,3,Perrin Barnes,Right-Back,10/03/2001 (25),€150k,2001,150.0,50,51,43,39
+United States,USL Championship,Pittsburgh Riverhounds SC,42,Jackson Wälti,Defensive Midfield,07/12/1999 (26),€200k,1999,200.0,52,38,52,42
+United States,USL Championship,Pittsburgh Riverhounds SC,15,Bradley Sample,Defensive Midfield,12/11/2000 (25),€175k,2000,175.0,52,42,50,59
+United States,USL Championship,Pittsburgh Riverhounds SC,19,Sam Bassett,Defensive Midfield,13/04/2003 (23),€125k,2003,125.0,49,34,41,39
+United States,USL Championship,Pittsburgh Riverhounds SC,2,Danny Griffin,Central Midfield,14/07/1998 (28),€300k,1998,300.0,55,51,57,43
+United States,USL Championship,Pittsburgh Riverhounds SC,14,Robbie Mertz,Attacking Midfield,04/12/1996 (29),€200k,1996,200.0,53,40,52,42
+United States,USL Championship,Pittsburgh Riverhounds SC,10,Charles Ahl,Attacking Midfield,15/10/2002 (23),€150k,2002,150.0,50,56,48,27
+United States,USL Championship,Pittsburgh Riverhounds SC,37,Eliot Goldthorp,Attacking Midfield,03/11/2001 (24),€125k,2001,125.0,49,53,48,46
+United States,USL Championship,Pittsburgh Riverhounds SC,18,Jorge Garcia,Attacking Midfield,18/09/2001 (25),€50k,2001,50.0,44,40,49,39
+United States,USL Championship,Pittsburgh Riverhounds SC,9,Albert Dikwa,Centre-Forward,02/01/1998 (28),€300k,1998,300.0,55,41,58,51
+United States,USL Championship,Pittsburgh Riverhounds SC,7,Trevor Amann,Centre-Forward,03/05/1998 (28),€150k,1998,150.0,51,50,49,60
+United States,USL Championship,Pittsburgh Riverhounds SC,13,Max Viera,Centre-Forward,07/09/2004 (22),€100k,2004,100.0,47,36,48,40
+United States,USL Championship,Pittsburgh Riverhounds SC,27,Aldair Flowers-Gamboa,Striker,24/08/2007 (19),-,2007,74.0,44,40,39,44
+United States,USL Championship,Pittsburgh Riverhounds SC,36,Yu Tsukanome,Centre-Forward,21/12/2000 (25),-,2000,86.0,47,36,49,38

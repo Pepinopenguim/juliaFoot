@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,IK Brage,1,Viktor Frodig,Goalkeeper,05/06/1997 (29),€325k,1997,325.0,56,38,41,50
+Sweden,Superettan,IK Brage,13,Adrian Engdahl,Goalkeeper,02/06/1994 (32),€50k,1994,50.0,45,34,32,47
+Sweden,Superettan,IK Brage,30,Johan Guadagno,Goalkeeper,21/02/2003 (23),€50k,2003,50.0,44,35,34,49
+Sweden,Superettan,IK Brage,22,Tobias Stagaard,Centre-Back,29/01/2002 (24),€450k,2002,450.0,57,43,42,59
+Sweden,Superettan,IK Brage,2,Alexander Zetterström,Centre-Back,28/04/1995 (31),€375k,1995,375.0,57,49,40,66
+Sweden,Superettan,IK Brage,3,Teodor Wålemark,Centre-Back,25/06/2001 (25),€150k,2001,150.0,50,36,39,39
+Sweden,Superettan,IK Brage,5,Lorik Konjuhi,Centre-Back,21/12/2002 (23),€75k,2002,75.0,46,31,30,58
+Sweden,Superettan,IK Brage,4,Malte Persson,Left-Back,15/01/2000 (26),€150k,2000,150.0,51,62,44,37
+Sweden,Superettan,IK Brage,23,Felix Hörberg,Right-Back,19/05/1999 (27),€325k,1999,325.0,56,49,57,53
+Sweden,Superettan,IK Brage,24,Anders Hellblom,Right-Back,05/05/2003 (23),€200k,2003,200.0,52,62,54,44
+Sweden,Superettan,IK Brage,21,Noah Östberg,Right-Back,03/01/2006 (20),€125k,2006,125.0,48,44,41,41
+Sweden,Superettan,IK Brage,8,Albin Sporrong,Central Midfield,06/12/1999 (26),€350k,1999,350.0,56,43,53,38
+Sweden,Superettan,IK Brage,10,Gustav Berggren,Central Midfield,01/07/2000 (26),€350k,2000,350.0,56,46,55,55
+Sweden,Superettan,IK Brage,7,Jacob Stensson,Central Midfield,24/03/1997 (29),€150k,1997,150.0,51,45,56,50
+Sweden,Superettan,IK Brage,28,Gideon Granström,Central Midfield,08/08/2005 (21),€150k,2005,150.0,49,41,45,35
+Sweden,Superettan,IK Brage,20,Ozor Victor Okeke,Central Midfield,16/06/2006 (20),€100k,2006,100.0,47,40,35,37
+Sweden,Superettan,IK Brage,6,Lasse Madsen,Central Midfield,22/09/2005 (21),€75k,2005,75.0,45,44,46,43
+Sweden,Superettan,IK Brage,11,Anton Lundin,Right Midfield,23/12/1995 (30),€100k,1995,100.0,49,46,42,40
+Sweden,Superettan,IK Brage,16,York Rafael,Left Midfield,17/03/1999 (27),€175k,1999,175.0,52,57,47,37
+Sweden,Superettan,IK Brage,15,Oliwer Stark,Left Midfield,07/08/2006 (20),€50k,2006,50.0,42,36,44,31
+Sweden,Superettan,IK Brage,9,Filip Trpcevski,Centre-Forward,04/05/2003 (23),€300k,2003,300.0,55,42,56,54
+Sweden,Superettan,IK Brage,12,Alex Mortensen,Centre-Forward,13/07/2002 (24),€150k,2002,150.0,50,42,57,39
+Sweden,Superettan,IK Brage,19,Mass Sise,Centre-Forward,23/09/2003 (22),€150k,2003,150.0,50,48,46,48
+Sweden,Superettan,IK Brage,17,Pontus Jonsson,Centre-Forward,20/05/2001 (25),€125k,2001,125.0,49,46,40,46
+Sweden,Superettan,IK Brage,14,Jakob Rømo Skille,Centre-Forward,06/02/2001 (25),€75k,2001,75.0,46,40,41,48
+Sweden,Superettan,IK Brage,25,Albin Pihlström,Striker,01/03/2007 (19),-,2007,51.0,42,28,33,39

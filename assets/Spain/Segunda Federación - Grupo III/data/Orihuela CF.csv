@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Segunda Federación - Grupo III,Orihuela CF,1,Iván Buigues,Goalkeeper,10/08/1996 (30),€150k,1996,150.0,51,41,49,51
+Spain,Segunda Federación - Grupo III,Orihuela CF,13,Eloy Moreno,Goalkeeper,13/04/2005 (21),-,2005,119.0,48,30,41,46
+Spain,Segunda Federación - Grupo III,Orihuela CF,35,José Luis Nicolás,Goalkeeper,01/01/2007 (19),-,2007,87.0,45,29,44,47
+Spain,Segunda Federación - Grupo III,Orihuela CF,4,Javi Ramírez,Centre-Back,26/02/1995 (31),€150k,1995,150.0,51,39,37,54
+Spain,Segunda Federación - Grupo III,Orihuela CF,5,Diego Ruiz,Centre-Back,09/03/1996 (30),€100k,1996,100.0,48,28,34,47
+Spain,Segunda Federación - Grupo III,Orihuela CF,3,Javi Pamies,Centre-Back,17/03/2003 (23),€25k,2003,25.0,40,42,30,37
+Spain,Segunda Federación - Grupo III,Orihuela CF,29,Pablo Hernández,Centre-Back,01/01/2007 (19),-,2007,109.0,47,43,32,53
+Spain,Segunda Federación - Grupo III,Orihuela CF,20,Tala,Left-Back,09/06/2001 (25),€50k,2001,50.0,44,46,46,36
+Spain,Segunda Federación - Grupo III,Orihuela CF,27,Eloy Gil,Left-Back,01/01/2006 (20),-,2006,71.0,45,47,42,32
+Spain,Segunda Federación - Grupo III,Orihuela CF,24,Juan Carlos Sabater,Right-Back,28/06/2005 (21),€150k,2005,150.0,49,50,50,38
+Spain,Segunda Federación - Grupo III,Orihuela CF,2,Álvaro Espínola,Right-Back,28/09/1999 (26),€50k,1999,50.0,44,46,39,39
+Spain,Segunda Federación - Grupo III,Orihuela CF,-,Nacho Rodríguez,Midfielder,(-),-,False,95.0,49,47,44,43
+Spain,Segunda Federación - Grupo III,Orihuela CF,6,Dani Satoca,Central Midfield,31/01/1999 (27),€200k,1999,200.0,52,36,52,36
+Spain,Segunda Federación - Grupo III,Orihuela CF,8,Gonzalo Miranda,Central Midfield,21/01/1998 (28),€150k,1998,150.0,51,57,50,42
+Spain,Segunda Federación - Grupo III,Orihuela CF,14,Urtzi Urzelay,Central Midfield,27/04/1995 (31),€150k,1995,150.0,51,40,47,37
+Spain,Segunda Federación - Grupo III,Orihuela CF,16,Guille Bernabeu,Central Midfield,13/01/2001 (25),€150k,2001,150.0,50,40,49,48
+Spain,Segunda Federación - Grupo III,Orihuela CF,15,Imanol Alonso,Central Midfield,15/09/2001 (25),€100k,2001,100.0,48,42,52,41
+Spain,Segunda Federación - Grupo III,Orihuela CF,21,Louis Booker,Central Midfield,13/09/1998 (28),€100k,1998,100.0,48,40,53,41
+Spain,Segunda Federación - Grupo III,Orihuela CF,17,Loren Burón,Left Winger,06/10/1994 (31),€150k,1994,150.0,51,53,52,38
+Spain,Segunda Federación - Grupo III,Orihuela CF,19,David Conejero,Left Winger,02/11/2003 (22),€100k,2003,100.0,48,49,42,35
+Spain,Segunda Federación - Grupo III,Orihuela CF,23,Aday Alcalde,Left Winger,23/07/2004 (22),-,2004,80.0,46,47,57,36
+Spain,Segunda Federación - Grupo III,Orihuela CF,10,Omar Perdomo,Right Winger,03/07/1993 (33),€150k,1993,150.0,51,54,50,43
+Spain,Segunda Federación - Grupo III,Orihuela CF,11,Usama Arhoun,Right Winger,07/03/2004 (22),€50k,2004,50.0,43,46,36,29
+Spain,Segunda Federación - Grupo III,Orihuela CF,9,Javi Solsona,Centre-Forward,04/04/1998 (28),€250k,1998,250.0,54,50,33,53
+Spain,Segunda Federación - Grupo III,Orihuela CF,7,Rubén Solano,Centre-Forward,19/01/1993 (33),€100k,1993,100.0,49,35,43,54

@@ -1,0 +1,38 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,Liga 2,SCM Ramnicu Valcea,12,Valentin Frățilă,Goalkeeper,18/04/2008 (18),€75k,2008,75.0,44,33,44,42
+Romania,Liga 2,SCM Ramnicu Valcea,33,Luca Crăciun,Goalkeeper,25/08/2008 (18),€25k,2008,25.0,38,31,38,39
+Romania,Liga 2,SCM Ramnicu Valcea,45,Rareș Ciubotariu,Goalkeeper,26/06/2006 (20),€10k,2006,10.0,34,21,30,34
+Romania,Liga 2,SCM Ramnicu Valcea,1,Gabriel Gherguș,Goalkeeper,21/06/2005 (21),-,2005,85.0,46,23,40,46
+Romania,Liga 2,SCM Ramnicu Valcea,77,Eduard Croitoru,Centre-Back,01/01/2006 (20),€100k,2006,100.0,47,40,45,47
+Romania,Liga 2,SCM Ramnicu Valcea,4,Alexandru Sălcianu,Centre-Back,13/08/1993 (33),€25k,1993,25.0,41,33,30,43
+Romania,Liga 2,SCM Ramnicu Valcea,-,Cătălin Gogor,Centre-Back,27/05/2001 (25),€10k,2001,10.0,35,25,34,30
+Romania,Liga 2,SCM Ramnicu Valcea,-,John Dumitra,Centre-Back,30/03/2007 (19),€10k,2007,10.0,33,26,26,32
+Romania,Liga 2,SCM Ramnicu Valcea,30,Alexandru Dandea,Centre-Back,23/01/1988 (38),€10k,1988,10.0,36,27,23,48
+Romania,Liga 2,SCM Ramnicu Valcea,-,Vlad Gîsă,Centre-Back,10/06/1998 (28),-,1998,85.0,47,33,35,41
+Romania,Liga 2,SCM Ramnicu Valcea,-,Alexandru Saraolu,Centre-Back,27/01/2008 (18),-,2008,69.0,43,26,24,44
+Romania,Liga 2,SCM Ramnicu Valcea,-,Radu Panaite,Centre-Back,24/11/2008 (17),-,2008,119.0,47,39,42,48
+Romania,Liga 2,SCM Ramnicu Valcea,25,Vladimir Georgescu,Left-Back,10/11/1998 (27),€75k,1998,75.0,47,46,51,40
+Romania,Liga 2,SCM Ramnicu Valcea,16,Alexandru Mitulețu,Left-Back,11/11/2003 (22),€10k,2003,10.0,35,30,23,37
+Romania,Liga 2,SCM Ramnicu Valcea,-,Ștefan Ionică,Left-Back,20/10/2008 (17),-,2008,67.0,43,38,32,49
+Romania,Liga 2,SCM Ramnicu Valcea,-,Darius Pițigoi,Left-Back,19/02/2009 (17),-,2009,124.0,47,36,53,31
+Romania,Liga 2,SCM Ramnicu Valcea,21,Ionuț Uleia,Right-Back,21/02/2006 (20),€100k,2006,100.0,47,41,44,33
+Romania,Liga 2,SCM Ramnicu Valcea,6,Vlad Achim,Defensive Midfield,07/04/1989 (37),€10k,1989,10.0,36,36,30,23
+Romania,Liga 2,SCM Ramnicu Valcea,-,Daniel Toma,Central Midfield,22/04/2000 (26),€75k,2000,75.0,46,53,52,44
+Romania,Liga 2,SCM Ramnicu Valcea,10,Vasile Constantin,Central Midfield,18/01/1998 (28),€75k,1998,75.0,47,40,56,43
+Romania,Liga 2,SCM Ramnicu Valcea,19,Andrei Trașcu,Central Midfield,19/01/1997 (29),€75k,1997,75.0,47,46,38,35
+Romania,Liga 2,SCM Ramnicu Valcea,-,Andrei Purice,Central Midfield,08/12/2002 (23),€50k,2002,50.0,44,39,40,41
+Romania,Liga 2,SCM Ramnicu Valcea,80,Daniel Butișteanu,Central Midfield,01/09/2008 (18),€10k,2008,10.0,33,26,27,28
+Romania,Liga 2,SCM Ramnicu Valcea,-,Vlad Marinescu,Central Midfield,21/05/2007 (19),-,2007,66.0,44,44,45,45
+Romania,Liga 2,SCM Ramnicu Valcea,26,Vlad Ionescu,Central Midfield,07/07/2006 (20),-,2006,122.0,48,36,42,49
+Romania,Liga 2,SCM Ramnicu Valcea,-,Robert Zăvoi,Right Midfield,28/01/2007 (19),-,2007,48.0,42,33,37,31
+Romania,Liga 2,SCM Ramnicu Valcea,29,Cătălin Doman,Attacking Midfield,30/01/1988 (38),€10k,1988,10.0,36,22,41,28
+Romania,Liga 2,SCM Ramnicu Valcea,73,Rareș Tomșa,Attacking Midfield,31/07/2006 (20),€10k,2006,10.0,34,28,42,23
+Romania,Liga 2,SCM Ramnicu Valcea,37,Marian Danciu,Right Winger,24/04/2002 (24),€150k,2002,150.0,50,49,41,43
+Romania,Liga 2,SCM Ramnicu Valcea,17,Darius Grigore,Right Winger,09/03/2007 (19),€75k,2007,75.0,44,45,40,21
+Romania,Liga 2,SCM Ramnicu Valcea,98,Bogdan Pitulac,Right Winger,23/02/2008 (18),€50k,2008,50.0,42,41,39,46
+Romania,Liga 2,SCM Ramnicu Valcea,99,Gino Oprescu,Right Winger,18/08/2005 (21),€10k,2005,10.0,34,29,35,23
+Romania,Liga 2,SCM Ramnicu Valcea,18,Octavian Statescu,Right Winger,15/03/2010 (16),-,2010,85.0,45,36,47,38
+Romania,Liga 2,SCM Ramnicu Valcea,20,Eric Nistor,Centre-Forward,08/06/2007 (19),€100k,2007,100.0,46,33,54,46
+Romania,Liga 2,SCM Ramnicu Valcea,11,Dragoș Huiban,Centre-Forward,29/01/1990 (36),€50k,1990,50.0,45,37,43,52
+Romania,Liga 2,SCM Ramnicu Valcea,9,Brian Lemac,Centre-Forward,15/09/1995 (31),€25k,1995,25.0,40,33,30,38
+Romania,Liga 2,SCM Ramnicu Valcea,97,Sebastian Ivan,Centre-Forward,25/03/1997 (29),€25k,1997,25.0,40,44,37,44

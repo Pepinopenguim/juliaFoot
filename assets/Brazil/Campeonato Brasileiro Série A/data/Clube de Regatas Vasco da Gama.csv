@@ -1,0 +1,38 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,1,Léo Jardim,Goalkeeper,20/03/1995 (31),€7.00m,1995,7000.0,76,48,69,70
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,13,Daniel Fuzato,Goalkeeper,04/07/1997 (29),€900k,1997,900.0,62,43,50,56
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,37,Pablo,Goalkeeper,11/02/2003 (23),€50k,2003,50.0,44,34,29,34
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,30,Robert Renan,Centre-Back,11/10/2003 (22),€10.00m,2003,10000.0,78,59,60,82
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,46,Carlos Cuesta,Centre-Back,09/03/1999 (27),€8.00m,1999,8000.0,77,61,59,83
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,55,Gabriel Pereira,Centre-Back,07/05/2000 (26),€6.00m,2000,6000.0,75,46,65,81
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,4,Alan Saldivia,Centre-Back,06/04/2002 (24),€1.20m,2002,1200.0,64,54,47,61
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,43,Lucas Freitas,Centre-Back,20/01/2001 (25),€1.00m,2001,1000.0,63,51,46,68
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,64,Walace Falcão,Centre-Back,07/03/2005 (21),-,2005,68.0,45,35,32,49
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,66,Cuiabano,Left-Back,16/02/2003 (23),€10.00m,2003,10000.0,78,85,72,63
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,6,Lucas Piton,Left-Back,09/10/2000 (25),€6.00m,2000,6000.0,75,72,68,54
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,-,Riquelme,Left-Back,28/08/2002 (24),€700k,2002,700.0,60,61,49,42
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,29,Paulinho,Left-Back,29/06/2004 (22),€600k,2004,600.0,59,50,49,47
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,96,Paulo Henrique,Right-Back,25/07/1996 (30),€6.00m,1996,6000.0,75,77,54,61
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,2,José Luis Rodríguez,Right-Back,14/03/1997 (29),€1.50m,1997,1500.0,66,67,60,49
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,60,JV Fonseca,Right-Back,29/05/2005 (21),-,2005,75.0,45,40,57,38
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,5,Santiago Sosa,Defensive Midfield,03/05/1999 (27),€8.00m,1999,8000.0,77,54,69,77
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,88,Cauan Barros,Defensive Midfield,06/05/2004 (22),€5.00m,2004,5000.0,73,63,75,71
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,23,Thiago Mendes,Defensive Midfield,15/03/1992 (34),€1.30m,1992,1300.0,65,46,68,67
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,85,Mateus Carvalho,Defensive Midfield,18/03/2002 (24),€1.20m,2002,1200.0,64,44,64,71
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,8,Jair,Defensive Midfield,26/08/1994 (32),€800k,1994,800.0,62,48,49,56
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,70,Euder,Defensive Midfield,18/03/2005 (21),-,2005,59.0,44,34,34,48
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,83,Ramon Rique,Central Midfield,02/10/2007 (18),€1.00m,2007,1000.0,61,50,56,56
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,3,Tchê Tchê,Central Midfield,30/08/1992 (34),€800k,1992,800.0,62,53,64,57
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,22,Alan Lescano,Attacking Midfield,11/11/2001 (24),€7.50m,2001,7500.0,76,69,78,52
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,10,Johan Rojas,Attacking Midfield,20/09/2002 (24),€3.80m,2002,3800.0,71,61,72,62
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,-,Guilherme Estrella,Attacking Midfield,06/01/2005 (21),€1.00m,2005,1000.0,62,49,66,42
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,11,Andrés Gómez,Left Winger,12/09/2002 (24),€11.00m,2002,11000.0,79,79,77,57
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,7,David,Left Winger,17/10/1995 (30),€1.50m,1995,1500.0,66,66,56,46
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,17,Nuno Moreira,Right Winger,16/06/1999 (27),€7.00m,1999,7000.0,76,76,88,53
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,18,Marino Hinestroza,Right Winger,08/07/2002 (24),€4.80m,2002,4800.0,73,66,70,61
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,28,Adson,Right Winger,06/10/2000 (25),€2.50m,2000,2500.0,69,63,65,45
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,-,Loide Augusto,Right Winger,26/02/2000 (26),€1.20m,2000,1200.0,64,68,67,49
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,9,Facundo Colidio,Centre-Forward,04/01/2000 (26),€5.00m,2000,5000.0,74,61,60,81
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,19,Bruno Duarte,Centre-Forward,24/03/1996 (30),€4.00m,1996,4000.0,72,60,72,73
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,20,Brenner,Centre-Forward,16/01/2000 (26),€4.00m,2000,4000.0,72,52,63,68
+Brazil,Campeonato Brasileiro Série A,Clube de Regatas Vasco da Gama,77,Claudio Spinelli,Centre-Forward,21/01/1997 (29),€3.00m,1997,3000.0,70,72,58,73

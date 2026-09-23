@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 2,Universidad San Martín de Porres,1,Pedro Ynamine,Goalkeeper,14/10/1998 (27),€250k,1998,250.0,54,34,50,47
+Peru,Liga 2,Universidad San Martín de Porres,12,Luizao Mayta,Goalkeeper,23/09/2004 (22),€100k,2004,100.0,47,43,28,42
+Peru,Liga 2,Universidad San Martín de Porres,31,Éder Hermoza,Goalkeeper,04/04/1990 (36),€50k,1990,50.0,45,32,36,45
+Peru,Liga 2,Universidad San Martín de Porres,33,Jesús del Castillo,Goalkeeper,15/07/2010 (16),-,2010,117.0,47,37,34,53
+Peru,Liga 2,Universidad San Martín de Porres,36,Iván Spoljaric,Goalkeeper,06/02/2006 (20),-,2006,91.0,46,33,38,46
+Peru,Liga 2,Universidad San Martín de Porres,5,Benjamín Ampuero,Centre-Back,05/08/2000 (26),€225k,2000,225.0,53,35,44,59
+Peru,Liga 2,Universidad San Martín de Porres,4,Otavio Gut,Centre-Back,19/06/1996 (30),€175k,1996,175.0,52,35,42,44
+Peru,Liga 2,Universidad San Martín de Porres,3,Diego Minaya,Centre-Back,01/05/1990 (36),€25k,1990,25.0,41,40,34,44
+Peru,Liga 2,Universidad San Martín de Porres,23,Rodrigo Vargas,Left-Back,21/09/2004 (22),€50k,2004,50.0,43,41,36,18
+Peru,Liga 2,Universidad San Martín de Porres,19,Iván Chumpitaz,Left-Back,17/05/1990 (36),€25k,1990,25.0,41,34,31,40
+Peru,Liga 2,Universidad San Martín de Porres,17,Jherson Reyes,Right-Back,26/08/2004 (22),€225k,2004,225.0,52,46,50,38
+Peru,Liga 2,Universidad San Martín de Porres,39,Faride Vera,Right-Back,19/07/2006 (20),€100k,2006,100.0,47,43,36,30
+Peru,Liga 2,Universidad San Martín de Porres,6,Rodrigo Cuba,Right-Back,17/05/1992 (34),€75k,1992,75.0,47,39,41,36
+Peru,Liga 2,Universidad San Martín de Porres,24,Kevin Peña,Defensive Midfield,06/03/1998 (28),€225k,1998,225.0,53,42,47,54
+Peru,Liga 2,Universidad San Martín de Porres,28,Diego Huacachín,Defensive Midfield,23/01/2006 (20),€50k,2006,50.0,42,32,47,48
+Peru,Liga 2,Universidad San Martín de Porres,20,Isaac Zegarra,Defensive Midfield,04/06/2008 (18),-,2008,64.0,43,32,48,44
+Peru,Liga 2,Universidad San Martín de Porres,10,Edhu Oliva,Central Midfield,17/01/1996 (30),€225k,1996,225.0,54,41,54,39
+Peru,Liga 2,Universidad San Martín de Porres,21,José Romero,Central Midfield,24/06/2005 (21),€200k,2005,200.0,51,51,49,43
+Peru,Liga 2,Universidad San Martín de Porres,8,Valentín Sánchez,Attacking Midfield,05/02/2002 (24),€275k,2002,275.0,54,46,62,41
+Peru,Liga 2,Universidad San Martín de Porres,14,Róger Torres,Attacking Midfield,13/07/1991 (35),€100k,1991,100.0,49,45,40,38
+Peru,Liga 2,Universidad San Martín de Porres,7,Joazhiño Arroé,Attacking Midfield,05/06/1992 (34),€75k,1992,75.0,47,45,43,29
+Peru,Liga 2,Universidad San Martín de Porres,13,Cristian Vega,Left Winger,05/05/2005 (21),€150k,2005,150.0,49,41,47,47
+Peru,Liga 2,Universidad San Martín de Porres,30,Sebastián Cornejo,Left Winger,08/05/2006 (20),€125k,2006,125.0,48,52,47,33
+Peru,Liga 2,Universidad San Martín de Porres,16,Sebastián Sánchez,Left Winger,07/12/2005 (20),€75k,2005,75.0,45,36,45,32
+Peru,Liga 2,Universidad San Martín de Porres,70,Carlos López,Right Winger,01/08/1994 (32),€450k,1994,450.0,58,51,61,46
+Peru,Liga 2,Universidad San Martín de Porres,32,Franco Mendoza,Right Winger,28/05/2007 (19),€50k,2007,50.0,42,38,38,29
+Peru,Liga 2,Universidad San Martín de Porres,29,Damián Ísmodes,Right Winger,10/03/1989 (37),€25k,1989,25.0,41,46,39,26
+Peru,Liga 2,Universidad San Martín de Porres,90,Kevin Sánchez,Centre-Forward,16/12/1998 (27),€200k,1998,200.0,53,51,48,48
+Peru,Liga 2,Universidad San Martín de Porres,18,Austing Arteaga,Centre-Forward,20/03/2003 (23),€150k,2003,150.0,50,53,46,46
+Peru,Liga 2,Universidad San Martín de Porres,9,Mauricio Affonso,Centre-Forward,26/01/1992 (34),€75k,1992,75.0,47,32,40,46

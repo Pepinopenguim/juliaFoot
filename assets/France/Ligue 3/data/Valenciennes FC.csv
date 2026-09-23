@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,Valenciennes FC,1,Jean Louchet,Goalkeeper,03/12/1996 (29),€250k,1996,250.0,54,33,40,48
+France,Ligue 3,Valenciennes FC,40,Justin Lacombe,Goalkeeper,09/04/2003 (23),€50k,2003,50.0,44,43,35,46
+France,Ligue 3,Valenciennes FC,6,Maël Zogba,Centre-Back,19/01/2000 (26),€300k,2000,300.0,55,36,38,50
+France,Ligue 3,Valenciennes FC,22,Dany Goprou,Centre-Back,03/10/1998 (27),€300k,1998,300.0,55,42,34,53
+France,Ligue 3,Valenciennes FC,5,Bryan Passi,Centre-Back,05/08/1997 (29),€250k,1997,250.0,54,44,42,56
+France,Ligue 3,Valenciennes FC,4,Nolann Bourichon,Centre-Back,31/01/2008 (18),€50k,2008,50.0,42,32,36,41
+France,Ligue 3,Valenciennes FC,20,Abou Meïté,Centre-Back,05/03/2004 (22),-,2004,127.0,49,34,34,56
+France,Ligue 3,Valenciennes FC,13,Christopher Rocchia,Left-Back,01/02/1998 (28),€200k,1998,200.0,53,49,43,46
+France,Ligue 3,Valenciennes FC,28,Abdelwahed Wahib,Left-Back,27/01/2000 (26),€150k,2000,150.0,51,49,44,39
+France,Ligue 3,Valenciennes FC,17,Noam Blé,Left-Back,17/03/2003 (23),-,2003,100.0,48,40,40,40
+France,Ligue 3,Valenciennes FC,2,Derrick Abu,Right-Back,18/12/2003 (22),€300k,2003,300.0,55,50,48,51
+France,Ligue 3,Valenciennes FC,-,Issa Tounkara,Defensive Midfield,20/06/2008 (18),-,2008,65.0,43,42,47,46
+France,Ligue 3,Valenciennes FC,8,Mabrouk Rouaï,Central Midfield,01/11/2000 (25),€300k,2000,300.0,55,53,61,49
+France,Ligue 3,Valenciennes FC,19,Thibault Maréchal,Central Midfield,28/02/2002 (24),€300k,2002,300.0,55,44,56,54
+France,Ligue 3,Valenciennes FC,25,Samir Belloumou,Central Midfield,02/05/1994 (32),€100k,1994,100.0,49,42,48,36
+France,Ligue 3,Valenciennes FC,21,Vincent Marcel,Attacking Midfield,09/04/1997 (29),€200k,1997,200.0,53,50,62,38
+France,Ligue 3,Valenciennes FC,26,Luka Boiteau,Attacking Midfield,02/01/2006 (20),€100k,2006,100.0,47,44,43,50
+France,Ligue 3,Valenciennes FC,11,Rayane Ekra,Left Winger,18/11/2003 (22),€300k,2003,300.0,55,57,51,51
+France,Ligue 3,Valenciennes FC,27,Zaïd Amir,Left Winger,11/05/2002 (24),€250k,2002,250.0,54,57,53,48
+France,Ligue 3,Valenciennes FC,10,Daou Diomandé,Right Winger,05/08/2003 (23),€400k,2003,400.0,56,55,55,38
+France,Ligue 3,Valenciennes FC,23,Kylian Kouakou,Right Winger,05/01/2007 (19),€100k,2007,100.0,46,43,46,37
+France,Ligue 3,Valenciennes FC,9,Junior Ndiaye,Centre-Forward,29/03/2005 (21),€400k,2005,400.0,56,43,58,51
+France,Ligue 3,Valenciennes FC,7,Charles Abi,Centre-Forward,12/04/2000 (26),€250k,2000,250.0,54,46,41,53
+France,Ligue 3,Valenciennes FC,18,Gaëtan Courtet,Centre-Forward,22/02/1989 (37),€100k,1989,100.0,49,39,35,52
+France,Ligue 3,Valenciennes FC,14,Célestin Nyemb,Centre-Forward,04/01/2006 (20),€25k,2006,25.0,39,31,32,42

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Ascenso,Deportes Antofagasta,25,Juan Pablo Cisternas,Goalkeeper,25/08/2002 (24),€50k,2002,50.0,44,30,40,46
+Chile,Liga de Ascenso,Deportes Antofagasta,1,Cristóbal Marín,Goalkeeper,09/02/2004 (22),€25k,2004,25.0,39,33,26,47
+Chile,Liga de Ascenso,Deportes Antofagasta,12,Fernando Hurtado,Goalkeeper,05/04/1983 (43),€10k,1983,10.0,36,30,26,28
+Chile,Liga de Ascenso,Deportes Antofagasta,22,Mathías Suárez,Centre-Back,24/06/1996 (30),€350k,1996,350.0,56,47,51,60
+Chile,Liga de Ascenso,Deportes Antofagasta,6,Cristián Díaz,Centre-Back,12/12/2002 (23),€250k,2002,250.0,54,50,40,50
+Chile,Liga de Ascenso,Deportes Antofagasta,4,Bastián Tapia,Centre-Back,09/08/2002 (24),€200k,2002,200.0,52,37,37,48
+Chile,Liga de Ascenso,Deportes Antofagasta,5,Rodrigo Astorga,Centre-Back,05/03/2004 (22),€125k,2004,125.0,49,46,33,49
+Chile,Liga de Ascenso,Deportes Antofagasta,28,Diego Salvia,Centre-Back,13/04/2000 (26),-,2000,106.0,48,33,37,59
+Chile,Liga de Ascenso,Deportes Antofagasta,15,Alex Ibacache,Left-Back,11/01/1999 (27),€325k,1999,325.0,56,55,47,46
+Chile,Liga de Ascenso,Deportes Antofagasta,13,Zacarías Abuhadba,Left-Back,20/07/2005 (21),€150k,2005,150.0,49,51,40,47
+Chile,Liga de Ascenso,Deportes Antofagasta,31,Simón Ramírez,Right-Back,03/11/1998 (27),€500k,1998,500.0,58,55,52,59
+Chile,Liga de Ascenso,Deportes Antofagasta,3,Manuel Maluenda,Right-Back,21/12/2002 (23),€175k,2002,175.0,51,42,50,39
+Chile,Liga de Ascenso,Deportes Antofagasta,23,Franko Siegler,Right-Back,03/12/2005 (20),€100k,2005,100.0,47,35,41,46
+Chile,Liga de Ascenso,Deportes Antofagasta,8,Sebastián Leyton,Defensive Midfield,13/05/1993 (33),€175k,1993,175.0,52,43,40,53
+Chile,Liga de Ascenso,Deportes Antofagasta,15,Fabián Manzano,Defensive Midfield,13/01/1994 (32),€150k,1994,150.0,51,43,46,44
+Chile,Liga de Ascenso,Deportes Antofagasta,20,Adrián Cuadra,Central Midfield,23/10/1997 (28),€225k,1997,225.0,53,43,54,45
+Chile,Liga de Ascenso,Deportes Antofagasta,18,Nelson Sepúlveda,Central Midfield,22/01/1992 (34),€150k,1992,150.0,51,42,49,50
+Chile,Liga de Ascenso,Deportes Antofagasta,26,Sergio Hinojosa,Central Midfield,06/11/2004 (21),€100k,2004,100.0,47,37,43,42
+Chile,Liga de Ascenso,Deportes Antofagasta,24,Patricio Castro,Central Midfield,15/10/2004 (21),€75k,2004,75.0,46,48,45,32
+Chile,Liga de Ascenso,Deportes Antofagasta,10,Diego Rojas,Attacking Midfield,15/02/1995 (31),€275k,1995,275.0,55,45,55,46
+Chile,Liga de Ascenso,Deportes Antofagasta,11,José Bandez,Left Winger,10/10/1999 (26),€275k,1999,275.0,54,47,50,38
+Chile,Liga de Ascenso,Deportes Antofagasta,17,Brayan Hurtado,Left Winger,21/06/1999 (27),€200k,1999,200.0,52,59,51,35
+Chile,Liga de Ascenso,Deportes Antofagasta,14,Kevin Campillay,Right Winger,30/07/2001 (25),€375k,2001,375.0,56,53,55,42
+Chile,Liga de Ascenso,Deportes Antofagasta,7,Christian Bravo,Right Winger,01/10/1993 (32),€150k,1993,150.0,51,56,45,43
+Chile,Liga de Ascenso,Deportes Antofagasta,16,Matías Gallegos,Centre-Forward,15/05/1997 (29),€275k,1997,275.0,55,48,55,61
+Chile,Liga de Ascenso,Deportes Antofagasta,9,Josepablo Monreal,Centre-Forward,01/04/1996 (30),€250k,1996,250.0,54,38,45,59

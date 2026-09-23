@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Championship,Portsmouth FC,1,Nicolas Schmid,Goalkeeper,22/02/1997 (29),€2.00m,1997,2000.0,68,48,59,54
+England,Championship,Portsmouth FC,31,Daniel Bielica,Goalkeeper,30/04/1999 (27),€800k,1999,800.0,61,34,53,61
+England,Championship,Portsmouth FC,30,Ben Killip,Goalkeeper,24/11/1995 (30),€100k,1995,100.0,49,28,43,51
+England,Championship,Portsmouth FC,5,Regan Poole,Centre-Back,18/06/1998 (28),€1.00m,1998,1000.0,63,49,43,51
+England,Championship,Portsmouth FC,6,Conor Shaughnessy,Centre-Back,30/06/1996 (30),€800k,1996,800.0,62,38,51,61
+England,Championship,Portsmouth FC,55,Madiodio Dia,Centre-Back,15/01/2004 (22),€500k,2004,500.0,57,43,45,58
+England,Championship,Portsmouth FC,2,Benjamin Arthur,Centre-Back,09/10/2005 (20),€100k,2005,100.0,47,37,39,44
+England,Championship,Portsmouth FC,16,Jayden Meghoma,Left-Back,28/06/2006 (20),€2.00m,2006,2000.0,66,66,63,52
+England,Championship,Portsmouth FC,3,Connor Ogilvie,Left-Back,14/02/1996 (30),€500k,1996,500.0,59,54,61,43
+England,Championship,Portsmouth FC,24,Terry Devlin,Right-Back,06/11/2003 (22),€4.00m,2003,4000.0,72,66,61,68
+England,Championship,Portsmouth FC,22,Zak Swanson,Right-Back,28/09/2000 (25),€1.20m,2000,1200.0,64,70,52,48
+England,Championship,Portsmouth FC,45,Chinedu Agu,Right-Back,02/11/2007 (18),-,2007,111.0,47,43,38,45
+England,Championship,Portsmouth FC,49,Michael Ani,Right-Back,21/05/2006 (20),-,2006,112.0,47,39,40,42
+England,Championship,Portsmouth FC,37,Iyad Mohamed,Defensive Midfield,05/03/2001 (25),€400k,2001,400.0,57,52,57,57
+England,Championship,Portsmouth FC,19,Rocco Shein,Central Midfield,14/07/2003 (23),€2.30m,2003,2300.0,68,55,71,54
+England,Championship,Portsmouth FC,18,Márk Kosznovszky,Central Midfield,17/04/2002 (24),€1.00m,2002,1000.0,62,47,59,53
+England,Championship,Portsmouth FC,38,Ebou Adams,Central Midfield,15/01/1996 (30),€700k,1996,700.0,61,51,75,62
+England,Championship,Portsmouth FC,7,Marlon Pack,Central Midfield,25/03/1991 (35),€100k,1991,100.0,49,46,48,54
+England,Championship,Portsmouth FC,8,John Swift,Attacking Midfield,23/06/1995 (31),€800k,1995,800.0,62,55,59,46
+England,Championship,Portsmouth FC,27,Odin Bailey,Attacking Midfield,08/12/1999 (26),€500k,1999,500.0,58,47,64,44
+England,Championship,Portsmouth FC,23,Josh Murphy,Left Winger,24/02/1995 (31),€1.50m,1995,1500.0,66,70,59,45
+England,Championship,Portsmouth FC,21,Keshi Anderson,Left Winger,06/04/1995 (31),€500k,1995,500.0,59,50,58,36
+England,Championship,Portsmouth FC,34,Harvey Blair,Left Winger,14/09/2003 (23),€300k,2003,300.0,55,42,58,48
+England,Championship,Portsmouth FC,28,Luke Brooke-Smith,Left Winger,06/06/2008 (18),€275k,2008,275.0,52,50,43,45
+England,Championship,Portsmouth FC,10,Adrian Segečić,Right Winger,01/06/2004 (22),€4.50m,2004,4500.0,72,76,69,61
+England,Championship,Portsmouth FC,11,Abu Kamara,Right Winger,21/07/2003 (23),€2.50m,2003,2500.0,68,66,73,54
+England,Championship,Portsmouth FC,25,Ryan Kavuma-McQueen,Right Winger,01/01/2009 (17),€1.00m,2009,1000.0,60,56,51,52
+England,Championship,Portsmouth FC,15,Franco Umeh,Right Winger,26/01/2005 (21),€500k,2005,500.0,57,57,56,38
+England,Championship,Portsmouth FC,17,Tyrese Shade,Right Winger,09/06/2000 (26),€250k,2000,250.0,54,62,57,40
+England,Championship,Portsmouth FC,29,Marko Milovanović,Centre-Forward,04/08/2003 (23),€2.50m,2003,2500.0,68,55,56,76
+England,Championship,Portsmouth FC,9,Colby Bishop,Centre-Forward,04/11/1996 (29),€1.20m,1996,1200.0,64,56,59,53
+England,Championship,Portsmouth FC,20,Thomas Waddingham,Centre-Forward,05/04/2005 (21),€500k,2005,500.0,57,42,42,67
+England,Championship,Portsmouth FC,32,Eoin Kenny,Centre-Forward,30/12/2005 (20),€150k,2005,150.0,49,39,46,52
+England,Championship,Portsmouth FC,48,Nathaniel Chioma,Centre-Forward,30/10/2007 (18),-,2007,53.0,42,26,38,41

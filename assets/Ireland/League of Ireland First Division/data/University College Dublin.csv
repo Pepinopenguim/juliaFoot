@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,League of Ireland First Division,University College Dublin,-,Finn O'Leary,Goalkeeper,19/02/2009 (17),-,2009,91,45,31,36,55
+Ireland,League of Ireland First Division,University College Dublin,1,Dara Kavanagh,Goalkeeper,06/04/2005 (21),-,2005,129,49,35,37,59
+Ireland,League of Ireland First Division,University College Dublin,16,Noah Douglas,Goalkeeper,29/11/2007 (18),-,2007,66,44,33,42,48
+Ireland,League of Ireland First Division,University College Dublin,20,Karl Andrade,Goalkeeper,06/06/2008 (18),-,2008,56,42,31,24,39
+Ireland,League of Ireland First Division,University College Dublin,2,Sean Murphy,Centre-Back,14/04/2008 (18),-,2008,62,43,22,41,39
+Ireland,League of Ireland First Division,University College Dublin,3,Luca Cailloce,Centre-Back,01/11/2007 (18),-,2007,101,46,36,33,45
+Ireland,League of Ireland First Division,University College Dublin,5,Carl Lennox,Centre-Back,24/10/2004 (21),-,2004,64,45,44,37,34
+Ireland,League of Ireland First Division,University College Dublin,14,Harry Curtis,Centre-Back,08/04/2004 (22),-,2004,101,47,27,47,51
+Ireland,League of Ireland First Division,University College Dublin,18,Niall Holohan,Centre-Back,08/03/2005 (21),-,2005,105,47,30,38,54
+Ireland,League of Ireland First Division,University College Dublin,27,Eoin Sheeran,Centre-Back,28/05/2005 (21),-,2005,55,43,34,31,46
+Ireland,League of Ireland First Division,University College Dublin,38,Harry Whelan,Centre-Back,05/03/2005 (21),-,2005,62,44,28,30,44
+Ireland,League of Ireland First Division,University College Dublin,35,Kyle Donoghue,Left-Back,30/03/2006 (20),-,2006,74,45,44,51,41
+Ireland,League of Ireland First Division,University College Dublin,36,Sean Mackey,Left-Back,22/05/2006 (20),-,2006,85,46,41,36,33
+Ireland,League of Ireland First Division,University College Dublin,-,Daniel Costello,Right-Back,(-),-,False,99,49,48,45,38
+Ireland,League of Ireland First Division,University College Dublin,6,Adam Wells,Defensive Midfield,26/03/2003 (23),-,2003,87,47,33,41,53
+Ireland,League of Ireland First Division,University College Dublin,22,Thomas Morley,Defensive Midfield,16/08/2006 (20),-,2006,84,46,43,35,40
+Ireland,League of Ireland First Division,University College Dublin,8,Louis Dignam,Central Midfield,01/02/2004 (22),-,2004,60,44,32,48,41
+Ireland,League of Ireland First Division,University College Dublin,13,Jayden Goad,Central Midfield,(-),-,False,49,45,44,34,41
+Ireland,League of Ireland First Division,University College Dublin,19,Colin Bolton,Central Midfield,27/02/2005 (21),-,2005,121,48,49,49,46
+Ireland,League of Ireland First Division,University College Dublin,23,Ryan McBrearty,Central Midfield,30/08/2005 (21),-,2005,70,45,38,49,35
+Ireland,League of Ireland First Division,University College Dublin,31,Stephen Mohan,Central Midfield,01/01/2006 (20),-,2006,51,43,29,39,51
+Ireland,League of Ireland First Division,University College Dublin,37,Callum Wynne,Central Midfield,04/11/2005 (20),-,2005,128,49,40,52,35
+Ireland,League of Ireland First Division,University College Dublin,-,Tariq Almasry,Left Midfield,28/10/2007 (18),-,2007,50,42,29,38,37
+Ireland,League of Ireland First Division,University College Dublin,10,Ciaran Behan,Attacking Midfield,28/04/2001 (25),-,2001,83,47,40,46,44
+Ireland,League of Ireland First Division,University College Dublin,12,Matthew Alonge,Attacking Midfield,11/03/2006 (20),-,2006,77,45,38,42,50
+Ireland,League of Ireland First Division,University College Dublin,21,Goodness Ogbonna,Attacking Midfield,02/01/2008 (18),-,2008,53,42,41,35,33
+Ireland,League of Ireland First Division,University College Dublin,-,Odhran MacLaughlin,Right Winger,29/01/2006 (20),-,2006,91,46,37,37,44
+Ireland,League of Ireland First Division,University College Dublin,7,Mikey McCullagh,Right Winger,07/11/2004 (21),-,2004,92,47,52,42,35
+Ireland,League of Ireland First Division,University College Dublin,9,Mikey Raggett,Centre-Forward,12/04/2004 (22),-,2004,131,49,45,43,51
+Ireland,League of Ireland First Division,University College Dublin,17,Killian Cailloce,Centre-Forward,09/12/2005 (20),-,2005,111,48,46,40,42
+Ireland,League of Ireland First Division,University College Dublin,-,Muhammad Haris,Centre-Forward,11/01/2007 (19),-,2007,113,47,45,42,52
+Ireland,League of Ireland First Division,University College Dublin,11,Hugh Smith,Centre-Forward,26/04/2008 (18),-,2008,126,47,35,45,57
+Ireland,League of Ireland First Division,University College Dublin,15,Charles Akinrintayo,Centre-Forward,06/06/2008 (18),-,2008,87,45,41,50,49
+Ireland,League of Ireland First Division,University College Dublin,24,Sam Norval,Centre-Forward,15/12/2004 (21),-,2004,94,47,32,36,32
+Ireland,League of Ireland First Division,University College Dublin,25,Geordy Lavin,Centre-Forward,(-),-,False,95,49,28,47,52

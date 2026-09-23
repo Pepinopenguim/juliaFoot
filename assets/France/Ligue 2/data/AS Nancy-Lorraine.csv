@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 2,AS Nancy-Lorraine,1,Enzo Basilio,Goalkeeper,03/10/1994 (31),€500k,1994,500.0,59,51,54,50
+France,Ligue 2,AS Nancy-Lorraine,60,Kenzo Noël,Goalkeeper,28/07/2006 (20),€100k,2006,100.0,47,28,49,47
+France,Ligue 2,AS Nancy-Lorraine,30,Geoffrey Lembet,Goalkeeper,23/09/1988 (37),€50k,1988,50.0,45,33,42,56
+France,Ligue 2,AS Nancy-Lorraine,40,Yanis Kouini,Goalkeeper,22/01/2004 (22),-,2004,52.0,44,22,36,45
+France,Ligue 2,AS Nancy-Lorraine,4,Nehemiah Fernandez,Centre-Back,11/12/2004 (21),€1.20m,2004,1200.0,63,61,61,62
+France,Ligue 2,AS Nancy-Lorraine,21,Elydjah Mendy,Centre-Back,14/03/2000 (26),€900k,2000,900.0,62,51,54,58
+France,Ligue 2,AS Nancy-Lorraine,77,Yannis Nahounou,Centre-Back,16/05/2004 (22),€700k,2004,700.0,60,42,49,64
+France,Ligue 2,AS Nancy-Lorraine,14,Nicolas Saint-Ruf,Centre-Back,24/10/1992 (33),€200k,1992,200.0,53,45,51,47
+France,Ligue 2,AS Nancy-Lorraine,22,Logan Ndenbe,Left-Back,09/02/2000 (26),€1.00m,2000,1000.0,63,60,61,52
+France,Ligue 2,AS Nancy-Lorraine,44,Enzo Tacafred,Right-Back,08/04/2005 (21),€1.80m,2005,1800.0,65,77,57,55
+France,Ligue 2,AS Nancy-Lorraine,19,Thierno Baldé,Right-Back,10/06/2002 (24),€400k,2002,400.0,57,63,45,45
+France,Ligue 2,AS Nancy-Lorraine,2,Héliohdino Tavares,Right-Back,14/10/2004 (21),€100k,2004,100.0,47,51,32,30
+France,Ligue 2,AS Nancy-Lorraine,6,Kouroufia Kébé,Defensive Midfield,07/12/2005 (20),€800k,2005,800.0,60,55,68,55
+France,Ligue 2,AS Nancy-Lorraine,25,Jérémy Gélin,Defensive Midfield,24/04/1997 (29),€800k,1997,800.0,62,40,69,62
+France,Ligue 2,AS Nancy-Lorraine,18,Hugo Barbier,Defensive Midfield,22/09/2004 (22),€200k,2004,200.0,52,51,42,52
+France,Ligue 2,AS Nancy-Lorraine,17,Mamadou Fofana,Central Midfield,17/09/2000 (26),€300k,2000,300.0,55,46,49,46
+France,Ligue 2,AS Nancy-Lorraine,28,Issam Bouaoune,Central Midfield,04/05/2003 (23),€300k,2003,300.0,55,51,54,50
+France,Ligue 2,AS Nancy-Lorraine,45,Chafik El Hansar,Central Midfield,13/04/2005 (21),€50k,2005,50.0,43,35,56,35
+France,Ligue 2,AS Nancy-Lorraine,24,Yanis Delaveau,Central Midfield,06/09/2006 (20),-,2006,69.0,44,32,44,41
+France,Ligue 2,AS Nancy-Lorraine,88,Joël-Emmanuel Coulibaly,Central Midfield,11/05/2007 (19),-,2007,78.0,45,41,41,39
+France,Ligue 2,AS Nancy-Lorraine,8,Walid Bouabdeli,Attacking Midfield,02/08/2000 (26),€900k,2000,900.0,62,56,67,48
+France,Ligue 2,AS Nancy-Lorraine,70,Nordine Kandil,Left Winger,31/10/2001 (24),€1.00m,2001,1000.0,63,62,50,53
+France,Ligue 2,AS Nancy-Lorraine,7,Zakaria Fdaouch,Left Winger,11/03/1997 (29),€700k,1997,700.0,61,60,61,51
+France,Ligue 2,AS Nancy-Lorraine,12,Ylan El Hadary,Left Winger,19/08/2006 (20),€700k,2006,700.0,59,64,52,45
+France,Ligue 2,AS Nancy-Lorraine,11,Sidi Cissé,Right Winger,06/02/2003 (23),€150k,2003,150.0,50,47,59,31
+France,Ligue 2,AS Nancy-Lorraine,9,Ilyes Housni,Centre-Forward,14/05/2005 (21),€1.00m,2005,1000.0,62,49,59,56
+France,Ligue 2,AS Nancy-Lorraine,29,Noam Obougou,Centre-Forward,15/03/2006 (20),€1.00m,2006,1000.0,61,48,59,55
+France,Ligue 2,AS Nancy-Lorraine,5,Pape Meïssa Ba,Centre-Forward,04/07/1997 (29),€700k,1997,700.0,61,46,59,60
+France,Ligue 2,AS Nancy-Lorraine,26,Zakaria Ztouti,Centre-Forward,20/10/2006 (19),€250k,2006,250.0,52,35,49,60
+France,Ligue 2,AS Nancy-Lorraine,10,Adrian Dabasse,Centre-Forward,27/07/1993 (33),€200k,1993,200.0,53,47,44,55

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Racing Santander,13,Julen Agirrezabala,Goalkeeper,26/12/2000 (25),€9.00m,2000,9000.0,78,50,66,78
+Spain,LaLiga,Racing Santander,1,Simon Eriksson,Goalkeeper,24/04/2006 (20),€2.00m,2006,2000.0,66,55,60,62
+Spain,LaLiga,Racing Santander,24,Jeanuël Belocian,Centre-Back,17/02/2005 (21),€12.00m,2005,12000.0,78,68,62,75
+Spain,LaLiga,Racing Santander,16,Facundo González,Centre-Back,06/06/2003 (23),€3.00m,2003,3000.0,70,63,53,68
+Spain,LaLiga,Racing Santander,22,Pedro Felipe,Centre-Back,23/05/2004 (22),€1.50m,2004,1500.0,65,57,59,63
+Spain,LaLiga,Racing Santander,4,Manu Hernando,Centre-Back,19/07/1998 (28),€1.40m,1998,1400.0,65,49,46,60
+Spain,LaLiga,Racing Santander,5,Pablo Ramón,Centre-Back,30/06/2001 (25),€1.40m,2001,1400.0,65,46,53,73
+Spain,LaLiga,Racing Santander,17,Jorge Salinas,Left-Back,03/04/2007 (19),€8.00m,2007,8000.0,75,74,67,64
+Spain,LaLiga,Racing Santander,3,Aarón Martín,Left-Back,22/04/1997 (29),€5.00m,1997,5000.0,74,65,62,69
+Spain,LaLiga,Racing Santander,2,Álvaro Mantilla,Right-Back,09/05/2000 (26),€1.20m,2000,1200.0,64,52,64,48
+Spain,LaLiga,Racing Santander,18,Matteo Prati,Defensive Midfield,28/12/2003 (22),€5.50m,2003,5500.0,74,60,70,70
+Spain,LaLiga,Racing Santander,14,Maguette Gueye,Defensive Midfield,30/12/2002 (23),€2.00m,2002,2000.0,67,62,65,73
+Spain,LaLiga,Racing Santander,23,Iván Martín,Central Midfield,14/02/1999 (27),€5.00m,1999,5000.0,74,64,69,64
+Spain,LaLiga,Racing Santander,6,Íñigo Sainz-Maza,Central Midfield,16/06/1998 (28),€1.00m,1998,1000.0,63,61,68,53
+Spain,LaLiga,Racing Santander,8,André Almeida,Attacking Midfield,30/05/2000 (26),€6.00m,2000,6000.0,75,69,74,57
+Spain,LaLiga,Racing Santander,20,Sergio Canales,Attacking Midfield,16/02/1991 (35),€3.00m,1991,3000.0,71,65,79,54
+Spain,LaLiga,Racing Santander,10,Iñigo Vicente,Left Winger,06/01/1998 (28),€7.00m,1998,7000.0,76,80,71,50
+Spain,LaLiga,Racing Santander,7,Giorgi Guliashvili,Left Winger,05/09/2001 (25),€3.50m,2001,3500.0,71,70,74,63
+Spain,LaLiga,Racing Santander,11,Andrés Martín,Right Winger,11/07/1999 (27),€8.00m,1999,8000.0,77,81,73,56
+Spain,LaLiga,Racing Santander,15,Pablo García,Right Winger,13/06/2006 (20),€8.00m,2006,8000.0,75,75,67,53
+Spain,LaLiga,Racing Santander,19,Iker Luque,Right Winger,05/06/2005 (21),€2.00m,2005,2000.0,66,71,60,56
+Spain,LaLiga,Racing Santander,21,Yassir Zabiri,Centre-Forward,23/02/2005 (21),€9.00m,2005,9000.0,76,53,74,84
+Spain,LaLiga,Racing Santander,12,Asier Villalibre,Centre-Forward,30/09/1997 (28),€2.00m,1997,2000.0,68,55,60,67
+Spain,LaLiga,Racing Santander,9,Juan Carlos Arana,Centre-Forward,08/02/2000 (26),€1.00m,2000,1000.0,63,61,65,67

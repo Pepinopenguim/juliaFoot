@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 1,Kifisia FC,99,Moisés Ramírez,Goalkeeper,09/09/2000 (26),€800k,2000,800.0,61,43,47,45
+Greece,Super League 1,Kifisia FC,15,Alexandros Anagnostopoulos,Goalkeeper,18/08/1994 (32),€225k,1994,225.0,54,32,43,52
+Greece,Super League 1,Kifisia FC,1,Filippos Roberts,Goalkeeper,26/04/2005 (21),-,2005,101.0,47,35,24,52
+Greece,Super League 1,Kifisia FC,91,Loukas Stamellos,Goalkeeper,28/03/2008 (18),-,2008,83.0,45,34,38,37
+Greece,Super League 1,Kifisia FC,27,Georgios Zygouras,Defender,04/07/2007 (19),-,2007,77.0,45,40,35,47
+Greece,Super League 1,Kifisia FC,5,Alex Petkov,Centre-Back,25/07/1999 (27),€600k,1999,600.0,59,45,52,60
+Greece,Super League 1,Kifisia FC,3,Jon de Luis,Centre-Back,05/08/2003 (23),€400k,2003,400.0,56,35,44,60
+Greece,Super League 1,Kifisia FC,34,Clément Jolibois,Centre-Back,03/09/1997 (29),€400k,1997,400.0,57,45,45,58
+Greece,Super League 1,Kifisia FC,-,Roshon van Eijma,Centre-Back,09/06/1998 (28),€375k,1998,375.0,57,43,38,67
+Greece,Super League 1,Kifisia FC,33,Hugo Sousa,Centre-Back,04/06/1992 (34),€150k,1992,150.0,51,45,36,53
+Greece,Super League 1,Kifisia FC,21,Nektarios Kaloskamis,Centre-Back,10/01/2007 (19),-,2007,95.0,46,28,30,33
+Greece,Super League 1,Kifisia FC,23,Leroy Abanda,Left-Back,07/06/2000 (26),€450k,2000,450.0,58,63,53,49
+Greece,Super League 1,Kifisia FC,26,Konstantinos Polykratis,Left-Back,02/07/2006 (20),€200k,2006,200.0,51,50,42,44
+Greece,Super League 1,Kifisia FC,48,Tiago Manso,Right-Back,13/12/1999 (26),€900k,1999,900.0,62,66,59,56
+Greece,Super League 1,Kifisia FC,2,Konstantinos Apostolakis,Right-Back,28/05/1999 (27),€125k,1999,125.0,50,61,43,43
+Greece,Super League 1,Kifisia FC,74,Konstantinos Lampsias,Right-Back,18/09/2002 (24),€50k,2002,50.0,44,42,42,46
+Greece,Super League 1,Kifisia FC,-,Ioannis Kousoulos,Defensive Midfield,14/06/1996 (30),€375k,1996,375.0,57,35,53,62
+Greece,Super League 1,Kifisia FC,17,Konstantinos Roukounakis,Defensive Midfield,17/07/2001 (25),€200k,2001,200.0,52,39,44,61
+Greece,Super League 1,Kifisia FC,36,Pavlos Mavroudis,Defensive Midfield,12/01/2001 (25),€75k,2001,75.0,46,39,41,53
+Greece,Super League 1,Kifisia FC,4,Giannis Doiranlis,Central Midfield,27/09/2002 (23),€400k,2002,400.0,57,51,52,58
+Greece,Super League 1,Kifisia FC,19,Imam Jagne,Central Midfield,01/10/2003 (22),€400k,2003,400.0,56,49,53,42
+Greece,Super League 1,Kifisia FC,16,Alexandros Pothas,Central Midfield,11/12/2006 (19),€50k,2006,50.0,42,31,39,40
+Greece,Super League 1,Kifisia FC,44,Vangelis Manganas,Central Midfield,17/10/2003 (22),-,2003,120.0,49,44,54,56
+Greece,Super League 1,Kifisia FC,8,Benny,Attacking Midfield,04/12/1997 (28),€800k,1997,800.0,62,61,58,52
+Greece,Super League 1,Kifisia FC,6,Jorge Pombo,Attacking Midfield,22/02/1994 (32),€275k,1994,275.0,55,48,57,48
+Greece,Super League 1,Kifisia FC,7,Jeremy Antonisse,Left Winger,29/03/2002 (24),€800k,2002,800.0,61,47,58,49
+Greece,Super League 1,Kifisia FC,28,Ángelo Sagal,Left Winger,18/04/1993 (33),€350k,1993,350.0,57,50,62,37
+Greece,Super League 1,Kifisia FC,10,Gerson Sousa,Right Winger,10/05/2002 (24),€700k,2002,700.0,60,64,54,35
+Greece,Super League 1,Kifisia FC,11,Jordi Mboula,Right Winger,16/03/1999 (27),€500k,1999,500.0,58,59,57,46
+Greece,Super League 1,Kifisia FC,-,Georgios Kyriopoulos,Right Winger,24/08/2004 (22),€300k,2004,300.0,54,53,53,38
+Greece,Super League 1,Kifisia FC,20,Michalis Patiras,Right Winger,13/05/2004 (22),€150k,2004,150.0,50,46,47,36
+Greece,Super League 1,Kifisia FC,72,Apostolos Christopoulos,Centre-Forward,29/01/2003 (23),€300k,2003,300.0,55,47,46,59
+Greece,Super League 1,Kifisia FC,9,Dimitrios Theodoridis,Centre-Forward,08/08/2002 (24),€250k,2002,250.0,54,54,51,56

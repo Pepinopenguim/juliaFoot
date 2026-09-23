@@ -1,0 +1,52 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,2. Division A (Phase 2),Irtysh Omsk,16,Andrey Savin,Goalkeeper,30/08/1999 (26),,1999,126,50,40,43,50
+Russia,2. Division A (Phase 2),Irtysh Omsk,60,Vladislav Poletaev,Goalkeeper,05/01/2000 (26),,2000,77,47,30,47,48
+Russia,2. Division A (Phase 2),Irtysh Omsk,1,Nikita Elistratov,Goalkeeper,12/01/2007 (19),,2007,69,44,21,45,41
+Russia,2. Division A (Phase 2),Irtysh Omsk,35,Dmitriy Medvedev,Goalkeeper,10/09/2004 (21),,2004,132,49,42,45,52
+Russia,2. Division A (Phase 2),Irtysh Omsk,6,Kirill Saraev,Centre-Back,21/05/1997 (29),,1997,81,47,38,37,42
+Russia,2. Division A (Phase 2),Irtysh Omsk,44,Bulat Sadykov,Centre-Back,09/05/1995 (31),,1995,53,45,34,30,45
+Russia,2. Division A (Phase 2),Irtysh Omsk,15,Matvey Zhustjev,Centre-Back,21/09/2007 (18),,2007,121,47,38,41,46
+Russia,2. Division A (Phase 2),Irtysh Omsk,12,Aleksandr Antonov,Centre-Back,06/12/2000 (25),,2000,56,45,31,41,48
+Russia,2. Division A (Phase 2),Irtysh Omsk,-,Daniil Kleyner,Centre-Back,04/01/2004 (22),,2004,86,46,27,31,54
+Russia,2. Division A (Phase 2),Irtysh Omsk,5,Artem Dzhikiya,Centre-Back,27/04/2009 (17),,2009,90,45,36,33,48
+Russia,2. Division A (Phase 2),Irtysh Omsk,20,Ilya Korobochkin,Centre-Back,14/02/2009 (17),,2009,48,41,35,33,37
+Russia,2. Division A (Phase 2),Irtysh Omsk,25,Aleksey Solovyov,Left-Back,01/04/2004 (22),,2004,90,47,44,38,38
+Russia,2. Division A (Phase 2),Irtysh Omsk,11,Aleksandr Smirnov,Left-Back,12/04/1996 (30),,1996,81,47,34,37,42
+Russia,2. Division A (Phase 2),Irtysh Omsk,23,Artem Kulakov,Left-Back,03/08/2006 (19),,2006,65,44,43,38,35
+Russia,2. Division A (Phase 2),Irtysh Omsk,24,Prokhor Razdymakha,Left-Back,15/09/2009 (16),,2009,118,47,46,42,45
+Russia,2. Division A (Phase 2),Irtysh Omsk,18,Ilya Krylov,Right-Back,09/08/2004 (21),,2004,123,49,52,50,36
+Russia,2. Division A (Phase 2),Irtysh Omsk,19,Vitaliy Ustinov,Right-Back,03/05/1991 (35),,1991,77,47,40,45,43
+Russia,2. Division A (Phase 2),Irtysh Omsk,2,Viktor Shelepov,Right-Back,11/07/2008 (17),,2008,70,44,46,32,35
+Russia,2. Division A (Phase 2),Irtysh Omsk,7,Aznaur Geryugov,Defensive Midfield,12/08/1992 (33),,1992,72,47,30,35,46
+Russia,2. Division A (Phase 2),Irtysh Omsk,81,Artur Yangaev,Defensive Midfield,22/06/2006 (20),,2006,90,46,44,41,53
+Russia,2. Division A (Phase 2),Irtysh Omsk,71,Danil Kazantsev,Defensive Midfield,05/01/2001 (25),,2001,102,48,43,38,42
+Russia,2. Division A (Phase 2),Irtysh Omsk,30,Platon Razdymakha,Defensive Midfield,15/09/2009 (16),,2009,103,46,29,40,46
+Russia,2. Division A (Phase 2),Irtysh Omsk,89,Nikita Dorofeev,Central Midfield,15/02/1998 (28),,1998,117,49,48,40,51
+Russia,2. Division A (Phase 2),Irtysh Omsk,27,Yuriy Bavin,Central Midfield,05/02/1994 (32),,1994,103,49,50,52,45
+Russia,2. Division A (Phase 2),Irtysh Omsk,59,Vladislav Yanchenko,Central Midfield,11/11/2003 (22),,2003,99,48,40,46,48
+Russia,2. Division A (Phase 2),Irtysh Omsk,24,Konstantin Shokhin,Central Midfield,24/05/2002 (24),,2002,102,48,45,40,42
+Russia,2. Division A (Phase 2),Irtysh Omsk,20,Mikhail Sentyurin,Central Midfield,20/07/2001 (24),,2001,107,48,27,51,45
+Russia,2. Division A (Phase 2),Irtysh Omsk,99,Pavel Makarov,Central Midfield,01/10/2002 (23),,2002,85,47,40,39,42
+Russia,2. Division A (Phase 2),Irtysh Omsk,-,Zakhar Zhukov,Central Midfield,06/09/2005 (20),,2005,80,46,49,43,34
+Russia,2. Division A (Phase 2),Irtysh Omsk,6,Evgeniy Osin,Central Midfield,06/12/2008 (17),,2008,102,46,40,51,32
+Russia,2. Division A (Phase 2),Irtysh Omsk,25,Salmon Rusyaev,Central Midfield,01/06/2009 (17),,2009,117,47,43,51,48
+Russia,2. Division A (Phase 2),Irtysh Omsk,88,Timofey Savchenko,Central Midfield,19/12/2009 (16),,2009,79,44,35,36,53
+Russia,2. Division A (Phase 2),Irtysh Omsk,11,Konstantin Kovalchuk,Right Midfield,18/06/2001 (25),,2001,127,49,50,49,51
+Russia,2. Division A (Phase 2),Irtysh Omsk,77,Gevorg Galstyan,Right Midfield,27/07/2006 (19),,2006,95,46,43,47,34
+Russia,2. Division A (Phase 2),Irtysh Omsk,8,Artemiy Maleev,Attacking Midfield,04/05/1991 (35),,1991,111,50,45,44,40
+Russia,2. Division A (Phase 2),Irtysh Omsk,-,Vsevolod Bykov,Attacking Midfield,25/10/2004 (21),,2004,53,44,32,46,39
+Russia,2. Division A (Phase 2),Irtysh Omsk,8,Arman Markosyan,Attacking Midfield,01/09/2001 (24),,2001,128,50,38,52,35
+Russia,2. Division A (Phase 2),Irtysh Omsk,17,Artur Shleermakher,Left Winger,29/12/1997 (28),,1997,72,46,53,43,47
+Russia,2. Division A (Phase 2),Irtysh Omsk,22,Daniil Svorov,Left Winger,12/10/2007 (18),,2007,106,46,39,31,39
+Russia,2. Division A (Phase 2),Irtysh Omsk,91,Artem Loginov,Left Winger,06/12/2006 (19),,2006,84,46,53,46,45
+Russia,2. Division A (Phase 2),Irtysh Omsk,10,Roman Yanushkovskiy,Right Winger,04/01/1995 (31),,1995,86,48,50,50,38
+Russia,2. Division A (Phase 2),Irtysh Omsk,-,Daniil Kopylov,Right Winger,23/04/2004 (22),,2004,94,47,50,45,39
+Russia,2. Division A (Phase 2),Irtysh Omsk,17,Danil Baltrunas,Right Winger,28/03/2009 (17),,2009,89,45,51,38,32
+Russia,2. Division A (Phase 2),Irtysh Omsk,18,Nikita Klimenko,Right Winger,04/04/2009 (17),,2009,72,44,36,43,38
+Russia,2. Division A (Phase 2),Irtysh Omsk,9,Bilal Bilalov,Centre-Forward,25/10/2002 (23),,2002,94,48,48,42,44
+Russia,2. Division A (Phase 2),Irtysh Omsk,23,Nikita Zhustjev,Centre-Forward,23/11/2002 (23),,2002,132,50,45,53,70
+Russia,2. Division A (Phase 2),Irtysh Omsk,27,Denis Gribanov,Centre-Forward,25/09/2001 (24),,2001,86,47,45,39,39
+Russia,2. Division A (Phase 2),Irtysh Omsk,97,Yaroslav Tarasov,Centre-Forward,29/07/2005 (20),,2005,125,48,39,29,60
+Russia,2. Division A (Phase 2),Irtysh Omsk,-,Mikhail Markin,Centre-Forward,21/11/1993 (32),,1993,82,48,39,45,52
+Russia,2. Division A (Phase 2),Irtysh Omsk,-,Ilya Kozhukhar,Centre-Forward,20/03/2000 (26),,2000,111,49,35,47,52
+Russia,2. Division A (Phase 2),Irtysh Omsk,7,Andrey Razborov,Centre-Forward,19/11/1994 (31),,1994,85,48,44,44,49

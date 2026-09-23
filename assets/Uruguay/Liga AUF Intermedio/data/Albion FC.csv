@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Intermedio,Albion FC,1,Sebastián Jaume,Goalkeeper,26/06/2004 (22),€700k,2004,700.0,60,40,41,55
+Uruguay,Liga AUF Intermedio,Albion FC,31,Santiago Silva,Goalkeeper,11/05/1999 (27),€350k,1999,350.0,56,44,49,47
+Uruguay,Liga AUF Intermedio,Albion FC,-,Danilo Lerda,Goalkeeper,30/03/1987 (39),€10k,1987,10.0,36,21,22,39
+Uruguay,Liga AUF Intermedio,Albion FC,2,Francisco Couture,Centre-Back,05/08/2003 (23),€300k,2003,300.0,55,47,45,66
+Uruguay,Liga AUF Intermedio,Albion FC,24,Matías De los Santos,Centre-Back,22/11/1992 (33),€100k,1992,100.0,49,38,31,45
+Uruguay,Liga AUF Intermedio,Albion FC,80,Brandon Llana,Centre-Back,27/08/2006 (20),€100k,2006,100.0,47,37,28,47
+Uruguay,Liga AUF Intermedio,Albion FC,13,Pablo Lacoste,Centre-Back,15/01/1988 (38),€10k,1988,10.0,36,30,32,35
+Uruguay,Liga AUF Intermedio,Albion FC,17,Mauro Marichal,Centre-Back,08/12/2007 (18),-,2007,102.0,46,39,33,65
+Uruguay,Liga AUF Intermedio,Albion FC,16,José Álvarez,Left-Back,27/12/1994 (31),€400k,1994,400.0,57,57,52,55
+Uruguay,Liga AUF Intermedio,Albion FC,29,Federico Puente,Left-Back,29/12/1995 (30),€350k,1995,350.0,56,54,49,51
+Uruguay,Liga AUF Intermedio,Albion FC,25,Andrés Romero,Right-Back,08/06/1998 (28),€350k,1998,350.0,56,54,58,40
+Uruguay,Liga AUF Intermedio,Albion FC,34,Agustín Pereira,Right-Back,24/03/2001 (25),€300k,2001,300.0,55,44,45,34
+Uruguay,Liga AUF Intermedio,Albion FC,6,Tomás Moschión,Defensive Midfield,02/06/2000 (26),€500k,2000,500.0,58,50,48,59
+Uruguay,Liga AUF Intermedio,Albion FC,15,Pablo Alcoba,Defensive Midfield,10/11/2008 (17),€250k,2008,250.0,51,35,57,58
+Uruguay,Liga AUF Intermedio,Albion FC,5,Francisco Ginella,Central Midfield,21/01/1999 (27),€550k,1999,550.0,59,51,64,58
+Uruguay,Liga AUF Intermedio,Albion FC,27,Santiago Costa,Central Midfield,12/02/2000 (26),€300k,2000,300.0,55,49,59,52
+Uruguay,Liga AUF Intermedio,Albion FC,20,Román Gutiérrez,Central Midfield,27/09/2004 (21),€25k,2004,25.0,39,36,45,37
+Uruguay,Liga AUF Intermedio,Albion FC,-,Felipe Serrés,Central Midfield,14/02/2006 (20),-,2006,71.0,45,43,40,44
+Uruguay,Liga AUF Intermedio,Albion FC,8,Ignacio Neira,Attacking Midfield,06/02/1998 (28),€150k,1998,150.0,51,41,44,51
+Uruguay,Liga AUF Intermedio,Albion FC,11,Hernán Toledo,Left Winger,17/01/1996 (30),€400k,1996,400.0,57,57,52,42
+Uruguay,Liga AUF Intermedio,Albion FC,22,Agustín Vera,Left Winger,02/01/2004 (22),€300k,2004,300.0,54,54,48,49
+Uruguay,Liga AUF Intermedio,Albion FC,21,Lucas Rodríguez,Left Winger,25/02/1997 (29),€200k,1997,200.0,53,57,50,30
+Uruguay,Liga AUF Intermedio,Albion FC,14,Mateo Alcoba,Left Winger,10/11/2008 (17),€25k,2008,25.0,38,38,36,21
+Uruguay,Liga AUF Intermedio,Albion FC,10,Carlos Airala,Right Winger,25/08/2002 (24),€600k,2002,600.0,59,53,54,44
+Uruguay,Liga AUF Intermedio,Albion FC,30,Baltasar Barcia,Right Winger,19/02/2001 (25),€500k,2001,500.0,58,56,64,53
+Uruguay,Liga AUF Intermedio,Albion FC,18,Briam Acosta,Right Winger,07/09/1997 (29),€200k,1997,200.0,53,53,50,47
+Uruguay,Liga AUF Intermedio,Albion FC,7,Iker Zufiaurre,Right Winger,07/08/2005 (21),€125k,2005,125.0,48,46,52,24
+Uruguay,Liga AUF Intermedio,Albion FC,9,Álvaro López,Centre-Forward,06/08/1998 (28),€750k,1998,750.0,61,50,47,58
+Uruguay,Liga AUF Intermedio,Albion FC,32,Tobías Figueroa,Centre-Forward,04/02/1992 (34),€100k,1992,100.0,49,39,46,49

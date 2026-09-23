@@ -1,0 +1,40 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Serbia,Super liga Srbije,FK Cukaricki,12,Lazar Kaličanin,Goalkeeper,21/05/2004 (22),€500k,2004,500.0,57,38,43,56
+Serbia,Super liga Srbije,FK Cukaricki,81,Vladan Carapic,Goalkeeper,30/01/2007 (19),€300k,2007,300.0,53,40,42,55
+Serbia,Super liga Srbije,FK Cukaricki,1,Djordje Nikolic,Goalkeeper,13/04/1997 (29),€100k,1997,100.0,48,32,43,44
+Serbia,Super liga Srbije,FK Cukaricki,88,Vladimir Stojkovic,Goalkeeper,28/07/1983 (43),€25k,1983,25.0,41,29,38,34
+Serbia,Super liga Srbije,FK Cukaricki,26,Milan Djokovic,Centre-Back,25/09/2003 (22),€650k,2003,650.0,60,46,46,57
+Serbia,Super liga Srbije,FK Cukaricki,23,Ismael Maiga,Centre-Back,23/11/2003 (22),€500k,2003,500.0,58,54,44,70
+Serbia,Super liga Srbije,FK Cukaricki,73,Nemanja Miletic,Centre-Back,16/01/1991 (35),€175k,1991,175.0,52,44,48,44
+Serbia,Super liga Srbije,FK Cukaricki,4,Nenad Tomovic,Centre-Back,30/08/1987 (39),€25k,1987,25.0,41,31,39,52
+Serbia,Super liga Srbije,FK Cukaricki,19,Assane Ouedraogo,Centre-Back,20/10/2005 (20),-,2005,115.0,48,31,29,53
+Serbia,Super liga Srbije,FK Cukaricki,3,Zlatan Sehovic,Left-Back,08/08/2000 (26),€375k,2000,375.0,56,56,44,50
+Serbia,Super liga Srbije,FK Cukaricki,16,Strahinja Andjelic,Left-Back,26/02/2008 (18),-,2008,47.0,41,37,39,33
+Serbia,Super liga Srbije,FK Cukaricki,24,Nikola Stankovic,Right-Back,24/04/2003 (23),€1.20m,2003,1200.0,64,64,57,51
+Serbia,Super liga Srbije,FK Cukaricki,22,Ramiro Di Luciano,Right-Back,21/01/2004 (22),€800k,2004,800.0,61,60,50,62
+Serbia,Super liga Srbije,FK Cukaricki,14,Sambou Sissoko,Defensive Midfield,29/06/2000 (26),€1.20m,2000,1200.0,64,56,56,65
+Serbia,Super liga Srbije,FK Cukaricki,6,Veljko Zuric,Defensive Midfield,28/05/2008 (18),€100k,2008,100.0,46,29,53,42
+Serbia,Super liga Srbije,FK Cukaricki,33,Ognjen Abramusic,Defensive Midfield,18/10/2003 (22),€100k,2003,100.0,48,37,49,59
+Serbia,Super liga Srbije,FK Cukaricki,30,Nemanja Mirkovic,Defensive Midfield,30/01/2008 (18),-,2008,72.0,44,41,42,52
+Serbia,Super liga Srbije,FK Cukaricki,5,Marko Docic,Central Midfield,21/04/1993 (33),€650k,1993,650.0,61,48,62,62
+Serbia,Super liga Srbije,FK Cukaricki,77,Andrej Bajovic,Central Midfield,06/06/2003 (23),€300k,2003,300.0,55,50,59,53
+Serbia,Super liga Srbije,FK Cukaricki,42,Emmanuel Dzigbah,Central Midfield,06/07/2006 (20),€150k,2006,150.0,49,42,50,28
+Serbia,Super liga Srbije,FK Cukaricki,87,Mateja Prokopijevic,Central Midfield,04/01/2007 (19),-,2007,80.0,45,49,41,31
+Serbia,Super liga Srbije,FK Cukaricki,10,Uros Miladinovic,Attacking Midfield,16/06/2004 (22),€2.20m,2004,2200.0,67,59,80,56
+Serbia,Super liga Srbije,FK Cukaricki,72,Uros Nikolic,Attacking Midfield,14/12/1993 (32),€100k,1993,100.0,49,33,52,46
+Serbia,Super liga Srbije,FK Cukaricki,55,Andrej Ilic,Attacking Midfield,02/03/2008 (18),-,2008,97.0,45,45,57,38
+Serbia,Super liga Srbije,FK Cukaricki,20,Aboubacar Cisse,Left Winger,20/02/2004 (22),€500k,2004,500.0,57,50,61,44
+Serbia,Super liga Srbije,FK Cukaricki,86,Veljko Radosavljevic,Left Winger,02/04/2005 (21),€400k,2005,400.0,56,49,52,37
+Serbia,Super liga Srbije,FK Cukaricki,51,Remy Rees-Dottin,Left Winger,06/03/2006 (20),€300k,2006,300.0,53,57,40,45
+Serbia,Super liga Srbije,FK Cukaricki,11,Coby Ebere,Left Winger,17/09/2005 (21),€50k,2005,50.0,43,57,42,25
+Serbia,Super liga Srbije,FK Cukaricki,27,Aires Nanque,Left Winger,10/12/2006 (19),-,2006,85.0,46,51,54,41
+Serbia,Super liga Srbije,FK Cukaricki,8,Lazar Markovic,Right Winger,02/03/1994 (32),€500k,1994,500.0,59,53,50,48
+Serbia,Super liga Srbije,FK Cukaricki,7,Lazar Mijovic,Right Winger,12/03/2003 (23),€200k,2003,200.0,52,50,61,44
+Serbia,Super liga Srbije,FK Cukaricki,21,Nebojsa Grujic,Right Winger,02/04/2009 (17),-,2009,84.0,45,41,34,31
+Serbia,Super liga Srbije,FK Cukaricki,99,Djordje Jovanovic,Centre-Forward,15/02/1999 (27),€450k,1999,450.0,58,41,58,66
+Serbia,Super liga Srbije,FK Cukaricki,9,Luka Djordjevic,Centre-Forward,21/05/2006 (20),€300k,2006,300.0,53,43,50,50
+Serbia,Super liga Srbije,FK Cukaricki,29,Danilo Fekete,Centre-Forward,10/08/2010 (16),€300k,2010,300.0,52,48,37,56
+Serbia,Super liga Srbije,FK Cukaricki,18,Karel Mustmaa,Centre-Forward,08/08/2005 (21),€250k,2005,250.0,53,36,56,48
+Serbia,Super liga Srbije,FK Cukaricki,25,Fiorin Durmishaj,Centre-Forward,14/11/1996 (29),€200k,1996,200.0,53,51,45,49
+Serbia,Super liga Srbije,FK Cukaricki,50,Milan Pavkov,Centre-Forward,09/02/1994 (32),€200k,1994,200.0,53,44,49,56
+Serbia,Super liga Srbije,FK Cukaricki,91,Mateo Maravic,Centre-Forward,22/01/2008 (18),-,2008,68.0,43,38,43,47

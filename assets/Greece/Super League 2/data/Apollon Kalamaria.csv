@@ -1,0 +1,40 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 2,Apollon Kalamaria,97,Ilias Kyritsis,Goalkeeper,14/10/1997 (28),€200k,1997,200.0,53,40,42,51
+Greece,Super League 2,Apollon Kalamaria,33,Evangelos Trigatzis,Goalkeeper,02/02/2004 (22),-,2004,93.0,47,25,44,51
+Greece,Super League 2,Apollon Kalamaria,1,Vangelis Syllektis,Goalkeeper,22/02/2000 (26),-,2000,83.0,47,35,44,43
+Greece,Super League 2,Apollon Kalamaria,44,Zog Djaloshi,Centre-Back,23/02/2000 (26),€125k,2000,125.0,49,48,44,46
+Greece,Super League 2,Apollon Kalamaria,2,Mateo Pérez,Centre-Back,11/09/2001 (25),€50k,2001,50.0,44,39,36,46
+Greece,Super League 2,Apollon Kalamaria,-,Stefan Radic,Centre-Back,11/11/2002 (23),-,2002,108.0,48,33,36,53
+Greece,Super League 2,Apollon Kalamaria,3,Dimitrios Sgouris,Centre-Back,28/07/2000 (26),-,2000,62.0,45,32,34,39
+Greece,Super League 2,Apollon Kalamaria,5,Thomas Tsiboukas,Centre-Back,13/02/1999 (27),-,1999,71.0,46,36,41,45
+Greece,Super League 2,Apollon Kalamaria,4,Georgios Samlidis,Centre-Back,26/11/2009 (16),-,2009,105.0,46,39,39,46
+Greece,Super League 2,Apollon Kalamaria,77,Georgios Manolakis,Left-Back,28/05/1999 (27),€200k,1999,200.0,52,54,45,46
+Greece,Super League 2,Apollon Kalamaria,21,Georgios Tsapakidis,Left-Back,21/12/2003 (22),€75k,2003,75.0,46,50,43,35
+Greece,Super League 2,Apollon Kalamaria,31,Athanasios Papathanasiou,Left-Back,01/01/2006 (20),-,2006,102.0,47,48,38,36
+Greece,Super League 2,Apollon Kalamaria,50,Thomaz Kenedi,Left-Back,30/07/2003 (23),-,2003,122.0,49,62,40,37
+Greece,Super League 2,Apollon Kalamaria,23,Panagiotis Xygoros,Right-Back,23/11/2001 (24),€100k,2001,100.0,48,46,40,40
+Greece,Super League 2,Apollon Kalamaria,-,Konstantinos Mytilineos,Right-Back,01/01/2007 (19),-,2007,81.0,45,51,40,36
+Greece,Super League 2,Apollon Kalamaria,8,Georgios Prountzos,Defensive Midfield,18/08/2003 (23),€200k,2003,200.0,52,42,52,65
+Greece,Super League 2,Apollon Kalamaria,24,Donaldo Acka,Defensive Midfield,17/09/1997 (29),€200k,1997,200.0,53,35,48,54
+Greece,Super League 2,Apollon Kalamaria,10,Thomas Karaberis,Defensive Midfield,29/01/2002 (24),€100k,2002,100.0,48,43,45,42
+Greece,Super League 2,Apollon Kalamaria,46,Stelios Almasidis,Defensive Midfield,23/03/2005 (21),€75k,2005,75.0,45,38,45,44
+Greece,Super League 2,Apollon Kalamaria,16,Spyros Zacharioudakis,Defensive Midfield,25/06/2005 (21),-,2005,70.0,45,33,30,53
+Greece,Super League 2,Apollon Kalamaria,6,Alexandros Piastopoulos,Central Midfield,14/03/1996 (30),-,1996,88.0,48,44,52,42
+Greece,Super League 2,Apollon Kalamaria,-,Ilias Drigakis,Central Midfield,11/05/2007 (19),-,2007,103.0,46,38,57,37
+Greece,Super League 2,Apollon Kalamaria,26,Nikolaos Nikolaou,Right Midfield,(-),-,False,26.0,41,48,38,28
+Greece,Super League 2,Apollon Kalamaria,18,Labros Moustakas,Attacking Midfield,18/09/2003 (23),€25k,2003,25.0,40,37,46,33
+Greece,Super League 2,Apollon Kalamaria,80,Alexandros Lafkas,Attacking Midfield,23/03/2006 (20),-,2006,65.0,44,35,50,40
+Greece,Super League 2,Apollon Kalamaria,11,Alexandros Kedikoglou,Left Winger,22/03/2004 (22),€100k,2004,100.0,47,50,42,28
+Greece,Super League 2,Apollon Kalamaria,19,Konstantinos Voriazidis,Right Winger,05/07/2002 (24),€150k,2002,150.0,50,51,45,41
+Greece,Super League 2,Apollon Kalamaria,72,Georgios Marinos,Right Winger,08/05/2000 (26),€150k,2000,150.0,51,56,46,40
+Greece,Super League 2,Apollon Kalamaria,67,Vasilios Athanasiou,Right Winger,08/08/2005 (21),€100k,2005,100.0,47,52,42,40
+Greece,Super League 2,Apollon Kalamaria,91,Georgios Koulouris,Right Winger,22/07/2004 (22),€100k,2004,100.0,47,46,43,39
+Greece,Super League 2,Apollon Kalamaria,76,Giannis Spandonidis,Right Winger,13/02/2008 (18),€25k,2008,25.0,38,52,35,42
+Greece,Super League 2,Apollon Kalamaria,17,Georgios Ganopoulos,Right Winger,11/04/2005 (21),-,2005,104.0,47,47,42,28
+Greece,Super League 2,Apollon Kalamaria,29,Jean-Baptiste Léo,Centre-Forward,03/05/1996 (30),€150k,1996,150.0,51,40,36,50
+Greece,Super League 2,Apollon Kalamaria,9,Themistoklis Patrinos,Centre-Forward,18/01/2001 (25),€125k,2001,125.0,49,41,38,45
+Greece,Super League 2,Apollon Kalamaria,25,Juan Cruz Kaprof,Centre-Forward,12/03/1995 (31),€50k,1995,50.0,44,40,44,50
+Greece,Super League 2,Apollon Kalamaria,34,Dimitrios Kyriakidis,Centre-Forward,31/03/2003 (23),-,2003,86.0,47,38,46,44
+Greece,Super League 2,Apollon Kalamaria,7,Alexandros Rizos,Striker,12/07/2007 (19),-,2007,72.0,44,31,40,51
+Greece,Super League 2,Apollon Kalamaria,20,Konstantinos Moschopoulos,Striker,04/01/2008 (18),-,2008,61.0,43,30,41,37
+Greece,Super League 2,Apollon Kalamaria,30,Tafsir Diop,Centre-Forward,18/01/2008 (18),-,2008,99.0,46,46,36,50

@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,1,Lorenz Otto,Goalkeeper,24/01/2001 (25),€125k,2001,125.0,49,34,45,47
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,20,Jaden Rodtnick,Goalkeeper,20/01/2006 (20),€50k,2006,50.0,42,32,28,41
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,39,Emmanuel Mensah,Goalkeeper,29/10/2007 (18),-,2007,82.0,45,21,46,52
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,25,Dominik Becker,Centre-Back,09/01/2000 (26),€175k,2000,175.0,52,47,44,54
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,6,Maxime Awoudja,Centre-Back,02/02/1998 (28),€150k,1998,150.0,51,42,44,55
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,4,Sofiane Ikene,Centre-Back,27/02/2005 (21),€125k,2005,125.0,48,37,34,46
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,38,Ayooluwa Adesida,Centre-Back,10/09/2003 (23),€75k,2003,75.0,46,32,43,46
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,19,Nathan Claxton,Centre-Back,06/02/2002 (24),€25k,2002,25.0,40,27,31,40
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,22,Niclas Walther,Left-Back,27/09/2002 (23),€125k,2002,125.0,49,44,42,40
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,28,Luca Kerkemeyer,Left-Back,09/05/2002 (24),€50k,2002,50.0,44,41,44,43
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,29,Laurenz Dehl,Right-Back,12/12/2001 (24),€150k,2001,150.0,50,46,42,53
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,77,Artur Andreychyk,Right-Back,30/08/2005 (21),€50k,2005,50.0,43,31,40,43
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,3,Til Schwarz,Defensive Midfield,24/09/1999 (26),€100k,1999,100.0,48,37,39,51
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,27,Benny Boboy,Defensive Midfield,27/10/2004 (21),€100k,2004,100.0,47,39,43,45
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,37,Jean-Philippe Njike Nana,Defensive Midfield,15/08/2005 (21),€10k,2005,10.0,34,24,35,27
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,8,Benjika Caciel,Central Midfield,11/06/2001 (25),€125k,2001,125.0,49,39,53,48
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,13,Berk Inaler,Central Midfield,12/04/2000 (26),€125k,2000,125.0,49,51,48,47
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,16,Pablo Santana Soares,Central Midfield,08/03/2002 (24),€75k,2002,75.0,46,40,40,41
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,11,Stanislav Fehler,Attacking Midfield,24/12/2002 (23),€200k,2002,200.0,52,49,41,38
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,55,Lucas Falcão,Attacking Midfield,21/10/1999 (26),€100k,1999,100.0,48,32,47,29
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,34,Hinata Gonda,Attacking Midfield,08/05/2002 (24),€75k,2002,75.0,46,34,52,30
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,17,Dustin Forkel,Left Winger,26/01/2005 (21),€250k,2005,250.0,53,56,53,47
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,7,Raphael Assibey-Mensah,Left Winger,31/08/1999 (27),€125k,1999,125.0,50,48,47,41
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,23,Phillip Aboagye,Left Winger,16/01/2000 (26),€100k,2000,100.0,48,50,45,24
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,10,Marco Wolf,Right Winger,05/02/2001 (25),€175k,2001,175.0,51,51,43,43
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,18,Robbie Felßberg,Right Winger,17/07/2003 (23),€100k,2003,100.0,48,45,59,35
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,21,Boipelo Mashigo,Right Winger,05/04/2003 (23),€75k,2003,75.0,46,53,36,36
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,9,Romarjo Hajrulla,Centre-Forward,01/12/1998 (27),€125k,1998,125.0,50,44,54,54
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,47,Mechak Quiala Tito,Centre-Forward,15/08/2005 (21),€125k,2005,125.0,48,39,40,41
+Germany,Regionalliga Northeast,Rot-Weiß Erfurt,14,Benjamin Dreca,Centre-Forward,16/06/2003 (23),€75k,2003,75.0,46,39,39,46

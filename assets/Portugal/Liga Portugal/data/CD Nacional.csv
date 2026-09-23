@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Portugal,Liga Portugal,CD Nacional,1,Renato Marin,Goalkeeper,10/07/2006 (20),€1.00m,2006,1000.0,61,44,51,67
+Portugal,Liga Portugal,CD Nacional,13,João Gonçalves,Goalkeeper,05/11/2000 (25),€500k,2000,500.0,58,43,42,53
+Portugal,Liga Portugal,CD Nacional,50,Kevyn,Goalkeeper,01/07/2005 (21),€200k,2005,200.0,51,43,44,54
+Portugal,Liga Portugal,CD Nacional,38,Zé Vítor,Centre-Back,09/02/2001 (25),€2.50m,2001,2500.0,69,50,58,78
+Portugal,Liga Portugal,CD Nacional,4,Ulisses,Centre-Back,28/09/1999 (26),€1.00m,1999,1000.0,63,49,41,60
+Portugal,Liga Portugal,CD Nacional,34,Léo Santos,Centre-Back,09/12/1998 (27),€1.00m,1998,1000.0,63,57,46,77
+Portugal,Liga Portugal,CD Nacional,14,Ivanildo Fernandes,Centre-Back,26/03/1996 (30),€200k,1996,200.0,53,48,36,61
+Portugal,Liga Portugal,CD Nacional,33,Chico Gonçalves,Centre-Back,05/03/2004 (22),€200k,2004,200.0,52,41,41,55
+Portugal,Liga Portugal,CD Nacional,5,José Gomes,Left-Back,20/07/1996 (30),€1.00m,1996,1000.0,63,70,49,49
+Portugal,Liga Portugal,CD Nacional,55,Matias Silva,Left-Back,21/11/2008 (17),-,2008,47.0,41,47,33,41
+Portugal,Liga Portugal,CD Nacional,52,Wesley Gasolina,Right-Back,13/03/2000 (26),€600k,2000,600.0,59,51,54,48
+Portugal,Liga Portugal,CD Nacional,2,Daniel de la Cruz,Right-Back,06/03/2004 (22),€500k,2004,500.0,57,53,46,49
+Portugal,Liga Portugal,CD Nacional,6,Matheus Dias,Defensive Midfield,09/05/2002 (24),€1.50m,2002,1500.0,65,52,55,63
+Portugal,Liga Portugal,CD Nacional,28,Liziero,Central Midfield,07/02/1998 (28),€1.50m,1998,1500.0,66,62,71,57
+Portugal,Liga Portugal,CD Nacional,15,Chiheb Labidi,Central Midfield,01/06/2001 (25),€500k,2001,500.0,58,57,52,45
+Portugal,Liga Portugal,CD Nacional,31,Danel Dongmo,Central Midfield,31/01/2001 (25),€450k,2001,450.0,57,55,51,51
+Portugal,Liga Portugal,CD Nacional,26,Joel Silva,Central Midfield,11/02/2003 (23),€400k,2003,400.0,56,52,53,57
+Portugal,Liga Portugal,CD Nacional,88,Deivison,Central Midfield,04/05/2006 (20),€200k,2006,200.0,51,51,45,52
+Portugal,Liga Portugal,CD Nacional,-,Josué Souza,Central Midfield,25/04/2005 (21),€100k,2005,100.0,47,47,57,37
+Portugal,Liga Portugal,CD Nacional,21,William Kokolo,Left Midfield,09/06/2000 (26),€500k,2000,500.0,58,50,68,48
+Portugal,Liga Portugal,CD Nacional,22,Filipe Soares,Attacking Midfield,20/05/1999 (27),€700k,1999,700.0,60,52,60,41
+Portugal,Liga Portugal,CD Nacional,10,Daniel Jr,Attacking Midfield,09/05/2002 (24),€600k,2002,600.0,59,46,61,55
+Portugal,Liga Portugal,CD Nacional,20,Matchoi Djaló,Attacking Midfield,10/04/2003 (23),€500k,2003,500.0,58,45,71,47
+Portugal,Liga Portugal,CD Nacional,8,Miguel Baeza,Attacking Midfield,27/03/2000 (26),€400k,2000,400.0,57,44,59,43
+Portugal,Liga Portugal,CD Nacional,23,Mateus Iseppe,Attacking Midfield,02/05/2006 (20),€400k,2006,400.0,55,43,61,40
+Portugal,Liga Portugal,CD Nacional,12,Min-kyu Song,Left Winger,12/09/1999 (27),€1.00m,1999,1000.0,63,60,52,52
+Portugal,Liga Portugal,CD Nacional,17,Fernando Nava,Left Winger,08/06/2004 (22),€500k,2004,500.0,57,49,58,40
+Portugal,Liga Portugal,CD Nacional,7,Markus Jensen,Left Winger,15/07/2005 (21),€400k,2005,400.0,56,56,50,56
+Portugal,Liga Portugal,CD Nacional,11,Stavros Gavriel,Right Winger,29/01/2002 (24),€600k,2002,600.0,59,57,56,50
+Portugal,Liga Portugal,CD Nacional,99,Pablo Ruan,Right Winger,01/02/2003 (23),€500k,2003,500.0,58,66,64,47
+Portugal,Liga Portugal,CD Nacional,30,Watts,Right Winger,14/07/2005 (21),€200k,2005,200.0,51,33,44,44
+Portugal,Liga Portugal,CD Nacional,9,Allen Obando,Centre-Forward,13/06/2006 (20),€900k,2006,900.0,60,34,52,62
+Portugal,Liga Portugal,CD Nacional,29,Njoya Abdel,Centre-Forward,05/10/2003 (22),€900k,2003,900.0,62,46,59,64

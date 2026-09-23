@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),1,Elias Curzel,Goalkeeper,12/07/1995 (31),€100k,1995,100.0,49,34,35,50
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),12,Talles,Goalkeeper,12/02/1997 (29),€100k,1997,100.0,48,26,31,39
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),33,Vagner,Goalkeeper,06/06/1986 (40),-,1986,63.0,47,38,53,45
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),41,Diego Monteiro,Goalkeeper,26/01/2000 (26),-,2000,120.0,49,32,35,49
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),16,Miranda,Centre-Back,19/01/2000 (26),€900k,2000,900.0,62,50,39,76
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),22,José Cuenú,Centre-Back,17/02/1995 (31),€300k,1995,300.0,55,43,49,52
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),44,William Klaus,Centre-Back,11/01/1994 (32),€250k,1994,250.0,54,46,38,52
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),43,Joseph,Centre-Back,30/12/1994 (31),€150k,1994,150.0,51,39,40,61
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),34,Renan Gustavo,Centre-Back,16/02/2005 (21),-,2005,105.0,47,35,40,52
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),27,Gabriel Feliciano,Left-Back,26/07/2001 (25),€500k,2001,500.0,58,52,54,52
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),6,Moraes,Left-Back,03/10/1997 (28),€250k,1997,250.0,54,41,37,48
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),2,Mikael Doka,Right-Back,24/01/2000 (26),€750k,2000,750.0,61,54,37,49
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),26,Maguinho,Right-Back,06/01/1992 (34),€50k,1992,50.0,45,55,31,40
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),23,João Gabriel,Right-Back,25/05/2006 (20),-,2006,72.0,45,53,38,43
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),39,Matheus Trindade,Defensive Midfield,05/03/1996 (30),€400k,1996,400.0,57,53,58,58
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),5,Índio,Defensive Midfield,30/10/1992 (33),€100k,1992,100.0,49,34,49,43
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),32,Charles Raphael,Defensive Midfield,10/04/1995 (31),-,1995,88.0,48,43,47,40
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),30,Pedro Vilhena,Central Midfield,18/02/2002 (24),€500k,2002,500.0,58,39,53,47
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),8,Juan Zuluaga,Central Midfield,15/06/1993 (33),€400k,1993,400.0,57,54,52,54
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),88,Neto Paraíba,Central Midfield,02/07/1992 (34),€50k,1992,50.0,45,38,45,44
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),10,Gabriel Boschilia,Attacking Midfield,05/03/1996 (30),€1.50m,1996,1500.0,66,55,63,48
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),20,Vinícius Diniz,Attacking Midfield,25/07/1999 (27),€600k,1999,600.0,59,58,59,42
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),77,Maxwell,Left Winger,11/02/1995 (31),€600k,1995,600.0,60,74,50,42
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),7,Ángel Torres,Right Winger,06/04/2000 (26),€250k,2000,250.0,54,53,55,46
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),14,Berto,Right Winger,02/03/1996 (30),€200k,1996,200.0,53,52,45,41
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),9,Vinicius Mingotti,Centre-Forward,07/01/2000 (26),€500k,2000,500.0,58,50,54,55
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),92,Pablo,Centre-Forward,23/06/1992 (34),€350k,1992,350.0,57,49,53,64
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),99,Caio Dantas,Centre-Forward,19/02/1993 (33),€250k,1993,250.0,54,54,59,57
+Brazil,Campeonato Brasileiro Série B,Operário Ferroviário Esporte Clube (PR),11,Aylon,Centre-Forward,07/04/1992 (34),€225k,1992,225.0,54,47,39,58

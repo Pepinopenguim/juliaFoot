@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,SC Bastia,1,Théo De Percin,Goalkeeper,02/02/2001 (25),€400k,2001,400.0,57,36,49,45
+France,Ligue 3,SC Bastia,16,Sacha Contena,Goalkeeper,04/10/2005 (20),-,2005,106.0,47,32,44,54
+France,Ligue 3,SC Bastia,30,Luca Pausé,Goalkeeper,29/03/2006 (20),-,2006,65.0,44,30,39,36
+France,Ligue 3,SC Bastia,4,Anthony Roncaglia,Centre-Back,30/08/2000 (26),€400k,2000,400.0,57,39,37,58
+France,Ligue 3,SC Bastia,20,Gustave Akueson,Centre-Back,20/12/1995 (30),€300k,1995,300.0,55,39,41,52
+France,Ligue 3,SC Bastia,2,Noah Zilliox,Centre-Back,17/03/2003 (23),€200k,2003,200.0,52,46,40,62
+France,Ligue 3,SC Bastia,35,Nassim Douce Boumaza,Centre-Back,12/02/2007 (19),€100k,2007,100.0,46,34,44,48
+France,Ligue 3,SC Bastia,34,David Djédjé,Centre-Back,30/01/2007 (19),€75k,2007,75.0,44,27,37,52
+France,Ligue 3,SC Bastia,25,Dramane Diarra,Centre-Back,19/10/2006 (19),€50k,2006,50.0,42,36,31,47
+France,Ligue 3,SC Bastia,22,Isaac Monnier,Left-Back,09/09/2006 (20),€250k,2006,250.0,52,48,47,46
+France,Ligue 3,SC Bastia,13,Cléo Mélières,Right-Back,13/04/2005 (21),€250k,2005,250.0,53,56,42,38
+France,Ligue 3,SC Bastia,3,Hamidou Makalou,Defensive Midfield,15/07/2006 (20),€1.00m,2006,1000.0,61,33,54,61
+France,Ligue 3,SC Bastia,17,Joachim Eickmayer,Defensive Midfield,11/01/1993 (33),€200k,1993,200.0,53,46,51,66
+France,Ligue 3,SC Bastia,28,Matteo Petrignani,Defensive Midfield,09/09/2005 (21),€75k,2005,75.0,45,35,40,45
+France,Ligue 3,SC Bastia,8,Lakhdar Belal,Central Midfield,19/06/2000 (26),€250k,2000,250.0,54,34,55,30
+France,Ligue 3,SC Bastia,18,Alexandre Zaouai,Attacking Midfield,01/04/2005 (21),€1.50m,2005,1500.0,64,56,56,59
+France,Ligue 3,SC Bastia,23,Erawan Garnier,Right Winger,05/01/2006 (20),€250k,2006,250.0,52,48,62,40
+France,Ligue 3,SC Bastia,9,Félix Tomi,Centre-Forward,31/08/2000 (26),€500k,2000,500.0,58,45,50,54
+France,Ligue 3,SC Bastia,7,Clément Rodrigues,Centre-Forward,04/12/2000 (25),€300k,2000,300.0,55,39,51,53
+France,Ligue 3,SC Bastia,19,Ruben Beliandjou,Centre-Forward,08/07/2005 (21),€200k,2005,200.0,51,50,40,43
+France,Ligue 3,SC Bastia,-,Mohamed Boumaaoui,Centre-Forward,22/09/2004 (22),€150k,2004,150.0,50,50,51,54
+France,Ligue 3,SC Bastia,11,Maxime Blé,Centre-Forward,26/07/2002 (24),€100k,2002,100.0,48,40,44,43
+France,Ligue 3,SC Bastia,14,Daouda Tamba,Centre-Forward,20/12/2006 (19),-,2006,94.0,46,34,44,55

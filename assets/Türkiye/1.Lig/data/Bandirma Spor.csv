@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,1.Lig,Bandirma Spor,25,Bartu Kulbilge,Goalkeeper,21/06/2003 (23),€250k,2003,250.0,53,38,47,50
+Türkiye,1.Lig,Bandirma Spor,99,Furkan Bekleviç,Goalkeeper,31/01/1999 (27),€200k,1999,200.0,52,34,40,49
+Türkiye,1.Lig,Bandirma Spor,16,Akın Alkan,Goalkeeper,26/07/1989 (37),€25k,1989,25.0,41,29,30,45
+Türkiye,1.Lig,Bandirma Spor,34,Enes Aydın,Centre-Back,12/03/2004 (22),€500k,2004,500.0,57,46,50,58
+Türkiye,1.Lig,Bandirma Spor,4,Cédric Hountondji,Centre-Back,19/01/1994 (32),€400k,1994,400.0,57,40,40,46
+Türkiye,1.Lig,Bandirma Spor,14,Yusuf Kocatürk,Centre-Back,27/07/2004 (22),€400k,2004,400.0,56,44,40,61
+Türkiye,1.Lig,Bandirma Spor,86,Burak Bekaroğlu,Centre-Back,16/04/1997 (29),€300k,1997,300.0,55,46,47,58
+Türkiye,1.Lig,Bandirma Spor,-,Tolga Kalender,Centre-Back,17/08/2001 (25),€200k,2001,200.0,52,36,41,49
+Türkiye,1.Lig,Bandirma Spor,19,Arda Midiliç,Centre-Back,07/04/2007 (19),€75k,2007,75.0,44,36,47,42
+Türkiye,1.Lig,Bandirma Spor,65,Cumali Gürsel,Centre-Back,09/07/2007 (19),-,2007,117.0,47,37,40,51
+Türkiye,1.Lig,Bandirma Spor,6,Lucas Lima,Left-Back,10/10/1991 (34),€150k,1991,150.0,51,51,42,41
+Türkiye,1.Lig,Bandirma Spor,3,Ahmet Biler,Left-Back,26/02/2002 (24),€125k,2002,125.0,49,44,47,42
+Türkiye,1.Lig,Bandirma Spor,-,Mitatcan Erdoğan,Left-Back,17/12/2007 (18),€10k,2007,10.0,33,31,31,27
+Türkiye,1.Lig,Bandirma Spor,22,Ali Ülgen,Right-Back,10/11/1999 (26),€400k,1999,400.0,57,53,67,38
+Türkiye,1.Lig,Bandirma Spor,62,Gani Burgaz,Right-Back,04/03/2006 (20),€75k,2006,75.0,45,42,46,33
+Türkiye,1.Lig,Bandirma Spor,77,Hakan Bilgiç,Right-Back,30/10/1992 (33),€50k,1992,50.0,45,42,47,42
+Türkiye,1.Lig,Bandirma Spor,8,Dean Liço,Defensive Midfield,08/02/2000 (26),€650k,2000,650.0,60,48,54,60
+Türkiye,1.Lig,Bandirma Spor,92,Remi Mulumba,Defensive Midfield,02/11/1992 (33),€125k,1992,125.0,50,44,49,48
+Türkiye,1.Lig,Bandirma Spor,18,Cem Türkmen,Central Midfield,29/03/2002 (24),€200k,2002,200.0,52,42,45,44
+Türkiye,1.Lig,Bandirma Spor,23,Kerem Dönertaş,Central Midfield,02/07/2001 (25),€200k,2001,200.0,52,47,56,38
+Türkiye,1.Lig,Bandirma Spor,17,Emirhan Ayhan,Central Midfield,22/06/2006 (20),-,2006,91.0,46,35,50,39
+Türkiye,1.Lig,Bandirma Spor,-,Joseph Namatane,Central Midfield,30/11/2006 (19),-,2006,99.0,47,32,44,44
+Türkiye,1.Lig,Bandirma Spor,83,Atalay Atcı,Central Midfield,20/04/2007 (19),-,2007,89.0,45,43,52,30
+Türkiye,1.Lig,Bandirma Spor,10,Muhammed Gümüşkaya,Attacking Midfield,01/01/2001 (25),€550k,2001,550.0,59,45,57,41
+Türkiye,1.Lig,Bandirma Spor,21,Eray Özbek,Attacking Midfield,09/01/2003 (23),€200k,2003,200.0,52,39,52,39
+Türkiye,1.Lig,Bandirma Spor,20,Enes Çinemre,Attacking Midfield,23/07/2007 (19),€150k,2007,150.0,49,53,53,40
+Türkiye,1.Lig,Bandirma Spor,11,Tosin Kehinde,Left Winger,18/06/1998 (28),€650k,1998,650.0,60,52,64,53
+Türkiye,1.Lig,Bandirma Spor,29,Amidou Badji,Left Winger,28/06/2006 (20),€450k,2006,450.0,56,55,55,49
+Türkiye,1.Lig,Bandirma Spor,7,Harun Genç,Right Winger,29/02/2004 (22),€75k,2004,75.0,46,52,38,44
+Türkiye,1.Lig,Bandirma Spor,9,Gianni Bruno,Centre-Forward,19/08/1991 (35),€250k,1991,250.0,55,47,40,59
+Türkiye,1.Lig,Bandirma Spor,90,Yalın Dilek,Centre-Forward,26/07/2006 (20),€150k,2006,150.0,49,35,49,57
+Türkiye,1.Lig,Bandirma Spor,27,Dame Seck,Centre-Forward,30/03/2007 (19),€10k,2007,10.0,33,27,27,41

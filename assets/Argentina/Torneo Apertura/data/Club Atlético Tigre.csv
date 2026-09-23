@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,Club Atlético Tigre,12,Felipe Zenobio,Goalkeeper,22/05/2000 (26),€3.50m,2000,3500.0,71,56,62,76
+Argentina,Torneo Apertura,Club Atlético Tigre,26,Lautaro Morales,Goalkeeper,16/12/1999 (26),€550k,1999,550.0,59,42,48,59
+Argentina,Torneo Apertura,Club Atlético Tigre,20,Alan Barrionuevo,Centre-Back,02/01/1997 (29),€1.80m,1997,1800.0,67,38,56,68
+Argentina,Torneo Apertura,Club Atlético Tigre,23,Gonzalo Requena,Centre-Back,04/03/2003 (23),€1.20m,2003,1200.0,64,49,48,53
+Argentina,Torneo Apertura,Club Atlético Tigre,2,Joaquín Laso,Centre-Back,04/07/1990 (36),€200k,1990,200.0,53,34,44,56
+Argentina,Torneo Apertura,Club Atlético Tigre,42,Ramón Arias,Centre-Back,27/07/1992 (34),€200k,1992,200.0,53,43,44,47
+Argentina,Torneo Apertura,Club Atlético Tigre,38,Tomás Fernández,Centre-Back,07/01/2004 (22),€25k,2004,25.0,39,27,37,45
+Argentina,Torneo Apertura,Club Atlético Tigre,3,Nahuel Banegas,Left-Back,06/10/1996 (29),€750k,1996,750.0,61,67,56,63
+Argentina,Torneo Apertura,Club Atlético Tigre,24,Federico Álvarez,Left-Back,07/08/1994 (32),€500k,1994,500.0,59,49,51,46
+Argentina,Torneo Apertura,Club Atlético Tigre,32,Juan Villalba,Left-Back,15/03/2006 (20),€300k,2006,300.0,53,53,52,52
+Argentina,Torneo Apertura,Club Atlético Tigre,15,Ángelo Marchese,Left-Back,02/08/2004 (22),€25k,2004,25.0,39,33,41,37
+Argentina,Torneo Apertura,Club Atlético Tigre,4,Valentín Moreno,Right-Back,19/02/2003 (23),€1.30m,2003,1300.0,64,57,54,49
+Argentina,Torneo Apertura,Club Atlético Tigre,8,Martín Garay,Right-Back,12/06/1999 (27),€800k,1999,800.0,61,66,52,56
+Argentina,Torneo Apertura,Club Atlético Tigre,17,Guillermo Soto,Right-Back,19/01/1994 (32),€300k,1994,300.0,56,68,48,40
+Argentina,Torneo Apertura,Club Atlético Tigre,40,Luciano Minniti,Right-Back,23/09/2005 (21),-,2005,126.0,48,51,48,42
+Argentina,Torneo Apertura,Club Atlético Tigre,5,Bruno Leyes,Defensive Midfield,30/10/2001 (24),€2.30m,2001,2300.0,68,54,63,61
+Argentina,Torneo Apertura,Club Atlético Tigre,10,Jabes Saralegui,Central Midfield,12/04/2003 (23),€3.00m,2003,3000.0,70,69,69,68
+Argentina,Torneo Apertura,Club Atlético Tigre,27,Santiago González,Central Midfield,03/05/2003 (23),€2.30m,2003,2300.0,68,56,73,56
+Argentina,Torneo Apertura,Club Atlético Tigre,16,Nicolás Dubersarsky,Central Midfield,21/12/2004 (21),€1.50m,2004,1500.0,65,53,61,46
+Argentina,Torneo Apertura,Club Atlético Tigre,7,Simón Rivero,Central Midfield,16/04/2003 (23),€300k,2003,300.0,55,54,60,48
+Argentina,Torneo Apertura,Club Atlético Tigre,21,Sebastián Medina,Left Midfield,15/03/2000 (26),€350k,2000,350.0,56,48,48,52
+Argentina,Torneo Apertura,Club Atlético Tigre,11,Tiago Serrago,Attacking Midfield,05/02/2004 (22),€1.70m,2004,1700.0,65,57,64,49
+Argentina,Torneo Apertura,Club Atlético Tigre,28,Gonzalo Martínez,Attacking Midfield,13/06/1993 (33),€500k,1993,500.0,59,49,74,50
+Argentina,Torneo Apertura,Club Atlético Tigre,22,Santiago López,Left Winger,09/02/2006 (20),€4.00m,2006,4000.0,70,66,67,62
+Argentina,Torneo Apertura,Club Atlético Tigre,25,Ian Subiabre,Right Winger,01/01/2007 (19),€3.50m,2007,3500.0,69,62,66,58
+Argentina,Torneo Apertura,Club Atlético Tigre,18,Manuel Fernández,Right Winger,08/10/2004 (21),€50k,2004,50.0,43,44,40,27
+Argentina,Torneo Apertura,Club Atlético Tigre,29,Ignacio Russo,Centre-Forward,13/12/2000 (25),€4.00m,2000,4000.0,72,64,63,67
+Argentina,Torneo Apertura,Club Atlético Tigre,33,Mauro Méndez,Centre-Forward,17/01/1999 (27),€2.20m,1999,2200.0,68,50,49,69
+Argentina,Torneo Apertura,Club Atlético Tigre,-,Jerónimo Dómina,Centre-Forward,17/10/2005 (20),€1.50m,2005,1500.0,64,51,55,66
+Argentina,Torneo Apertura,Club Atlético Tigre,19,Alfio Oviedo,Centre-Forward,18/12/1995 (30),€300k,1995,300.0,55,43,57,46

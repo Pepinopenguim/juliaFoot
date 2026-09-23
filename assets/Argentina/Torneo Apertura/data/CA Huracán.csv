@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA Huracán,32,Sebastián Meza,Goalkeeper,14/03/2000 (26),€450k,2000,450.0,58,42,54,56
+Argentina,Torneo Apertura,CA Huracán,1,Hernán Galíndez,Goalkeeper,30/03/1987 (39),€300k,1987,300.0,56,35,45,54
+Argentina,Torneo Apertura,CA Huracán,27,Nazareno Durán,Goalkeeper,10/05/2004 (22),-,2004,67.0,45,30,42,42
+Argentina,Torneo Apertura,CA Huracán,35,Máximo Palazzo,Centre-Back,06/06/2005 (21),€2.00m,2005,2000.0,66,46,51,66
+Argentina,Torneo Apertura,CA Huracán,21,Hugo Nervo,Centre-Back,06/01/1991 (35),€225k,1991,225.0,54,43,39,59
+Argentina,Torneo Apertura,CA Huracán,6,Fabio Pereyra,Centre-Back,31/01/1990 (36),€150k,1990,150.0,52,24,31,57
+Argentina,Torneo Apertura,CA Huracán,22,Daniel Zabala,Centre-Back,17/01/2003 (23),€100k,2003,100.0,48,44,37,42
+Argentina,Torneo Apertura,CA Huracán,25,César Ibáñez,Left-Back,17/06/1999 (27),€2.50m,1999,2500.0,69,65,68,57
+Argentina,Torneo Apertura,CA Huracán,19,Leandro Lescano,Left-Back,03/03/2003 (23),€175k,2003,175.0,51,38,51,39
+Argentina,Torneo Apertura,CA Huracán,2,Lucas Blondel,Right-Back,14/09/1996 (30),€1.50m,1996,1500.0,66,57,64,61
+Argentina,Torneo Apertura,CA Huracán,4,Federico Vera,Right-Back,24/03/1998 (28),€750k,1998,750.0,61,65,57,56
+Argentina,Torneo Apertura,CA Huracán,34,Ignacio Campo,Right-Back,30/03/2005 (21),€300k,2005,300.0,54,52,42,40
+Argentina,Torneo Apertura,CA Huracán,5,Rodrigo Fernández Cedrés,Defensive Midfield,03/01/1996 (30),€600k,1996,600.0,60,45,62,48
+Argentina,Torneo Apertura,CA Huracán,20,Emmanuel Ojeda,Defensive Midfield,05/11/1997 (28),€600k,1997,600.0,60,48,57,64
+Argentina,Torneo Apertura,CA Huracán,41,Lautaro Mora,Defensive Midfield,25/02/2005 (21),€25k,2005,25.0,39,33,36,45
+Argentina,Torneo Apertura,CA Huracán,8,Leonardo Gil,Central Midfield,31/05/1991 (35),€375k,1991,375.0,57,40,52,44
+Argentina,Torneo Apertura,CA Huracán,52,Facundo Kalinger,Right Midfield,30/01/2005 (21),€1.50m,2005,1500.0,64,54,56,39
+Argentina,Torneo Apertura,CA Huracán,-,Santiago Luján,Right Midfield,23/01/2002 (24),€100k,2002,100.0,48,36,46,35
+Argentina,Torneo Apertura,CA Huracán,15,Facundo Waller,Left Midfield,09/04/1997 (29),€1.50m,1997,1500.0,66,62,59,50
+Argentina,Torneo Apertura,CA Huracán,11,Thaiel Peralta,Attacking Midfield,21/09/2008 (18),€1.00m,2008,1000.0,60,56,54,43
+Argentina,Torneo Apertura,CA Huracán,10,Óscar Romero,Attacking Midfield,04/07/1992 (34),€450k,1992,450.0,58,52,58,45
+Argentina,Torneo Apertura,CA Huracán,7,Óscar Cortés,Left Winger,03/12/2003 (22),€3.00m,2003,3000.0,70,73,69,54
+Argentina,Torneo Apertura,CA Huracán,17,Juan Bisanz,Right Winger,28/08/2001 (25),€1.50m,2001,1500.0,65,69,69,46
+Argentina,Torneo Apertura,CA Huracán,49,Tomás Uribe,Right Winger,27/06/2007 (19),€100k,2007,100.0,46,43,45,27
+Argentina,Torneo Apertura,CA Huracán,9,Jordy Caicedo,Centre-Forward,18/11/1997 (28),€2.00m,1997,2000.0,68,53,63,64
+Argentina,Torneo Apertura,CA Huracán,33,Bruno Barticciotto,Centre-Forward,07/05/2001 (25),€1.50m,2001,1500.0,65,53,59,76
+Argentina,Torneo Apertura,CA Huracán,23,Ignacio Pussetto,Centre-Forward,21/12/1995 (30),€1.30m,1995,1300.0,65,47,48,65

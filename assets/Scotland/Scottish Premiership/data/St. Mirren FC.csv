@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish Premiership,St. Mirren FC,1,Jacob Chapman,Goalkeeper,22/10/2000 (25),€275k,2000,275.0,54,40,48,48
+Scotland,Scottish Premiership,St. Mirren FC,27,Peter Urminsky,Goalkeeper,24/05/1999 (27),€75k,1999,75.0,46,29,35,38
+Scotland,Scottish Premiership,St. Mirren FC,31,Ryan Mullen,Goalkeeper,18/05/2001 (25),€50k,2001,50.0,44,28,41,44
+Scotland,Scottish Premiership,St. Mirren FC,5,Richard King,Centre-Back,27/11/2001 (24),€250k,2001,250.0,54,41,48,66
+Scotland,Scottish Premiership,St. Mirren FC,13,Alex Gogic,Centre-Back,13/04/1994 (32),€200k,1994,200.0,53,41,48,47
+Scotland,Scottish Premiership,St. Mirren FC,6,Louis Jackson,Centre-Back,18/09/2005 (21),-,2005,74.0,45,33,39,49
+Scotland,Scottish Premiership,St. Mirren FC,24,Declan John,Left-Back,30/06/1995 (31),€150k,1995,150.0,51,46,42,41
+Scotland,Scottish Premiership,St. Mirren FC,53,Henry Fieldson,Left-Back,04/07/2005 (21),€150k,2005,150.0,49,49,36,43
+Scotland,Scottish Premiership,St. Mirren FC,47,Calvin Ramsay,Right-Back,31/07/2003 (23),€1.50m,2003,1500.0,65,63,58,52
+Scotland,Scottish Premiership,St. Mirren FC,2,Jayden Richardson,Right-Back,04/09/2000 (26),€350k,2000,350.0,56,57,51,52
+Scotland,Scottish Premiership,St. Mirren FC,22,Marcus Fraser,Right-Back,23/06/1994 (32),€250k,1994,250.0,54,49,60,42
+Scotland,Scottish Premiership,St. Mirren FC,17,Keanu Baccus,Defensive Midfield,07/06/1998 (28),€700k,1998,700.0,61,54,48,74
+Scotland,Scottish Premiership,St. Mirren FC,44,Liam Donnelly,Defensive Midfield,07/03/1996 (30),€200k,1996,200.0,53,39,38,43
+Scotland,Scottish Premiership,St. Mirren FC,88,Killian Phillips,Central Midfield,30/03/2002 (24),€1.00m,2002,1000.0,62,44,61,60
+Scotland,Scottish Premiership,St. Mirren FC,16,Allan Campbell,Central Midfield,04/07/1998 (28),€500k,1998,500.0,58,44,56,51
+Scotland,Scottish Premiership,St. Mirren FC,10,Samuel Ramos,Central Midfield,18/08/2000 (26),€325k,2000,325.0,55,40,73,56
+Scotland,Scottish Premiership,St. Mirren FC,48,Paul Nsio,Central Midfield,15/03/2006 (20),€200k,2006,200.0,51,51,45,46
+Scotland,Scottish Premiership,St. Mirren FC,8,Ryan Carr,Central Midfield,23/09/2004 (21),-,2004,66.0,45,42,40,37
+Scotland,Scottish Premiership,St. Mirren FC,20,Fraser Taylor,Attacking Midfield,20/02/2003 (23),€150k,2003,150.0,50,43,42,32
+Scotland,Scottish Premiership,St. Mirren FC,23,Chris Mochrie,Attacking Midfield,07/04/2003 (23),€100k,2003,100.0,48,46,37,45
+Scotland,Scottish Premiership,St. Mirren FC,37,Carrick McEvoy,Attacking Midfield,26/06/2007 (19),-,2007,95.0,46,40,51,33
+Scotland,Scottish Premiership,St. Mirren FC,18,Malik Dijksteel,Left Winger,08/07/2001 (25),€75k,2001,75.0,46,59,43,38
+Scotland,Scottish Premiership,St. Mirren FC,16,Luke Thomas,Right Winger,19/02/1999 (27),€300k,1999,300.0,55,50,55,44
+Scotland,Scottish Premiership,St. Mirren FC,19,Ismeal Kabia,Right Winger,10/12/2005 (20),€100k,2005,100.0,47,50,40,34
+Scotland,Scottish Premiership,St. Mirren FC,25,Nikolas Agrafiotis,Centre-Forward,25/04/2000 (26),€400k,2000,400.0,57,46,50,65
+Scotland,Scottish Premiership,St. Mirren FC,11,Jonah Ayunga,Centre-Forward,24/05/1997 (29),€350k,1997,350.0,56,51,51,54
+Scotland,Scottish Premiership,St. Mirren FC,20,Jake Young,Centre-Forward,22/07/2001 (25),€225k,2001,225.0,53,42,41,54
+Scotland,Scottish Premiership,St. Mirren FC,9,Eseosa Sule,Centre-Forward,01/04/2006 (20),-,2006,90.0,46,33,43,38

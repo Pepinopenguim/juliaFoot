@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,USL Championship,Birmingham Legion FC,1,Jassem Koleilat,Goalkeeper,30/07/1999 (27),€200k,1999,200.0,52,35,37,60
+United States,USL Championship,Birmingham Legion FC,12,Trevor McMullen,Goalkeeper,23/01/2002 (24),-,2002,123.0,49,35,47,40
+United States,USL Championship,Birmingham Legion FC,99,Robert Bailey,Goalkeeper,19/05/2000 (26),-,2000,120.0,49,28,57,42
+United States,USL Championship,Birmingham Legion FC,27,Bryce Washington,Centre-Back,12/09/1998 (28),€175k,1998,175.0,52,39,44,58
+United States,USL Championship,Birmingham Legion FC,3,Phanuel Kavita,Centre-Back,09/03/1993 (33),€125k,1993,125.0,50,34,47,56
+United States,USL Championship,Birmingham Legion FC,5,Keegan Hughes,Centre-Back,22/07/2000 (26),€125k,2000,125.0,49,36,32,50
+United States,USL Championship,Birmingham Legion FC,20,AJ Paterson,Left-Back,31/01/1996 (30),€125k,1996,125.0,50,57,51,38
+United States,USL Championship,Birmingham Legion FC,26,Amir Daley,Right-Back,26/02/2002 (24),€100k,2002,100.0,48,48,44,38
+United States,USL Championship,Birmingham Legion FC,18,Seth Antwi,Defensive Midfield,09/11/1999 (26),€100k,1999,100.0,48,40,48,41
+United States,USL Championship,Birmingham Legion FC,8,Kadeem Cole,Central Midfield,12/05/1999 (27),€150k,1999,150.0,51,47,50,46
+United States,USL Championship,Birmingham Legion FC,6,Sam McIllhatton,Central Midfield,29/06/1998 (28),€125k,1998,125.0,50,48,45,45
+United States,USL Championship,Birmingham Legion FC,21,Sebastian Tregarthen,Right Midfield,05/07/2000 (26),€125k,2000,125.0,49,46,43,38
+United States,USL Championship,Birmingham Legion FC,11,Dawson McCartney,Left Midfield,15/10/1998 (27),€150k,1998,150.0,51,44,47,34
+United States,USL Championship,Birmingham Legion FC,77,Nico Brown,Left Midfield,11/08/1998 (28),€150k,1998,150.0,51,51,50,34
+United States,USL Championship,Birmingham Legion FC,16,Peter-Lee Vassell,Attacking Midfield,03/02/1998 (28),€100k,1998,100.0,48,45,50,45
+United States,USL Championship,Birmingham Legion FC,14,Samuel Shashoua,Left Winger,13/05/1999 (27),€200k,1999,200.0,52,48,54,38
+United States,USL Championship,Birmingham Legion FC,23,Sebastián Saucedo,Left Winger,22/01/1997 (29),€200k,1997,200.0,53,58,54,44
+United States,USL Championship,Birmingham Legion FC,19,Gevork Diarbian,Left Winger,12/12/2001 (24),€100k,2001,100.0,48,52,43,41
+United States,USL Championship,Birmingham Legion FC,-,Jaylen Lester,Left Winger,30/04/2008 (18),-,2008,63.0,43,35,31,37
+United States,USL Championship,Birmingham Legion FC,81,Serge Ngoma,Right Winger,09/07/2005 (21),€400k,2005,400.0,56,64,55,45
+United States,USL Championship,Birmingham Legion FC,15,Tyler Pasher,Right Winger,27/04/1994 (32),€175k,1994,175.0,52,50,51,31
+United States,USL Championship,Birmingham Legion FC,9,Ronaldo Damus,Centre-Forward,12/09/1999 (27),€300k,1999,300.0,55,42,57,53
+United States,USL Championship,Birmingham Legion FC,17,Romario Williams,Centre-Forward,15/08/1994 (32),€150k,1994,150.0,51,47,47,50
+United States,USL Championship,Birmingham Legion FC,30,Jonathan Hernandez,Striker,07/06/2008 (18),-,2008,122.0,47,47,38,44

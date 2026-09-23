@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Cyprus,Cyprus League,Aris Limassol,91,Mislav Zadro,Goalkeeper,22/04/2003 (23),€500k,2003,500.0,58,50,47,54
+Cyprus,Cyprus League,Aris Limassol,25,Wes Foderingham,Goalkeeper,14/01/1991 (35),€275k,1991,275.0,55,40,35,62
+Cyprus,Cyprus League,Aris Limassol,1,Vaná Alves,Goalkeeper,25/04/1991 (35),€225k,1991,225.0,54,42,45,43
+Cyprus,Cyprus League,Aris Limassol,27,Juraj Badelj,Centre-Back,24/08/2003 (23),€850k,2003,850.0,61,49,45,69
+Cyprus,Cyprus League,Aris Limassol,17,Miłosz Matysik,Centre-Back,26/04/2004 (22),€400k,2004,400.0,56,44,41,49
+Cyprus,Cyprus League,Aris Limassol,5,David Lelle,Centre-Back,09/03/2003 (23),€200k,2003,200.0,52,43,38,55
+Cyprus,Cyprus League,Aris Limassol,3,Lazar Maraš,Left-Back,01/01/2006 (20),€400k,2006,400.0,55,51,54,48
+Cyprus,Cyprus League,Aris Limassol,7,Anderson Correia,Left-Back,06/05/1991 (35),€225k,1991,225.0,54,52,48,50
+Cyprus,Cyprus League,Aris Limassol,24,Gédéon Kalulu,Right-Back,29/08/1997 (29),€1.00m,1997,1000.0,63,63,52,59
+Cyprus,Cyprus League,Aris Limassol,20,Steeve Yago,Right-Back,16/12/1992 (33),€375k,1992,375.0,57,50,48,48
+Cyprus,Cyprus League,Aris Limassol,19,Mamadou Sané,Right-Back,31/12/2004 (21),€350k,2004,350.0,55,57,33,51
+Cyprus,Cyprus League,Aris Limassol,18,Bence Szakos,Right-Back,22/02/2007 (19),€200k,2007,200.0,50,44,48,49
+Cyprus,Cyprus League,Aris Limassol,6,Alex Opoku Sarfo,Defensive Midfield,20/10/2004 (21),€1.00m,2004,1000.0,62,49,63,58
+Cyprus,Cyprus League,Aris Limassol,8,Charalampos Charalampous,Central Midfield,04/04/2002 (24),€1.20m,2002,1200.0,64,49,61,63
+Cyprus,Cyprus League,Aris Limassol,21,Daniil Galyata,Central Midfield,02/02/2007 (19),€300k,2007,300.0,53,40,48,42
+Cyprus,Cyprus League,Aris Limassol,88,Collins Akamba,Central Midfield,10/03/2007 (19),€200k,2007,200.0,50,44,58,45
+Cyprus,Cyprus League,Aris Limassol,22,Veljko Nikolic,Attacking Midfield,29/08/1999 (27),€450k,1999,450.0,58,51,60,48
+Cyprus,Cyprus League,Aris Limassol,99,Werton,Left Winger,16/09/2003 (23),€650k,2003,650.0,60,72,57,44
+Cyprus,Cyprus League,Aris Limassol,-,Chahid el Allachi,Left Winger,01/06/2004 (22),€250k,2004,250.0,53,58,60,33
+Cyprus,Cyprus League,Aris Limassol,29,Dennis Gaustad,Right Winger,01/05/2004 (22),€500k,2004,500.0,57,66,54,54
+Cyprus,Cyprus League,Aris Limassol,30,Gustavo Pajé,Right Winger,02/02/2005 (21),€275k,2005,275.0,53,57,57,34
+Cyprus,Cyprus League,Aris Limassol,11,Rody Junior Effaghe,Centre-Forward,11/04/2004 (22),€700k,2004,700.0,60,40,65,62
+Cyprus,Cyprus League,Aris Limassol,16,Oriyomi Lebi,Centre-Forward,02/07/2006 (20),€300k,2006,300.0,53,46,45,50
+Cyprus,Cyprus League,Aris Limassol,-,Denis Ovsyannikov,Centre-Forward,01/03/2007 (19),€100k,2007,100.0,46,31,48,43
+Cyprus,Cyprus League,Aris Limassol,75,Michalis Theodosiou,Centre-Forward,24/07/2008 (18),€100k,2008,100.0,46,40,44,40

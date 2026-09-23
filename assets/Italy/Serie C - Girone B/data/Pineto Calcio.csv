@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone B,Pineto Calcio,22,Alessandro Tonti,Goalkeeper,28/05/1992 (34),€275k,1992,275.0,55,39,42,54
+Italy,Serie C - Girone B,Pineto Calcio,1,Claudio Turi,Goalkeeper,06/05/2005 (21),€150k,2005,150.0,49,37,44,54
+Italy,Serie C - Girone B,Pineto Calcio,52,Domenico Frare,Centre-Back,10/05/1996 (30),€300k,1996,300.0,55,46,52,59
+Italy,Serie C - Girone B,Pineto Calcio,-,Francesco Corradini,Centre-Back,02/02/2005 (21),€100k,2005,100.0,47,42,36,45
+Italy,Serie C - Girone B,Pineto Calcio,5,Giovanni Di Renzo,Centre-Back,15/06/2002 (24),€100k,2002,100.0,48,36,34,46
+Italy,Serie C - Girone B,Pineto Calcio,13,Giovanni Alessandretti,Centre-Back,01/01/2001 (25),€100k,2001,100.0,48,40,36,55
+Italy,Serie C - Girone B,Pineto Calcio,23,Anass Serbouti,Centre-Back,18/03/2000 (26),€100k,2000,100.0,48,40,30,52
+Italy,Serie C - Girone B,Pineto Calcio,3,Simone Ienco,Left-Back,12/05/2005 (21),€100k,2005,100.0,47,43,36,43
+Italy,Serie C - Girone B,Pineto Calcio,28,Tommaso D'Orazio,Left-Back,03/05/1990 (36),€75k,1990,75.0,47,44,36,45
+Italy,Serie C - Girone B,Pineto Calcio,2,Mateo Scheffer Bracco,Right-Back,07/10/2004 (21),€150k,2004,150.0,50,49,44,44
+Italy,Serie C - Girone B,Pineto Calcio,21,Luca Lombardi,Defensive Midfield,06/12/2002 (23),€300k,2002,300.0,55,37,56,54
+Italy,Serie C - Girone B,Pineto Calcio,4,Giulio Nebuloso,Defensive Midfield,09/09/2007 (19),€100k,2007,100.0,46,28,40,52
+Italy,Serie C - Girone B,Pineto Calcio,8,Gianluca Germinario,Central Midfield,22/04/2002 (24),€300k,2002,300.0,55,56,43,61
+Italy,Serie C - Girone B,Pineto Calcio,18,Marco Oliva,Central Midfield,12/07/2005 (21),€175k,2005,175.0,50,44,45,37
+Italy,Serie C - Girone B,Pineto Calcio,15,Daniel Ferrante,Right Midfield,25/07/2005 (21),€100k,2005,100.0,47,40,47,43
+Italy,Serie C - Girone B,Pineto Calcio,41,Ank Bølling Asmussen,Attacking Midfield,30/12/2005 (20),€50k,2005,50.0,43,39,39,40
+Italy,Serie C - Girone B,Pineto Calcio,10,Marco Delle Monache,Left Winger,03/02/2005 (21),€700k,2005,700.0,59,58,56,37
+Italy,Serie C - Girone B,Pineto Calcio,7,Giuseppe Guadagni,Right Winger,26/11/2001 (24),€200k,2001,200.0,52,58,58,39
+Italy,Serie C - Girone B,Pineto Calcio,99,Alessandro Pellegrino,Right Winger,21/03/2005 (21),€200k,2005,200.0,51,54,48,34
+Italy,Serie C - Girone B,Pineto Calcio,77,Simone Ardizzone,Right Winger,21/03/2007 (19),€10k,2007,10.0,33,31,31,30
+Italy,Serie C - Girone B,Pineto Calcio,70,Riccardo Forte,Second Striker,17/05/1999 (27),€100k,1999,100.0,48,43,39,47
+Italy,Serie C - Girone B,Pineto Calcio,9,Gianluca Vigliotti,Centre-Forward,24/02/2005 (21),€150k,2005,150.0,49,39,46,39
+Italy,Serie C - Girone B,Pineto Calcio,-,Alessandro Selvini,Centre-Forward,24/03/2004 (22),€100k,2004,100.0,47,34,42,37
+Italy,Serie C - Girone B,Pineto Calcio,19,Silvano Biggi,Centre-Forward,09/01/2006 (20),€50k,2006,50.0,42,40,41,53

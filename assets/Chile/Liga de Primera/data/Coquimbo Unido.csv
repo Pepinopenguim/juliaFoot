@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,Coquimbo Unido,1,Gonzalo Flores,Goalkeeper,29/02/2000 (26),€250k,2000,250.0,54,39,41,60
+Chile,Liga de Primera,Coquimbo Unido,13,Diego Sánchez,Goalkeeper,08/05/1987 (39),€50k,1987,50.0,45,37,32,52
+Chile,Liga de Primera,Coquimbo Unido,21,Cristóbal Dorador,Goalkeeper,08/05/2006 (20),-,2006,53.0,43,34,44,45
+Chile,Liga de Primera,Coquimbo Unido,2,Benjamín Gazzolo,Centre-Back,14/07/1997 (29),€700k,1997,700.0,61,44,54,58
+Chile,Liga de Primera,Coquimbo Unido,4,Elvis Hernández,Centre-Back,24/09/1999 (26),€400k,1999,400.0,57,44,41,62
+Chile,Liga de Primera,Coquimbo Unido,3,Manuel Fernández,Centre-Back,25/01/1989 (37),€50k,1989,50.0,45,41,31,50
+Chile,Liga de Primera,Coquimbo Unido,19,Joshua Arancibia,Centre-Back,27/11/2004 (21),-,2004,55.0,44,25,26,39
+Chile,Liga de Primera,Coquimbo Unido,28,Sebastián Cabrera,Left-Back,16/03/1998 (28),€750k,1998,750.0,61,62,55,62
+Chile,Liga de Primera,Coquimbo Unido,16,Juan Cornejo,Left-Back,27/02/1990 (36),€100k,1990,100.0,49,46,40,45
+Chile,Liga de Primera,Coquimbo Unido,17,Francisco Salinas,Right-Back,04/12/1999 (26),€1.80m,1999,1800.0,67,72,56,62
+Chile,Liga de Primera,Coquimbo Unido,26,Lukas Soza,Right-Back,19/01/1998 (28),€150k,1998,150.0,51,50,36,35
+Chile,Liga de Primera,Coquimbo Unido,7,Sebastián Galani,Defensive Midfield,17/08/1997 (29),€1.20m,1997,1200.0,64,53,49,58
+Chile,Liga de Primera,Coquimbo Unido,14,Salvador Cordero,Defensive Midfield,11/03/1996 (30),€350k,1996,350.0,56,48,54,47
+Chile,Liga de Primera,Coquimbo Unido,8,Alejandro Camargo,Defensive Midfield,12/06/1989 (37),€75k,1989,75.0,47,35,43,48
+Chile,Liga de Primera,Coquimbo Unido,23,Matías Zepeda,Central Midfield,21/04/2004 (22),€400k,2004,400.0,56,53,56,55
+Chile,Liga de Primera,Coquimbo Unido,10,Guido Vadalá,Attacking Midfield,08/02/1997 (29),€600k,1997,600.0,60,50,58,50
+Chile,Liga de Primera,Coquimbo Unido,18,Pablo Rodríguez,Attacking Midfield,10/11/2006 (19),€250k,2006,250.0,52,29,57,39
+Chile,Liga de Primera,Coquimbo Unido,30,Benjamín Chandía,Left Winger,25/11/2002 (23),€1.50m,2002,1500.0,65,60,53,48
+Chile,Liga de Primera,Coquimbo Unido,20,Martín Mundaca,Left Winger,08/01/2007 (19),€650k,2007,650.0,58,55,55,44
+Chile,Liga de Primera,Coquimbo Unido,15,Cristián Zavala,Right Winger,03/08/1999 (27),€1.20m,1999,1200.0,64,55,60,50
+Chile,Liga de Primera,Coquimbo Unido,11,Alejandro Azócar,Right Winger,19/10/2000 (25),€800k,2000,800.0,61,52,59,47
+Chile,Liga de Primera,Coquimbo Unido,27,Luis Riveros,Right Winger,24/03/1998 (28),€450k,1998,450.0,58,59,55,47
+Chile,Liga de Primera,Coquimbo Unido,31,Dixon Pereira,Right Winger,08/03/2007 (19),€25k,2007,25.0,38,32,38,33
+Chile,Liga de Primera,Coquimbo Unido,9,Nicolás Johansen,Centre-Forward,23/01/1999 (27),€800k,1999,800.0,61,43,65,71
+Chile,Liga de Primera,Coquimbo Unido,29,Facundo Pons,Centre-Forward,22/11/1995 (30),€375k,1995,375.0,57,53,36,62
+Chile,Liga de Primera,Coquimbo Unido,12,Lucas Pratto,Centre-Forward,04/06/1988 (38),€75k,1988,75.0,47,35,44,46
+Chile,Liga de Primera,Coquimbo Unido,29,Rodrigo Holgado,Centre-Forward,28/06/1995 (31),-,1995,90.0,48,37,55,51

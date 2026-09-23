@@ -1,0 +1,20 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,1,Lucas Espada,Goalkeeper,18/04/2000 (26),-,2000,91,48,37,38,41
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,2,Martín Pérez,Goalkeeper,(-),-,False,40,44,35,29,46
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,4,Alejandro Viera,Centre-Back,31/08/2006 (20),-,2006,67,44,30,36,46
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,8,David Marrero,Centre-Back,01/08/2005 (21),-,2005,125,48,48,34,49
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,24,Gilbert Lebrón,Centre-Back,(-),-,False,87,49,40,40,47
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,31,Darío Montero,Centre-Back,14/01/2000 (26),-,2000,53,44,40,37,54
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,9,Andrés Suárez,Left-Back,30/09/2002 (23),-,2002,57,45,45,45,38
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,14,Diego San Miguel,Left-Back,02/03/1999 (27),-,1999,120,49,46,40,43
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,34,Omar Jiménez,Left-Back,17/02/2006 (20),-,2006,108,47,50,39,39
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,23,Adrián Burgos,Right-Back,06/03/2008 (18),-,2008,98,46,40,48,33
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,10,Ryan López,Central Midfield,12/04/1998 (28),-,1998,115,49,42,49,50
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,12,Ramón Cobian,Central Midfield,14/08/2008 (18),-,2008,88,45,47,49,38
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,7,Rodrigo Ferrer,Attacking Midfield,10/01/2006 (20),-,2006,112,47,40,53,41
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,77,Nicolás González,Attacking Midfield,24/09/2009 (16),-,2009,54,42,30,39,31
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,17,Adriel González,Left Winger,(-),-,False,60,46,44,43,35
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,16,Kevin Hernández,Centre-Forward,17/07/1999 (27),-,1999,132,50,36,38,54
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,18,Daniel Montero,Centre-Forward,14/01/2000 (26),-,2000,90,47,40,32,51
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,26,Alfonso Reyes,Striker,19/10/2004 (21),-,2004,74,46,38,46,49
+Puerto Rico,Liga Puerto Rico Apertura,Puerto Rico Surf,27,Giann Rivera,Striker,(-),-,False,97,49,29,46,43

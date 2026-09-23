@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Levante UD,13,Mathew Ryan,Goalkeeper,08/04/1992 (34),€1.80m,1992,1800.0,67,41,51,71
+Spain,LaLiga,Levante UD,1,Pablo Campos,Goalkeeper,28/04/2002 (24),€1.50m,2002,1500.0,65,41,46,75
+Spain,LaLiga,Levante UD,32,Álex Primo,Goalkeeper,10/07/2004 (22),-,2004,61.0,44,30,36,38
+Spain,LaLiga,Levante UD,16,Axel Tape,Centre-Back,10/08/2007 (19),€8.00m,2007,8000.0,75,51,58,72
+Spain,LaLiga,Levante UD,4,Adrián Dela,Centre-Back,26/02/1999 (27),€4.00m,1999,4000.0,72,54,60,77
+Spain,LaLiga,Levante UD,3,Ifeanyi Ndukwe,Centre-Back,03/03/2008 (18),€3.00m,2008,3000.0,67,56,48,63
+Spain,LaLiga,Levante UD,2,Aïssa Mandi,Centre-Back,22/10/1991 (34),€1.00m,1991,1000.0,64,54,53,61
+Spain,LaLiga,Levante UD,14,Jorge Cabello,Centre-Back,25/04/2004 (22),€900k,2004,900.0,61,50,47,61
+Spain,LaLiga,Levante UD,23,Manu Sánchez,Left-Back,24/08/2000 (26),€6.00m,2000,6000.0,75,74,75,67
+Spain,LaLiga,Levante UD,33,Marc Santos,Left-Back,09/11/2010 (15),-,2010,69.0,43,50,41,28
+Spain,LaLiga,Levante UD,22,Jeremy Toljan,Right-Back,08/08/1994 (32),€2.00m,1994,2000.0,68,75,52,57
+Spain,LaLiga,Levante UD,29,Nacho Pérez,Right-Back,29/08/2008 (18),€300k,2008,300.0,52,51,56,41
+Spain,LaLiga,Levante UD,20,Oriol Rey,Defensive Midfield,25/02/1998 (28),€1.80m,1998,1800.0,67,63,70,66
+Spain,LaLiga,Levante UD,18,Enzo Bardeli,Central Midfield,11/04/2001 (25),€6.00m,2001,6000.0,75,70,80,73
+Spain,LaLiga,Levante UD,5,Hugo Sotelo,Central Midfield,19/12/2003 (22),€5.00m,2003,5000.0,73,63,73,71
+Spain,LaLiga,Levante UD,8,Jon Ander Olasagasti,Central Midfield,16/08/2000 (26),€2.50m,2000,2500.0,69,59,71,65
+Spain,LaLiga,Levante UD,6,Dani Requena,Central Midfield,12/02/2004 (22),€1.00m,2004,1000.0,62,51,53,50
+Spain,LaLiga,Levante UD,24,Thiago Fernández,Left Winger,03/04/2004 (22),€4.50m,2004,4500.0,72,72,80,55
+Spain,LaLiga,Levante UD,7,Roger Brugué,Left Winger,04/11/1996 (29),€2.00m,1996,2000.0,68,76,62,55
+Spain,LaLiga,Levante UD,27,Paco Cortés,Left Winger,11/08/2007 (19),€1.50m,2007,1500.0,63,58,56,45
+Spain,LaLiga,Levante UD,17,Víctor García,Right Winger,16/09/1997 (29),€1.50m,1997,1500.0,66,66,69,46
+Spain,LaLiga,Levante UD,21,Karl Etta Eyong,Centre-Forward,14/10/2003 (22),€15.00m,2003,15000.0,81,63,71,84
+Spain,LaLiga,Levante UD,10,Petar Ratkov,Centre-Forward,18/08/2003 (23),€9.00m,2003,9000.0,77,68,62,80
+Spain,LaLiga,Levante UD,9,Iván Romero,Centre-Forward,10/04/2001 (25),€8.00m,2001,8000.0,77,60,62,84
+Spain,LaLiga,Levante UD,11,Yanis Musuayi,Centre-Forward,26/06/2007 (19),€600k,2007,600.0,57,51,52,54

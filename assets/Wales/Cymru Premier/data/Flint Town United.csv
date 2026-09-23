@@ -1,0 +1,19 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Wales,Cymru Premier,Flint Town United,1,Jack Flint,Goalkeeper,18/12/2004 (21),€75k,2004,75.0,46,35,34,35
+Wales,Cymru Premier,Flint Town United,13,Zack Dempsey,Goalkeeper,28/08/2009 (17),-,2009,90.0,45,40,36,42
+Wales,Cymru Premier,Flint Town United,5,Harry Owen,Centre-Back,14/07/2003 (23),€75k,2003,75.0,46,34,45,53
+Wales,Cymru Premier,Flint Town United,4,Harrison McGahey,Centre-Back,26/09/1995 (30),€50k,1995,50.0,44,31,37,38
+Wales,Cymru Premier,Flint Town United,16,Namory Kane,Centre-Back,22/09/2003 (23),€50k,2003,50.0,44,47,28,48
+Wales,Cymru Premier,Flint Town United,17,Ben Woollam,Centre-Back,30/11/2003 (22),€50k,2003,50.0,44,27,36,48
+Wales,Cymru Premier,Flint Town United,19,Lee Jonas,Centre-Back,06/07/2004 (22),€50k,2004,50.0,43,31,33,40
+Wales,Cymru Premier,Flint Town United,14,Charlie Wilson,Centre-Back,19/03/2005 (21),-,2005,102.0,47,48,34,45
+Wales,Cymru Premier,Flint Town United,2,Harry Dean,Right-Back,21/03/2006 (20),€50k,2006,50.0,42,36,38,38
+Wales,Cymru Premier,Flint Town United,18,Levi Morrison,Right-Back,25/09/2008 (17),-,2008,76.0,44,34,41,42
+Wales,Cymru Premier,Flint Town United,6,Jack Thorn,Defensive Midfield,22/03/2001 (25),€50k,2001,50.0,44,33,46,36
+Wales,Cymru Premier,Flint Town United,7,Lassana Mendes,Central Midfield,26/12/1992 (33),€50k,1992,50.0,45,25,50,48
+Wales,Cymru Premier,Flint Town United,3,Mikey Burke,Left Midfield,10/06/2002 (24),€25k,2002,25.0,40,35,32,26
+Wales,Cymru Premier,Flint Town United,8,Ben Hughes,Attacking Midfield,12/10/2004 (21),€50k,2004,50.0,43,45,41,33
+Wales,Cymru Premier,Flint Town United,23,Isaac Modi,Right Winger,26/01/2004 (22),€25k,2004,25.0,39,35,50,32
+Wales,Cymru Premier,Flint Town United,9,Tunde Owolabi,Centre-Forward,26/07/1995 (31),€25k,1995,25.0,40,34,38,37
+Wales,Cymru Premier,Flint Town United,10,Joe Malkin,Centre-Forward,18/07/1998 (28),€25k,1998,25.0,40,32,31,44
+Wales,Cymru Premier,Flint Town United,12,Akeel Francis,Centre-Forward,30/03/1999 (27),-,1999,117.0,49,50,34,47

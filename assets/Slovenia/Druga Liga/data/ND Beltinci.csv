@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovenia,Druga Liga,ND Beltinci,1,Stefan Mocic,Goalkeeper,03/07/2001 (25),€125k,2001,125.0,49,30,37,39
+Slovenia,Druga Liga,ND Beltinci,28,Vid Sumenjak,Goalkeeper,26/02/2005 (21),€50k,2005,50.0,43,26,36,39
+Slovenia,Druga Liga,ND Beltinci,25,Patrik Legen,Goalkeeper,01/01/2006 (20),-,2006,89.0,46,33,42,41
+Slovenia,Druga Liga,ND Beltinci,15,Luka Hunjet,Centre-Back,02/07/2005 (21),€150k,2005,150.0,49,44,46,52
+Slovenia,Druga Liga,ND Beltinci,66,Niko Graj,Centre-Back,16/08/2005 (21),€100k,2005,100.0,47,40,37,42
+Slovenia,Druga Liga,ND Beltinci,27,Tian Rantasa,Centre-Back,25/12/2004 (21),€10k,2004,10.0,34,36,14,24
+Slovenia,Druga Liga,ND Beltinci,22,Tilen Scernjavic,Left-Back,20/09/2003 (23),€125k,2003,125.0,49,53,38,35
+Slovenia,Druga Liga,ND Beltinci,88,Marin Rantasa,Right-Back,22/03/2002 (24),€100k,2002,100.0,48,50,35,44
+Slovenia,Druga Liga,ND Beltinci,29,Mihailo Zobenica,Right-Back,29/09/2007 (18),-,2007,114.0,47,40,41,34
+Slovenia,Druga Liga,ND Beltinci,23,Luka Socic,Defensive Midfield,12/10/2000 (25),€125k,2000,125.0,49,35,44,56
+Slovenia,Druga Liga,ND Beltinci,41,Dominik Drk,Defensive Midfield,22/08/2000 (26),€100k,2000,100.0,48,47,35,47
+Slovenia,Druga Liga,ND Beltinci,47,Alan Kaucic,Defensive Midfield,12/08/2001 (25),€100k,2001,100.0,48,38,46,49
+Slovenia,Druga Liga,ND Beltinci,-,Anej Mihajlovic,Midfielder,01/01/2007 (19),-,2007,75.0,44,40,43,41
+Slovenia,Druga Liga,ND Beltinci,3,Nejc Vöröš,Midfielder,01/05/2007 (19),-,2007,55.0,43,38,44,34
+Slovenia,Druga Liga,ND Beltinci,16,Aljaz Antolin,Attacking Midfield,02/08/2002 (24),€150k,2002,150.0,50,38,47,39
+Slovenia,Druga Liga,ND Beltinci,97,Klemen Mlakar,Attacking Midfield,20/02/2004 (22),€150k,2004,150.0,50,45,47,52
+Slovenia,Druga Liga,ND Beltinci,10,Nejc Mocnik,Attacking Midfield,16/03/2003 (23),€50k,2003,50.0,44,43,43,35
+Slovenia,Druga Liga,ND Beltinci,34,Anej Jelovica,Left Winger,16/03/2005 (21),€200k,2005,200.0,51,45,52,45
+Slovenia,Druga Liga,ND Beltinci,17,Vid Stefanec,Left Winger,11/07/2005 (21),€125k,2005,125.0,48,41,55,28
+Slovenia,Druga Liga,ND Beltinci,44,Jure Borsic,Left Winger,06/12/2007 (18),€100k,2007,100.0,46,42,50,40
+Slovenia,Druga Liga,ND Beltinci,7,Samod Adeola Akinremi,Right Winger,10/05/2006 (20),€100k,2006,100.0,47,44,40,34
+Slovenia,Druga Liga,ND Beltinci,99,Lukas Ceh,Right Winger,07/06/2007 (19),-,2007,78.0,45,51,49,35
+Slovenia,Druga Liga,ND Beltinci,20,Golden Okocha Gibson,Centre-Forward,12/12/2001 (24),€50k,2001,50.0,44,36,40,48

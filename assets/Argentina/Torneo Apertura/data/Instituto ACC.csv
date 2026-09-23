@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,Instituto ACC,29,Marcos Ledesma,Goalkeeper,15/09/1996 (30),€1.00m,1996,1000.0,63,43,54,60
+Argentina,Torneo Apertura,Instituto ACC,35,Emanuel Sittaro,Goalkeeper,15/10/1999 (26),€25k,1999,25.0,40,30,26,33
+Argentina,Torneo Apertura,Instituto ACC,6,Fernando Alarcón,Centre-Back,16/06/1994 (32),€1.30m,1994,1300.0,65,57,50,65
+Argentina,Torneo Apertura,Instituto ACC,26,Leonel Mosevich,Centre-Back,04/02/1997 (29),€750k,1997,750.0,61,46,50,62
+Argentina,Torneo Apertura,Instituto ACC,30,Jonatan Galván,Centre-Back,25/06/1992 (34),€325k,1992,325.0,56,46,38,58
+Argentina,Torneo Apertura,Instituto ACC,22,Agustín Massaccesi,Centre-Back,17/09/2002 (24),€200k,2002,200.0,52,31,46,66
+Argentina,Torneo Apertura,Instituto ACC,32,Agustín Bravo,Centre-Back,11/05/2001 (25),€50k,2001,50.0,44,31,38,50
+Argentina,Torneo Apertura,Instituto ACC,3,Diego Sosa,Left-Back,28/07/1997 (29),€800k,1997,800.0,62,58,63,54
+Argentina,Torneo Apertura,Instituto ACC,23,Andrés Meli,Left-Back,01/09/2000 (26),€350k,2000,350.0,56,48,49,45
+Argentina,Torneo Apertura,Instituto ACC,44,Giuliano Cerato,Right-Back,10/06/1998 (28),€1.20m,1998,1200.0,64,66,59,58
+Argentina,Torneo Apertura,Instituto ACC,2,Hernán de la Fuente,Right-Back,07/01/1997 (29),€300k,1997,300.0,55,50,44,58
+Argentina,Torneo Apertura,Instituto ACC,55,Gustavo Abregú,Defensive Midfield,04/07/1997 (29),€600k,1997,600.0,60,43,68,60
+Argentina,Torneo Apertura,Instituto ACC,13,Juan Ignacio Méndez,Defensive Midfield,28/04/1997 (29),€400k,1997,400.0,57,35,64,52
+Argentina,Torneo Apertura,Instituto ACC,61,Joaquín Medina,Defensive Midfield,23/03/2005 (21),-,2005,62.0,44,38,30,41
+Argentina,Torneo Apertura,Instituto ACC,14,Wílder Viera,Central Midfield,04/03/2002 (24),€750k,2002,750.0,61,55,64,54
+Argentina,Torneo Apertura,Instituto ACC,5,Franco Moyano,Central Midfield,13/09/1997 (29),€700k,1997,700.0,61,54,70,53
+Argentina,Torneo Apertura,Instituto ACC,10,Alex Luna,Attacking Midfield,31/03/2004 (22),€6.00m,2004,6000.0,74,54,79,60
+Argentina,Torneo Apertura,Instituto ACC,15,Matías Gallardo,Attacking Midfield,23/11/2003 (22),€1.00m,2003,1000.0,62,61,58,45
+Argentina,Torneo Apertura,Instituto ACC,21,Jeremías Lázaro,Attacking Midfield,28/06/2004 (22),€200k,2004,200.0,52,42,59,39
+Argentina,Torneo Apertura,Instituto ACC,8,Jonás Acevedo,Left Winger,06/02/1997 (29),€450k,1997,450.0,58,58,58,48
+Argentina,Torneo Apertura,Instituto ACC,72,Luca Rafaelli,Left Winger,21/08/2008 (18),€400k,2008,400.0,54,59,39,40
+Argentina,Torneo Apertura,Instituto ACC,25,Lorenzo Albarracín,Left Winger,17/02/2007 (19),€25k,2007,25.0,38,34,28,37
+Argentina,Torneo Apertura,Instituto ACC,20,Jhon Córdoba,Right Winger,15/07/2000 (26),€1.20m,2000,1200.0,64,66,66,48
+Argentina,Torneo Apertura,Instituto ACC,19,Lucas Sanseviero,Right Winger,05/08/2000 (26),€650k,2000,650.0,60,60,65,52
+Argentina,Torneo Apertura,Instituto ACC,17,Matías Tissera,Centre-Forward,06/09/1996 (30),€600k,1996,600.0,60,50,51,65
+Argentina,Torneo Apertura,Instituto ACC,7,Nicolás Guerra,Centre-Forward,09/01/1999 (27),€400k,1999,400.0,57,44,51,61
+Argentina,Torneo Apertura,Instituto ACC,9,Facundo Suárez,Centre-Forward,01/07/1994 (32),€400k,1994,400.0,57,44,53,63
+Argentina,Torneo Apertura,Instituto ACC,11,Matías Fonseca,Centre-Forward,12/03/2001 (25),€350k,2001,350.0,56,42,44,50

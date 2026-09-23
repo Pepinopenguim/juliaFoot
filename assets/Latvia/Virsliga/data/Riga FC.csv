@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Latvia,Virsliga,Riga FC,12,Kenan Piric,Goalkeeper,07/07/1994 (32),€500k,1994,500.0,59,46,49,54
+Latvia,Virsliga,Riga FC,1,Krisjanis Zviedris,Goalkeeper,25/01/1997 (29),€450k,1997,450.0,58,29,44,64
+Latvia,Virsliga,Riga FC,91,Frenks Orols,Goalkeeper,28/06/2000 (26),€250k,2000,250.0,54,35,42,53
+Latvia,Virsliga,Riga FC,31,Athanasios Papadoudis,Goalkeeper,06/09/2003 (23),€225k,2003,225.0,53,40,39,52
+Latvia,Virsliga,Riga FC,44,Marcis Kazainis,Goalkeeper,28/04/2007 (19),-,2007,97.0,46,39,38,43
+Latvia,Virsliga,Riga FC,3,Abner,Centre-Back,19/04/2004 (22),€800k,2004,800.0,61,54,55,59
+Latvia,Virsliga,Riga FC,21,Baba Musah,Centre-Back,03/09/1999 (27),€700k,1999,700.0,60,41,49,56
+Latvia,Virsliga,Riga FC,34,Antonijs Cernomordijs,Centre-Back,26/09/1996 (29),€700k,1996,700.0,61,43,60,61
+Latvia,Virsliga,Riga FC,33,Paulo Eduardo,Centre-Back,14/02/2002 (24),€500k,2002,500.0,58,46,48,64
+Latvia,Virsliga,Riga FC,17,Andrés Salazar,Left-Back,15/01/2003 (23),€500k,2003,500.0,58,55,55,51
+Latvia,Virsliga,Riga FC,27,Emils Birka,Left-Back,25/04/2000 (26),€400k,2000,400.0,57,49,35,48
+Latvia,Virsliga,Riga FC,28,Nor Maviram,Left-Back,04/04/2001 (25),€400k,2001,400.0,57,50,46,43
+Latvia,Virsliga,Riga FC,29,Eriks Maurs-Boks,Left-Back,09/08/2006 (20),-,2006,52.0,43,40,51,34
+Latvia,Virsliga,Riga FC,13,Raivis Jurkovskis,Right-Back,09/12/1996 (29),€700k,1996,700.0,61,61,58,59
+Latvia,Virsliga,Riga FC,23,Maksims Tonisevs,Right-Back,12/05/2000 (26),€600k,2000,600.0,59,57,54,46
+Latvia,Virsliga,Riga FC,4,Orlando Galo,Defensive Midfield,11/08/2000 (26),€800k,2000,800.0,61,48,62,61
+Latvia,Virsliga,Riga FC,40,Ahmed Ankrah,Defensive Midfield,05/01/2002 (24),€750k,2002,750.0,61,51,54,53
+Latvia,Virsliga,Riga FC,5,Karl Gameni Wassom,Defensive Midfield,21/07/2004 (22),€250k,2004,250.0,53,39,49,46
+Latvia,Virsliga,Riga FC,18,Salah Oulad,Central Midfield,20/08/2003 (23),€600k,2003,600.0,59,51,60,53
+Latvia,Virsliga,Riga FC,6,Coli Saco,Central Midfield,15/05/2002 (24),€200k,2002,200.0,52,52,54,50
+Latvia,Virsliga,Riga FC,8,Iago Siqueira,Attacking Midfield,14/03/2000 (26),€750k,2000,750.0,61,51,63,46
+Latvia,Virsliga,Riga FC,14,Renars Varslavans,Attacking Midfield,23/08/2001 (25),€600k,2001,600.0,59,51,56,47
+Latvia,Virsliga,Riga FC,7,Raki Aouani,Left Winger,11/09/2004 (22),€700k,2004,700.0,60,59,66,44
+Latvia,Virsliga,Riga FC,15,Samuel Pedro,Left Winger,24/04/2001 (25),-,2001,81.0,47,47,50,36
+Latvia,Virsliga,Riga FC,99,Caio,Right Winger,15/12/2000 (25),€800k,2000,800.0,61,56,62,40
+Latvia,Virsliga,Riga FC,22,Meïssa Diop,Right Winger,02/02/2003 (23),€600k,2003,600.0,59,63,70,34
+Latvia,Virsliga,Riga FC,10,Reginaldo Ramires,Centre-Forward,25/04/2001 (25),€900k,2001,900.0,62,54,60,51
+Latvia,Virsliga,Riga FC,19,Mohamed Badamosi,Centre-Forward,27/12/1998 (27),€800k,1998,800.0,61,42,59,68
+Latvia,Virsliga,Riga FC,9,Anthony Contreras,Centre-Forward,29/01/2000 (26),€600k,2000,600.0,59,57,49,55
+Latvia,Virsliga,Riga FC,25,Abdulrahman Taiwo,Centre-Forward,05/08/1998 (28),€400k,1998,400.0,57,50,41,61

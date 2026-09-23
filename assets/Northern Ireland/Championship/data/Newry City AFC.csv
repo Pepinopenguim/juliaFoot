@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Northern Ireland,Championship,Newry City AFC,21,Oisin Murray,Goalkeeper,03/07/2007 (19),€10k,2007,10.0,33,21,21,29
+Northern Ireland,Championship,Newry City AFC,1,Jason Craughwell,Goalkeeper,16/04/1997 (29),-,1997,133.0,50,30,39,48
+Northern Ireland,Championship,Newry City AFC,31,Reece McKeown,Goalkeeper,31/08/2005 (21),-,2005,79.0,46,22,37,36
+Northern Ireland,Championship,Newry City AFC,4,Caolan Marron,Centre-Back,04/07/1998 (28),€150k,1998,150.0,51,41,52,51
+Northern Ireland,Championship,Newry City AFC,2,Darren King,Centre-Back,16/10/1985 (40),-,1985,38.0,44,26,45,42
+Northern Ireland,Championship,Newry City AFC,5,Albert Watson,Centre-Back,08/09/1985 (41),-,1985,93.0,49,41,40,54
+Northern Ireland,Championship,Newry City AFC,14,Sam Kierans,Centre-Back,02/01/2008 (18),-,2008,66.0,43,34,36,44
+Northern Ireland,Championship,Newry City AFC,16,Gavin Smith,Centre-Back,19/07/1999 (27),-,1999,65.0,46,35,41,46
+Northern Ireland,Championship,Newry City AFC,27,Rory O'Connor,Centre-Back,17/01/2007 (19),-,2007,120.0,47,32,37,38
+Northern Ireland,Championship,Newry City AFC,29,Kyron McGee,Centre-Back,16/01/2007 (19),-,2007,115.0,47,34,43,53
+Northern Ireland,Championship,Newry City AFC,3,Jamie Rea,Left-Back,23/05/1997 (29),-,1997,70.0,46,48,37,50
+Northern Ireland,Championship,Newry City AFC,24,Pierce Patterson,Left-Back,24/03/2006 (20),-,2006,60.0,44,48,45,36
+Northern Ireland,Championship,Newry City AFC,12,Evan McEnteggart,Right-Back,06/01/2004 (22),-,2004,116.0,48,45,53,35
+Northern Ireland,Championship,Newry City AFC,20,Scott McCullough,Defensive Midfield,01/03/1992 (34),-,1992,96.0,49,34,45,42
+Northern Ireland,Championship,Newry City AFC,22,Dylan McKevitt,Midfielder,(-),-,False,32.0,43,36,46,43
+Northern Ireland,Championship,Newry City AFC,25,Pierce Fitzpatrick,Defensive Midfield,31/05/2007 (19),-,2007,56.0,43,31,38,39
+Northern Ireland,Championship,Newry City AFC,6,Jack Chambers,Central Midfield,12/07/2000 (26),-,2000,113.0,49,46,49,43
+Northern Ireland,Championship,Newry City AFC,26,Georgie Poynton,Central Midfield,28/08/1997 (29),-,1997,60.0,45,35,50,47
+Northern Ireland,Championship,Newry City AFC,15,Cillian Kavanagh,Central Midfield,28/11/2006 (19),-,2006,50.0,42,41,40,45
+Northern Ireland,Championship,Newry City AFC,10,Lorcan Forde,Right Midfield,07/11/1999 (26),-,1999,85.0,47,48,43,49
+Northern Ireland,Championship,Newry City AFC,18,Pablo Andrade,Right Midfield,21/03/2000 (26),-,2000,119.0,49,46,47,37
+Northern Ireland,Championship,Newry City AFC,8,Declan Carville,Attacking Midfield,13/12/1989 (36),-,1989,106.0,49,43,51,37
+Northern Ireland,Championship,Newry City AFC,17,Andy Hoey,Attacking Midfield,07/03/1997 (29),-,1997,55.0,45,35,47,39
+Northern Ireland,Championship,Newry City AFC,11,Alex McAlister,Attacking Midfield,18/06/2008 (18),-,2008,97.0,45,38,44,32
+Northern Ireland,Championship,Newry City AFC,19,Keith Dalton,Left Winger,10/09/1997 (29),-,1997,82.0,47,40,42,36
+Northern Ireland,Championship,Newry City AFC,7,Ryan Swan,Right Winger,13/05/1996 (30),-,1996,111.0,49,50,55,37
+Northern Ireland,Championship,Newry City AFC,36,Charlie McGrath,Right Winger,14/12/2007 (18),-,2007,49.0,42,45,36,42
+Northern Ireland,Championship,Newry City AFC,39,Aaron Donnelly,Right Winger,24/02/2007 (19),-,2007,97.0,46,52,47,31
+Northern Ireland,Championship,Newry City AFC,9,Lee Newell,Centre-Forward,18/02/1997 (29),-,1997,123.0,50,42,49,63

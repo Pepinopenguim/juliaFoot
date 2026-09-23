@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,ETO FC,99,Samuel Petras,Goalkeeper,10/04/1999 (27),€700k,1999,700.0,60,44,49,57
+Hungary,Nemzeti Bajnokság,ETO FC,16,Balázs Megyeri,Goalkeeper,31/03/1990 (36),€150k,1990,150.0,52,38,50,40
+Hungary,Nemzeti Bajnokság,ETO FC,64,Dániel Brecska,Goalkeeper,05/03/2006 (20),-,2006,116.0,47,37,37,44
+Hungary,Nemzeti Bajnokság,ETO FC,24,Miljan Krpic,Centre-Back,03/07/2003 (23),€700k,2003,700.0,60,45,40,57
+Hungary,Nemzeti Bajnokság,ETO FC,4,Alexander Abrahamsson,Centre-Back,07/08/1999 (27),€300k,1999,300.0,55,39,56,54
+Hungary,Nemzeti Bajnokság,ETO FC,26,Ádám Umathum,Centre-Back,08/04/2006 (20),€300k,2006,300.0,53,36,48,57
+Hungary,Nemzeti Bajnokság,ETO FC,37,Norbert Urblík,Centre-Back,18/04/2004 (22),€150k,2004,150.0,50,36,43,53
+Hungary,Nemzeti Bajnokság,ETO FC,27,Leon Balogun,Centre-Back,28/06/1988 (38),€50k,1988,50.0,45,32,44,47
+Hungary,Nemzeti Bajnokság,ETO FC,23,Daniel Stefulj,Left-Back,08/11/1999 (26),€900k,1999,900.0,62,58,62,47
+Hungary,Nemzeti Bajnokság,ETO FC,75,Noel Csorba,Left-Back,19/02/2007 (19),€100k,2007,100.0,46,40,45,35
+Hungary,Nemzeti Bajnokság,ETO FC,2,Ștefan Vlădoiu,Right-Back,28/12/1998 (27),€700k,1998,700.0,61,62,56,56
+Hungary,Nemzeti Bajnokság,ETO FC,20,Barnabás Bíró,Right-Back,06/01/2005 (21),€400k,2005,400.0,56,51,46,43
+Hungary,Nemzeti Bajnokság,ETO FC,53,Bálint Selyem,Right-Back,23/11/2006 (19),€100k,2006,100.0,47,60,43,47
+Hungary,Nemzeti Bajnokság,ETO FC,7,Peter Agba,Defensive Midfield,20/12/2002 (23),€1.00m,2002,1000.0,62,49,70,62
+Hungary,Nemzeti Bajnokság,ETO FC,8,László Vingler,Defensive Midfield,31/10/2005 (20),€300k,2005,300.0,54,50,59,47
+Hungary,Nemzeti Bajnokság,ETO FC,39,Marcell Herczeg,Midfielder,01/10/2006 (19),€75k,2006,75.0,45,44,41,44
+Hungary,Nemzeti Bajnokság,ETO FC,-,Élan Ricardo,Central Midfield,20/02/2004 (22),€1.20m,2004,1200.0,63,52,64,56
+Hungary,Nemzeti Bajnokság,ETO FC,5,Paul Anton,Central Midfield,10/05/1991 (35),€200k,1991,200.0,53,38,43,48
+Hungary,Nemzeti Bajnokság,ETO FC,47,Ádám Décsy,Central Midfield,22/04/2007 (19),€200k,2007,200.0,50,43,45,39
+Hungary,Nemzeti Bajnokság,ETO FC,14,Márton Szép,Central Midfield,26/07/2007 (19),€100k,2007,100.0,46,43,50,41
+Hungary,Nemzeti Bajnokság,ETO FC,21,Efraim Bödő,Attacking Midfield,01/02/2007 (19),€450k,2007,450.0,55,59,58,45
+Hungary,Nemzeti Bajnokság,ETO FC,10,Claudiu Bumba,Attacking Midfield,05/01/1994 (32),€300k,1994,300.0,56,50,63,38
+Hungary,Nemzeti Bajnokság,ETO FC,34,Viktor Djukanovic,Left Winger,29/01/2004 (22),€2.30m,2004,2300.0,68,75,67,59
+Hungary,Nemzeti Bajnokság,ETO FC,17,Szabolcs Schön,Left Winger,27/09/2000 (25),€1.00m,2000,1000.0,63,59,58,49
+Hungary,Nemzeti Bajnokság,ETO FC,80,Zeljko Gavric,Left Winger,05/12/2000 (25),€800k,2000,800.0,61,60,60,52
+Hungary,Nemzeti Bajnokság,ETO FC,19,Jewison Bennette,Left Winger,15/06/2004 (22),€600k,2004,600.0,59,56,66,36
+Hungary,Nemzeti Bajnokság,ETO FC,11,Nfansu Njie,Right Winger,03/01/2005 (21),€600k,2005,600.0,58,62,53,44
+Hungary,Nemzeti Bajnokság,ETO FC,90,Kevin Bánáti,Right Winger,11/05/2005 (21),€500k,2005,500.0,57,57,57,38
+Hungary,Nemzeti Bajnokság,ETO FC,-,Marc Giger,Centre-Forward,27/03/2004 (22),€700k,2004,700.0,60,43,54,69
+Hungary,Nemzeti Bajnokság,ETO FC,9,Luka Kulenovic,Centre-Forward,29/09/1999 (26),€650k,1999,650.0,60,53,43,69
+Hungary,Nemzeti Bajnokság,ETO FC,96,Marcell Huszár,Centre-Forward,07/05/2005 (21),€350k,2005,350.0,55,47,47,57
+Hungary,Nemzeti Bajnokság,ETO FC,29,Nicolae Rotaru,Centre-Forward,19/12/2005 (20),€300k,2005,300.0,54,40,53,56
+Hungary,Nemzeti Bajnokság,ETO FC,92,Modou Lamin Marong,Centre-Forward,27/11/2005 (20),€125k,2005,125.0,48,44,40,42

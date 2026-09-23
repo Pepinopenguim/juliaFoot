@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone G,Costa Orientale Sarda,1,Francesco Cutrona,Goalkeeper,21/09/2006 (20),€50k,2006,50.0,42,28,39,52
+Italy,Serie D - Girone G,Costa Orientale Sarda,22,Leonardo Xaxa,Goalkeeper,09/02/2008 (18),€50k,2008,50.0,42,36,29,43
+Italy,Serie D - Girone G,Costa Orientale Sarda,12,Ettore Loddo,Goalkeeper,17/10/2008 (17),€10k,2008,10.0,33,19,27,29
+Italy,Serie D - Girone G,Costa Orientale Sarda,-,Michele Demurtas,Defender,29/09/2008 (17),-,2008,114.0,46,48,39,50
+Italy,Serie D - Girone G,Costa Orientale Sarda,5,Vladimir Mikhaylovskiy,Centre-Back,22/06/1989 (37),€50k,1989,50.0,45,37,27,47
+Italy,Serie D - Girone G,Costa Orientale Sarda,14,Rodrigo Callegari,Centre-Back,22/06/1997 (29),€50k,1997,50.0,44,30,42,46
+Italy,Serie D - Girone G,Costa Orientale Sarda,19,Nacho Prieto,Centre-Back,22/02/1994 (32),-,1994,131.0,50,45,36,52
+Italy,Serie D - Girone G,Costa Orientale Sarda,31,Tudor Suciu,Centre-Back,01/01/2008 (18),-,2008,76.0,44,23,42,44
+Italy,Serie D - Girone G,Costa Orientale Sarda,28,Tommaso Spanu,Left-Back,28/03/2002 (24),€50k,2002,50.0,44,46,35,29
+Italy,Serie D - Girone G,Costa Orientale Sarda,35,Francesco De Luca,Left-Back,05/06/2007 (19),€50k,2007,50.0,42,51,34,38
+Italy,Serie D - Girone G,Costa Orientale Sarda,70,Lorenzo Cogotti,Left-Back,23/03/2004 (22),€10k,2004,10.0,34,47,21,30
+Italy,Serie D - Girone G,Costa Orientale Sarda,2,Walter Anedda,Right-Back,20/10/2007 (18),€100k,2007,100.0,46,46,46,37
+Italy,Serie D - Girone G,Costa Orientale Sarda,15,Tommaso Cabiddu,Right-Back,29/12/2005 (20),€50k,2005,50.0,43,40,34,40
+Italy,Serie D - Girone G,Costa Orientale Sarda,23,Christian Arboleda,Right-Back,20/02/1997 (29),€25k,1997,25.0,40,32,44,28
+Italy,Serie D - Girone G,Costa Orientale Sarda,37,Riccardo Congiu,Right-Back,24/05/2008 (18),-,2008,47.0,41,34,40,30
+Italy,Serie D - Girone G,Costa Orientale Sarda,25,Alessio Murgia,Defensive Midfield,01/06/1997 (29),€100k,1997,100.0,48,33,39,50
+Italy,Serie D - Girone G,Costa Orientale Sarda,26,Andrea Feola,Defensive Midfield,26/06/1992 (34),€25k,1992,25.0,41,37,39,45
+Italy,Serie D - Girone G,Costa Orientale Sarda,-,Giovanni Napoli,Midfielder,01/01/2008 (18),-,2008,106.0,46,35,47,42
+Italy,Serie D - Girone G,Costa Orientale Sarda,17,Gabriele Lombardo,Midfielder,15/12/2009 (16),-,2009,101.0,46,40,44,45
+Italy,Serie D - Girone G,Costa Orientale Sarda,7,Alessio Rossi,Central Midfield,03/12/2003 (22),€50k,2003,50.0,44,31,39,36
+Italy,Serie D - Girone G,Costa Orientale Sarda,8,Andrea Demontis,Central Midfield,10/01/1995 (31),€50k,1995,50.0,44,43,46,30
+Italy,Serie D - Girone G,Costa Orientale Sarda,4,Stefan Dimitrijevic,Central Midfield,21/08/2003 (23),-,2003,96.0,48,42,46,51
+Italy,Serie D - Girone G,Costa Orientale Sarda,30,Fabricio Ponzo,Central Midfield,06/04/2004 (22),-,2004,99.0,47,33,40,43
+Italy,Serie D - Girone G,Costa Orientale Sarda,38,Juan Martín Ghia,Attacking Midfield,18/10/2002 (23),€150k,2002,150.0,50,42,48,46
+Italy,Serie D - Girone G,Costa Orientale Sarda,29,Felipe Rech,Attacking Midfield,09/10/2007 (18),-,2007,106.0,46,40,55,40
+Italy,Serie D - Girone G,Costa Orientale Sarda,32,Francesco Intinacelli,Left Winger,12/11/2001 (24),€25k,2001,25.0,40,42,41,40
+Italy,Serie D - Girone G,Costa Orientale Sarda,10,Antonio Loi,Left Winger,25/08/1996 (30),€10k,1996,10.0,35,33,41,26
+Italy,Serie D - Girone G,Costa Orientale Sarda,27,Marco Caggiu,Left Winger,07/01/2006 (20),-,2006,67.0,44,51,41,44
+Italy,Serie D - Girone G,Costa Orientale Sarda,18,Davide Loi,Left Winger,08/04/2010 (16),-,2010,71.0,44,44,47,33
+Italy,Serie D - Girone G,Costa Orientale Sarda,24,Salvatore Morrone,Right Winger,13/09/2008 (18),-,2008,82.0,44,50,39,40
+Italy,Serie D - Girone G,Costa Orientale Sarda,98,Emmanuel Odianose,Centre-Forward,01/07/1998 (28),€100k,1998,100.0,48,37,39,49
+Italy,Serie D - Girone G,Costa Orientale Sarda,11,Antonio Demarcus,Centre-Forward,30/07/2000 (26),€75k,2000,75.0,46,49,38,38
+Italy,Serie D - Girone G,Costa Orientale Sarda,21,Sergio Nurchi,Centre-Forward,16/04/1990 (36),€50k,1990,50.0,45,36,43,47
+Italy,Serie D - Girone G,Costa Orientale Sarda,9,Alessio Cargiolli,Centre-Forward,15/02/1989 (37),-,1989,72.0,47,34,42,49
+Italy,Serie D - Girone G,Costa Orientale Sarda,99,Alfredo,Centre-Forward,06/07/1992 (34),-,1992,51.0,45,32,46,36
+Italy,Serie D - Girone G,Costa Orientale Sarda,77,Nicholas Massoni,Centre-Forward,25/03/2008 (18),-,2008,93.0,45,37,34,47

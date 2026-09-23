@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,AFC Wimbledon,39,Josef Bursik,Goalkeeper,12/07/2000 (26),€800k,2000,800.0,61,44,53,61
+England,League One,AFC Wimbledon,1,Nathan Bishop,Goalkeeper,15/10/1999 (26),€350k,1999,350.0,56,47,57,45
+England,League One,AFC Wimbledon,20,Joe McDonnell,Goalkeeper,19/05/1994 (32),€75k,1994,75.0,47,33,40,46
+England,League One,AFC Wimbledon,33,Isaac Ogundere,Centre-Back,06/11/2002 (23),€450k,2002,450.0,57,44,44,65
+England,League One,AFC Wimbledon,6,Ryan Johnson,Centre-Back,02/10/1996 (29),€250k,1996,250.0,54,44,44,58
+England,League One,AFC Wimbledon,26,Dan Sweeney,Centre-Back,25/04/1994 (32),€100k,1994,100.0,49,33,49,40
+England,League One,AFC Wimbledon,15,Freddie Simmonds,Centre-Back,09/03/2008 (18),-,2008,111.0,46,37,35,50
+England,League One,AFC Wimbledon,22,Riley Horan,Centre-Back,17/02/2007 (19),-,2007,122.0,47,39,42,41
+England,League One,AFC Wimbledon,25,Sam Goma,Centre-Back,16/02/2008 (18),-,2008,108.0,46,35,27,39
+England,League One,AFC Wimbledon,3,Steve Seddon,Left-Back,25/12/1997 (28),€350k,1997,350.0,56,55,46,51
+England,League One,AFC Wimbledon,2,Steven Sessegnon,Right-Back,18/05/2000 (26),€250k,2000,250.0,54,55,48,31
+England,League One,AFC Wimbledon,17,Andy Yiadom,Right-Back,02/12/1991 (34),€100k,1991,100.0,49,49,40,36
+England,League One,AFC Wimbledon,8,Callum Maycock,Defensive Midfield,23/12/1997 (28),€175k,1997,175.0,52,37,54,56
+England,League One,AFC Wimbledon,5,Ollie Harrison,Defensive Midfield,07/08/2007 (19),-,2007,119.0,47,37,36,46
+England,League One,AFC Wimbledon,12,Alistair Smith,Central Midfield,19/05/1999 (27),€450k,1999,450.0,58,49,57,51
+England,League One,AFC Wimbledon,18,Delano McCoy-Splatt,Central Midfield,11/10/2004 (21),-,2004,82.0,46,39,35,39
+England,League One,AFC Wimbledon,28,Joe Kirby,Central Midfield,01/01/2008 (18),-,2008,108.0,46,43,45,36
+England,League One,AFC Wimbledon,21,Myles Hippolyte,Left Midfield,09/11/1994 (31),€125k,1994,125.0,50,42,49,41
+England,League One,AFC Wimbledon,10,Zack Nelson,Attacking Midfield,21/04/2005 (21),€600k,2005,600.0,58,48,54,52
+England,League One,AFC Wimbledon,11,Marcus Browne,Left Winger,18/12/1997 (28),€175k,1997,175.0,52,51,53,43
+England,League One,AFC Wimbledon,29,Aron Sasu,Left Winger,05/03/2005 (21),€125k,2005,125.0,48,50,42,39
+England,League One,AFC Wimbledon,7,James Tilley,Right Winger,13/06/1998 (28),€350k,1998,350.0,56,52,49,42
+England,League One,AFC Wimbledon,31,Dujuan Richards,Centre-Forward,10/11/2005 (20),€500k,2005,500.0,57,52,46,52
+England,League One,AFC Wimbledon,23,Harry Cornick,Centre-Forward,09/04/1995 (31),€450k,1995,450.0,58,47,43,56
+England,League One,AFC Wimbledon,14,Matty Stevens,Centre-Forward,12/02/1998 (28),€350k,1998,350.0,56,36,47,56
+England,League One,AFC Wimbledon,9,Jayden Stockley,Centre-Forward,15/09/1993 (33),€125k,1993,125.0,50,45,47,56
+England,League One,AFC Wimbledon,19,Donnell McNeilly,Centre-Forward,30/10/2005 (20),€100k,2005,100.0,47,37,35,45

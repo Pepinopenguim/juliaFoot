@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,31,Ivan Banic,Goalkeeper,18/07/1994 (32),€350k,1994,350.0,57,39,46,57
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,25,Haris Mujanic,Goalkeeper,07/05/2008 (18),€100k,2008,100.0,46,32,29,36
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,13,Sanin Musija,Goalkeeper,29/06/2005 (21),€50k,2005,50.0,43,24,36,39
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,40,Faris Mehic,Goalkeeper,04/02/2006 (20),€50k,2006,50.0,42,29,29,35
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,6,Jovan Ivanisevic,Centre-Back,19/01/2005 (21),€500k,2005,500.0,57,52,37,51
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,2,Shane Maroodza,Centre-Back,18/05/2004 (22),€350k,2004,350.0,55,41,37,54
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,38,Souleymane Méité,Centre-Back,10/08/2006 (20),€300k,2006,300.0,53,44,40,66
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,3,Renato Gojkovic,Centre-Back,10/09/1995 (31),€200k,1995,200.0,53,39,38,51
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,18,Matija Glogovac,Centre-Back,04/08/2006 (20),€200k,2006,200.0,51,46,38,50
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,26,Daris Dizdarevic,Centre-Back,21/05/2008 (18),€100k,2008,100.0,46,43,38,48
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,-,Petar Miskovic,Centre-Back,12/11/2007 (18),€50k,2007,50.0,42,32,27,44
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,17,Filip Kosi,Left-Back,20/09/2002 (24),€300k,2002,300.0,55,52,58,50
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,30,Luka Dajcer,Left-Back,06/06/2001 (25),€300k,2001,300.0,55,46,59,39
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,70,Selmir Pidro,Left-Back,03/03/1998 (28),€300k,1998,300.0,55,50,49,55
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,22,Amar Beganovic,Right-Back,25/11/1999 (26),€400k,1999,400.0,57,51,58,52
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,27,Luka Hujber,Right-Back,16/06/1999 (27),€150k,1999,150.0,51,47,43,38
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,35,Sergey Ignatkov,Defensive Midfield,29/04/2007 (19),€500k,2007,500.0,56,43,54,46
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,59,Gojko Cimirot,Defensive Midfield,19/12/1992 (33),€200k,1992,200.0,53,43,51,58
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,66,Rafail Mamas,Defensive Midfield,04/03/2001 (25),€200k,2001,200.0,52,37,55,57
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,8,Antonio Galesic,Defensive Midfield,15/04/2003 (23),€150k,2003,150.0,50,39,46,45
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,-,Albert Mendy,Defensive Midfield,25/03/2007 (19),€100k,2007,100.0,46,32,35,46
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,20,Agon Elezi,Central Midfield,01/03/2001 (25),€800k,2001,800.0,61,51,70,54
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,5,Rijad Telalovic,Central Midfield,28/09/2008 (17),€500k,2008,500.0,56,46,53,39
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,77,Mihael Kupresak,Left Winger,15/05/2001 (25),€600k,2001,600.0,59,57,55,53
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,7,Ivan Saric,Left Winger,16/01/2001 (25),€300k,2001,300.0,55,58,50,37
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,9,Leo Mikic,Left Winger,06/05/1997 (29),€200k,1997,200.0,53,51,51,36
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,29,Amar Ceric,Left Winger,03/11/2007 (18),€50k,2007,50.0,42,45,43,33
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,25,Junior Awusi,Left Winger,17/01/2006 (20),-,2006,57.0,43,43,43,35
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,24,Filip Zivkovic,Right Winger,01/08/2006 (20),€300k,2006,300.0,53,55,44,44
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,11,Francis Kyeremeh,Right Winger,23/06/1997 (29),€200k,1997,200.0,53,54,57,37
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,19,Ricardo Caraballo,Centre-Forward,09/02/2004 (22),€300k,2004,300.0,54,41,54,64
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,99,Bartol Barisic,Centre-Forward,01/01/2003 (23),€250k,2003,250.0,53,45,36,54
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,-,Andreja Ristic,Centre-Forward,08/01/2004 (22),€100k,2004,100.0,47,37,43,40
+Bosnia-Herzegovina,Premijer Liga Bosne i Hercegovine,FK Sarajevo,23,Jonathan Agyekum,Centre-Forward,23/03/2006 (20),€50k,2006,50.0,42,28,40,41

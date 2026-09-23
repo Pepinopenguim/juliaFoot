@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,Exeter City,1,Jack Bycroft,Goalkeeper,21/09/2001 (25),€175k,2001,175.0,51,43,45,50
+England,League Two,Exeter City,22,Frankie Phillips,Goalkeeper,20/09/2006 (20),-,2006,116.0,47,40,33,41
+England,League Two,Exeter City,4,Ed Turns,Centre-Back,18/10/2002 (23),€450k,2002,450.0,57,42,52,60
+England,League Two,Exeter City,5,Jack Fitzwater,Centre-Back,23/09/1997 (28),€300k,1997,300.0,55,35,35,58
+England,League Two,Exeter City,3,Luca Woodhouse,Centre-Back,25/07/2004 (22),€100k,2004,100.0,47,39,38,52
+England,League Two,Exeter City,40,Ed James,Centre-Back,23/12/2004 (21),€75k,2004,75.0,46,42,51,43
+England,League Two,Exeter City,6,Jack Taylor,Centre-Back,12/04/2005 (21),-,2005,104.0,47,33,39,48
+England,League Two,Exeter City,46,Louie Cayless,Centre-Back,04/07/2008 (18),-,2008,108.0,46,32,37,47
+England,League Two,Exeter City,2,Lakyle Samuel,Right-Back,06/05/2006 (20),€75k,2006,75.0,45,50,41,34
+England,League Two,Exeter City,47,Liam Cartwright,Right-Back,02/07/2008 (18),-,2008,117.0,47,48,41,48
+England,League Two,Exeter City,31,Jake Doyle-Hayes,Central Midfield,30/12/1998 (27),€350k,1998,350.0,56,45,48,54
+England,League Two,Exeter City,8,Taylor Perry,Central Midfield,15/07/2001 (25),€250k,2001,250.0,54,42,53,51
+England,League Two,Exeter City,16,Charlie Cummins,Central Midfield,13/06/2005 (21),€75k,2005,75.0,45,44,51,47
+England,League Two,Exeter City,14,Harry Kite,Central Midfield,29/06/2000 (26),-,2000,78.0,47,37,43,37
+England,League Two,Exeter City,21,Daniel Watts,Central Midfield,16/12/2005 (20),-,2005,122.0,48,42,50,45
+England,League Two,Exeter City,24,Vincent Harper,Left Midfield,22/09/2000 (26),€250k,2000,250.0,54,48,57,40
+England,League Two,Exeter City,18,Liam Oakes,Left Midfield,10/01/2007 (19),€75k,2007,75.0,44,42,36,41
+England,League Two,Exeter City,23,Ethan Sutherland,Left Midfield,25/04/2006 (20),-,2006,108.0,47,42,52,40
+England,League Two,Exeter City,12,Reece Cole,Attacking Midfield,17/02/1998 (28),€200k,1998,200.0,53,49,60,42
+England,League Two,Exeter City,20,George Birch,Attacking Midfield,24/09/2006 (19),-,2006,85.0,46,33,49,28
+England,League Two,Exeter City,7,Gwion Edwards,Right Winger,01/03/1993 (33),-,1993,76.0,47,51,53,40
+England,League Two,Exeter City,11,Andrew Oluwabori,Right Winger,30/09/2001 (24),-,2001,103.0,48,46,47,41
+England,League Two,Exeter City,19,Sonny Cox,Centre-Forward,11/10/2004 (21),€350k,2004,350.0,55,38,55,60
+England,League Two,Exeter City,32,Danny Rose,Centre-Forward,10/12/1993 (32),€100k,1993,100.0,49,43,46,52
+England,League Two,Exeter City,10,Josh Gordon,Centre-Forward,10/10/1994 (31),€75k,1994,75.0,47,46,50,42
+England,League Two,Exeter City,15,Ajay Matthews,Centre-Forward,11/06/2006 (20),€75k,2006,75.0,45,33,36,44

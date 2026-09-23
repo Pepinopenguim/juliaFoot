@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,IFK Göteborg,25,Elis Bishesari,Goalkeeper,19/05/2005 (21),€1.30m,2005,1300.0,63,50,55,62
+Sweden,Allsvenskan,IFK Göteborg,12,Viktor Andersson,Goalkeeper,30/03/2004 (22),€500k,2004,500.0,57,43,51,57
+Sweden,Allsvenskan,IFK Göteborg,1,Jonathan Rasheed,Goalkeeper,21/11/1991 (34),€50k,1991,50.0,45,32,20,46
+Sweden,Allsvenskan,IFK Göteborg,6,Hjörtur Hermannsson,Centre-Back,08/02/1995 (31),€400k,1995,400.0,57,49,45,57
+Sweden,Allsvenskan,IFK Göteborg,5,Jonas Bager,Centre-Back,18/07/1996 (30),€350k,1996,350.0,56,40,39,56
+Sweden,Allsvenskan,IFK Göteborg,20,Gabriel Elias Ersoy,Centre-Back,27/06/2005 (21),€150k,2005,150.0,49,47,36,46
+Sweden,Allsvenskan,IFK Göteborg,22,Noah Tolf,Left-Back,13/08/2005 (21),€1.00m,2005,1000.0,62,59,55,59
+Sweden,Allsvenskan,IFK Göteborg,28,Issaka Seidu,Left-Back,05/06/2006 (20),€175k,2006,175.0,50,59,46,48
+Sweden,Allsvenskan,IFK Göteborg,17,Alexander Jallow,Right-Back,03/03/1998 (28),€450k,1998,450.0,58,54,48,48
+Sweden,Allsvenskan,IFK Göteborg,18,Felix Eriksson,Right-Back,21/05/2004 (22),€450k,2004,450.0,57,44,57,48
+Sweden,Allsvenskan,IFK Göteborg,3,August Erlingmark,Defensive Midfield,22/04/1998 (28),€800k,1998,800.0,61,33,63,65
+Sweden,Allsvenskan,IFK Göteborg,15,David Kruse,Central Midfield,15/05/2002 (24),€800k,2002,800.0,61,53,66,53
+Sweden,Allsvenskan,IFK Göteborg,23,Kolbeinn Thórdarson,Central Midfield,12/03/2000 (26),€800k,2000,800.0,61,49,57,41
+Sweden,Allsvenskan,IFK Göteborg,4,Kevin Ackermann,Central Midfield,24/05/2001 (25),€700k,2001,700.0,60,52,58,56
+Sweden,Allsvenskan,IFK Göteborg,8,Sam Larsson,Attacking Midfield,10/04/1993 (33),€600k,1993,600.0,60,60,65,51
+Sweden,Allsvenskan,IFK Göteborg,10,Ramon Pascal Lundqvist,Attacking Midfield,10/05/1997 (29),€600k,1997,600.0,60,52,58,53
+Sweden,Allsvenskan,IFK Göteborg,-,Ifeoluwa Adewale Olowoporoku,Attacking Midfield,15/07/2008 (18),-,2008,62.0,43,40,38,32
+Sweden,Allsvenskan,IFK Göteborg,21,Leo Radakovic,Attacking Midfield,21/07/2007 (19),-,2007,113.0,47,45,48,36
+Sweden,Allsvenskan,IFK Göteborg,14,Tobias Heintz,Left Winger,13/07/1998 (28),€2.20m,1998,2200.0,68,64,68,51
+Sweden,Allsvenskan,IFK Göteborg,19,Arbnor Mucolli,Left Winger,15/09/1999 (27),€800k,1999,800.0,61,74,64,58
+Sweden,Allsvenskan,IFK Göteborg,29,Adam Bergmark Wiberg,Left Winger,07/05/1997 (29),€450k,1997,450.0,58,65,58,50
+Sweden,Allsvenskan,IFK Göteborg,11,Nino Zugelj,Right Winger,23/05/2000 (26),€800k,2000,800.0,61,61,63,46
+Sweden,Allsvenskan,IFK Göteborg,-,Lazarus Laku,Right Winger,29/05/2008 (18),-,2008,107.0,46,49,39,41
+Sweden,Allsvenskan,IFK Göteborg,9,Max Fenger,Centre-Forward,07/08/2001 (25),€1.80m,2001,1800.0,67,54,68,66
+Sweden,Allsvenskan,IFK Göteborg,7,Alexander Simmelhack,Centre-Forward,11/11/2005 (20),€650k,2005,650.0,59,46,61,60
+Sweden,Allsvenskan,IFK Göteborg,30,Tiago Coimbra,Centre-Forward,17/01/2004 (22),€200k,2004,200.0,52,42,51,47

@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,2. Bundesliga,Holstein Kiel,1,Timon Weiner,Goalkeeper,18/01/1999 (27),€800k,1999,800.0,61,41,50,64
+Germany,2. Bundesliga,Holstein Kiel,41,Lio Rothenhagen,Goalkeeper,31/08/2006 (20),€350k,2006,350.0,54,31,47,53
+Germany,2. Bundesliga,Holstein Kiel,31,Marcel Engelhardt,Goalkeeper,05/04/1993 (33),€175k,1993,175.0,52,35,37,46
+Germany,2. Bundesliga,Holstein Kiel,49,Ben Schmit,Goalkeeper,11/02/2008 (18),€100k,2008,100.0,46,35,40,33
+Germany,2. Bundesliga,Holstein Kiel,26,David Zec,Centre-Back,05/01/2000 (26),€2.50m,2000,2500.0,69,54,53,78
+Germany,2. Bundesliga,Holstein Kiel,13,Ivan Nekic,Centre-Back,24/12/2000 (25),€1.50m,2000,1500.0,65,55,50,67
+Germany,2. Bundesliga,Holstein Kiel,5,Noah Madsen,Centre-Back,17/09/2001 (25),€1.30m,2001,1300.0,64,49,48,63
+Germany,2. Bundesliga,Holstein Kiel,2,Frederik Roslyng,Centre-Back,25/12/2005 (20),€1.00m,2005,1000.0,62,46,51,63
+Germany,2. Bundesliga,Holstein Kiel,4,Sebastian Schonlau,Centre-Back,05/08/1994 (32),€500k,1994,500.0,59,37,53,56
+Germany,2. Bundesliga,Holstein Kiel,46,Caspar Medlin,Centre-Back,13/03/2007 (19),-,2007,48.0,42,32,39,36
+Germany,2. Bundesliga,Holstein Kiel,47,John Tolkin,Left-Back,31/07/2002 (24),€2.50m,2002,2500.0,69,68,56,59
+Germany,2. Bundesliga,Holstein Kiel,3,Niko Takahashi,Left-Back,17/08/2005 (21),€600k,2005,600.0,58,53,54,55
+Germany,2. Bundesliga,Holstein Kiel,40,Leon Parduzi,Left-Back,10/12/2006 (19),€300k,2006,300.0,53,46,56,42
+Germany,2. Bundesliga,Holstein Kiel,23,Lasse Rosenboom,Right-Back,19/01/2002 (24),€1.20m,2002,1200.0,64,65,52,54
+Germany,2. Bundesliga,Holstein Kiel,32,Hiroki Sekine,Right-Back,11/08/2002 (24),€1.20m,2002,1200.0,64,57,49,56
+Germany,2. Bundesliga,Holstein Kiel,15,Kasper Davidsen,Defensive Midfield,25/01/2005 (21),€2.50m,2005,2500.0,68,56,56,67
+Germany,2. Bundesliga,Holstein Kiel,24,Taisei Abe,Defensive Midfield,07/06/2004 (22),€2.50m,2004,2500.0,68,57,68,66
+Germany,2. Bundesliga,Holstein Kiel,28,Jonas Meffert,Defensive Midfield,04/09/1994 (32),€700k,1994,700.0,61,51,72,66
+Germany,2. Bundesliga,Holstein Kiel,27,Ikem Ugoh,Central Midfield,11/07/2005 (21),€700k,2005,700.0,59,40,50,50
+Germany,2. Bundesliga,Holstein Kiel,48,Hamza Muqaj,Central Midfield,03/10/2005 (20),€250k,2005,250.0,53,39,59,41
+Germany,2. Bundesliga,Holstein Kiel,10,Jonas Therkelsen,Attacking Midfield,05/05/2003 (23),€2.50m,2003,2500.0,68,54,70,57
+Germany,2. Bundesliga,Holstein Kiel,8,Guillermo Balzi,Attacking Midfield,23/07/2001 (25),€1.00m,2001,1000.0,63,54,66,54
+Germany,2. Bundesliga,Holstein Kiel,30,Tayar Tasdelen,Attacking Midfield,10/03/2006 (20),€150k,2006,150.0,49,48,48,41
+Germany,2. Bundesliga,Holstein Kiel,11,Gyan de Regt,Left Winger,18/08/2003 (23),€900k,2003,900.0,62,61,51,42
+Germany,2. Bundesliga,Holstein Kiel,17,Faride Alidou,Left Winger,18/07/2001 (25),€800k,2001,800.0,61,62,64,40
+Germany,2. Bundesliga,Holstein Kiel,16,Andu Kelati,Left Winger,13/08/2002 (24),€700k,2002,700.0,60,58,47,46
+Germany,2. Bundesliga,Holstein Kiel,22,Moritz Reimers,Left Winger,13/02/2007 (19),€200k,2007,200.0,50,44,45,32
+Germany,2. Bundesliga,Holstein Kiel,20,Adrián Kaprálik,Right Winger,10/06/2002 (24),€1.20m,2002,1200.0,64,61,67,44
+Germany,2. Bundesliga,Holstein Kiel,19,Phil Harres,Centre-Forward,25/03/2002 (24),€2.50m,2002,2500.0,69,55,60,77
+Germany,2. Bundesliga,Holstein Kiel,9,Giorgi Kvilitaia,Centre-Forward,01/10/1993 (32),€900k,1993,900.0,63,57,65,69
+Germany,2. Bundesliga,Holstein Kiel,7,Steven Skrzybski,Centre-Forward,18/11/1992 (33),€500k,1992,500.0,59,53,55,61

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Northeast,1.FC Magdeburg II,40,Robert Kampa,Goalkeeper,13/02/2005 (21),€125k,2005,125.0,48,29,38,46
+Germany,Regionalliga Northeast,1.FC Magdeburg II,1,Tom Schlitter,Goalkeeper,17/05/2002 (24),-,2002,92.0,47,36,39,42
+Germany,Regionalliga Northeast,1.FC Magdeburg II,22,Philipp Flemming,Goalkeeper,12/12/2004 (21),-,2004,75.0,46,36,33,58
+Germany,Regionalliga Northeast,1.FC Magdeburg II,4,Rick Lemke,Centre-Back,14/02/2009 (17),€150k,2009,150.0,48,37,37,44
+Germany,Regionalliga Northeast,1.FC Magdeburg II,24,Tarek Chahed,Centre-Back,23/06/1996 (30),€75k,1996,75.0,47,26,37,33
+Germany,Regionalliga Northeast,1.FC Magdeburg II,25,Mihailo Trkulja,Centre-Back,12/09/2002 (24),€75k,2002,75.0,46,36,38,59
+Germany,Regionalliga Northeast,1.FC Magdeburg II,34,Leander Beimborn,Centre-Back,17/03/2009 (17),€75k,2009,75.0,44,38,33,40
+Germany,Regionalliga Northeast,1.FC Magdeburg II,-,Marvin Pohl,Centre-Back,21/06/2006 (20),€50k,2006,50.0,42,29,40,41
+Germany,Regionalliga Northeast,1.FC Magdeburg II,5,Batuhan Deliboyraz,Centre-Back,27/07/2007 (19),€25k,2007,25.0,38,30,30,33
+Germany,Regionalliga Northeast,1.FC Magdeburg II,28,Marcel Zajusch,Left-Back,19/08/2006 (20),€125k,2006,125.0,48,45,43,32
+Germany,Regionalliga Northeast,1.FC Magdeburg II,3,Eldin Dzogovic,Right-Back,08/06/2003 (23),€300k,2003,300.0,55,56,47,53
+Germany,Regionalliga Northeast,1.FC Magdeburg II,17,Jeremie Niklaus,Right-Back,14/01/2005 (21),€125k,2005,125.0,48,54,43,43
+Germany,Regionalliga Northeast,1.FC Magdeburg II,21,Gennaro Mewes,Right-Back,10/06/2007 (19),€25k,2007,25.0,38,37,28,29
+Germany,Regionalliga Northeast,1.FC Magdeburg II,23,Steven Probst,Right-Back,03/01/2007 (19),€10k,2007,10.0,33,28,39,37
+Germany,Regionalliga Northeast,1.FC Magdeburg II,6,Timo Birk,Defensive Midfield,04/05/2004 (22),€125k,2004,125.0,49,49,49,52
+Germany,Regionalliga Northeast,1.FC Magdeburg II,8,Mathis Frohberg,Defensive Midfield,11/01/2005 (21),€25k,2005,25.0,39,28,37,42
+Germany,Regionalliga Northeast,1.FC Magdeburg II,20,Nick Meier,Attacking Midfield,02/11/2005 (20),€100k,2005,100.0,47,34,39,37
+Germany,Regionalliga Northeast,1.FC Magdeburg II,10,Stefan Korsch,Attacking Midfield,22/01/1999 (27),€25k,1999,25.0,40,35,42,35
+Germany,Regionalliga Northeast,1.FC Magdeburg II,7,Elisio Widmann,Left Winger,14/02/2004 (22),€150k,2004,150.0,50,48,40,37
+Germany,Regionalliga Northeast,1.FC Magdeburg II,11,Luis Trus,Left Winger,13/06/2006 (20),€100k,2006,100.0,47,48,44,36
+Germany,Regionalliga Northeast,1.FC Magdeburg II,29,Cornelius Bräunling,Left Winger,15/12/2004 (21),€50k,2004,50.0,43,49,49,30
+Germany,Regionalliga Northeast,1.FC Magdeburg II,35,Magnus Baars,Right Winger,12/10/2006 (19),€400k,2006,400.0,55,67,51,41
+Germany,Regionalliga Northeast,1.FC Magdeburg II,37,Kevin Manthey,Centre-Forward,29/05/2007 (19),€150k,2007,150.0,49,44,48,41
+Germany,Regionalliga Northeast,1.FC Magdeburg II,39,Armin Sivic,Centre-Forward,27/06/2005 (21),€50k,2005,50.0,43,36,32,46
+Germany,Regionalliga Northeast,1.FC Magdeburg II,9,Luc Elsner,Centre-Forward,18/01/2004 (22),€25k,2004,25.0,39,28,30,43

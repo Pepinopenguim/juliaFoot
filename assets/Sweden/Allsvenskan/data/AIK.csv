@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,AIK,30,Kalle Joelsson,Goalkeeper,21/03/1998 (28),€350k,1998,350.0,56,37,49,57
+Sweden,Allsvenskan,AIK,15,Kristoffer Nordfeldt,Goalkeeper,23/06/1989 (37),€175k,1989,175.0,53,39,43,47
+Sweden,Allsvenskan,AIK,20,Sebastian Hausner,Centre-Back,11/04/2000 (26),€800k,2000,800.0,61,52,46,59
+Sweden,Allsvenskan,AIK,25,Ibrahim Cissé,Centre-Back,11/01/1999 (27),€600k,1999,600.0,59,47,47,62
+Sweden,Allsvenskan,AIK,3,Hervé Matthys,Centre-Back,19/01/1996 (30),€500k,1996,500.0,59,43,46,56
+Sweden,Allsvenskan,AIK,34,Wilmer Olofsson,Centre-Back,16/09/2005 (21),€500k,2005,500.0,57,42,43,64
+Sweden,Allsvenskan,AIK,33,Diogo Tomas,Centre-Back,31/07/1997 (29),€400k,1997,400.0,57,51,44,61
+Sweden,Allsvenskan,AIK,14,Fredrik Nissen,Centre-Back,28/03/2005 (21),€250k,2005,250.0,53,36,42,58
+Sweden,Allsvenskan,AIK,4,Sotirios Papagiannopoulos,Centre-Back,05/09/1990 (36),€125k,1990,125.0,50,36,34,55
+Sweden,Allsvenskan,AIK,5,Lukas Bergquist,Left-Back,28/06/2000 (26),€400k,2000,400.0,57,54,55,60
+Sweden,Allsvenskan,AIK,12,Charlie Pavey,Right-Back,07/06/2008 (18),€2.00m,2008,2000.0,65,73,53,53
+Sweden,Allsvenskan,AIK,17,Mads Thychosen,Right-Back,27/06/1997 (29),€1.00m,1997,1000.0,63,52,58,49
+Sweden,Allsvenskan,AIK,21,Stanley Wilson Omondi,Defensive Midfield,21/08/2006 (20),€700k,2006,700.0,59,46,47,58
+Sweden,Allsvenskan,AIK,6,Martin Ellingsen,Defensive Midfield,04/05/1995 (31),€225k,1995,225.0,54,44,45,63
+Sweden,Allsvenskan,AIK,-,Robin Krügel,Midfielder,03/11/2008 (17),-,2008,63.0,43,36,37,44
+Sweden,Allsvenskan,AIK,8,Johan Hove,Central Midfield,07/09/2000 (26),€2.00m,2000,2000.0,67,55,58,58
+Sweden,Allsvenskan,AIK,7,Amel Mujanic,Central Midfield,01/04/2001 (25),€800k,2001,800.0,61,41,55,52
+Sweden,Allsvenskan,AIK,46,Yannick Geiger,Central Midfield,23/06/2007 (19),€800k,2007,800.0,59,54,52,57
+Sweden,Allsvenskan,AIK,18,Abdihakim Ali,Central Midfield,22/01/2002 (24),€400k,2002,400.0,57,36,60,57
+Sweden,Allsvenskan,AIK,19,Dino Besirovic,Central Midfield,31/01/1994 (32),€400k,1994,400.0,57,53,63,45
+Sweden,Allsvenskan,AIK,28,Linus Järeteg,Central Midfield,20/01/2007 (19),€100k,2007,100.0,46,38,45,35
+Sweden,Allsvenskan,AIK,2,Eskil Edh,Right Midfield,04/08/2002 (24),€1.50m,2002,1500.0,65,59,60,44
+Sweden,Allsvenskan,AIK,10,Lucas Assadi,Attacking Midfield,08/01/2004 (22),€2.50m,2004,2500.0,68,61,69,51
+Sweden,Allsvenskan,AIK,48,Axel Kouame,Attacking Midfield,14/10/2003 (22),€2.50m,2003,2500.0,68,59,74,59
+Sweden,Allsvenskan,AIK,24,Andreas Redkin,Attacking Midfield,19/01/2007 (19),€200k,2007,200.0,50,57,51,41
+Sweden,Allsvenskan,AIK,45,Taha Ayari,Left Winger,10/05/2005 (21),€1.50m,2005,1500.0,64,69,62,53
+Sweden,Allsvenskan,AIK,-,Nana-Kofi Donkor,Left Winger,05/01/2007 (19),€150k,2007,150.0,49,51,50,42
+Sweden,Allsvenskan,AIK,22,Adrián Helm,Left Winger,27/09/2005 (20),€150k,2005,150.0,49,44,44,36
+Sweden,Allsvenskan,AIK,43,Nikolaj Staykov,Left Winger,23/02/2007 (19),-,2007,105.0,46,47,45,33
+Sweden,Allsvenskan,AIK,29,Kevin Filling,Centre-Forward,30/11/2008 (17),€7.00m,2008,7000.0,73,66,67,65
+Sweden,Allsvenskan,AIK,9,Linus Carlstrand,Centre-Forward,31/08/2004 (22),€2.50m,2004,2500.0,68,56,56,71
+Sweden,Allsvenskan,AIK,16,Sixten Gustafsson,Centre-Forward,05/02/2007 (19),€400k,2007,400.0,55,48,43,54

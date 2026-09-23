@@ -1,0 +1,22 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,25,Walid Birrou,Goalkeeper,06/09/1995 (31),€50k,1995,50.0,44,35,38,38
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,1,Gerald Galeano,Goalkeeper,01/07/2002 (24),€10k,2002,10.0,35,25,23,43
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,22,Víctor Cárcamo,Goalkeeper,19/05/2003 (23),€10k,2003,10.0,35,21,33,35
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,3,Gersan Ramos,Centre-Back,31/10/1996 (29),€125k,1996,125.0,50,32,40,47
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,8,Carlos Jirón,Centre-Back,(-),€75k,False,75.0,48,40,39,41
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,4,Luis Baltodano,Centre-Back,19/01/2002 (24),€10k,2002,10.0,35,18,29,23
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,19,Holman Lira,Centre-Back,(-),-,False,58.0,46,37,36,42
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,24,Bayrón Salinas,Left-Back,(-),€75k,False,75.0,48,47,44,44
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,14,Yefran Benavídez,Left-Back,(-),€10k,False,10.0,36,36,23,31
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,-,Jhan Cuero,Right-Back,19/07/1999 (27),-,1999,116.0,49,60,40,45
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,6,Cristián Ramírez,Central Midfield,30/04/1997 (29),€100k,1997,100.0,48,33,54,50
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,28,Raymond Moncada,Right Midfield,23/04/2004 (22),€75k,2004,75.0,46,39,43,45
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,7,Marvin Barahona,Attacking Midfield,05/09/2005 (21),€75k,2005,75.0,45,49,42,41
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,12,Oscar Villalobos,Left Winger,03/02/2001 (25),€75k,2001,75.0,46,46,32,40
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,13,Adrián Gómez,Left Winger,16/10/1999 (26),-,1999,90.0,48,47,49,26
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,18,Patrick Luna,Right Winger,09/08/1997 (29),€100k,1997,100.0,48,45,51,37
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,-,Azael Brown,Right Winger,09/07/2001 (25),€50k,2001,50.0,44,49,42,25
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,10,Juan Marín,Right Winger,04/03/1998 (28),-,1998,59.0,45,50,36,36
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,9,Kleyver González,Centre-Forward,14/02/2007 (19),€175k,2007,175.0,50,36,50,54
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,11,Darwin Corrales,Striker,26/03/2004 (22),€25k,2004,25.0,39,36,34,34
+Nicaragua,Liga Primera de Nicaragua Apertura,ART Municipal Jalapa,-,Tomás Díaz,Centre-Forward,15/06/1996 (30),-,1996,130.0,50,29,39,47

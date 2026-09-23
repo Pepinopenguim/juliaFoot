@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Eliteserien,Rosenborg BK,1,Leopold Wahlstedt,Goalkeeper,04/07/1999 (27),€750k,1999,750.0,61,30,46,64
+Norway,Eliteserien,Rosenborg BK,12,Rasmus Sandberg,Goalkeeper,23/04/2001 (25),€300k,2001,300.0,55,47,43,60
+Norway,Eliteserien,Rosenborg BK,24,Haakon Sørum,Goalkeeper,01/03/2006 (20),-,2006,69.0,44,26,44,41
+Norway,Eliteserien,Rosenborg BK,21,Tomas Nemcik,Centre-Back,19/04/2001 (25),€2.20m,2001,2200.0,68,58,53,70
+Norway,Eliteserien,Rosenborg BK,5,Håkon Volden,Centre-Back,25/05/2007 (19),€1.00m,2007,1000.0,61,45,53,61
+Norway,Eliteserien,Rosenborg BK,4,Mikkel Konradsen Ceide,Centre-Back,03/09/2001 (25),€700k,2001,700.0,60,53,47,72
+Norway,Eliteserien,Rosenborg BK,23,Mark Mampassi,Centre-Back,12/03/2003 (23),€400k,2003,400.0,56,37,50,53
+Norway,Eliteserien,Rosenborg BK,27,Ulrik Hald-Hernes,Centre-Back,22/04/2009 (17),-,2009,85.0,45,36,36,46
+Norway,Eliteserien,Rosenborg BK,19,Adrian Pereira,Left-Back,31/08/1999 (27),€1.00m,1999,1000.0,63,61,60,53
+Norway,Eliteserien,Rosenborg BK,3,Tobias Solheim Dahl,Left-Back,12/01/2005 (21),€600k,2005,600.0,58,58,53,52
+Norway,Eliteserien,Rosenborg BK,16,Aslak Witry,Right-Back,10/03/1996 (30),€600k,1996,600.0,60,51,65,47
+Norway,Eliteserien,Rosenborg BK,15,Jonas Mortensen,Right-Back,16/01/2001 (25),€500k,2001,500.0,58,58,43,41
+Norway,Eliteserien,Rosenborg BK,22,Jonas Svensson,Right-Back,06/03/1993 (33),€450k,1993,450.0,58,57,54,47
+Norway,Eliteserien,Rosenborg BK,6,Mathias Kjølø,Defensive Midfield,27/06/2001 (25),€1.00m,2001,1000.0,63,50,59,51
+Norway,Eliteserien,Rosenborg BK,10,Ole Selnæs,Defensive Midfield,07/07/1994 (32),€600k,1994,600.0,60,55,57,62
+Norway,Eliteserien,Rosenborg BK,17,Mads Bomholt,Central Midfield,30/12/2005 (20),€4.00m,2005,4000.0,71,58,74,57
+Norway,Eliteserien,Rosenborg BK,8,Iver Fossum,Central Midfield,15/07/1996 (30),€450k,1996,450.0,58,51,52,45
+Norway,Eliteserien,Rosenborg BK,25,Johan Bakke,Central Midfield,01/04/2004 (22),€450k,2004,450.0,57,44,54,57
+Norway,Eliteserien,Rosenborg BK,28,Elias Slørdal,Central Midfield,14/10/2008 (17),-,2008,54.0,42,38,36,34
+Norway,Eliteserien,Rosenborg BK,20,Aleksander Borgersen,Attacking Midfield,24/06/2009 (17),€300k,2009,300.0,52,56,66,38
+Norway,Eliteserien,Rosenborg BK,35,Emil Konradsen Ceide,Left Winger,03/09/2001 (25),€2.50m,2001,2500.0,69,71,76,61
+Norway,Eliteserien,Rosenborg BK,7,Simen Bolkan Nordli,Left Winger,25/12/1999 (26),€2.20m,1999,2200.0,68,63,58,43
+Norway,Eliteserien,Rosenborg BK,29,David Duris,Left Winger,22/03/1999 (27),€700k,1999,700.0,60,60,60,50
+Norway,Eliteserien,Rosenborg BK,11,Noah Sahsah,Left Winger,08/07/2005 (21),€600k,2005,600.0,58,57,61,50
+Norway,Eliteserien,Rosenborg BK,14,Jesper Reitan-Sunde,Right Winger,31/01/2006 (20),€800k,2006,800.0,60,51,58,48
+Norway,Eliteserien,Rosenborg BK,18,Amin Chiakha,Centre-Forward,12/03/2006 (20),€8.00m,2006,8000.0,75,64,68,78
+Norway,Eliteserien,Rosenborg BK,9,Dino Islamovic,Centre-Forward,17/01/1994 (32),€450k,1994,450.0,58,49,57,64
+Norway,Eliteserien,Rosenborg BK,30,Maciej Soboczynski,Centre-Forward,30/01/2007 (19),€200k,2007,200.0,50,46,48,55

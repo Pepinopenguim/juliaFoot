@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,Pisa Sporting Club,1,Simone Scuffet,Goalkeeper,31/05/1996 (30),€900k,1996,900.0,62,41,52,49
+Italy,Serie B,Pisa Sporting Club,98,Alessandro Confente,Goalkeeper,07/06/1998 (28),€700k,1998,700.0,61,48,56,60
+Italy,Serie B,Pisa Sporting Club,22,Leonardo Loria,Goalkeeper,28/03/1999 (27),€150k,1999,150.0,51,31,47,55
+Italy,Serie B,Pisa Sporting Club,5,Simone Canestrelli,Centre-Back,11/09/2000 (26),€4.50m,2000,4500.0,73,62,63,77
+Italy,Serie B,Pisa Sporting Club,2,Rosen Bozhinov,Centre-Back,23/01/2005 (21),€4.00m,2005,4000.0,71,40,52,74
+Italy,Serie B,Pisa Sporting Club,26,Francesco Coppola,Centre-Back,11/04/2005 (21),€3.50m,2005,3500.0,70,56,48,67
+Italy,Serie B,Pisa Sporting Club,4,Antonio Caracciolo,Centre-Back,30/06/1990 (36),€800k,1990,800.0,62,46,40,72
+Italy,Serie B,Pisa Sporting Club,33,Arturo Calabresi,Centre-Back,17/03/1996 (30),€800k,1996,800.0,62,56,49,58
+Italy,Serie B,Pisa Sporting Club,47,Mateus Lusuardi,Centre-Back,08/01/2004 (22),€700k,2004,700.0,60,56,45,65
+Italy,Serie B,Pisa Sporting Club,44,Daniel Denoon,Centre-Back,28/01/2004 (22),€500k,2004,500.0,57,46,52,60
+Italy,Serie B,Pisa Sporting Club,13,Andrea Primasso,Centre-Back,10/10/2005 (20),€300k,2005,300.0,54,31,38,54
+Italy,Serie B,Pisa Sporting Club,72,Simone Zanon,Right-Back,30/08/2001 (25),€2.50m,2001,2500.0,69,66,58,58
+Italy,Serie B,Pisa Sporting Club,55,Giuseppe Leone,Defensive Midfield,05/05/2001 (25),€2.00m,2001,2000.0,67,55,60,67
+Italy,Serie B,Pisa Sporting Club,29,Omar Correia,Defensive Midfield,10/04/2000 (26),€1.50m,2000,1500.0,65,53,62,69
+Italy,Serie B,Pisa Sporting Club,24,Jacopo Frosali,Defensive Midfield,29/09/2006 (19),€150k,2006,150.0,49,40,53,49
+Italy,Serie B,Pisa Sporting Club,14,Felipe Loyola,Central Midfield,09/11/2000 (25),€7.00m,2000,7000.0,76,68,79,62
+Italy,Serie B,Pisa Sporting Club,21,İsak Vural,Central Midfield,28/05/2006 (20),€5.00m,2006,5000.0,72,57,63,56
+Italy,Serie B,Pisa Sporting Club,36,Gabriele Piccinini,Central Midfield,06/04/2001 (25),€3.00m,2001,3000.0,70,53,73,70
+Italy,Serie B,Pisa Sporting Club,19,Tomás Esteves,Right Midfield,03/04/2002 (24),€1.50m,2002,1500.0,65,55,62,59
+Italy,Serie B,Pisa Sporting Club,3,Samuele Angori,Left Midfield,07/10/2003 (22),€4.50m,2003,4500.0,72,79,67,68
+Italy,Serie B,Pisa Sporting Club,10,Matteo Tramoni,Attacking Midfield,20/01/2000 (26),€4.50m,2000,4500.0,73,59,62,61
+Italy,Serie B,Pisa Sporting Club,17,Emanuele Rao,Left Winger,28/03/2006 (20),€6.00m,2006,6000.0,73,74,67,61
+Italy,Serie B,Pisa Sporting Club,11,Ichem Ferrah,Right Winger,23/09/2005 (20),€2.00m,2005,2000.0,66,63,56,53
+Italy,Serie B,Pisa Sporting Club,7,Mehdi Léris,Right Winger,23/05/1998 (28),€1.80m,1998,1800.0,67,58,54,55
+Italy,Serie B,Pisa Sporting Club,23,Tommaso Marras,Right Winger,23/02/2004 (22),€1.30m,2004,1300.0,64,61,66,53
+Italy,Serie B,Pisa Sporting Club,32,Stefano Moreo,Centre-Forward,30/06/1993 (33),€1.20m,1993,1200.0,65,51,57,56
+Italy,Serie B,Pisa Sporting Club,8,Filippo Pittarello,Centre-Forward,09/10/1996 (29),€1.00m,1996,1000.0,63,55,54,65
+Italy,Serie B,Pisa Sporting Club,16,Louis Buffon,Centre-Forward,28/12/2007 (18),€800k,2007,800.0,59,48,51,54
+Italy,Serie B,Pisa Sporting Club,37,Andrea Petagna,Centre-Forward,30/06/1995 (31),€700k,1995,700.0,61,51,52,57
+Italy,Serie B,Pisa Sporting Club,73,Elia Giani,Centre-Forward,20/12/2000 (25),€150k,2000,150.0,51,46,51,50

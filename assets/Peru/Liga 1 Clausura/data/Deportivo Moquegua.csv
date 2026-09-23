@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 1 Clausura,Deportivo Moquegua,1,Carlos Grados,Goalkeeper,15/05/1995 (31),€400k,1995,400.0,57,36,51,56
+Peru,Liga 1 Clausura,Deportivo Moquegua,29,Renzo Figueroa,Goalkeeper,12/09/1998 (28),€225k,1998,225.0,53,31,55,45
+Peru,Liga 1 Clausura,Deportivo Moquegua,-,Thiago Bedoya,Goalkeeper,31/12/2008 (17),-,2008,78.0,44,31,38,31
+Peru,Liga 1 Clausura,Deportivo Moquegua,99,Junior Sandoval,Goalkeeper,02/03/2007 (19),-,2007,56.0,43,39,33,39
+Peru,Liga 1 Clausura,Deportivo Moquegua,3,Cristian Enciso,Centre-Back,12/05/1991 (35),€75k,1991,75.0,47,36,31,48
+Peru,Liga 1 Clausura,Deportivo Moquegua,30,José Luis Granda,Centre-Back,13/04/1992 (34),€75k,1992,75.0,47,56,39,53
+Peru,Liga 1 Clausura,Deportivo Moquegua,13,Juan Diego Lojas,Centre-Back,23/04/1989 (37),€50k,1989,50.0,45,32,28,47
+Peru,Liga 1 Clausura,Deportivo Moquegua,66,Mathias Panizo,Centre-Back,13/09/2007 (19),€25k,2007,25.0,38,32,31,37
+Peru,Liga 1 Clausura,Deportivo Moquegua,15,Nicolás Amasifuén,Left-Back,05/07/2005 (21),€250k,2005,250.0,53,59,47,45
+Peru,Liga 1 Clausura,Deportivo Moquegua,6,Jimmy Jiménez,Left-Back,03/03/2003 (23),€150k,2003,150.0,50,59,53,51
+Peru,Liga 1 Clausura,Deportivo Moquegua,4,Aldair Perleche,Right-Back,04/06/1995 (31),€250k,1995,250.0,54,46,41,67
+Peru,Liga 1 Clausura,Deportivo Moquegua,22,Eros Montenegro,Right-Back,21/02/2002 (24),€200k,2002,200.0,52,53,34,47
+Peru,Liga 1 Clausura,Deportivo Moquegua,25,Ricardo Chipao,Defensive Midfield,20/04/1997 (29),€250k,1997,250.0,54,37,47,47
+Peru,Liga 1 Clausura,Deportivo Moquegua,14,Claudio Ramírez,Defensive Midfield,03/06/2000 (26),€150k,2000,150.0,51,37,48,46
+Peru,Liga 1 Clausura,Deportivo Moquegua,20,Diego Ramírez,Central Midfield,02/11/1994 (31),€250k,1994,250.0,54,51,60,39
+Peru,Liga 1 Clausura,Deportivo Moquegua,8,Cristian Mejía,Central Midfield,15/12/1992 (33),€175k,1992,175.0,52,34,57,44
+Peru,Liga 1 Clausura,Deportivo Moquegua,10,Nicolás Chávez,Central Midfield,16/10/1993 (32),€150k,1993,150.0,51,40,49,35
+Peru,Liga 1 Clausura,Deportivo Moquegua,17,Yorman Zapata,Left Winger,01/09/2000 (26),€350k,2000,350.0,56,60,52,41
+Peru,Liga 1 Clausura,Deportivo Moquegua,24,Alexander Lecaros,Left Winger,13/10/1999 (26),€175k,1999,175.0,52,62,48,39
+Peru,Liga 1 Clausura,Deportivo Moquegua,-,Kevin Ferreyra,Left Winger,07/06/1999 (27),€50k,1999,50.0,44,36,35,42
+Peru,Liga 1 Clausura,Deportivo Moquegua,88,Yhonier López,Left Winger,27/02/2004 (22),€25k,2004,25.0,39,47,43,26
+Peru,Liga 1 Clausura,Deportivo Moquegua,7,Edgar Lastre,Right Winger,13/09/1999 (27),€300k,1999,300.0,55,60,42,34
+Peru,Liga 1 Clausura,Deportivo Moquegua,16,Allonso Dávila,Right Winger,28/05/2002 (24),€225k,2002,225.0,53,52,57,46
+Peru,Liga 1 Clausura,Deportivo Moquegua,77,Kevin Ruiz,Right Winger,14/02/1995 (31),€175k,1995,175.0,52,45,46,38
+Peru,Liga 1 Clausura,Deportivo Moquegua,35,Edgar Santillán,Right Winger,07/10/1996 (29),€125k,1996,125.0,50,41,53,42
+Peru,Liga 1 Clausura,Deportivo Moquegua,36,Juan Vilela,Right Winger,01/05/2007 (19),-,2007,80.0,45,53,39,37
+Peru,Liga 1 Clausura,Deportivo Moquegua,9,Marcello Negrón,Centre-Forward,19/07/2005 (21),€125k,2005,125.0,48,45,49,46
+Peru,Liga 1 Clausura,Deportivo Moquegua,11,Bryan Angulo,Centre-Forward,30/11/1995 (30),€100k,1995,100.0,49,42,40,41
+Peru,Liga 1 Clausura,Deportivo Moquegua,90,Jeferson Collazos,Centre-Forward,01/12/1990 (35),€50k,1990,50.0,45,40,43,49

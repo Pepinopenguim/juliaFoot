@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,Liga 2,FC Bihor 1902,1,Iustin Chirilă,Goalkeeper,21/05/2006 (20),€150k,2006,150.0,49,34,40,40
+Romania,Liga 2,FC Bihor 1902,12,Edgar Cadar,Goalkeeper,16/01/2007 (19),€100k,2007,100.0,46,38,42,47
+Romania,Liga 2,FC Bihor 1902,91,Radu Bob,Goalkeeper,14/05/2004 (22),-,2004,86.0,46,42,35,37
+Romania,Liga 2,FC Bihor 1902,-,Mihai Oneț,Goalkeeper,27/01/2006 (20),-,2006,78.0,45,36,42,44
+Romania,Liga 2,FC Bihor 1902,-,Rareş Giurgiuca,Goalkeeper,07/04/2007 (19),-,2007,128.0,48,34,37,48
+Romania,Liga 2,FC Bihor 1902,4,Abel Popa,Centre-Back,08/08/2002 (24),€325k,2002,325.0,55,39,44,67
+Romania,Liga 2,FC Bihor 1902,3,Andrei Gal,Centre-Back,04/12/1999 (26),€125k,1999,125.0,50,44,51,50
+Romania,Liga 2,FC Bihor 1902,21,Paul Antoche,Centre-Back,21/06/1992 (34),€125k,1992,125.0,50,43,30,48
+Romania,Liga 2,FC Bihor 1902,88,Eduard Duțu,Centre-Back,18/04/2001 (25),€75k,2001,75.0,46,33,37,46
+Romania,Liga 2,FC Bihor 1902,-,Bangaly Camara,Centre-Back,01/01/2007 (19),-,2007,125.0,47,29,39,37
+Romania,Liga 2,FC Bihor 1902,67,Mihai Velisar,Left-Back,30/08/1998 (28),€175k,1998,175.0,52,57,48,36
+Romania,Liga 2,FC Bihor 1902,22,Dan Panait,Left-Back,16/02/1997 (29),€100k,1997,100.0,48,50,41,45
+Romania,Liga 2,FC Bihor 1902,71,Sorin Șerban,Left-Back,17/03/2000 (26),€75k,2000,75.0,46,51,51,43
+Romania,Liga 2,FC Bihor 1902,-,Moussa Camara,Left-Back,19/04/2006 (20),-,2006,88.0,46,49,42,46
+Romania,Liga 2,FC Bihor 1902,20,Pedro Albino,Right-Back,21/12/1998 (27),€300k,1998,300.0,55,57,58,55
+Romania,Liga 2,FC Bihor 1902,2,Szabolcs Kilyén,Right-Back,19/03/1998 (28),€50k,1998,50.0,44,37,40,33
+Romania,Liga 2,FC Bihor 1902,5,Nik Jermol,Defensive Midfield,17/08/1999 (27),€150k,1999,150.0,51,39,49,53
+Romania,Liga 2,FC Bihor 1902,16,Ioan Filip,Defensive Midfield,20/05/1989 (37),€75k,1989,75.0,47,35,41,51
+Romania,Liga 2,FC Bihor 1902,-,Răzvan Săutiuț,Defensive Midfield,05/09/2005 (21),-,2005,67.0,45,33,35,44
+Romania,Liga 2,FC Bihor 1902,25,Angelo Cocian,Central Midfield,25/07/2000 (26),€275k,2000,275.0,54,50,49,49
+Romania,Liga 2,FC Bihor 1902,6,Tudor Călin,Central Midfield,08/10/2000 (25),€175k,2000,175.0,52,45,54,58
+Romania,Liga 2,FC Bihor 1902,10,Alexandru Bota,Central Midfield,31/03/2008 (18),€150k,2008,150.0,48,43,48,38
+Romania,Liga 2,FC Bihor 1902,77,Peter Gal-Andrezly,Left Midfield,03/05/1990 (36),€25k,1990,25.0,41,41,46,42
+Romania,Liga 2,FC Bihor 1902,23,Antonio Cruceru,Attacking Midfield,21/07/1996 (30),€175k,1996,175.0,52,46,52,48
+Romania,Liga 2,FC Bihor 1902,-,Ilija Bagaric,Left Winger,02/07/1999 (27),€250k,1999,250.0,54,61,47,37
+Romania,Liga 2,FC Bihor 1902,8,Alex Orban,Left Winger,14/10/2008 (17),€150k,2008,150.0,48,41,53,32
+Romania,Liga 2,FC Bihor 1902,-,Florian Haită,Right Winger,29/10/2000 (25),€150k,2000,150.0,51,51,50,46
+Romania,Liga 2,FC Bihor 1902,28,Dragoș Tescan,Centre-Forward,15/09/1999 (27),€175k,1999,175.0,52,41,48,44
+Romania,Liga 2,FC Bihor 1902,32,Alexandru Boiciuc,Centre-Forward,21/08/1997 (29),€175k,1997,175.0,52,49,35,55
+Romania,Liga 2,FC Bihor 1902,9,Nicu Modan,Centre-Forward,19/12/1994 (31),€150k,1994,150.0,51,38,44,39
+Romania,Liga 2,FC Bihor 1902,-,Jozef Dolny,Centre-Forward,13/05/1992 (34),€100k,1992,100.0,49,40,42,58
+Romania,Liga 2,FC Bihor 1902,7,Ioan Hora,Centre-Forward,21/08/1988 (38),€25k,1988,25.0,41,32,45,46
+Romania,Liga 2,FC Bihor 1902,18,Mark Moruț,Centre-Forward,29/04/2008 (18),€10k,2008,10.0,33,30,39,30
+Romania,Liga 2,FC Bihor 1902,-,Lucas Ferche,Centre-Forward,26/01/2008 (18),-,2008,96.0,45,44,34,50
+Romania,Liga 2,FC Bihor 1902,-,Rareș Igna,Centre-Forward,25/02/2009 (17),-,2009,56.0,42,35,34,47

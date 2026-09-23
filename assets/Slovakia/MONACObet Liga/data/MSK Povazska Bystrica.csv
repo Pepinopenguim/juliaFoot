@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,1,Jakub Jokl,Goalkeeper,16/09/2006 (20),€100k,2006,100.0,47,26,31,50
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,21,Adrián Malovec,Goalkeeper,08/11/2007 (18),€10k,2007,10.0,33,28,23,38
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,73,Matus Bastek,Goalkeeper,24/08/2006 (20),€10k,2006,10.0,34,23,23,35
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,14,Simon Urbanik,Defender,01/01/2008 (18),€10k,2008,10.0,33,29,28,24
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,24,Martin Urbanik,Defender,01/01/2008 (18),-,2008,123.0,47,38,47,53
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,4,Michal Mynar,Centre-Back,06/02/2004 (22),€75k,2004,75.0,46,43,27,48
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,20,Martin Matejcik,Centre-Back,30/04/2002 (24),€50k,2002,50.0,44,32,32,45
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,23,Dusan Kucharcik,Centre-Back,28/04/1994 (32),€50k,1994,50.0,45,39,46,43
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,14,David Beranek,Left-Back,08/08/2004 (22),€125k,2004,125.0,49,46,41,42
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,7,Adrian Kacerik,Right-Back,02/08/1997 (29),€25k,1997,25.0,40,33,26,34
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,11,Marek Benadik,Midfielder,30/03/2005 (21),€50k,2005,50.0,43,35,35,40
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,18,Franciszek Liszka,Defensive Midfield,07/08/2003 (23),€25k,2003,25.0,40,37,42,39
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,-,Lukas Vanik,Midfielder,01/01/2007 (19),-,2007,83.0,45,29,38,33
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,12,Samuel Samaj,Central Midfield,30/07/2005 (21),€75k,2005,75.0,45,39,47,36
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,8,Samuel Javorcek,Central Midfield,09/02/2004 (22),€50k,2004,50.0,43,29,41,50
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,17,Roman Zemko,Central Midfield,25/02/1998 (28),€25k,1998,25.0,40,31,40,38
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,16,Maros Curik,Right Midfield,23/08/1997 (29),€25k,1997,25.0,40,41,39,30
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,13,Péter Kotroczó,Attacking Midfield,21/10/2003 (22),€25k,2003,25.0,40,29,45,36
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,77,Jakub Tancik,Right Winger,04/01/2000 (26),€50k,2000,50.0,44,52,51,25
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,22,Rudolf Bozik,Centre-Forward,11/02/2003 (23),€75k,2003,75.0,46,35,37,35
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,9,Samuel Maslej,Centre-Forward,01/02/2005 (21),€50k,2005,50.0,43,35,34,42
+Slovakia,MONACObet Liga,MSK Povazska Bystrica,19,Adrian Celko,Striker,15/07/2006 (20),€25k,2006,25.0,39,27,34,33

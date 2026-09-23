@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,1,Hugo Souza,Goalkeeper,31/01/1999 (27),€11.00m,1999,11000.0,79,44,62,77
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,40,Felipe Longo,Goalkeeper,05/03/2005 (21),€500k,2005,500.0,57,43,40,54
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,51,Kauê,Goalkeeper,08/02/2004 (22),€300k,2004,300.0,54,46,44,47
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,4,João Pedro Tchoca,Centre-Back,31/12/2003 (22),€4.00m,2003,4000.0,72,52,49,66
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,5,André Ramalho,Centre-Back,16/02/1992 (34),€800k,1992,800.0,62,42,49,58
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,13,Gustavo Henrique,Centre-Back,24/03/1993 (33),€700k,1993,700.0,61,38,54,64
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,3,Gabriel Paulista,Centre-Back,26/11/1990 (35),€500k,1990,500.0,59,47,47,70
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,-,Renato Santos,Centre-Back,11/10/2004 (21),-,2004,62.0,45,44,45,42
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,21,Matheus Bidu,Left-Back,04/05/1999 (27),€7.00m,1999,7000.0,76,76,67,60
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,46,Hugo,Left-Back,29/08/1997 (29),€700k,1997,700.0,61,61,56,43
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,26,Fabrizio Angileri,Left-Back,15/03/1994 (32),€400k,1994,400.0,57,45,54,57
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,2,Matheuzinho,Right-Back,08/09/2000 (26),€8.00m,2000,8000.0,77,70,73,63
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,20,Pedro Milans,Right-Back,24/03/2002 (24),€1.50m,2002,1500.0,65,57,58,56
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,-,Léo Mana,Right-Back,06/04/2004 (22),€500k,2004,500.0,57,57,54,40
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,14,Raniele,Defensive Midfield,31/12/1996 (29),€4.00m,1996,4000.0,72,62,63,79
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,29,Allan,Defensive Midfield,03/03/1997 (29),€2.50m,1997,2500.0,69,52,70,65
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,35,Charles,Defensive Midfield,19/06/1996 (30),€900k,1996,900.0,62,46,57,64
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,7,Breno Bidon,Central Midfield,20/02/2005 (21),€22.00m,2005,22000.0,83,75,87,59
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,49,André,Central Midfield,20/06/2006 (20),€16.00m,2006,16000.0,80,66,79,78
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,23,Matheus Pereira,Central Midfield,25/02/1998 (28),€2.50m,1998,2500.0,69,66,67,69
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,80,Alex Santana,Central Midfield,13/05/1995 (31),€1.00m,1995,1000.0,63,50,60,54
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,19,André Carrillo,Central Midfield,14/06/1991 (35),€800k,1991,800.0,62,46,75,48
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,54,Bahia,Central Midfield,02/01/2006 (20),-,2006,63.0,44,44,46,40
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,8,Rodrigo Garro,Attacking Midfield,04/01/1998 (28),€12.00m,1998,12000.0,80,70,68,75
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,77,Jesse Lingard,Attacking Midfield,15/12/1992 (33),€2.00m,1992,2000.0,68,57,61,51
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,52,Zakaria Labyad,Attacking Midfield,09/03/1993 (33),€400k,1993,400.0,57,46,69,44
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,31,Kayke,Left Winger,28/04/2004 (22),€1.50m,2004,1500.0,65,76,68,50
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,11,Vitinho,Left Winger,09/10/1993 (32),€800k,1993,800.0,62,61,54,44
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,37,Kaio César,Right Winger,15/02/2004 (22),€4.00m,2004,4000.0,71,77,70,59
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,61,Dieguinho,Right Winger,16/09/2007 (19),€4.00m,2007,4000.0,70,65,72,62
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,9,Yuri Alberto,Centre-Forward,18/03/2001 (25),€23.00m,2001,23000.0,84,63,82,86
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,10,Memphis Depay,Centre-Forward,13/02/1994 (32),€7.00m,1994,7000.0,77,67,75,76
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,56,Gui Negão,Centre-Forward,06/02/2007 (19),€7.00m,2007,7000.0,74,61,72,77
+Brazil,Campeonato Brasileiro Série A,Sport Club Corinthians Paulista,18,Pedro Raul,Centre-Forward,05/11/1996 (29),€2.50m,1996,2500.0,69,61,61,72

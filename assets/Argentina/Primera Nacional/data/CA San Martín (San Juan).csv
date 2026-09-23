@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Sebastián Díaz Robles,Goalkeeper,01/11/2003 (22),€125k,2003,125.0,49,35,31,47
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Maximiliano Velazco,Goalkeeper,08/03/1995 (31),€100k,1995,100.0,49,42,37,49
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Federico Bonansea,Goalkeeper,13/03/1998 (28),€25k,1998,25.0,40,18,34,49
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Lautaro Garzón,Goalkeeper,30/07/2003 (23),€25k,2003,25.0,40,38,28,38
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Nicolás Paz,Centre-Back,16/10/2002 (23),€400k,2002,400.0,57,45,47,64
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Mauro Osores,Centre-Back,20/02/1997 (29),€200k,1997,200.0,53,34,34,58
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Manuel Cocca,Centre-Back,08/11/2002 (23),€175k,2002,175.0,51,34,45,55
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Julián Marchio,Centre-Back,14/10/2000 (25),€100k,2000,100.0,48,35,39,43
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Emanuel Aguilera,Centre-Back,11/06/1989 (37),€50k,1989,50.0,45,34,33,40
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Hernán Zuliani,Left-Back,01/12/2002 (23),€400k,2002,400.0,57,42,59,49
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Gonzalo Lucero,Left-Back,29/11/2003 (22),-,2003,87.0,47,41,47,49
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Federico Murillo,Right-Back,04/01/1997 (29),€275k,1997,275.0,55,55,54,44
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Facundo Nadalín,Right-Back,19/08/1997 (29),€200k,1997,200.0,53,44,42,45
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Nicolás Pelaitay,Defensive Midfield,27/12/1992 (33),€125k,1992,125.0,50,37,46,59
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Diego Mercado,Defensive Midfield,03/01/1997 (29),€125k,1997,125.0,50,35,49,45
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Sebastián Jaurena,Central Midfield,22/07/1999 (27),€250k,1999,250.0,54,54,58,46
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Guillermo Acosta,Central Midfield,01/07/1988 (38),€25k,1988,25.0,41,34,41,34
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Leonardo Monje,Right Midfield,26/03/2002 (24),€75k,2002,75.0,46,48,55,35
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Dante Álvarez,Left Midfield,25/03/1996 (30),€50k,1996,50.0,44,43,43,33
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Sebastián González,Attacking Midfield,04/03/1992 (34),€100k,1992,100.0,49,42,43,47
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Gabriel Hachen,Attacking Midfield,16/10/1990 (35),€100k,1990,100.0,49,51,51,42
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Nicolás Iachetti,Attacking Midfield,21/04/2000 (26),€25k,2000,25.0,40,36,36,29
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Ramiro Rúmbolo,Attacking Midfield,12/11/2003 (22),€25k,2003,25.0,40,38,35,29
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Lucas Acosta,Attacking Midfield,19/04/2005 (21),€25k,2005,25.0,39,38,42,33
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Luciano Ferreyra,Left Winger,19/02/2002 (24),€400k,2002,400.0,57,61,56,48
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Carlo Lattanzio,Left Winger,25/07/1997 (29),€150k,1997,150.0,51,51,53,31
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Bruno Juncos,Left Winger,21/01/2002 (24),€75k,2002,75.0,46,43,47,39
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Nazareno Fúnez,Centre-Forward,06/02/2001 (25),€250k,2001,250.0,54,39,43,58
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Franco Coronel,Centre-Forward,08/07/1993 (33),€125k,1993,125.0,50,40,43,44
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Genaro Rossi,Centre-Forward,07/02/2002 (24),€75k,2002,75.0,46,42,44,45
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Luciano Riveros,Centre-Forward,06/05/2004 (22),-,2004,96.0,47,32,35,37
+Argentina,Primera Nacional,CA San Martín (San Juan),-,Lautaro Agüero,Striker,14/07/2003 (23),-,2003,103.0,48,44,47,46

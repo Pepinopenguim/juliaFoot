@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Croatia,SuperSport HNL,HNK Gorica,71,Davor Matijas,Goalkeeper,23/08/1999 (27),€400k,1999,400.0,57,38,43,63
+Croatia,SuperSport HNL,HNK Gorica,1,Renato Josipovic,Goalkeeper,12/06/2001 (25),€300k,2001,300.0,55,42,44,49
+Croatia,SuperSport HNL,HNK Gorica,30,Darijan Zarkov,Goalkeeper,21/07/1992 (34),€50k,1992,50.0,45,41,35,49
+Croatia,SuperSport HNL,HNK Gorica,12,Tin Dosen,Goalkeeper,18/04/2006 (20),-,2006,104.0,47,38,43,37
+Croatia,SuperSport HNL,HNK Gorica,45,Stefan Peric,Centre-Back,13/02/1997 (29),€350k,1997,350.0,56,39,46,50
+Croatia,SuperSport HNL,HNK Gorica,15,Dusan Stevanovic,Centre-Back,22/06/1996 (30),€275k,1996,275.0,55,47,38,60
+Croatia,SuperSport HNL,HNK Gorica,21,Hadji Issa Moustapha,Centre-Back,04/12/2003 (22),€200k,2003,200.0,52,34,38,50
+Croatia,SuperSport HNL,HNK Gorica,32,Jakov Filipovic,Centre-Back,17/10/1992 (33),€200k,1992,200.0,53,49,42,53
+Croatia,SuperSport HNL,HNK Gorica,5,Gonçalo Costa,Left-Back,18/02/2000 (26),€600k,2000,600.0,59,56,50,48
+Croatia,SuperSport HNL,HNK Gorica,34,Ivan Cvijanovic,Left-Back,09/10/2003 (22),€200k,2003,200.0,52,48,43,37
+Croatia,SuperSport HNL,HNK Gorica,2,Filip Braut,Right-Back,05/06/2002 (24),€200k,2002,200.0,52,47,46,46
+Croatia,SuperSport HNL,HNK Gorica,-,David Sim,Right-Back,13/05/2004 (22),€10k,2004,10.0,34,28,31,22
+Croatia,SuperSport HNL,HNK Gorica,6,Tom Lacoux,Defensive Midfield,25/01/2002 (24),€600k,2002,600.0,59,41,58,60
+Croatia,SuperSport HNL,HNK Gorica,14,Stjepan Kucis,Defensive Midfield,29/12/2006 (19),€150k,2006,150.0,49,44,40,42
+Croatia,SuperSport HNL,HNK Gorica,66,Juraj Frigan,Defensive Midfield,16/05/2009 (17),-,2009,100.0,46,35,47,49
+Croatia,SuperSport HNL,HNK Gorica,67,Tomislav Prgomet,Defensive Midfield,05/01/2007 (19),-,2007,109.0,47,39,44,52
+Croatia,SuperSport HNL,HNK Gorica,7,Ognjen Bakic,Central Midfield,06/01/2003 (23),€400k,2003,400.0,56,47,61,47
+Croatia,SuperSport HNL,HNK Gorica,24,Domagoj Pavicic,Central Midfield,09/03/1994 (32),€200k,1994,200.0,53,43,54,48
+Croatia,SuperSport HNL,HNK Gorica,33,Lovro Dukic,Central Midfield,28/02/2006 (20),-,2006,88.0,46,39,38,50
+Croatia,SuperSport HNL,HNK Gorica,4,Kevin Custovic,Right Midfield,03/02/2000 (26),€300k,2000,300.0,55,57,56,44
+Croatia,SuperSport HNL,HNK Gorica,36,Ante Kavelj,Attacking Midfield,26/08/2005 (21),€1.00m,2005,1000.0,62,52,68,48
+Croatia,SuperSport HNL,HNK Gorica,8,Jakov Pranjic,Attacking Midfield,13/01/2001 (25),€400k,2001,400.0,57,53,54,46
+Croatia,SuperSport HNL,HNK Gorica,-,Luka Brlek,Attacking Midfield,21/04/2004 (22),-,2004,75.0,46,44,40,36
+Croatia,SuperSport HNL,HNK Gorica,20,Luka Vrzic,Right Winger,05/01/2007 (19),€500k,2007,500.0,56,61,60,39
+Croatia,SuperSport HNL,HNK Gorica,25,Bruno Bogojevic,Right Winger,29/06/1998 (28),€500k,1998,500.0,58,55,54,47
+Croatia,SuperSport HNL,HNK Gorica,26,Keenan Carole,Right Winger,04/08/2004 (22),€125k,2004,125.0,49,54,48,44
+Croatia,SuperSport HNL,HNK Gorica,18,Bartol Kardum,Centre-Forward,18/07/2006 (20),€700k,2006,700.0,59,40,51,57
+Croatia,SuperSport HNL,HNK Gorica,10,Fran Brodic,Centre-Forward,08/01/1997 (29),€600k,1997,600.0,60,50,47,52
+Croatia,SuperSport HNL,HNK Gorica,9,Patrik Mijic,Centre-Forward,04/11/1998 (27),€450k,1998,450.0,58,57,53,62
+Croatia,SuperSport HNL,HNK Gorica,11,Wisdom Aondowase Sule,Centre-Forward,21/12/2003 (22),€250k,2003,250.0,53,37,47,54
+Croatia,SuperSport HNL,HNK Gorica,99,Medin Gashi,Centre-Forward,01/02/2006 (20),€250k,2006,250.0,52,50,52,61
+Croatia,SuperSport HNL,HNK Gorica,50,Ante Erceg,Centre-Forward,12/12/1989 (36),€50k,1989,50.0,45,31,31,33

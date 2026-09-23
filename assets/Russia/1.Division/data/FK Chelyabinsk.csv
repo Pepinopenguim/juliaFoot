@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,1.Division,FK Chelyabinsk,1,Ivan Lomaev,Goalkeeper,21/01/1999 (27),€500k,1999,500.0,58,52,45,45
+Russia,1.Division,FK Chelyabinsk,93,Ilya Tuseev,Goalkeeper,19/07/2002 (24),€500k,2002,500.0,58,43,48,59
+Russia,1.Division,FK Chelyabinsk,31,Mark Pereverzev,Goalkeeper,07/05/2006 (20),€200k,2006,200.0,51,43,39,37
+Russia,1.Division,FK Chelyabinsk,15,Khetag Kochiev,Centre-Back,18/12/1999 (26),€600k,1999,600.0,59,41,45,65
+Russia,1.Division,FK Chelyabinsk,50,Vitaliy Lystsov,Centre-Back,11/07/1995 (31),€300k,1995,300.0,55,45,42,47
+Russia,1.Division,FK Chelyabinsk,5,Bulat Gatin,Centre-Back,08/01/2004 (22),€250k,2004,250.0,53,48,40,57
+Russia,1.Division,FK Chelyabinsk,23,Bogdan Rogochiy,Centre-Back,11/07/2003 (23),€150k,2003,150.0,50,38,45,47
+Russia,1.Division,FK Chelyabinsk,27,Ilya Gribakin,Centre-Back,01/02/2004 (22),€150k,2004,150.0,50,39,35,43
+Russia,1.Division,FK Chelyabinsk,24,Nikolay Pridava,Centre-Back,04/05/2006 (20),€100k,2006,100.0,47,39,33,45
+Russia,1.Division,FK Chelyabinsk,44,Igor Rusyaev,Left-Back,19/01/2007 (19),€25k,2007,25.0,38,30,31,24
+Russia,1.Division,FK Chelyabinsk,21,Aleksey Berdnikov,Right-Back,30/03/1996 (30),€350k,1996,350.0,56,45,48,51
+Russia,1.Division,FK Chelyabinsk,72,Aleksandr Bem,Right-Back,19/04/2001 (25),€200k,2001,200.0,52,59,51,59
+Russia,1.Division,FK Chelyabinsk,6,Sergey Makarov,Defensive Midfield,03/10/1996 (29),€700k,1996,700.0,61,42,53,63
+Russia,1.Division,FK Chelyabinsk,55,Georgiy Borisov,Defensive Midfield,15/10/2007 (18),-,2007,86.0,45,25,36,43
+Russia,1.Division,FK Chelyabinsk,77,Denis Samoilov,Central Midfield,15/05/1999 (27),€450k,1999,450.0,58,53,58,50
+Russia,1.Division,FK Chelyabinsk,11,Gleb Miroshnichenko,Attacking Midfield,04/03/2004 (22),€300k,2004,300.0,54,47,56,46
+Russia,1.Division,FK Chelyabinsk,18,Konstantin Kertanov,Attacking Midfield,22/07/1995 (31),€275k,1995,275.0,55,50,47,43
+Russia,1.Division,FK Chelyabinsk,17,Baba N'Diaye,Attacking Midfield,13/10/2006 (19),€250k,2006,250.0,52,46,52,50
+Russia,1.Division,FK Chelyabinsk,10,Ramazan Gadzhimuradov,Right Winger,09/01/1998 (28),€900k,1998,900.0,62,70,60,57
+Russia,1.Division,FK Chelyabinsk,7,Ilya Safronov,Right Winger,26/08/1998 (28),€700k,1998,700.0,61,58,62,53
+Russia,1.Division,FK Chelyabinsk,70,Garrik Levin,Right Winger,31/01/2003 (23),€500k,2003,500.0,58,55,56,47
+Russia,1.Division,FK Chelyabinsk,29,Matvey Urvantsev,Centre-Forward,29/11/2004 (21),€500k,2004,500.0,57,41,56,55
+Russia,1.Division,FK Chelyabinsk,33,Denis Pokotylo,Centre-Forward,14/03/2006 (20),€400k,2006,400.0,55,55,56,53
+Russia,1.Division,FK Chelyabinsk,99,Dmitriy Kamenshchikov,Centre-Forward,27/08/1998 (28),€400k,1998,400.0,57,48,49,57
+Russia,1.Division,FK Chelyabinsk,74,Luis Kacorri,Centre-Forward,24/02/1998 (28),€350k,1998,350.0,56,52,46,48

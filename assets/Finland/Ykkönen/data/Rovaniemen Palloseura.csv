@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Ykkönen,Rovaniemen Palloseura,12,Mikko Rantala,Goalkeeper,21/01/1994 (32),-,1994,69,46,37,38,49
+Finland,Ykkönen,Rovaniemen Palloseura,1,Tino Korhonen,Goalkeeper,01/07/2002 (24),-,2002,124,49,27,42,49
+Finland,Ykkönen,Rovaniemen Palloseura,30,Dylan Berry,Goalkeeper,14/05/2003 (23),-,2003,129,49,29,51,47
+Finland,Ykkönen,Rovaniemen Palloseura,29,Miika Korhonen,Defender,(-),-,False,46,45,38,33,40
+Finland,Ykkönen,Rovaniemen Palloseura,2,Aamos Oinas,Centre-Back,11/07/2009 (17),-,2009,68,43,32,26,42
+Finland,Ykkönen,Rovaniemen Palloseura,4,Jonne Koistinen,Centre-Back,14/11/2000 (25),-,2000,67,46,41,31,39
+Finland,Ykkönen,Rovaniemen Palloseura,25,Arttu Leppänen,Centre-Back,27/01/2006 (20),-,2006,120,48,31,32,45
+Finland,Ykkönen,Rovaniemen Palloseura,28,Veeti Katermaa,Centre-Back,08/05/2006 (20),-,2006,110,47,37,47,46
+Finland,Ykkönen,Rovaniemen Palloseura,34,Boy Nijgh,Centre-Back,14/04/2003 (23),-,2003,93,47,32,42,42
+Finland,Ykkönen,Rovaniemen Palloseura,13,Topias Listo,Left-Back,16/12/2002 (23),-,2002,123,49,44,41,37
+Finland,Ykkönen,Rovaniemen Palloseura,16,Joel Niska,Left-Back,17/08/2006 (20),-,2006,129,48,35,35,38
+Finland,Ykkönen,Rovaniemen Palloseura,18,Llyod Ojo,Right-Back,20/01/2009 (17),-,2009,82,44,38,32,40
+Finland,Ykkönen,Rovaniemen Palloseura,23,Finn Heiserholt,Defensive Midfield,25/06/1996 (30),-,1996,125,50,38,50,47
+Finland,Ykkönen,Rovaniemen Palloseura,14,Rodane Cato,Central Midfield,25/11/2003 (22),-,2003,56,44,40,43,39
+Finland,Ykkönen,Rovaniemen Palloseura,27,Oliver Wimmer,Central Midfield,28/04/2008 (18),-,2008,54,42,43,46,47
+Finland,Ykkönen,Rovaniemen Palloseura,35,Veeti Mäntymäki,Central Midfield,23/10/2007 (18),-,2007,102,46,41,51,44
+Finland,Ykkönen,Rovaniemen Palloseura,10,Adam Mekki,Left Winger,31/03/2002 (24),-,2002,82,47,55,45,35
+Finland,Ykkönen,Rovaniemen Palloseura,7,Valtteri Vatanen,Left Winger,27/01/2006 (20),-,2006,54,43,48,44,37
+Finland,Ykkönen,Rovaniemen Palloseura,8,Kimi Isometsä,Left Winger,10/05/2004 (22),-,2004,102,48,52,40,37
+Finland,Ykkönen,Rovaniemen Palloseura,77,Shameiks McLeod,Left Winger,01/03/2003 (23),-,2003,125,49,59,40,38
+Finland,Ykkönen,Rovaniemen Palloseura,22,Aapo Savolainen,Right Winger,27/03/2004 (22),-,2004,105,48,45,52,44
+Finland,Ykkönen,Rovaniemen Palloseura,9,Onni Suutari,Centre-Forward,29/04/2003 (23),-,2003,122,49,35,48,47
+Finland,Ykkönen,Rovaniemen Palloseura,20,Simo Roiha,Centre-Forward,27/12/1990 (35),-,1990,49,45,41,42,46
+Finland,Ykkönen,Rovaniemen Palloseura,11,Tomas Varhi,Centre-Forward,31/07/2001 (25),-,2001,121,49,33,46,40

@@ -1,0 +1,38 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Lithuania,I Lyga,FC Hegelmann B,31,Rokas Bagdonavičius,Goalkeeper,20/01/2004 (22),€350k,2004,350.0,55,50,52,47
+Lithuania,I Lyga,FC Hegelmann B,80,Lukas Kolendo,Goalkeeper,08/08/2007 (19),€25k,2007,25.0,38,33,32,47
+Lithuania,I Lyga,FC Hegelmann B,37,Rokas Morkunas,Goalkeeper,27/09/2006 (19),-,2006,68.0,44,18,37,43
+Lithuania,I Lyga,FC Hegelmann B,99,Gabrielius Naskauskas,Goalkeeper,03/10/2008 (17),-,2008,81.0,44,27,38,41
+Lithuania,I Lyga,FC Hegelmann B,3,Pijus Kalvaitis,Defender,13/04/2007 (19),-,2007,65.0,44,38,40,41
+Lithuania,I Lyga,FC Hegelmann B,23,Matas Dagys,Defender,24/03/2008 (18),-,2008,114.0,46,33,31,56
+Lithuania,I Lyga,FC Hegelmann B,28,Ignas Kulokas,Defender,14/10/2008 (17),-,2008,80.0,44,44,42,39
+Lithuania,I Lyga,FC Hegelmann B,29,Danielius Sapitavičius,Defender,29/05/2006 (20),-,2006,51.0,43,38,44,39
+Lithuania,I Lyga,FC Hegelmann B,34,Arminas Slivinskas,Defender,28/09/2006 (19),-,2006,76.0,45,33,30,46
+Lithuania,I Lyga,FC Hegelmann B,25,Deimantas Kontenis,Centre-Back,04/01/2001 (25),-,2001,55.0,44,36,29,41
+Lithuania,I Lyga,FC Hegelmann B,35,Titas Giedraitis,Centre-Back,01/09/2004 (22),-,2004,131.0,49,42,47,41
+Lithuania,I Lyga,FC Hegelmann B,55,Nojus Stelmokas,Centre-Back,14/03/2008 (18),-,2008,104.0,46,38,42,44
+Lithuania,I Lyga,FC Hegelmann B,87,Tadas Popiera,Centre-Back,04/08/2003 (23),-,2003,60.0,45,39,30,41
+Lithuania,I Lyga,FC Hegelmann B,12,Raphael Chukwurah,Left-Back,17/05/1992 (34),-,1992,79.0,47,49,46,45
+Lithuania,I Lyga,FC Hegelmann B,2,Arminas Čekuolis,Right-Back,20/07/2006 (20),-,2006,52.0,43,36,43,37
+Lithuania,I Lyga,FC Hegelmann B,60,Mantas Sendžikas,Right-Back,18/04/2006 (20),-,2006,127.0,48,39,42,36
+Lithuania,I Lyga,FC Hegelmann B,66,Justas Žukovskis,Right-Back,06/11/2006 (19),-,2006,120.0,48,56,45,42
+Lithuania,I Lyga,FC Hegelmann B,-,Nedas Taletavičius,Midfielder,19/10/2006 (19),-,2006,53.0,43,33,41,23
+Lithuania,I Lyga,FC Hegelmann B,13,Naglis Vėlavičius,Midfielder,19/08/2007 (19),-,2007,73.0,44,45,38,42
+Lithuania,I Lyga,FC Hegelmann B,14,Aronas Vaičiurgis,Midfielder,20/02/2007 (19),-,2007,120.0,47,39,38,44
+Lithuania,I Lyga,FC Hegelmann B,15,Matas Dalinkevičius,Midfielder,13/03/2007 (19),-,2007,124.0,47,41,42,47
+Lithuania,I Lyga,FC Hegelmann B,22,Adrijus Ašmonas,Midfielder,23/05/2008 (18),-,2008,85.0,45,32,35,39
+Lithuania,I Lyga,FC Hegelmann B,32,Kyle Aidan Mendes,Midfielder,01/01/2007 (19),-,2007,90.0,45,41,45,49
+Lithuania,I Lyga,FC Hegelmann B,36,Redas Matekonis,Midfielder,05/05/2007 (19),-,2007,90.0,45,39,36,41
+Lithuania,I Lyga,FC Hegelmann B,41,Zeze Keita,Midfielder,01/01/2005 (21),-,2005,75.0,45,43,39,39
+Lithuania,I Lyga,FC Hegelmann B,42,Rokas Sinkevičius,Defensive Midfield,13/07/2006 (20),-,2006,125.0,48,45,47,50
+Lithuania,I Lyga,FC Hegelmann B,47,Arnas Kemežys,Midfielder,06/04/2008 (18),-,2008,78.0,44,33,47,40
+Lithuania,I Lyga,FC Hegelmann B,80,Domas Mažeika,Midfielder,31/10/2008 (17),-,2008,58.0,42,36,44,40
+Lithuania,I Lyga,FC Hegelmann B,88,Karolis Januša,Midfielder,24/05/2006 (20),-,2006,101.0,47,39,43,42
+Lithuania,I Lyga,FC Hegelmann B,92,Arnas Rudzionis,Midfielder,10/12/2008 (17),-,2008,65.0,43,35,44,32
+Lithuania,I Lyga,FC Hegelmann B,19,Dominykas Pašilys,Central Midfield,19/09/2004 (22),€25k,2004,25.0,39,39,43,31
+Lithuania,I Lyga,FC Hegelmann B,17,Mark Shpyra,Central Midfield,06/06/2007 (19),-,2007,115.0,47,28,43,38
+Lithuania,I Lyga,FC Hegelmann B,33,Nandas Šrederis,Central Midfield,20/07/2006 (20),-,2006,107.0,47,42,57,37
+Lithuania,I Lyga,FC Hegelmann B,71,Elingas Jonavičius,Right Midfield,10/02/2006 (20),-,2006,51.0,43,44,44,37
+Lithuania,I Lyga,FC Hegelmann B,20,Lukas Jonaitis,Centre-Forward,30/10/2006 (19),€25k,2006,25.0,39,34,29,41
+Lithuania,I Lyga,FC Hegelmann B,24,Domas Sinkevičius,Striker,17/03/2008 (18),-,2008,113.0,46,40,47,38
+Lithuania,I Lyga,FC Hegelmann B,38,Klaidas Juškevičius,Striker,31/07/2007 (19),-,2007,121.0,47,37,42,35

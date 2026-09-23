@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Canada,Canadian Premier League,Vancouver FC,1,Callum Irving,Goalkeeper,16/03/1993 (33),€100k,1993,100.0,49,35,37,48
+Canada,Canadian Premier League,Vancouver FC,-,Jakob Frank,Goalkeeper,28/10/2006 (19),-,2006,82.0,45,31,31,40
+Canada,Canadian Premier League,Vancouver FC,33,Henrik Regitnig,Goalkeeper,20/06/1997 (29),-,1997,118.0,49,30,41,49
+Canada,Canadian Premier League,Vancouver FC,4,Isak Ssewankambo,Centre-Back,27/02/1996 (30),€200k,1996,200.0,53,35,39,68
+Canada,Canadian Premier League,Vancouver FC,5,Matteo Campagna,Centre-Back,27/06/2004 (22),€175k,2004,175.0,51,44,39,48
+Canada,Canadian Premier League,Vancouver FC,30,Tom Field,Centre-Back,14/03/1997 (29),€175k,1997,175.0,52,43,45,54
+Canada,Canadian Premier League,Vancouver FC,2,Paris Gee,Right-Back,05/07/1994 (32),€150k,1994,150.0,51,61,41,44
+Canada,Canadian Premier League,Vancouver FC,7,Elage Bah,Right-Back,30/07/2004 (22),€150k,2004,150.0,50,54,44,41
+Canada,Canadian Premier League,Vancouver FC,3,Morey Doner,Right-Back,25/03/1994 (32),€125k,1994,125.0,50,54,40,37
+Canada,Canadian Premier League,Vancouver FC,21,Marcello Polisi,Defensive Midfield,24/01/1997 (29),€125k,1997,125.0,50,37,42,44
+Canada,Canadian Premier League,Vancouver FC,6,Damiano Pecile,Defensive Midfield,11/04/2002 (24),€100k,2002,100.0,48,39,48,42
+Canada,Canadian Premier League,Vancouver FC,15,Abdoulaye Ouattara,Defensive Midfield,25/08/2005 (21),€75k,2005,75.0,45,39,46,45
+Canada,Canadian Premier League,Vancouver FC,18,Thomas Powell,Midfielder,11/05/2001 (25),-,2001,108.0,48,36,46,40
+Canada,Canadian Premier League,Vancouver FC,28,Nico Nadeau,Midfielder,09/09/2007 (19),-,2007,72.0,44,36,38,36
+Canada,Canadian Premier League,Vancouver FC,-,Emrick Fotsing,Central Midfield,27/09/2007 (18),€200k,2007,200.0,50,51,54,43
+Canada,Canadian Premier League,Vancouver FC,8,Luis Toomey,Central Midfield,01/07/2001 (25),€200k,2001,200.0,52,37,51,45
+Canada,Canadian Premier League,Vancouver FC,-,Benjamin Lee,Central Midfield,05/08/2006 (20),-,2006,80.0,45,41,45,29
+Canada,Canadian Premier League,Vancouver FC,20,Nicolás Mezquida,Attacking Midfield,21/01/1992 (34),€75k,1992,75.0,47,39,42,39
+Canada,Canadian Premier League,Vancouver FC,10,Mohamed Amissi,Left Winger,03/08/2000 (26),€125k,2000,125.0,49,43,57,34
+Canada,Canadian Premier League,Vancouver FC,14,Terran Campbell,Centre-Forward,10/10/1998 (27),€150k,1998,150.0,51,45,38,48
+Canada,Canadian Premier League,Vancouver FC,9,Lys Mousset,Centre-Forward,08/02/1996 (30),€125k,1996,125.0,50,40,39,59
+Canada,Canadian Premier League,Vancouver FC,11,Aboubacar Traore,Centre-Forward,04/04/2003 (23),€100k,2003,100.0,48,47,40,45
+Canada,Canadian Premier League,Vancouver FC,23,Kian Proctor,Striker,24/08/2005 (21),€75k,2005,75.0,45,38,43,43
+Canada,Canadian Premier League,Vancouver FC,19,Marsel Bibishkov,Centre-Forward,11/04/2007 (19),€50k,2007,50.0,42,41,37,45
+Canada,Canadian Premier League,Vancouver FC,29,Vitor Lucas,Striker,05/04/2006 (20),-,2006,128.0,48,38,48,39

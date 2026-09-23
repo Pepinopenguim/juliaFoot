@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Darío Sand,Goalkeeper,04/02/1988 (38),€100k,1988,100.0,49,35,40,58
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Nahuel Manganelli,Goalkeeper,19/02/2001 (25),€25k,2001,25.0,40,32,33,33
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Juan Jaime,Goalkeeper,02/01/1998 (28),-,1998,60.0,45,38,34,42
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Guillermo Rodríguez,Centre-Back,04/07/2002 (24),€275k,2002,275.0,54,32,38,62
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Nicolás Ferreyra,Centre-Back,30/03/1993 (33),€175k,1993,175.0,52,39,36,58
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Ezequiel Parnisari,Centre-Back,01/06/1990 (36),€75k,1990,75.0,47,33,37,61
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Rodrigo Ayala,Left-Back,11/08/1994 (32),€200k,1994,200.0,53,46,50,38
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Nahuel Gallardo,Left-Back,09/05/1998 (28),€175k,1998,175.0,52,61,46,42
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Aníbal Paz,Left-Back,08/10/2002 (23),€10k,2002,10.0,35,29,25,34
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Víctor Salazar,Right-Back,26/05/1993 (33),€150k,1993,150.0,51,49,47,37
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Matías García,Defensive Midfield,11/11/1995 (30),€300k,1995,300.0,55,50,61,67
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Santiago Briñone,Defensive Midfield,28/12/1996 (29),€250k,1996,250.0,54,44,50,53
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Laureano Rodríguez,Defensive Midfield,23/11/2002 (23),€100k,2002,100.0,48,33,46,43
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Milton Ríos,Defensive Midfield,15/04/2004 (22),-,2004,122.0,49,40,50,53
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Agustín Graneros,Midfielder,31/05/2001 (25),-,2001,127.0,49,45,37,39
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Kevin López,Central Midfield,28/12/2001 (24),€325k,2001,325.0,55,43,52,42
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Nicolás Castro,Central Midfield,11/05/1990 (36),€75k,1990,75.0,47,41,50,42
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Jorge Juárez,Right Midfield,06/03/1996 (30),€125k,1996,125.0,50,46,54,42
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Gabriel Carabajal,Attacking Midfield,09/12/1990 (35),€200k,1990,200.0,53,52,41,47
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Alan Cisnero,Attacking Midfield,31/03/2004 (22),€150k,2004,150.0,50,35,48,48
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Matías García,Left Winger,22/10/1991 (34),€50k,1991,50.0,45,40,43,23
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Gonzalo Rodríguez,Right Winger,18/09/1990 (36),€10k,1990,10.0,36,45,35,29
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Lautaro Ovando,Centre-Forward,10/02/2003 (23),€200k,2003,200.0,52,48,55,50
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Álvaro Veliez,Centre-Forward,06/05/1995 (31),€175k,1995,175.0,52,49,49,45
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Bruno Cabrera,Centre-Forward,21/05/2003 (23),€175k,2003,175.0,51,45,61,56
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Diego Diellos,Centre-Forward,24/09/1993 (32),€150k,1993,150.0,51,37,43,54
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Mauro Verón,Centre-Forward,29/01/1999 (27),€100k,1999,100.0,48,45,46,50
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Nicolás Moreno,Centre-Forward,08/03/2001 (25),€25k,2001,25.0,40,31,40,37
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Luca Arfaras,Centre-Forward,09/02/2006 (20),€25k,2006,25.0,39,23,40,39
+Argentina,Primera Nacional,Club Atlético San Martín (Tucumán),-,Tadeo Polli,Striker,01/04/2005 (21),-,2005,91.0,46,40,41,48

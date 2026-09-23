@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,Norrby IF,1,Sebastian Banozic,Goalkeeper,17/07/2003 (23),€250k,2003,250.0,53,35,49,49
+Sweden,Superettan,Norrby IF,12,Tim Svensson Lillvik,Goalkeeper,29/09/2000 (25),-,2000,132.0,50,40,44,61
+Sweden,Superettan,Norrby IF,21,Wilhelm Ekdahl,Defender,08/05/2005 (21),-,2005,103.0,47,36,32,60
+Sweden,Superettan,Norrby IF,26,Johan Brådenmark,Defender,20/04/2006 (20),-,2006,105.0,47,47,35,51
+Sweden,Superettan,Norrby IF,3,Johannes Engvall,Centre-Back,18/08/2005 (21),€300k,2005,300.0,54,48,35,44
+Sweden,Superettan,Norrby IF,5,Vidar Svendsén,Centre-Back,22/12/2003 (22),€200k,2003,200.0,52,36,42,56
+Sweden,Superettan,Norrby IF,17,Ture Spendler,Left-Back,01/10/2003 (22),€300k,2003,300.0,55,51,51,55
+Sweden,Superettan,Norrby IF,18,Charlie Axede,Left-Back,09/09/2005 (21),€150k,2005,150.0,49,43,49,50
+Sweden,Superettan,Norrby IF,4,Aldin Nedzibovic,Right-Back,19/06/2004 (22),€125k,2004,125.0,49,50,49,38
+Sweden,Superettan,Norrby IF,14,Olle Backlund,Right-Back,30/12/2004 (21),€100k,2004,100.0,47,40,47,35
+Sweden,Superettan,Norrby IF,2,David Bendrik,Right-Back,27/01/2003 (23),€25k,2003,25.0,40,42,32,33
+Sweden,Superettan,Norrby IF,16,Filip Gustafsson,Defensive Midfield,09/03/2002 (24),€150k,2002,150.0,50,38,45,47
+Sweden,Superettan,Norrby IF,15,Leon Isa,Midfielder,01/02/2005 (21),-,2005,99.0,47,39,38,47
+Sweden,Superettan,Norrby IF,27,Adam Sjöberg,Midfielder,11/04/2006 (20),-,2006,78.0,45,33,44,35
+Sweden,Superettan,Norrby IF,6,Joel Hjalmar,Central Midfield,28/06/2005 (21),€300k,2005,300.0,54,45,46,52
+Sweden,Superettan,Norrby IF,25,Malte Ljungkull,Central Midfield,04/06/2007 (19),€75k,2007,75.0,44,49,49,38
+Sweden,Superettan,Norrby IF,8,Malte Wester,Central Midfield,17/09/2005 (21),-,2005,116.0,48,43,49,45
+Sweden,Superettan,Norrby IF,11,Kevin Liimatainen,Attacking Midfield,25/02/2001 (25),€225k,2001,225.0,53,48,48,46
+Sweden,Superettan,Norrby IF,10,Jamie Bichis,Left Winger,14/03/2004 (22),€250k,2004,250.0,53,50,58,42
+Sweden,Superettan,Norrby IF,19,Musse Bäck Engström,Left Winger,18/06/2007 (19),€25k,2007,25.0,38,31,39,26
+Sweden,Superettan,Norrby IF,15,Éloi VP,Left Winger,22/11/2006 (19),-,2006,51.0,43,42,44,29
+Sweden,Superettan,Norrby IF,13,Ibrahim Adewale,Right Winger,20/09/2006 (20),€225k,2006,225.0,52,55,47,41
+Sweden,Superettan,Norrby IF,9,Yusuf Abdulazeez,Centre-Forward,09/03/2002 (24),€300k,2002,300.0,55,47,56,62
+Sweden,Superettan,Norrby IF,7,Julius Johansson,Centre-Forward,10/04/2000 (26),€250k,2000,250.0,54,52,51,59
+Sweden,Superettan,Norrby IF,28,Hugo Tilly,Centre-Forward,20/04/2002 (24),€150k,2002,150.0,50,51,47,44
+Sweden,Superettan,Norrby IF,19,Finlay Neat,Centre-Forward,08/02/2006 (20),€50k,2006,50.0,42,29,38,44

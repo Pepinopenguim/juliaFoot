@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Estonia,Premium Liiga,Paide Linnameeskond,99,Ebrima Jarju,Goalkeeper,16/03/1998 (28),€300k,1998,300.0,55,36,35,46
+Estonia,Premium Liiga,Paide Linnameeskond,12,Marko Meerits,Goalkeeper,26/04/1992 (34),€75k,1992,75.0,47,24,43,41
+Estonia,Premium Liiga,Paide Linnameeskond,56,Mattias Sapp,Goalkeeper,08/01/2001 (25),€25k,2001,25.0,40,36,38,35
+Estonia,Premium Liiga,Paide Linnameeskond,4,Pedro Andrade,Centre-Back,20/04/2005 (21),€250k,2005,250.0,53,41,41,62
+Estonia,Premium Liiga,Paide Linnameeskond,3,Victor Hugo,Centre-Back,27/09/2001 (24),€125k,2001,125.0,49,29,36,54
+Estonia,Premium Liiga,Paide Linnameeskond,27,Nikita Baranov,Centre-Back,19/08/1992 (34),€125k,1992,125.0,50,39,34,51
+Estonia,Premium Liiga,Paide Linnameeskond,5,Gerdo Juhkam,Centre-Back,19/06/1994 (32),€100k,1994,100.0,49,38,31,51
+Estonia,Premium Liiga,Paide Linnameeskond,44,Kristofer Käit,Centre-Back,04/04/2005 (21),€75k,2005,75.0,45,40,38,50
+Estonia,Premium Liiga,Paide Linnameeskond,2,Michael Lilander,Right-Back,20/06/1997 (29),€250k,1997,250.0,54,59,50,40
+Estonia,Premium Liiga,Paide Linnameeskond,7,Edgar Tur,Right-Back,28/12/1996 (29),€225k,1996,225.0,54,48,47,53
+Estonia,Premium Liiga,Paide Linnameeskond,15,Hindrek Ojamaa,Right-Back,12/06/1995 (31),€25k,1995,25.0,40,36,37,41
+Estonia,Premium Liiga,Paide Linnameeskond,28,Oskar Hoim,Defensive Midfield,01/07/2005 (21),€350k,2005,350.0,55,44,46,59
+Estonia,Premium Liiga,Paide Linnameeskond,6,Daniel Cabral,Defensive Midfield,14/05/2002 (24),€175k,2002,175.0,51,47,52,49
+Estonia,Premium Liiga,Paide Linnameeskond,16,Aleksandr Surogin,Defensive Midfield,19/02/2006 (20),€25k,2006,25.0,39,37,37,34
+Estonia,Premium Liiga,Paide Linnameeskond,21,Ramon Smirnov,Central Midfield,25/08/2004 (22),€100k,2004,100.0,47,44,53,38
+Estonia,Premium Liiga,Paide Linnameeskond,24,Romet Nigula,Left Midfield,25/12/2007 (18),€100k,2007,100.0,46,36,39,46
+Estonia,Premium Liiga,Paide Linnameeskond,10,Martin Miller,Attacking Midfield,25/09/1997 (28),€300k,1997,300.0,55,41,55,58
+Estonia,Premium Liiga,Paide Linnameeskond,43,William Gabriel,Attacking Midfield,28/07/2004 (22),€125k,2004,125.0,49,48,50,36
+Estonia,Premium Liiga,Paide Linnameeskond,11,Pa Modou Sohna,Left Winger,08/01/2001 (25),€200k,2001,200.0,52,47,62,43
+Estonia,Premium Liiga,Paide Linnameeskond,8,Henrik Ojamaa,Left Winger,20/05/1991 (35),€100k,1991,100.0,49,44,46,44
+Estonia,Premium Liiga,Paide Linnameeskond,19,Siim Luts,Left Winger,12/03/1989 (37),€50k,1989,50.0,45,41,46,39
+Estonia,Premium Liiga,Paide Linnameeskond,23,Juan Palacios,Left Winger,01/03/2006 (20),-,2006,128.0,48,46,42,36
+Estonia,Premium Liiga,Paide Linnameeskond,37,Kevin Kanne,Left Winger,17/05/2004 (22),-,2004,109.0,48,53,45,43
+Estonia,Premium Liiga,Paide Linnameeskond,77,Daniel Luts,Right Winger,25/01/2004 (22),€200k,2004,200.0,52,52,52,39
+Estonia,Premium Liiga,Paide Linnameeskond,17,Pa Abdou Cham,Right Winger,15/07/2006 (20),€150k,2006,150.0,49,57,46,40
+Estonia,Premium Liiga,Paide Linnameeskond,14,Momodou Jobarteh,Right Winger,02/02/2007 (19),€100k,2007,100.0,46,58,38,34
+Estonia,Premium Liiga,Paide Linnameeskond,20,Kristofer Piht,Centre-Forward,24/04/2001 (25),€150k,2001,150.0,50,33,64,45
+Estonia,Premium Liiga,Paide Linnameeskond,9,Henri Anier,Centre-Forward,17/12/1990 (35),€100k,1990,100.0,49,38,53,48
+Estonia,Premium Liiga,Paide Linnameeskond,29,Dawda Darboe,Centre-Forward,10/02/2004 (22),€10k,2004,10.0,34,29,30,26

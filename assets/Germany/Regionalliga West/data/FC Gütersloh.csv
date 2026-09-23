@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga West,FC Gütersloh,12,Tim Matuschewsky,Goalkeeper,02/08/2001 (25),€50k,2001,50.0,44,33,32,38
+Germany,Regionalliga West,FC Gütersloh,13,Jarno Peters,Goalkeeper,25/06/1993 (33),€50k,1993,50.0,45,35,37,41
+Germany,Regionalliga West,FC Gütersloh,31,Roman Schabbing,Goalkeeper,06/02/2002 (24),€25k,2002,25.0,40,35,36,36
+Germany,Regionalliga West,FC Gütersloh,17,David Winke,Centre-Back,02/02/2000 (26),€125k,2000,125.0,49,36,45,50
+Germany,Regionalliga West,FC Gütersloh,23,Kevin Hingerl,Centre-Back,02/09/1993 (33),€75k,1993,75.0,47,31,35,57
+Germany,Regionalliga West,FC Gütersloh,34,Jannik Borgmann,Centre-Back,12/11/1997 (28),€75k,1997,75.0,47,29,36,53
+Germany,Regionalliga West,FC Gütersloh,5,Niklas Möllers,Centre-Back,29/10/2006 (19),€10k,2006,10.0,34,22,28,41
+Germany,Regionalliga West,FC Gütersloh,44,Jannis Wagner,Centre-Back,29/12/2005 (20),-,2005,98.0,47,37,37,47
+Germany,Regionalliga West,FC Gütersloh,22,Justin Lukas,Left-Back,06/01/2006 (20),€150k,2006,150.0,49,50,45,44
+Germany,Regionalliga West,FC Gütersloh,28,Erik Lanfer,Left-Back,13/03/2004 (22),€125k,2004,125.0,49,46,46,40
+Germany,Regionalliga West,FC Gütersloh,33,Fynn Arkenberg,Right-Back,04/03/1996 (30),€125k,1996,125.0,50,47,40,46
+Germany,Regionalliga West,FC Gütersloh,4,Niklas Barthel,Right-Back,15/02/2005 (21),€50k,2005,50.0,43,44,44,32
+Germany,Regionalliga West,FC Gütersloh,6,Björn Rother,Defensive Midfield,29/07/1996 (30),€150k,1996,150.0,51,35,46,60
+Germany,Regionalliga West,FC Gütersloh,27,Aleksandar Kandic,Defensive Midfield,05/07/2003 (23),€125k,2003,125.0,49,37,39,41
+Germany,Regionalliga West,FC Gütersloh,7,Jan-Lukas Liehr,Central Midfield,11/08/1997 (29),€125k,1997,125.0,50,39,50,37
+Germany,Regionalliga West,FC Gütersloh,19,Kevin Hoffmeier,Central Midfield,15/07/1999 (27),€50k,1999,50.0,44,36,45,38
+Germany,Regionalliga West,FC Gütersloh,15,Len Wilkesmann,Central Midfield,13/02/2004 (22),€25k,2004,25.0,39,18,38,32
+Germany,Regionalliga West,FC Gütersloh,25,Hannes John,Central Midfield,16/03/1998 (28),€25k,1998,25.0,40,30,39,33
+Germany,Regionalliga West,FC Gütersloh,8,Phil Beckhoff,Left Winger,10/04/2000 (26),€175k,2000,175.0,52,54,40,49
+Germany,Regionalliga West,FC Gütersloh,9,Paolo Maiella,Left Winger,18/10/1997 (28),€50k,1997,50.0,44,39,43,36
+Germany,Regionalliga West,FC Gütersloh,10,Julius Langfeld,Right Winger,18/02/1995 (31),€75k,1995,75.0,47,49,40,44
+Germany,Regionalliga West,FC Gütersloh,35,Niklas Frese,Right Winger,07/09/2005 (21),€50k,2005,50.0,43,39,42,36
+Germany,Regionalliga West,FC Gütersloh,18,Patrik Twardzik,Centre-Forward,10/02/1993 (33),€100k,1993,100.0,49,35,43,49

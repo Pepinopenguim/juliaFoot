@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Croatia,SuperSport HNL,HNK Hajduk Split,1,Ivica Ivusic,Goalkeeper,01/02/1995 (31),€1.00m,1995,1000.0,63,44,62,58
+Croatia,SuperSport HNL,HNK Hajduk Split,33,Toni Silic,Goalkeeper,07/05/2004 (22),€1.00m,2004,1000.0,62,39,46,64
+Croatia,SuperSport HNL,HNK Hajduk Split,99,Davyd Fesyuk,Goalkeeper,24/04/2005 (21),€50k,2005,50.0,43,32,26,35
+Croatia,SuperSport HNL,HNK Hajduk Split,44,Dante Stipica,Goalkeeper,30/05/1991 (35),-,1991,119.0,50,28,42,49
+Croatia,SuperSport HNL,HNK Hajduk Split,15,Dario Maresic,Centre-Back,29/09/1999 (26),€1.80m,1999,1800.0,67,49,53,75
+Croatia,SuperSport HNL,HNK Hajduk Split,6,Dennis Hadzikadunic,Centre-Back,09/07/1998 (28),€1.20m,1998,1200.0,64,49,39,67
+Croatia,SuperSport HNL,HNK Hajduk Split,5,Alec Van Hoorenbeeck,Centre-Back,30/12/1998 (27),€700k,1998,700.0,61,47,53,60
+Croatia,SuperSport HNL,HNK Hajduk Split,14,Ron Raci,Centre-Back,18/09/2002 (24),€450k,2002,450.0,57,39,53,53
+Croatia,SuperSport HNL,HNK Hajduk Split,36,Marino Skelin,Centre-Back,18/09/2006 (20),€200k,2006,200.0,51,47,41,52
+Croatia,SuperSport HNL,HNK Hajduk Split,3,Roko Gabric,Centre-Back,21/06/2007 (19),€100k,2007,100.0,46,30,39,46
+Croatia,SuperSport HNL,HNK Hajduk Split,32,Simun Hrgovic,Left-Back,20/03/2004 (22),€3.00m,2004,3000.0,69,65,55,58
+Croatia,SuperSport HNL,HNK Hajduk Split,17,Dario Melnjak,Left-Back,31/10/1992 (33),€500k,1992,500.0,59,52,52,50
+Croatia,SuperSport HNL,HNK Hajduk Split,-,Duje Milisic,Left-Back,20/05/2007 (19),-,2007,125.0,47,47,47,44
+Croatia,SuperSport HNL,HNK Hajduk Split,38,Luka Hodak,Right-Back,10/06/2006 (20),€800k,2006,800.0,60,60,47,42
+Croatia,SuperSport HNL,HNK Hajduk Split,22,Mathieu Acapandié,Right-Back,14/12/2004 (21),€700k,2004,700.0,60,58,56,43
+Croatia,SuperSport HNL,HNK Hajduk Split,-,Raymond Anthony,Right-Back,05/01/2006 (20),-,2006,122.0,48,53,42,51
+Croatia,SuperSport HNL,HNK Hajduk Split,-,Leander Dendoncker,Defensive Midfield,15/04/1995 (31),€1.80m,1995,1800.0,67,61,68,70
+Croatia,SuperSport HNL,HNK Hajduk Split,4,Adrion Pajaziti,Defensive Midfield,16/11/2002 (23),€1.50m,2002,1500.0,65,61,70,56
+Croatia,SuperSport HNL,HNK Hajduk Split,20,Alberto del Moral,Defensive Midfield,20/07/2000 (26),€800k,2000,800.0,61,57,66,47
+Croatia,SuperSport HNL,HNK Hajduk Split,-,Ivano Ora,Midfielder,20/03/2007 (19),-,2007,102.0,46,34,43,40
+Croatia,SuperSport HNL,HNK Hajduk Split,8,Khalil Fayad,Central Midfield,09/06/2004 (22),€1.50m,2004,1500.0,65,48,69,62
+Croatia,SuperSport HNL,HNK Hajduk Split,19,Etnik Brruti,Central Midfield,04/03/2004 (22),€700k,2004,700.0,60,56,52,48
+Croatia,SuperSport HNL,HNK Hajduk Split,9,Dalisson de Almeida,Attacking Midfield,06/04/2000 (26),€600k,2000,600.0,59,53,71,51
+Croatia,SuperSport HNL,HNK Hajduk Split,26,Adam Guram,Attacking Midfield,13/03/2009 (17),€200k,2009,200.0,50,47,40,47
+Croatia,SuperSport HNL,HNK Hajduk Split,16,Andjelo Sutalo,Attacking Midfield,01/01/2007 (19),-,2007,106.0,46,46,44,26
+Croatia,SuperSport HNL,HNK Hajduk Split,11,Michele Sego,Left Winger,05/08/2000 (26),€2.00m,2000,2000.0,67,69,59,52
+Croatia,SuperSport HNL,HNK Hajduk Split,23,Marin Soticek,Left Winger,18/09/2004 (22),€1.50m,2004,1500.0,65,66,60,55
+Croatia,SuperSport HNL,HNK Hajduk Split,77,Carlos Martín,Right Winger,22/04/2002 (24),€1.50m,2002,1500.0,65,69,60,51
+Croatia,SuperSport HNL,HNK Hajduk Split,28,Roko Brajkovic,Right Winger,03/07/2005 (21),€1.00m,2005,1000.0,62,64,63,47
+Croatia,SuperSport HNL,HNK Hajduk Split,7,Abdoulie Sanyang,Right Winger,08/05/1999 (27),€800k,1999,800.0,61,56,58,47
+Croatia,SuperSport HNL,HNK Hajduk Split,-,Dominik Babic,Right Winger,05/09/2006 (20),€25k,2006,25.0,39,39,33,24
+Croatia,SuperSport HNL,HNK Hajduk Split,-,Sebastijan Kajtazi,Right Winger,22/01/2007 (19),-,2007,52.0,42,59,41,31
+Croatia,SuperSport HNL,HNK Hajduk Split,-,Duje Pranic,Right Winger,12/05/2007 (19),-,2007,109.0,47,53,42,38
+Croatia,SuperSport HNL,HNK Hajduk Split,10,Marko Livaja,Centre-Forward,26/08/1993 (33),€2.80m,1993,2800.0,70,50,61,70
+Croatia,SuperSport HNL,HNK Hajduk Split,42,Peter Nnaemeka Ugwuodo,Centre-Forward,21/07/2006 (20),-,2006,96.0,46,34,32,44

@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Veikkausliiga,FC Inter Turku,1,Eetu Huuhtanen,Goalkeeper,31/01/2003 (23),€350k,2003,350.0,56,30,51,54
+Finland,Veikkausliiga,FC Inter Turku,12,Eero Vuorjoki,Goalkeeper,09/07/2006 (20),€50k,2006,50.0,42,34,46,30
+Finland,Veikkausliiga,FC Inter Turku,36,Ville Seppä,Goalkeeper,02/05/1996 (30),€25k,1996,25.0,40,31,32,51
+Finland,Veikkausliiga,FC Inter Turku,13,Alex Hilden,Goalkeeper,30/07/2008 (18),-,2008,57.0,42,32,29,43
+Finland,Veikkausliiga,FC Inter Turku,6,Robert Ivanov,Centre-Back,19/09/1994 (32),€500k,1994,500.0,59,45,40,63
+Finland,Veikkausliiga,FC Inter Turku,22,Luka Kuittinen,Centre-Back,29/03/2003 (23),€300k,2003,300.0,55,42,50,54
+Finland,Veikkausliiga,FC Inter Turku,3,Juuso Hämäläinen,Centre-Back,08/12/1993 (32),€150k,1993,150.0,51,45,31,46
+Finland,Veikkausliiga,FC Inter Turku,30,Yeboah Amankwah,Centre-Back,19/10/2000 (25),€150k,2000,150.0,51,44,36,55
+Finland,Veikkausliiga,FC Inter Turku,20,Axel Sandler,Centre-Back,05/01/2007 (19),-,2007,106.0,46,41,39,50
+Finland,Veikkausliiga,FC Inter Turku,2,Jussi Niska,Left-Back,15/08/2002 (24),€350k,2002,350.0,56,65,50,53
+Finland,Veikkausliiga,FC Inter Turku,18,Seth Saarinen,Right-Back,05/05/2001 (25),€200k,2001,200.0,52,55,58,49
+Finland,Veikkausliiga,FC Inter Turku,24,Julius Tauriainen,Right-Back,18/04/2001 (25),€100k,2001,100.0,48,52,36,37
+Finland,Veikkausliiga,FC Inter Turku,5,Albin Granlund,Right-Back,01/09/1989 (37),€25k,1989,25.0,41,42,33,33
+Finland,Veikkausliiga,FC Inter Turku,4,Prosper Ahiabu,Defensive Midfield,10/05/1999 (27),€350k,1999,350.0,56,39,38,55
+Finland,Veikkausliiga,FC Inter Turku,17,Bismark Ampofo,Central Midfield,04/08/2002 (24),€250k,2002,250.0,54,43,49,49
+Finland,Veikkausliiga,FC Inter Turku,14,Janne-Pekka Laine,Central Midfield,25/01/2001 (25),€200k,2001,200.0,52,38,46,50
+Finland,Veikkausliiga,FC Inter Turku,19,Iiro Järvinen,Central Midfield,03/11/1996 (29),€150k,1996,150.0,51,39,59,39
+Finland,Veikkausliiga,FC Inter Turku,35,Eeli Kiiskilä,Central Midfield,05/01/2008 (18),€100k,2008,100.0,46,39,41,30
+Finland,Veikkausliiga,FC Inter Turku,8,Johannes Yli-Kokko,Attacking Midfield,24/08/2001 (25),€150k,2001,150.0,50,39,42,41
+Finland,Veikkausliiga,FC Inter Turku,16,Clinton Jephta,Left Winger,21/10/2006 (19),€250k,2006,250.0,52,40,50,42
+Finland,Veikkausliiga,FC Inter Turku,33,Muhammed Suso,Left Winger,15/09/2005 (21),€150k,2005,150.0,49,51,57,40
+Finland,Veikkausliiga,FC Inter Turku,27,Vincent Ulundu,Left Winger,25/03/2005 (21),€100k,2005,100.0,47,53,51,36
+Finland,Veikkausliiga,FC Inter Turku,26,Vilho Huovila,Left Winger,10/07/2006 (20),€25k,2006,25.0,39,42,38,27
+Finland,Veikkausliiga,FC Inter Turku,7,Herman Sjögrell,Right Winger,08/05/2001 (25),€250k,2001,250.0,54,56,52,38
+Finland,Veikkausliiga,FC Inter Turku,28,Lauri Laine,Right Winger,30/05/2005 (21),€150k,2005,150.0,49,46,43,46
+Finland,Veikkausliiga,FC Inter Turku,10,Alie Conteh,Centre-Forward,29/10/2004 (21),€450k,2004,450.0,57,30,47,64
+Finland,Veikkausliiga,FC Inter Turku,11,Jean Botué,Centre-Forward,07/08/2002 (24),€250k,2002,250.0,54,48,52,67
+Finland,Veikkausliiga,FC Inter Turku,34,Lukas Prokop,Centre-Forward,12/10/2004 (21),€250k,2004,250.0,53,52,44,48
+Finland,Veikkausliiga,FC Inter Turku,9,Jasse Tuominen,Centre-Forward,12/11/1995 (30),€200k,1995,200.0,53,48,59,43

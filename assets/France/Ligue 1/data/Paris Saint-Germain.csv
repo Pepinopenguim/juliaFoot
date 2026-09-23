@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 1,Paris Saint-Germain,39,Matvey Safonov,Goalkeeper,25/02/1999 (27),€30.00m,1999,30000.0,86,72,66,85
+France,Ligue 1,Paris Saint-Germain,30,Lucas Chevalier,Goalkeeper,06/11/2001 (24),€25.00m,2001,25000.0,85,43,74,68
+France,Ligue 1,Paris Saint-Germain,16,Alessandro Longoni,Goalkeeper,31/01/2008 (18),€300k,2008,300.0,52,42,37,54
+France,Ligue 1,Paris Saint-Germain,51,Willian Pacho,Centre-Back,16/10/2001 (24),€80.00m,2001,80000.0,93,76,78,95
+France,Ligue 1,Paris Saint-Germain,6,Ilya Zabarnyi,Centre-Back,01/09/2002 (24),€40.00m,2002,40000.0,88,70,71,93
+France,Ligue 1,Paris Saint-Germain,5,Marquinhos,Centre-Back,14/05/1994 (32),€28.00m,1994,28000.0,86,58,61,75
+France,Ligue 1,Paris Saint-Germain,4,Lucas Beraldo,Centre-Back,24/11/2003 (22),€22.00m,2003,22000.0,84,65,62,88
+France,Ligue 1,Paris Saint-Germain,25,Nuno Mendes,Left-Back,19/06/2002 (24),€80.00m,2002,80000.0,93,87,72,86
+France,Ligue 1,Paris Saint-Germain,21,Lucas Hernández,Left-Back,14/02/1996 (30),€18.00m,1996,18000.0,83,85,82,73
+France,Ligue 1,Paris Saint-Germain,12,Lucas Digne,Left-Back,20/07/1993 (33),€6.00m,1993,6000.0,76,67,72,69
+France,Ligue 1,Paris Saint-Germain,2,Achraf Hakimi,Right-Back,04/11/1998 (27),€80.00m,1998,80000.0,93,94,86,79
+France,Ligue 1,Paris Saint-Germain,17,Vitinha,Defensive Midfield,13/02/2000 (26),€140.00m,2000,140000.0,97,72,92,97
+France,Ligue 1,Paris Saint-Germain,87,João Neves,Central Midfield,27/09/2004 (21),€140.00m,2004,140000.0,96,78,94,87
+France,Ligue 1,Paris Saint-Germain,33,Warren Zaïre-Emery,Central Midfield,08/03/2006 (20),€80.00m,2006,80000.0,91,84,85,80
+France,Ligue 1,Paris Saint-Germain,24,Senny Mayulu,Central Midfield,17/05/2006 (20),€40.00m,2006,40000.0,86,63,88,81
+France,Ligue 1,Paris Saint-Germain,8,Fabián Ruiz,Central Midfield,03/04/1996 (30),€30.00m,1996,30000.0,87,71,100,76
+France,Ligue 1,Paris Saint-Germain,27,Dro Fernández,Attacking Midfield,12/01/2008 (18),€10.00m,2008,10000.0,76,71,72,60
+France,Ligue 1,Paris Saint-Germain,7,Khvicha Kvaratskhelia,Left Winger,12/02/2001 (25),€140.00m,2001,140000.0,97,100,89,71
+France,Ligue 1,Paris Saint-Germain,22,Mika Godts,Left Winger,07/06/2005 (21),€35.00m,2005,35000.0,86,86,82,74
+France,Ligue 1,Paris Saint-Germain,47,Quentin Ndjantou,Left Winger,23/07/2007 (19),€8.00m,2007,8000.0,75,76,74,56
+France,Ligue 1,Paris Saint-Germain,14,Désiré Doué,Right Winger,03/06/2005 (21),€120.00m,2005,120000.0,95,91,91,76
+France,Ligue 1,Paris Saint-Germain,11,Maghnes Akliouche,Right Winger,25/02/2002 (24),€50.00m,2002,50000.0,90,89,84,73
+France,Ligue 1,Paris Saint-Germain,10,Ousmane Dembélé,Centre-Forward,15/05/1997 (29),€100.00m,1997,100000.0,95,78,90,94
+France,Ligue 1,Paris Saint-Germain,9,Ferran Torres,Centre-Forward,29/02/2000 (26),€55.00m,2000,55000.0,90,65,84,81

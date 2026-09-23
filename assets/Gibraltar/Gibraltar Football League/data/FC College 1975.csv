@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Gibraltar,Gibraltar Football League,FC College 1975,13,Manu Caro,Goalkeeper,21/09/2001 (25),€25k,2001,25.0,40,32,29,41
+Gibraltar,Gibraltar Football League,FC College 1975,40,Jake Victor,Goalkeeper,28/06/1998 (28),€25k,1998,25.0,40,29,30,30
+Gibraltar,Gibraltar Football League,FC College 1975,1,Lolo Soler,Goalkeeper,17/09/1986 (40),-,1986,27.0,42,34,46,45
+Gibraltar,Gibraltar Football League,FC College 1975,5,Thomas Hastings,Centre-Back,23/09/1992 (33),€10k,1992,10.0,36,36,28,40
+Gibraltar,Gibraltar Football League,FC College 1975,25,Christian Chipolina,Centre-Back,28/08/2003 (23),€10k,2003,10.0,35,30,22,48
+Gibraltar,Gibraltar Football League,FC College 1975,6,Javier Anaya,Centre-Back,12/07/1995 (31),-,1995,117.0,50,37,43,60
+Gibraltar,Gibraltar Football League,FC College 1975,31,Karim Piñero,Left-Back,30/04/1992 (34),€10k,1992,10.0,36,30,34,38
+Gibraltar,Gibraltar Football League,FC College 1975,15,Abel Gavira,Left-Back,22/03/1995 (31),-,1995,88.0,48,39,43,37
+Gibraltar,Gibraltar Football League,FC College 1975,2,Ryan Azopardi,Right-Back,05/05/2003 (23),€25k,2003,25.0,40,40,30,25
+Gibraltar,Gibraltar Football League,FC College 1975,37,Jean-Carlos Garcia,Right-Back,05/07/1992 (34),€25k,1992,25.0,41,44,38,40
+Gibraltar,Gibraltar Football League,FC College 1975,3,Jamie McCarthy,Right-Back,21/07/1992 (34),€10k,1992,10.0,36,41,34,27
+Gibraltar,Gibraltar Football League,FC College 1975,16,Julian Laguea,Right-Back,27/11/2003 (22),€10k,2003,10.0,35,35,27,20
+Gibraltar,Gibraltar Football League,FC College 1975,-,Stefan Lima,Right-Back,(-),-,False,72.0,47,39,50,44
+Gibraltar,Gibraltar Football League,FC College 1975,4,Francisco Moreno,Defensive Midfield,18/09/1990 (36),€10k,1990,10.0,36,22,26,33
+Gibraltar,Gibraltar Football League,FC College 1975,26,Nazim Hughes,Defensive Midfield,08/10/1992 (33),€10k,1992,10.0,36,29,28,43
+Gibraltar,Gibraltar Football League,FC College 1975,34,Jyron Zammitt,Defensive Midfield,04/11/2004 (21),€10k,2004,10.0,34,33,26,36
+Gibraltar,Gibraltar Football League,FC College 1975,8,Hatim Smith,Central Midfield,25/12/2000 (25),€10k,2000,10.0,35,22,31,25
+Gibraltar,Gibraltar Football League,FC College 1975,14,Kaylan Franco,Central Midfield,13/08/2001 (25),€10k,2001,10.0,35,37,34,31
+Gibraltar,Gibraltar Football League,FC College 1975,21,Iván Ruiz,Central Midfield,16/09/1990 (36),€10k,1990,10.0,36,34,41,36
+Gibraltar,Gibraltar Football League,FC College 1975,19,James Caetano,Left Midfield,27/09/2004 (21),€25k,2004,25.0,39,31,35,39
+Gibraltar,Gibraltar Football League,FC College 1975,17,Francis Huart,Left Midfield,11/05/2004 (22),-,2004,60.0,44,44,34,33
+Gibraltar,Gibraltar Football League,FC College 1975,7,Kyron McGrail,Attacking Midfield,22/04/2003 (23),€50k,2003,50.0,44,39,63,34
+Gibraltar,Gibraltar Football League,FC College 1975,18,Anthony Hernandez,Attacking Midfield,03/02/1995 (31),€50k,1995,50.0,44,33,40,41
+Gibraltar,Gibraltar Football League,FC College 1975,11,Dylan Peacock,Attacking Midfield,24/08/2001 (25),-,2001,123.0,49,39,49,40
+Gibraltar,Gibraltar Football League,FC College 1975,22,Tristam Moya,Attacking Midfield,22/12/2007 (18),-,2007,83.0,45,42,48,36
+Gibraltar,Gibraltar Football League,FC College 1975,10,Cristian Pacheco,Left Winger,19/11/1998 (27),€25k,1998,25.0,40,43,31,34
+Gibraltar,Gibraltar Football League,FC College 1975,27,Kyle Rodriguez,Left Winger,19/12/2004 (21),€10k,2004,10.0,34,38,34,31
+Gibraltar,Gibraltar Football League,FC College 1975,9,Luis Casas,Centre-Forward,06/05/1996 (30),€25k,1996,25.0,40,38,33,27
+Gibraltar,Gibraltar Football League,FC College 1975,20,Finlay Cawthorn,Centre-Forward,15/03/2004 (22),-,2004,82.0,46,37,44,36

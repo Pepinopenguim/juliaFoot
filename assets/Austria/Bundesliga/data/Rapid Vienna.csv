@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,Bundesliga,Rapid Vienna,1,Niklas Hedl,Goalkeeper,17/03/2001 (25),€1.20m,2001,1200.0,64,42,56,74
+Austria,Bundesliga,Rapid Vienna,25,Paul Gartler,Goalkeeper,10/03/1997 (29),€450k,1997,450.0,58,43,45,64
+Austria,Bundesliga,Rapid Vienna,50,Laurenz Orgler,Goalkeeper,13/10/2004 (21),€250k,2004,250.0,53,30,46,55
+Austria,Bundesliga,Rapid Vienna,51,Benjamin Göschl,Goalkeeper,16/11/2005 (20),€200k,2005,200.0,51,42,47,45
+Austria,Bundesliga,Rapid Vienna,6,Serge-Philippe Raux-Yao,Centre-Back,30/05/1999 (27),€4.00m,1999,4000.0,72,58,63,82
+Austria,Bundesliga,Rapid Vienna,20,Ange Ahoussou,Centre-Back,22/12/2003 (22),€2.50m,2003,2500.0,68,66,65,59
+Austria,Bundesliga,Rapid Vienna,4,Jakob Schöller,Centre-Back,09/12/2005 (20),€2.00m,2005,2000.0,66,55,44,70
+Austria,Bundesliga,Rapid Vienna,55,Nenad Cvetkovic,Centre-Back,06/01/1996 (30),€1.20m,1996,1200.0,64,46,50,62
+Austria,Bundesliga,Rapid Vienna,53,Dominic Vincze,Centre-Back,01/03/2004 (22),€800k,2004,800.0,61,34,55,59
+Austria,Bundesliga,Rapid Vienna,24,Jean Marcelin,Centre-Back,12/02/2000 (26),€700k,2000,700.0,60,43,50,67
+Austria,Bundesliga,Rapid Vienna,47,Amin-Elias Gröller,Centre-Back,25/01/2005 (21),€350k,2005,350.0,55,39,49,56
+Austria,Bundesliga,Rapid Vienna,38,Jannes Horn,Left-Back,06/02/1997 (29),€1.20m,1997,1200.0,64,60,60,48
+Austria,Bundesliga,Rapid Vienna,23,Jonas Auer,Left-Back,05/08/2000 (26),€400k,2000,400.0,57,51,54,41
+Austria,Bundesliga,Rapid Vienna,77,Bendegúz Bolla,Right-Back,22/11/1999 (26),€3.00m,1999,3000.0,70,80,68,60
+Austria,Bundesliga,Rapid Vienna,61,Furkan Demir,Right-Back,29/11/2004 (21),€800k,2004,800.0,61,51,58,53
+Austria,Bundesliga,Rapid Vienna,2,Eaden Roka,Right-Back,03/09/2007 (19),€300k,2007,300.0,53,53,46,46
+Austria,Bundesliga,Rapid Vienna,14,Martin Ndzie,Defensive Midfield,16/01/2003 (23),€1.00m,2003,1000.0,62,54,50,57
+Austria,Bundesliga,Rapid Vienna,44,Lorenz Szladits,Defensive Midfield,10/11/2006 (19),€300k,2006,300.0,53,45,48,56
+Austria,Bundesliga,Rapid Vienna,18,Matthias Seidl,Central Midfield,24/01/2001 (25),€2.50m,2001,2500.0,69,55,68,69
+Austria,Bundesliga,Rapid Vienna,30,Nicolas Bajlicz,Central Midfield,08/07/2004 (22),€800k,2004,800.0,61,53,50,49
+Austria,Bundesliga,Rapid Vienna,21,Louis Schaub,Right Midfield,29/12/1994 (31),€400k,1994,400.0,57,53,65,49
+Austria,Bundesliga,Rapid Vienna,10,Petter Nosa Dahl,Left Winger,22/10/2003 (22),€2.50m,2003,2500.0,68,66,66,62
+Austria,Bundesliga,Rapid Vienna,15,Nikolaus Wurmbrand,Right Winger,05/01/2006 (20),€5.00m,2006,5000.0,72,70,70,47
+Austria,Bundesliga,Rapid Vienna,22,Yusuf Demir,Right Winger,02/06/2003 (23),€1.00m,2003,1000.0,62,65,69,43
+Austria,Bundesliga,Rapid Vienna,7,Marco Tilio,Right Winger,23/08/2001 (25),€500k,2001,500.0,58,50,58,45
+Austria,Bundesliga,Rapid Vienna,54,Daniel Nunoo,Right Winger,20/08/2006 (20),€500k,2006,500.0,57,59,67,46
+Austria,Bundesliga,Rapid Vienna,43,Moulaye Haïdara,Right Winger,01/08/2006 (20),€300k,2006,300.0,53,58,61,37
+Austria,Bundesliga,Rapid Vienna,8,Tonni Adamsen,Second Striker,15/11/1994 (31),€1.50m,1994,1500.0,66,63,71,48
+Austria,Bundesliga,Rapid Vienna,71,Claudy Mbuyi,Centre-Forward,03/06/1999 (27),€1.20m,1999,1200.0,64,48,66,55
+Austria,Bundesliga,Rapid Vienna,9,Ercan Kara,Centre-Forward,03/01/1996 (30),€900k,1996,900.0,62,46,46,66

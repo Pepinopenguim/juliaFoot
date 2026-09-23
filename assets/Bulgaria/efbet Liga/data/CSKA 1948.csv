@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bulgaria,efbet Liga,CSKA 1948,13,Dimitar Sheytanov,Goalkeeper,15/03/1999 (27),€800k,1999,800.0,61,50,47,63
+Bulgaria,efbet Liga,CSKA 1948,1,Petar Marinov,Goalkeeper,28/06/2000 (26),€700k,2000,700.0,60,51,44,52
+Bulgaria,efbet Liga,CSKA 1948,31,Aleks Bozhev,Goalkeeper,19/07/2005 (21),€450k,2005,450.0,56,33,40,54
+Bulgaria,efbet Liga,CSKA 1948,3,Lasha Dvali,Centre-Back,14/05/1995 (31),€1.00m,1995,1000.0,63,40,51,58
+Bulgaria,efbet Liga,CSKA 1948,4,Andre Hoffmann,Centre-Back,28/02/1993 (33),€300k,1993,300.0,56,39,35,66
+Bulgaria,efbet Liga,CSKA 1948,5,Benaissa Benamar,Centre-Back,08/04/1997 (29),€300k,1997,300.0,55,36,57,61
+Bulgaria,efbet Liga,CSKA 1948,70,Kostadin Iliev,Centre-Back,21/02/2002 (24),€250k,2002,250.0,54,40,48,54
+Bulgaria,efbet Liga,CSKA 1948,22,Ognjen Gasevic,Left-Back,02/04/2002 (24),€900k,2002,900.0,62,67,56,56
+Bulgaria,efbet Liga,CSKA 1948,15,Fourat Soltani,Left-Back,13/09/1999 (27),€400k,1999,400.0,57,57,48,45
+Bulgaria,efbet Liga,CSKA 1948,6,Emerson Barbosa,Left-Back,18/08/1998 (28),-,1998,93.0,48,44,47,34
+Bulgaria,efbet Liga,CSKA 1948,2,Diego Medina,Right-Back,13/01/2002 (24),€1.20m,2002,1200.0,64,60,52,59
+Bulgaria,efbet Liga,CSKA 1948,96,Dragan Grivić,Right-Back,12/02/1996 (30),€550k,1996,550.0,59,54,51,43
+Bulgaria,efbet Liga,CSKA 1948,33,Héctor Cuellar,Defensive Midfield,16/08/2000 (26),€1.00m,2000,1000.0,63,49,58,59
+Bulgaria,efbet Liga,CSKA 1948,23,Florian Krebs,Defensive Midfield,04/02/1999 (27),€450k,1999,450.0,58,52,64,56
+Bulgaria,efbet Liga,CSKA 1948,34,Petar Vitanov,Defensive Midfield,10/03/1995 (31),€350k,1995,350.0,56,45,55,61
+Bulgaria,efbet Liga,CSKA 1948,8,Moataz Zemzemi,Central Midfield,07/08/1999 (27),€750k,1999,750.0,61,50,64,48
+Bulgaria,efbet Liga,CSKA 1948,10,Borislav Tsonev,Attacking Midfield,29/04/1995 (31),€1.50m,1995,1500.0,66,61,67,58
+Bulgaria,efbet Liga,CSKA 1948,20,Brian Sobrero,Attacking Midfield,07/11/1998 (27),€1.00m,1998,1000.0,63,53,79,47
+Bulgaria,efbet Liga,CSKA 1948,7,Bernardo Couto,Attacking Midfield,16/08/2002 (24),€500k,2002,500.0,58,54,56,51
+Bulgaria,efbet Liga,CSKA 1948,30,Jules Meyer,Attacking Midfield,26/09/2000 (25),€400k,2000,400.0,57,46,61,48
+Bulgaria,efbet Liga,CSKA 1948,77,Elias Franco,Left Winger,15/05/1996 (30),€600k,1996,600.0,60,56,60,51
+Bulgaria,efbet Liga,CSKA 1948,14,Kaloyan Strinski,Left Winger,02/12/2005 (20),€100k,2005,100.0,47,47,36,27
+Bulgaria,efbet Liga,CSKA 1948,11,Georgi Rusev,Right Winger,02/07/1998 (28),€1.20m,1998,1200.0,64,57,49,48
+Bulgaria,efbet Liga,CSKA 1948,67,Frédéric Maciel,Right Winger,15/03/1994 (32),€700k,1994,700.0,61,61,55,52
+Bulgaria,efbet Liga,CSKA 1948,17,José Martines,Right Winger,18/09/2002 (24),€500k,2002,500.0,58,57,58,42
+Bulgaria,efbet Liga,CSKA 1948,71,Danylo Tarasenko,Right Winger,18/01/2008 (18),€150k,2008,150.0,48,44,46,40
+Bulgaria,efbet Liga,CSKA 1948,93,Mamadou Diallo,Centre-Forward,03/12/1996 (29),€1.50m,1996,1500.0,66,49,60,73
+Bulgaria,efbet Liga,CSKA 1948,9,Atanas Iliev,Centre-Forward,09/10/1994 (31),€350k,1994,350.0,57,40,64,55

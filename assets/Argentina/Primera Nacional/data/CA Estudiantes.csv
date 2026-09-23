@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,CA Estudiantes,-,Juan Manuel Lungarzo,Goalkeeper,12/12/1992 (33),€25k,1992,25.0,41,27,32,42
+Argentina,Primera Nacional,CA Estudiantes,-,Facundo Vila,Goalkeeper,11/05/2003 (23),€10k,2003,10.0,35,23,30,25
+Argentina,Primera Nacional,CA Estudiantes,-,Rodrigo Fumo,Goalkeeper,29/06/2001 (25),-,2001,91.0,47,40,37,53
+Argentina,Primera Nacional,CA Estudiantes,-,Nicolás Caro Torres,Centre-Back,04/05/1995 (31),€200k,1995,200.0,53,48,46,57
+Argentina,Primera Nacional,CA Estudiantes,-,Martin Albarracin,Centre-Back,05/07/2000 (26),€200k,2000,200.0,52,39,58,43
+Argentina,Primera Nacional,CA Estudiantes,-,Jorge Benítez,Centre-Back,20/06/1994 (32),€150k,1994,150.0,51,43,38,48
+Argentina,Primera Nacional,CA Estudiantes,-,Balthazar Bernardi,Centre-Back,10/08/2001 (25),€100k,2001,100.0,48,49,26,50
+Argentina,Primera Nacional,CA Estudiantes,-,Andrés Berizovsky,Centre-Back,26/10/2004 (21),-,2004,117.0,48,39,34,45
+Argentina,Primera Nacional,CA Estudiantes,-,Franco Quinteros,Left-Back,13/10/1998 (27),€150k,1998,150.0,51,46,47,38
+Argentina,Primera Nacional,CA Estudiantes,-,Tomás Squie,Left-Back,29/08/1998 (28),€100k,1998,100.0,48,40,43,40
+Argentina,Primera Nacional,CA Estudiantes,-,Tomás Núñez,Left-Back,28/06/2002 (24),€10k,2002,10.0,35,39,30,35
+Argentina,Primera Nacional,CA Estudiantes,-,Facundo Ardiles,Right-Back,22/09/1998 (28),€175k,1998,175.0,52,52,35,42
+Argentina,Primera Nacional,CA Estudiantes,-,Fernando Duré,Right-Back,19/12/1996 (29),€75k,1996,75.0,47,60,42,37
+Argentina,Primera Nacional,CA Estudiantes,-,Rodrigo Melo,Defensive Midfield,24/09/1995 (30),€250k,1995,250.0,54,55,55,57
+Argentina,Primera Nacional,CA Estudiantes,-,Bautista Degregorio,Midfielder,16/01/2004 (22),€75k,2004,75.0,46,39,37,49
+Argentina,Primera Nacional,CA Estudiantes,-,Manuel Sánchez de León,Defensive Midfield,07/07/1999 (27),€10k,1999,10.0,35,21,27,31
+Argentina,Primera Nacional,CA Estudiantes,-,Iván Bonus,Midfielder,07/01/2006 (20),-,2006,63.0,44,39,38,36
+Argentina,Primera Nacional,CA Estudiantes,-,Lucas Silva,Central Midfield,30/08/2003 (23),-,2003,76.0,46,39,54,45
+Argentina,Primera Nacional,CA Estudiantes,-,Federico Sena,Right Midfield,26/05/1997 (29),€100k,1997,100.0,48,51,38,51
+Argentina,Primera Nacional,CA Estudiantes,-,Román Rodríguez,Right Midfield,15/09/2003 (23),€50k,2003,50.0,44,52,39,46
+Argentina,Primera Nacional,CA Estudiantes,-,Enzo Acosta,Left Midfield,30/11/1996 (29),€250k,1996,250.0,54,51,56,50
+Argentina,Primera Nacional,CA Estudiantes,-,Santiago Camacho,Attacking Midfield,25/01/1997 (29),€175k,1997,175.0,52,45,50,42
+Argentina,Primera Nacional,CA Estudiantes,-,Jorge Correa,Left Winger,04/04/1993 (33),€200k,1993,200.0,53,60,53,45
+Argentina,Primera Nacional,CA Estudiantes,-,Mateo Acosta,Centre-Forward,22/09/1992 (34),€175k,1992,175.0,52,41,44,47
+Argentina,Primera Nacional,CA Estudiantes,-,Darío Rostagno,Centre-Forward,22/07/2001 (25),€175k,2001,175.0,51,30,49,43
+Argentina,Primera Nacional,CA Estudiantes,-,Ezequiel Almirón,Centre-Forward,20/08/2002 (24),€100k,2002,100.0,48,33,47,56
+Argentina,Primera Nacional,CA Estudiantes,-,Ian Vera,Centre-Forward,25/11/2004 (21),€10k,2004,10.0,34,35,33,29
+Argentina,Primera Nacional,CA Estudiantes,-,Teo Cohen,Centre-Forward,15/11/2004 (21),-,2004,55.0,44,33,44,52

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA Unión (Santa Fe),21,Matías Mansilla,Goalkeeper,15/01/1996 (30),€2.50m,1996,2500.0,69,57,56,68
+Argentina,Torneo Apertura,CA Unión (Santa Fe),28,Federico Gomes Gerth,Goalkeeper,05/03/2004 (22),€100k,2004,100.0,47,35,44,51
+Argentina,Torneo Apertura,CA Unión (Santa Fe),40,Lucas Meuli,Goalkeeper,30/06/2001 (25),-,2001,55.0,44,25,47,38
+Argentina,Torneo Apertura,CA Unión (Santa Fe),26,Juan Pablo Ludueña,Centre-Back,11/02/2003 (23),€2.50m,2003,2500.0,68,56,53,67
+Argentina,Torneo Apertura,CA Unión (Santa Fe),4,Matías Rocha,Centre-Back,13/02/2001 (25),€400k,2001,400.0,57,43,53,58
+Argentina,Torneo Apertura,CA Unión (Santa Fe),44,Tomas Fagioli,Centre-Back,22/08/2005 (21),€75k,2005,75.0,45,32,29,53
+Argentina,Torneo Apertura,CA Unión (Santa Fe),18,Lucas Ayala,Left-Back,11/02/2007 (19),€800k,2007,800.0,59,59,58,58
+Argentina,Torneo Apertura,CA Unión (Santa Fe),12,Bruno Pittón,Left-Back,01/02/1993 (33),€250k,1993,250.0,54,53,49,46
+Argentina,Torneo Apertura,CA Unión (Santa Fe),35,Lautaro Vargas,Right-Back,01/02/2005 (21),€3.50m,2005,3500.0,70,68,60,63
+Argentina,Torneo Apertura,CA Unión (Santa Fe),15,Juan Pintado,Right-Back,28/07/1997 (29),€1.00m,1997,1000.0,63,60,60,42
+Argentina,Torneo Apertura,CA Unión (Santa Fe),-,Tobías Rubio,Right-Back,27/07/2004 (22),€300k,2004,300.0,54,54,48,55
+Argentina,Torneo Apertura,CA Unión (Santa Fe),17,Joaquín Mosqueira,Defensive Midfield,01/11/2004 (21),€1.20m,2004,1200.0,63,49,57,50
+Argentina,Torneo Apertura,CA Unión (Santa Fe),43,Emilio Giaccone,Central Midfield,14/01/2005 (21),€200k,2005,200.0,51,49,48,54
+Argentina,Torneo Apertura,CA Unión (Santa Fe),5,Lucas Menossi,Central Midfield,11/07/1992 (34),€125k,1992,125.0,50,51,40,42
+Argentina,Torneo Apertura,CA Unión (Santa Fe),22,Brahian Cuello,Right Midfield,30/09/1997 (28),€700k,1997,700.0,61,60,66,45
+Argentina,Torneo Apertura,CA Unión (Santa Fe),23,Augusto Solari,Right Midfield,03/01/1992 (34),€125k,1992,125.0,50,49,46,49
+Argentina,Torneo Apertura,CA Unión (Santa Fe),20,Julián Palacios,Attacking Midfield,04/02/1999 (27),€2.50m,1999,2500.0,69,66,75,50
+Argentina,Torneo Apertura,CA Unión (Santa Fe),11,Mauro Luna Diale,Attacking Midfield,26/04/1999 (27),€450k,1999,450.0,58,53,64,49
+Argentina,Torneo Apertura,CA Unión (Santa Fe),10,Ignacio Malcorra,Attacking Midfield,24/07/1987 (39),€250k,1987,250.0,55,56,53,47
+Argentina,Torneo Apertura,CA Unión (Santa Fe),46,Santiago Grella,Attacking Midfield,16/03/2005 (21),€25k,2005,25.0,39,44,37,38
+Argentina,Torneo Apertura,CA Unión (Santa Fe),7,Franco Fragapane,Left Winger,06/02/1993 (33),€300k,1993,300.0,56,51,59,44
+Argentina,Torneo Apertura,CA Unión (Santa Fe),31,Misael Aguirre,Right Winger,29/10/2007 (18),€350k,2007,350.0,54,55,53,43
+Argentina,Torneo Apertura,CA Unión (Santa Fe),19,Marcelo Estigarribia,Centre-Forward,10/04/1995 (31),€1.00m,1995,1000.0,63,46,55,65
+Argentina,Torneo Apertura,CA Unión (Santa Fe),43,Eric Ramírez,Centre-Forward,21/09/1996 (30),€600k,1996,600.0,60,50,56,63
+Argentina,Torneo Apertura,CA Unión (Santa Fe),25,Cristian Tarragona,Centre-Forward,09/04/1991 (35),€200k,1991,200.0,53,48,50,48
+Argentina,Torneo Apertura,CA Unión (Santa Fe),38,Valentín Cerrudo,Centre-Forward,17/03/2006 (20),€25k,2006,25.0,39,35,28,51

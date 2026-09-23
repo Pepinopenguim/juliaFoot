@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovakia,Niké Liga,MFK Ruzomberok,1,Ivan Krajcirik,Goalkeeper,15/06/2000 (26),€250k,2000,250.0,54,40,44,52
+Slovakia,Niké Liga,MFK Ruzomberok,34,David Huska,Goalkeeper,30/09/2003 (22),€150k,2003,150.0,50,31,39,39
+Slovakia,Niké Liga,MFK Ruzomberok,-,Attila Horvath,Goalkeeper,17/04/2003 (23),€50k,2003,50.0,44,35,42,44
+Slovakia,Niké Liga,MFK Ruzomberok,33,Boris Halada,Goalkeeper,12/04/2007 (19),-,2007,84.0,45,17,34,40
+Slovakia,Niké Liga,MFK Ruzomberok,16,Daniel Köstl,Centre-Back,23/05/1998 (28),€300k,1998,300.0,55,38,35,59
+Slovakia,Niké Liga,MFK Ruzomberok,2,Alexander Mojzis,Centre-Back,02/01/1999 (27),€275k,1999,275.0,54,43,35,48
+Slovakia,Niké Liga,MFK Ruzomberok,5,Tomas Marusin,Centre-Back,19/02/2005 (21),€100k,2005,100.0,47,41,32,53
+Slovakia,Niké Liga,MFK Ruzomberok,28,Alexander Selecky,Left-Back,08/10/2002 (23),€375k,2002,375.0,56,56,49,59
+Slovakia,Niké Liga,MFK Ruzomberok,31,Dominik Kostka,Right-Back,04/05/1996 (30),€225k,1996,225.0,54,51,53,49
+Slovakia,Niké Liga,MFK Ruzomberok,7,Adrian Slavik,Right-Back,12/04/1999 (27),€100k,1999,100.0,48,44,36,56
+Slovakia,Niké Liga,MFK Ruzomberok,23,Daniel Prekop,Right-Back,20/05/2005 (21),€50k,2005,50.0,43,42,40,25
+Slovakia,Niké Liga,MFK Ruzomberok,-,Samuel Lavrincik,Defensive Midfield,10/07/2001 (25),€225k,2001,225.0,53,37,52,50
+Slovakia,Niké Liga,MFK Ruzomberok,8,Jan Murgas,Defensive Midfield,27/03/2004 (22),€125k,2004,125.0,49,31,46,41
+Slovakia,Niké Liga,MFK Ruzomberok,4,Oliver Luteran,Central Midfield,06/09/2001 (25),€325k,2001,325.0,55,48,59,56
+Slovakia,Niké Liga,MFK Ruzomberok,15,Martin Bacik,Central Midfield,07/03/2007 (19),€325k,2007,325.0,53,52,56,52
+Slovakia,Niké Liga,MFK Ruzomberok,10,Filip Soucek,Central Midfield,18/09/2000 (26),€175k,2000,175.0,52,42,51,56
+Slovakia,Niké Liga,MFK Ruzomberok,-,Dario Grgic,Attacking Midfield,16/03/2003 (23),€1.00m,2003,1000.0,62,55,62,51
+Slovakia,Niké Liga,MFK Ruzomberok,22,Tomas Buchvaldek,Attacking Midfield,12/10/2002 (23),€50k,2002,50.0,44,32,50,35
+Slovakia,Niké Liga,MFK Ruzomberok,19,Vojtech Hranos,Left Winger,08/05/2006 (20),€250k,2006,250.0,52,54,45,37
+Slovakia,Niké Liga,MFK Ruzomberok,17,Adam Tucny,Left Winger,21/05/2002 (24),€225k,2002,225.0,53,50,56,45
+Slovakia,Niké Liga,MFK Ruzomberok,20,Marian Chobot,Left Winger,31/08/1999 (27),€125k,1999,125.0,50,43,42,39
+Slovakia,Niké Liga,MFK Ruzomberok,14,Jan Hladik,Right Winger,21/09/1993 (33),€175k,1993,175.0,52,51,45,29
+Slovakia,Niké Liga,MFK Ruzomberok,18,Kevin Huna,Right Winger,24/04/2005 (21),€50k,2005,50.0,43,50,41,30
+Slovakia,Niké Liga,MFK Ruzomberok,9,Matej Koubek,Centre-Forward,10/01/2000 (26),€200k,2000,200.0,52,26,42,53
+Slovakia,Niké Liga,MFK Ruzomberok,24,Patrik Jevos,Striker,20/08/2007 (19),€100k,2007,100.0,46,43,41,35
+Slovakia,Niké Liga,MFK Ruzomberok,30,Martin Boda,Centre-Forward,02/02/1997 (29),€100k,1997,100.0,48,30,49,47
+Slovakia,Niké Liga,MFK Ruzomberok,13,David Jackuliak,Centre-Forward,02/08/2003 (23),€50k,2003,50.0,44,34,31,40
+Slovakia,Niké Liga,MFK Ruzomberok,26,Marko Kelemen,Centre-Forward,29/04/2000 (26),€50k,2000,50.0,44,37,36,49
+Slovakia,Niké Liga,MFK Ruzomberok,6,Tobias Jan Mirko,Centre-Forward,01/06/2009 (17),€25k,2009,25.0,38,25,35,39

@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Denmark,1.Division,Kolding IF,28,Adam Danko,Goalkeeper,27/06/2003 (23),€250k,2003,250.0,53,40,44,55
+Denmark,1.Division,Kolding IF,27,Kyrylo Shushman,Goalkeeper,05/08/2004 (22),€25k,2004,25.0,39,29,31,35
+Denmark,1.Division,Kolding IF,99,Tobias Elnegaard,Goalkeeper,02/07/2008 (18),-,2008,96.0,45,26,44,39
+Denmark,1.Division,Kolding IF,33,Pascal Estrada,Centre-Back,12/03/2002 (24),€400k,2002,400.0,57,40,52,64
+Denmark,1.Division,Kolding IF,2,Lasse Laursen,Centre-Back,07/02/2002 (24),€50k,2002,50.0,44,31,40,53
+Denmark,1.Division,Kolding IF,8,Aksel Halsgaard,Centre-Back,30/04/2005 (21),-,2005,115.0,48,40,41,53
+Denmark,1.Division,Kolding IF,15,Anton Klaster,Centre-Back,31/07/2007 (19),-,2007,118.0,47,34,39,51
+Denmark,1.Division,Kolding IF,29,Jonas Hansen,Centre-Back,07/11/2000 (25),-,2000,77.0,47,26,35,57
+Denmark,1.Division,Kolding IF,3,Albert Nørager,Left-Back,29/10/1999 (26),€550k,1999,550.0,59,51,59,58
+Denmark,1.Division,Kolding IF,5,Gustav Friberg,Left-Back,10/09/2002 (24),€250k,2002,250.0,54,47,38,45
+Denmark,1.Division,Kolding IF,19,Hans Høllsberg,Right-Back,03/01/2002 (24),€250k,2002,250.0,54,50,37,43
+Denmark,1.Division,Kolding IF,21,Magnus Døj,Right-Back,31/03/2005 (21),€50k,2005,50.0,43,47,48,39
+Denmark,1.Division,Kolding IF,25,Mustapha Nyassi,Right-Back,19/11/2007 (18),-,2007,64.0,43,43,40,32
+Denmark,1.Division,Kolding IF,4,Filip Lesniak,Defensive Midfield,14/05/1996 (30),€350k,1996,350.0,56,40,53,57
+Denmark,1.Division,Kolding IF,6,Mikkel Lynge,Defensive Midfield,09/08/2005 (21),-,2005,77.0,45,38,48,44
+Denmark,1.Division,Kolding IF,34,Alasana Manneh,Central Midfield,08/04/1998 (28),€450k,1998,450.0,58,54,60,46
+Denmark,1.Division,Kolding IF,23,Niels Morberg,Central Midfield,20/02/2001 (25),€350k,2001,350.0,56,53,45,50
+Denmark,1.Division,Kolding IF,24,Markus Soomets,Central Midfield,02/03/2000 (26),€350k,2000,350.0,56,48,60,54
+Denmark,1.Division,Kolding IF,42,Papa Thome,Central Midfield,15/05/2006 (20),-,2006,129.0,48,40,44,37
+Denmark,1.Division,Kolding IF,45,Yacouba Ouattara,Attacking Midfield,30/01/2006 (20),-,2006,87.0,46,42,39,27
+Denmark,1.Division,Kolding IF,22,Isak Taannander,Left Winger,24/06/2001 (25),€400k,2001,400.0,57,57,49,42
+Denmark,1.Division,Kolding IF,9,Nebiyou Perry,Left Winger,02/10/1999 (26),€150k,1999,150.0,51,45,44,47
+Denmark,1.Division,Kolding IF,20,Daniel Jóhannesson,Left Winger,03/04/2007 (19),€50k,2007,50.0,42,42,41,28
+Denmark,1.Division,Kolding IF,7,Tobias Augustinus-Jensen,Left Winger,27/12/2004 (21),-,2004,97.0,47,40,40,32
+Denmark,1.Division,Kolding IF,11,Abdul Arshad,Right Winger,26/02/2003 (23),€100k,2003,100.0,48,47,49,33
+Denmark,1.Division,Kolding IF,18,Vladislav Morozov,Centre-Forward,12/10/2000 (25),€400k,2000,400.0,57,52,51,57
+Denmark,1.Division,Kolding IF,17,Sterling Yatéké,Centre-Forward,15/09/1999 (27),€350k,1999,350.0,56,46,46,61
+Denmark,1.Division,Kolding IF,26,Issa Niare,Centre-Forward,02/01/2004 (22),-,2004,97.0,47,33,38,42

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Clausura,Querétaro FC,1,José Hernández,Goalkeeper,01/05/1997 (29),€300k,1997,300.0,55,46,49,51
+Mexico,Liga MX Clausura,Querétaro FC,25,Guillermo Allison,Goalkeeper,25/09/1990 (35),€125k,1990,125.0,50,30,43,45
+Mexico,Liga MX Clausura,Querétaro FC,2,Lucas Abascia,Centre-Back,10/12/1995 (30),€1.50m,1995,1500.0,66,53,54,74
+Mexico,Liga MX Clausura,Querétaro FC,13,Diego Reyes,Centre-Back,19/09/1992 (34),€650k,1992,650.0,61,48,44,61
+Mexico,Liga MX Clausura,Querétaro FC,15,Carlos Villanueva,Centre-Back,07/04/1994 (32),€250k,1994,250.0,54,41,40,40
+Mexico,Liga MX Clausura,Querétaro FC,12,Paulo Victor,Left-Back,13/04/2001 (25),€800k,2001,800.0,61,53,64,52
+Mexico,Liga MX Clausura,Querétaro FC,27,Daniel Parra,Left-Back,20/07/1999 (27),€800k,1999,800.0,61,64,58,52
+Mexico,Liga MX Clausura,Querétaro FC,24,Bayron Duarte,Right-Back,23/02/2003 (23),€400k,2003,400.0,56,55,52,56
+Mexico,Liga MX Clausura,Querétaro FC,199,Sergio Garcia Brothers,Right-Back,11/05/2007 (19),-,2007,63.0,43,42,37,53
+Mexico,Liga MX Clausura,Querétaro FC,5,Santiago Homenchenko,Defensive Midfield,30/08/2003 (23),€3.00m,2003,3000.0,70,59,54,66
+Mexico,Liga MX Clausura,Querétaro FC,8,Bernardo Parra,Defensive Midfield,06/01/2005 (21),€1.50m,2005,1500.0,64,52,68,57
+Mexico,Liga MX Clausura,Querétaro FC,4,Carlo García,Central Midfield,12/02/2001 (25),€1.00m,2001,1000.0,63,61,64,55
+Mexico,Liga MX Clausura,Querétaro FC,18,Érik Dueñas,Central Midfield,18/10/2004 (21),€350k,2004,350.0,55,38,46,51
+Mexico,Liga MX Clausura,Querétaro FC,28,Jesús Arellano,Central Midfield,22/12/2004 (21),-,2004,115.0,48,43,50,36
+Mexico,Liga MX Clausura,Querétaro FC,16,Enzo Giménez,Right Midfield,17/02/1998 (28),€2.50m,1998,2500.0,69,76,57,47
+Mexico,Liga MX Clausura,Querétaro FC,20,Álex Alcalá,Attacking Midfield,20/10/2005 (20),-,2005,104.0,47,41,51,32
+Mexico,Liga MX Clausura,Querétaro FC,30,Mono Martínez,Attacking Midfield,12/03/2010 (16),-,2010,92.0,45,44,40,30
+Mexico,Liga MX Clausura,Querétaro FC,23,Juan Robles,Left Winger,18/09/2003 (23),€650k,2003,650.0,60,66,62,37
+Mexico,Liga MX Clausura,Querétaro FC,-,Denilson Muñoz,Left Winger,15/03/2004 (22),€175k,2004,175.0,51,56,51,39
+Mexico,Liga MX Clausura,Querétaro FC,-,Iker Benito,Right Winger,10/08/2002 (24),€1.40m,2002,1400.0,65,65,67,41
+Mexico,Liga MX Clausura,Querétaro FC,29,Waldo Madrid,Right Winger,25/08/2003 (23),€150k,2003,150.0,50,57,55,37
+Mexico,Liga MX Clausura,Querétaro FC,11,Mateo Coronel,Centre-Forward,24/10/1998 (27),€3.00m,1998,3000.0,70,64,66,73
+Mexico,Liga MX Clausura,Querétaro FC,9,Alí Ávila,Centre-Forward,23/09/2003 (23),€2.50m,2003,2500.0,68,62,54,77
+Mexico,Liga MX Clausura,Querétaro FC,26,Eduardo Pérez,Centre-Forward,28/04/1993 (33),€75k,1993,75.0,47,37,41,42

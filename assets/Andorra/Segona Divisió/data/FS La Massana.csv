@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Andorra,Segona Divisió,FS La Massana,-,Ángel de la Fuente,Goalkeeper,29/12/1997 (28),€10k,1997,10.0,35,32,21,20
+Andorra,Segona Divisió,FS La Massana,-,Nélson Teixeira,Goalkeeper,04/04/1990 (36),-,1990,114.0,50,37,41,47
+Andorra,Segona Divisió,FS La Massana,13,Emanuel,Goalkeeper,10/11/2001 (24),-,2001,93.0,48,31,31,45
+Andorra,Segona Divisió,FS La Massana,25,Guilherme,Goalkeeper,28/10/2004 (21),-,2004,126.0,49,34,40,44
+Andorra,Segona Divisió,FS La Massana,1,Guillem Pérez,Goalkeeper,(-),-,False,33.0,43,30,33,44
+Andorra,Segona Divisió,FS La Massana,3,Fabio Cachada,Defender,16/01/2006 (20),-,2006,50.0,42,27,37,50
+Andorra,Segona Divisió,FS La Massana,15,Aleix Álvarez,Defender,(-),-,False,28.0,42,32,37,33
+Andorra,Segona Divisió,FS La Massana,17,Pol Penas,Defender,10/06/1994 (32),-,1994,73.0,47,38,34,46
+Andorra,Segona Divisió,FS La Massana,-,Derrick,Centre-Back,12/12/1992 (33),-,1992,116.0,50,39,31,45
+Andorra,Segona Divisió,FS La Massana,4,Joel Palau,Centre-Back,01/08/2000 (26),-,2000,129.0,50,37,36,55
+Andorra,Segona Divisió,FS La Massana,18,Oriol Vales,Centre-Back,23/12/1997 (28),-,1997,119.0,49,32,49,51
+Andorra,Segona Divisió,FS La Massana,-,Benet Ferrín,Right-Back,17/07/2000 (26),-,2000,81.0,47,43,35,47
+Andorra,Segona Divisió,FS La Massana,-,Ty Acosta,Midfielder,21/08/2002 (24),-,2002,128.0,49,47,49,46
+Andorra,Segona Divisió,FS La Massana,6,Nicolás Paüls,Midfielder,01/10/2004 (21),-,2004,60.0,44,45,45,45
+Andorra,Segona Divisió,FS La Massana,-,Arnau Torrellas,Central Midfield,27/06/2002 (24),-,2002,86.0,47,39,46,43
+Andorra,Segona Divisió,FS La Massana,23,Raul Fernandes,Central Midfield,15/06/2000 (26),-,2000,120.0,49,45,48,43
+Andorra,Segona Divisió,FS La Massana,-,Iram Gelabert,Central Midfield,09/02/2006 (20),-,2006,107.0,47,43,38,43
+Andorra,Segona Divisió,FS La Massana,13,Miky Braz,Central Midfield,01/10/1997 (28),-,1997,97.0,48,43,43,37
+Andorra,Segona Divisió,FS La Massana,21,Álvaro Torné,Central Midfield,(-),-,False,67.0,47,46,43,47
+Andorra,Segona Divisió,FS La Massana,23,Luca Maciocia,Central Midfield,28/05/1997 (29),-,1997,102.0,49,40,47,50
+Andorra,Segona Divisió,FS La Massana,17,Cristian Millán,Left Winger,02/06/2003 (23),-,2003,75.0,46,55,49,35
+Andorra,Segona Divisió,FS La Massana,17,Martí Fernández,Left Winger,05/05/2009 (17),-,2009,108.0,46,46,45,38
+Andorra,Segona Divisió,FS La Massana,-,Cristian González,Right Winger,30/07/1997 (29),-,1997,99.0,48,46,49,28
+Andorra,Segona Divisió,FS La Massana,-,Volodymyr Folvert,Right Winger,07/03/2004 (22),-,2004,127.0,49,55,42,39
+Andorra,Segona Divisió,FS La Massana,23,Diego Gálvez,Right Winger,20/11/1997 (28),-,1997,57.0,45,45,51,29
+Andorra,Segona Divisió,FS La Massana,77,Rober,Centre-Forward,19/09/1992 (34),€25k,1992,25.0,41,26,34,51
+Andorra,Segona Divisió,FS La Massana,-,Luke Pullen,Centre-Forward,22/09/2001 (25),-,2001,101.0,48,41,43,51
+Andorra,Segona Divisió,FS La Massana,-,Carlitos González,Centre-Forward,25/09/1991 (34),-,1991,61.0,46,47,48,59
+Andorra,Segona Divisió,FS La Massana,7,Carlos Gomes,Centre-Forward,18/10/1993 (32),-,1993,120.0,50,45,45,52
+Andorra,Segona Divisió,FS La Massana,9,Gustavo Schneider,Centre-Forward,29/06/2000 (26),-,2000,60.0,45,39,40,46
+Andorra,Segona Divisió,FS La Massana,23,Deco,Centre-Forward,16/06/1992 (34),-,1992,84.0,48,46,43,46
+Andorra,Segona Divisió,FS La Massana,22,Alex Comerma,Centre-Forward,(-),-,False,42.0,44,38,39,37

@@ -1,0 +1,22 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Wales,Cymru Premier,Airbus UK Broughton,1,Louie Fallon,Goalkeeper,06/12/2006 (19),€50k,2006,50.0,42,40,48,27
+Wales,Cymru Premier,Airbus UK Broughton,13,Keighan Jones,Goalkeeper,04/04/1997 (29),-,1997,98.0,48,30,41,46
+Wales,Cymru Premier,Airbus UK Broughton,21,Jake Carroll,Goalkeeper,(-),-,False,63.0,47,37,35,50
+Wales,Cymru Premier,Airbus UK Broughton,4,Josh Stevenson,Centre-Back,26/06/2007 (19),€50k,2007,50.0,42,34,31,44
+Wales,Cymru Premier,Airbus UK Broughton,6,Sam Rickett,Centre-Back,12/12/2002 (23),€50k,2002,50.0,44,39,38,36
+Wales,Cymru Premier,Airbus UK Broughton,12,Brandon Diau,Centre-Back,02/06/1993 (33),-,1993,75.0,47,33,38,44
+Wales,Cymru Premier,Airbus UK Broughton,3,Kieran Evans,Left-Back,06/04/1998 (28),€50k,1998,50.0,44,31,44,39
+Wales,Cymru Premier,Airbus UK Broughton,23,Nathan Williams,Left-Back,23/01/1998 (28),€25k,1998,25.0,40,39,39,36
+Wales,Cymru Premier,Airbus UK Broughton,16,Evan Smith,Left-Back,29/05/2004 (22),-,2004,108.0,48,37,37,40
+Wales,Cymru Premier,Airbus UK Broughton,2,Tyler McManus,Right-Back,10/12/2003 (22),€50k,2003,50.0,44,41,37,34
+Wales,Cymru Premier,Airbus UK Broughton,5,Joe Palmer,Central Midfield,13/08/1999 (27),€50k,1999,50.0,44,48,48,51
+Wales,Cymru Premier,Airbus UK Broughton,18,Oli Calland,Central Midfield,17/04/2007 (19),€25k,2007,25.0,38,24,35,35
+Wales,Cymru Premier,Airbus UK Broughton,22,Sean Moscrop,Central Midfield,22/04/1999 (27),€25k,1999,25.0,40,37,37,37
+Wales,Cymru Premier,Airbus UK Broughton,11,George Peers,Attacking Midfield,23/09/2000 (25),€50k,2000,50.0,44,34,42,32
+Wales,Cymru Premier,Airbus UK Broughton,7,Mason Blackwell-Jones,Left Winger,05/01/2002 (24),€25k,2002,25.0,40,42,37,25
+Wales,Cymru Premier,Airbus UK Broughton,8,Jordan Evans,Right Winger,23/09/1995 (30),€75k,1995,75.0,47,30,41,26
+Wales,Cymru Premier,Airbus UK Broughton,10,Kaiden Cooke,Centre-Forward,16/08/2006 (20),€50k,2006,50.0,42,34,35,35
+Wales,Cymru Premier,Airbus UK Broughton,14,James Hughes,Centre-Forward,27/04/2008 (18),€25k,2008,25.0,38,36,34,41
+Wales,Cymru Premier,Airbus UK Broughton,17,Jake Roberts,Centre-Forward,06/09/1996 (30),€25k,1996,25.0,40,32,30,46
+Wales,Cymru Premier,Airbus UK Broughton,19,Ollie Lancely,Centre-Forward,01/02/2001 (25),€25k,2001,25.0,40,27,34,41
+Wales,Cymru Premier,Airbus UK Broughton,9,Jack Parry,Centre-Forward,28/01/2006 (20),-,2006,77.0,45,37,54,43

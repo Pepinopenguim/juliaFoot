@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Segunda Federación - Grupo V,UB Conquense,13,Adri López,Goalkeeper,09/01/1999 (27),€150k,1999,150.0,51,34,46,49
+Spain,Segunda Federación - Grupo V,UB Conquense,1,Dani Atanes,Goalkeeper,25/09/2001 (24),€100k,2001,100.0,48,31,38,42
+Spain,Segunda Federación - Grupo V,UB Conquense,33,Manu Corrochano,Goalkeeper,01/01/2006 (20),-,2006,117.0,48,33,31,48
+Spain,Segunda Federación - Grupo V,UB Conquense,6,Adrián Pérez,Centre-Back,04/03/2003 (23),€150k,2003,150.0,50,47,40,53
+Spain,Segunda Federación - Grupo V,UB Conquense,5,Iñaki Olaortua,Centre-Back,03/08/1993 (33),€100k,1993,100.0,49,34,38,50
+Spain,Segunda Federación - Grupo V,UB Conquense,4,Santiago Perea,Centre-Back,N/A(N/A),-,False,84.0,48,39,33,54
+Spain,Segunda Federación - Grupo V,UB Conquense,15,Mohamed Koita,Centre-Back,03/11/2006 (19),-,2006,74.0,45,37,37,55
+Spain,Segunda Federación - Grupo V,UB Conquense,20,Henri Claude Balla,Centre-Back,02/01/2007 (19),-,2007,80.0,45,28,37,40
+Spain,Segunda Federación - Grupo V,UB Conquense,34,Abdullai Sambo,Centre-Back,19/12/2006 (19),-,2006,129.0,48,48,39,56
+Spain,Segunda Federación - Grupo V,UB Conquense,3,Álex Alcira,Left-Back,24/01/2004 (22),€100k,2004,100.0,47,52,47,37
+Spain,Segunda Federación - Grupo V,UB Conquense,19,Eghosa Nomayo,Left-Back,25/06/2004 (22),€50k,2004,50.0,43,44,34,45
+Spain,Segunda Federación - Grupo V,UB Conquense,2,Álex García,Right-Back,03/09/2002 (24),€150k,2002,150.0,50,45,42,41
+Spain,Segunda Federación - Grupo V,UB Conquense,12,Javier Arboleda,Right-Back,17/04/2006 (20),€100k,2006,100.0,47,51,36,30
+Spain,Segunda Federación - Grupo V,UB Conquense,8,Pablo Olivares,Central Midfield,17/01/2002 (24),€200k,2002,200.0,52,44,41,41
+Spain,Segunda Federación - Grupo V,UB Conquense,22,Vique Gomes,Central Midfield,13/05/2003 (23),€100k,2003,100.0,48,50,44,43
+Spain,Segunda Federación - Grupo V,UB Conquense,29,Kevin Diouf,Central Midfield,07/01/2004 (22),€25k,2004,25.0,39,30,42,35
+Spain,Segunda Federación - Grupo V,UB Conquense,14,Mario González,Attacking Midfield,25/06/1998 (28),€250k,1998,250.0,54,50,58,43
+Spain,Segunda Federación - Grupo V,UB Conquense,16,Guillem Terma,Attacking Midfield,05/05/2004 (22),€100k,2004,100.0,47,35,53,41
+Spain,Segunda Federación - Grupo V,UB Conquense,17,Álvaro Merencio,Left Winger,25/03/2000 (26),€150k,2000,150.0,51,50,41,48
+Spain,Segunda Federación - Grupo V,UB Conquense,7,Raúl Pesca,Left Winger,31/07/1999 (27),€100k,1999,100.0,48,39,53,47
+Spain,Segunda Federación - Grupo V,UB Conquense,11,Luis Rivas,Left Winger,11/07/2003 (23),€100k,2003,100.0,48,36,50,41
+Spain,Segunda Federación - Grupo V,UB Conquense,10,Kain Amoud,Right Winger,30/06/1997 (29),€50k,1997,50.0,44,55,48,43
+Spain,Segunda Federación - Grupo V,UB Conquense,18,Gustavo Herrera,Centre-Forward,18/11/2005 (20),€250k,2005,250.0,53,46,61,64
+Spain,Segunda Federación - Grupo V,UB Conquense,21,Sergio Neira,Centre-Forward,26/06/2005 (21),€200k,2005,200.0,51,43,40,47
+Spain,Segunda Federación - Grupo V,UB Conquense,24,Darío Germil,Centre-Forward,27/06/2002 (24),€150k,2002,150.0,50,39,41,50
+Spain,Segunda Federación - Grupo V,UB Conquense,9,Álvaro Sánchez,Centre-Forward,07/05/1993 (33),€100k,1993,100.0,49,38,41,53

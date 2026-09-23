@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+San Marino,Campionato Sammarinese,SC Faetano,24,Simone Venturini,Goalkeeper,27/05/1998 (28),€25k,1998,25.0,40,32,31,46
+San Marino,Campionato Sammarinese,SC Faetano,-,Marco Casalboni,Goalkeeper,04/12/1982 (43),-,1982,86.0,48,36,33,43
+San Marino,Campionato Sammarinese,SC Faetano,1,Tommaso Panfili,Goalkeeper,14/05/2007 (19),-,2007,75.0,44,34,39,49
+San Marino,Campionato Sammarinese,SC Faetano,23,Simone Salvi,Defender,05/05/2007 (19),-,2007,75.0,44,41,41,50
+San Marino,Campionato Sammarinese,SC Faetano,25,Stefano Kokeri,Centre-Back,25/10/2005 (20),€50k,2005,50.0,43,35,25,41
+San Marino,Campionato Sammarinese,SC Faetano,6,Ernesto Gentile,Centre-Back,06/01/1999 (27),-,1999,81.0,47,36,39,44
+San Marino,Campionato Sammarinese,SC Faetano,3,Antonio Marchese,Centre-Back,12/04/1996 (30),-,1996,95.0,48,40,32,44
+San Marino,Campionato Sammarinese,SC Faetano,18,Giovanni Iaccarino,Centre-Back,06/07/2007 (19),-,2007,98.0,46,38,28,55
+San Marino,Campionato Sammarinese,SC Faetano,4,Samuele Tugliani,Left-Back,07/01/2004 (22),€50k,2004,50.0,43,37,39,39
+San Marino,Campionato Sammarinese,SC Faetano,22,Ciro Di Palma,Left-Back,20/12/2006 (19),€10k,2006,10.0,34,22,26,21
+San Marino,Campionato Sammarinese,SC Faetano,14,Simone Riccardi,Right-Back,18/10/2005 (20),€25k,2005,25.0,39,39,36,26
+San Marino,Campionato Sammarinese,SC Faetano,29,Alessio Bertuccini,Right-Back,04/07/2005 (21),€25k,2005,25.0,39,40,40,39
+San Marino,Campionato Sammarinese,SC Faetano,21,Cristian Abbadessa,Right-Back,08/08/2007 (19),€10k,2007,10.0,33,36,23,21
+San Marino,Campionato Sammarinese,SC Faetano,11,Gian Luca Scalcione,Defensive Midfield,29/03/2000 (26),-,2000,55.0,45,29,26,46
+San Marino,Campionato Sammarinese,SC Faetano,17,Federico Nicolini,Midfielder,(-),-,False,65.0,47,37,39,40
+San Marino,Campionato Sammarinese,SC Faetano,72,Salvatore Cappello,Midfielder,09/01/2007 (19),-,2007,100.0,46,47,46,44
+San Marino,Campionato Sammarinese,SC Faetano,8,Enrico Golinucci,Central Midfield,16/07/1991 (35),€10k,1991,10.0,36,28,31,24
+San Marino,Campionato Sammarinese,SC Faetano,16,Alessandro Renzi,Central Midfield,16/02/2003 (23),€10k,2003,10.0,35,30,32,32
+San Marino,Campionato Sammarinese,SC Faetano,5,Andrea Ulizio,Central Midfield,06/03/1994 (32),-,1994,85.0,48,33,48,39
+San Marino,Campionato Sammarinese,SC Faetano,44,Samuele Renzi,Central Midfield,03/06/2007 (19),-,2007,91.0,46,30,39,35
+San Marino,Campionato Sammarinese,SC Faetano,26,Giuseppe Elia,Left Winger,10/06/2005 (21),€25k,2005,25.0,39,36,39,25
+San Marino,Campionato Sammarinese,SC Faetano,9,Marco Bernardi,Left Winger,02/01/1994 (32),€10k,1994,10.0,35,30,34,27
+San Marino,Campionato Sammarinese,SC Faetano,7,Juan David Rivas,Right Winger,28/04/2004 (22),-,2004,108.0,48,45,45,36
+San Marino,Campionato Sammarinese,SC Faetano,10,Diego Michelucci,Striker,26/05/2005 (21),-,2005,73.0,45,30,38,45
+San Marino,Campionato Sammarinese,SC Faetano,28,Nicolò Mereu,Striker,02/10/2009 (16),-,2009,54.0,42,39,44,51

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Vysheyshaya Liga,FC Baranovichi,12,Daniil Shapko,Goalkeeper,29/04/2001 (25),€150k,2001,150.0,50,36,40,46
+Belarus,Vysheyshaya Liga,FC Baranovichi,26,Denis Shpakovskiy,Goalkeeper,26/05/2001 (25),€75k,2001,75.0,46,29,35,41
+Belarus,Vysheyshaya Liga,FC Baranovichi,93,Artur Dresmanis,Goalkeeper,15/06/2007 (19),-,2007,65.0,44,27,33,41
+Belarus,Vysheyshaya Liga,FC Baranovichi,2,Stanislav Kendysh,Centre-Back,12/02/2006 (20),€175k,2006,175.0,50,33,35,62
+Belarus,Vysheyshaya Liga,FC Baranovichi,19,Artem Bruy,Centre-Back,09/06/2003 (23),€125k,2003,125.0,49,41,35,46
+Belarus,Vysheyshaya Liga,FC Baranovichi,4,Vladislav Karpenya,Centre-Back,29/03/2001 (25),€100k,2001,100.0,48,36,30,43
+Belarus,Vysheyshaya Liga,FC Baranovichi,33,Kirill Muzychenko,Centre-Back,17/12/2005 (20),€100k,2005,100.0,47,34,33,66
+Belarus,Vysheyshaya Liga,FC Baranovichi,5,Vladimir Fedotov,Centre-Back,14/03/2000 (26),€75k,2000,75.0,46,39,34,52
+Belarus,Vysheyshaya Liga,FC Baranovichi,23,Vasiliy Vasilenko,Left-Back,29/07/1996 (30),€150k,1996,150.0,51,47,40,45
+Belarus,Vysheyshaya Liga,FC Baranovichi,97,Timofey Tkachev,Right-Back,24/02/2007 (19),€50k,2007,50.0,42,40,34,34
+Belarus,Vysheyshaya Liga,FC Baranovichi,9,Egor Lapun,Defensive Midfield,16/03/1999 (27),€150k,1999,150.0,51,43,52,45
+Belarus,Vysheyshaya Liga,FC Baranovichi,17,Dmitriy Nakonechnyi,Midfielder,19/01/2007 (19),-,2007,115.0,47,56,37,34
+Belarus,Vysheyshaya Liga,FC Baranovichi,19,Vladislav Chernyak,Midfielder,31/03/2007 (19),-,2007,49.0,42,32,45,45
+Belarus,Vysheyshaya Liga,FC Baranovichi,8,Vadim Balbukh,Central Midfield,04/05/1993 (33),€75k,1993,75.0,47,35,49,43
+Belarus,Vysheyshaya Liga,FC Baranovichi,6,Alibi Tuzakbaev,Central Midfield,08/12/1999 (26),-,1999,133.0,50,32,53,40
+Belarus,Vysheyshaya Liga,FC Baranovichi,96,Valeriy Potorocha,Right Midfield,16/04/1996 (30),€150k,1996,150.0,51,48,47,43
+Belarus,Vysheyshaya Liga,FC Baranovichi,11,Nikolay Ryabykh,Right Midfield,11/02/2001 (25),€100k,2001,100.0,48,50,53,37
+Belarus,Vysheyshaya Liga,FC Baranovichi,10,Fedor Lebedev,Attacking Midfield,03/01/2003 (23),€150k,2003,150.0,50,41,53,36
+Belarus,Vysheyshaya Liga,FC Baranovichi,7,Timur Pukhov,Attacking Midfield,17/06/1998 (28),€75k,1998,75.0,47,35,40,32
+Belarus,Vysheyshaya Liga,FC Baranovichi,17,Maksym Shevchenko,Left Winger,08/06/2002 (24),€75k,2002,75.0,46,51,43,42
+Belarus,Vysheyshaya Liga,FC Baranovichi,77,Martin Artyukh,Right Winger,06/05/1996 (30),€275k,1996,275.0,55,55,60,35
+Belarus,Vysheyshaya Liga,FC Baranovichi,88,Zakhar Gitselev,Right Winger,21/02/2004 (22),€75k,2004,75.0,46,52,47,35
+Belarus,Vysheyshaya Liga,FC Baranovichi,22,Mikhail Bondarenko,Right Winger,06/11/2005 (20),€50k,2005,50.0,43,38,40,36
+Belarus,Vysheyshaya Liga,FC Baranovichi,34,Artem Petrenko,Centre-Forward,01/03/2000 (26),€150k,2000,150.0,51,35,43,43
+Belarus,Vysheyshaya Liga,FC Baranovichi,29,Semen Penchuk,Centre-Forward,17/01/2001 (25),€75k,2001,75.0,46,38,32,55
+Belarus,Vysheyshaya Liga,FC Baranovichi,45,Ersultan Torekul,Centre-Forward,25/05/1999 (27),-,1999,69.0,46,37,39,50

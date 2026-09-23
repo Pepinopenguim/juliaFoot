@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish League One,Ross County FC,1,Bradley Foster,Goalkeeper,05/10/2001 (24),€10k,2001,10.0,35,29,28,31
+Scotland,Scottish League One,Ross County FC,31,Bradley Wade,Goalkeeper,03/07/2000 (26),-,2000,56.0,45,29,34,44
+Scotland,Scottish League One,Ross County FC,15,Dylan Smith,Centre-Back,21/06/2006 (20),€150k,2006,150.0,49,46,36,49
+Scotland,Scottish League One,Ross County FC,4,Akil Wright,Centre-Back,13/05/1996 (30),€100k,1996,100.0,48,38,31,51
+Scotland,Scottish League One,Ross County FC,5,Lewis Reid,Centre-Back,27/07/2004 (22),-,2004,104.0,48,44,34,47
+Scotland,Scottish League One,Ross County FC,43,Josh Reid,Left-Back,03/05/2002 (24),€100k,2002,100.0,48,50,50,37
+Scotland,Scottish League One,Ross County FC,24,Lewis Strapp,Left-Back,26/11/1999 (26),-,1999,120.0,49,51,36,45
+Scotland,Scottish League One,Ross County FC,32,Adam Forrester,Right-Back,31/03/2005 (21),€250k,2005,250.0,53,53,46,52
+Scotland,Scottish League One,Ross County FC,6,Connor Randall,Right-Back,21/10/1995 (30),€50k,1995,50.0,44,41,38,37
+Scotland,Scottish League One,Ross County FC,23,Ross Docherty,Defensive Midfield,23/01/1993 (33),€50k,1993,50.0,45,38,50,54
+Scotland,Scottish League One,Ross County FC,6,Chris Hamilton,Defensive Midfield,13/07/2001 (25),-,2001,122.0,49,42,40,45
+Scotland,Scottish League One,Ross County FC,28,Jamie Williamson,Defensive Midfield,07/02/2006 (20),-,2006,81.0,45,39,41,43
+Scotland,Scottish League One,Ross County FC,8,Dean Cornelius,Central Midfield,11/04/2001 (25),€75k,2001,75.0,46,49,47,41
+Scotland,Scottish League One,Ross County FC,10,Jamie Lindsay,Central Midfield,11/10/1995 (30),€75k,1995,75.0,47,34,49,42
+Scotland,Scottish League One,Ross County FC,14,Jack Turner,Central Midfield,07/09/2002 (24),-,2002,98.0,48,42,45,45
+Scotland,Scottish League One,Ross County FC,18,Andrew MacLeod,Central Midfield,31/01/2005 (21),-,2005,68.0,45,37,50,34
+Scotland,Scottish League One,Ross County FC,19,Luke McCarvel,Right Midfield,21/08/2004 (22),-,2004,95.0,47,37,41,41
+Scotland,Scottish League One,Ross County FC,22,Adam Emslie,Right Midfield,02/07/2005 (21),-,2005,117.0,48,41,46,28
+Scotland,Scottish League One,Ross County FC,7,Richard Chin,Right Winger,15/10/2002 (23),-,2002,82.0,47,45,46,39
+Scotland,Scottish League One,Ross County FC,11,Kieran Phillips,Centre-Forward,18/02/2000 (26),€100k,2000,100.0,48,40,48,41
+Scotland,Scottish League One,Ross County FC,17,Ricco Diack,Centre-Forward,07/05/2005 (21),€100k,2005,100.0,47,41,54,48
+Scotland,Scottish League One,Ross County FC,9,Brian Graham,Centre-Forward,23/11/1987 (38),-,1987,78.0,48,39,46,50
+Scotland,Scottish League One,Ross County FC,24,Lewis Jamieson,Centre-Forward,17/04/2002 (24),-,2002,129.0,49,40,38,53

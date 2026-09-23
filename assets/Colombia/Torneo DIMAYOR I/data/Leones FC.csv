@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Colombia,Torneo DIMAYOR I,Leones FC,-,Jhon Figueroa,Goalkeeper,07/06/1993 (33),€50k,1993,50.0,45,32,42,38
+Colombia,Torneo DIMAYOR I,Leones FC,-,Juan Arboleda,Goalkeeper,28/08/2005 (21),€50k,2005,50.0,43,37,30,41
+Colombia,Torneo DIMAYOR I,Leones FC,-,Juan Felipe Hincapié,Defender,06/05/2000 (26),€100k,2000,100.0,48,36,48,45
+Colombia,Torneo DIMAYOR I,Leones FC,-,Brandón Hinestroza,Defender,(-),-,False,95.0,49,39,37,47
+Colombia,Torneo DIMAYOR I,Leones FC,-,Jeimar Ibargüen,Defender,08/01/2006 (20),-,2006,113.0,47,42,38,46
+Colombia,Torneo DIMAYOR I,Leones FC,-,Samuel Guzmán,Defender,20/06/2005 (21),-,2005,63.0,44,33,32,44
+Colombia,Torneo DIMAYOR I,Leones FC,5,Germán Meneses,Centre-Back,28/02/2002 (24),€100k,2002,100.0,48,34,41,42
+Colombia,Torneo DIMAYOR I,Leones FC,8,Johan Martínez,Centre-Back,15/03/2005 (21),€100k,2005,100.0,47,26,35,53
+Colombia,Torneo DIMAYOR I,Leones FC,33,Ismael López,Centre-Back,31/08/2007 (19),€25k,2007,25.0,38,20,27,37
+Colombia,Torneo DIMAYOR I,Leones FC,16,Juan Rentería,Left-Back,03/02/1999 (27),€100k,1999,100.0,48,37,44,44
+Colombia,Torneo DIMAYOR I,Leones FC,-,Santiago Yepes,Left-Back,07/05/2001 (25),€25k,2001,25.0,40,36,38,26
+Colombia,Torneo DIMAYOR I,Leones FC,-,Miguel Arboleda,Right-Back,15/08/1999 (27),€25k,1999,25.0,40,39,29,27
+Colombia,Torneo DIMAYOR I,Leones FC,6,Roinner Fruto,Defensive Midfield,29/03/2003 (23),€100k,2003,100.0,48,42,51,45
+Colombia,Torneo DIMAYOR I,Leones FC,-,Rafael Granados,Defensive Midfield,14/01/2008 (18),€25k,2008,25.0,38,37,37,36
+Colombia,Torneo DIMAYOR I,Leones FC,-,Juan Álvarez,Midfielder,(-),-,False,99.0,49,51,48,44
+Colombia,Torneo DIMAYOR I,Leones FC,26,Samuel Posada,Central Midfield,19/05/2006 (20),€25k,2006,25.0,39,28,40,38
+Colombia,Torneo DIMAYOR I,Leones FC,-,Cristian Rodriguez,Attacking Midfield,01/10/2001 (24),€75k,2001,75.0,46,37,41,35
+Colombia,Torneo DIMAYOR I,Leones FC,20,Juan Ruiz,Left Winger,18/05/2005 (21),€100k,2005,100.0,47,45,37,36
+Colombia,Torneo DIMAYOR I,Leones FC,-,Kevin Peñaloza,Left Winger,02/09/2001 (25),-,2001,87.0,47,49,45,32
+Colombia,Torneo DIMAYOR I,Leones FC,-,Óscar Segura,Right Winger,24/12/2002 (23),€50k,2002,50.0,44,34,29,33
+Colombia,Torneo DIMAYOR I,Leones FC,-,Luis Garcia,Right Winger,07/03/2004 (22),€10k,2004,10.0,34,28,30,24
+Colombia,Torneo DIMAYOR I,Leones FC,-,Juan José Montoya,Right Winger,25/09/2005 (20),-,2005,126.0,48,45,52,34
+Colombia,Torneo DIMAYOR I,Leones FC,-,Luis Gonzáles,Striker,(-),€50k,False,50.0,45,42,51,52
+Colombia,Torneo DIMAYOR I,Leones FC,9,Camilo Gómez,Striker,10/01/2002 (24),€50k,2002,50.0,44,36,44,48
+Colombia,Torneo DIMAYOR I,Leones FC,-,Juan Castaño,Striker,15/01/2001 (25),€25k,2001,25.0,40,34,31,29
+Colombia,Torneo DIMAYOR I,Leones FC,-,Juan David Bonilla,Centre-Forward,18/01/2006 (20),-,2006,100.0,47,36,43,56
+Colombia,Torneo DIMAYOR I,Leones FC,-,Santiago Montoya,Centre-Forward,16/06/2006 (20),-,2006,127.0,48,38,45,51

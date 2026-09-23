@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Intermedio,CA Progreso,1,Renzo Bacchia,Goalkeeper,23/01/1999 (27),€325k,1999,325.0,56,37,46,64
+Uruguay,Liga AUF Intermedio,CA Progreso,-,Andrés Mehring,Goalkeeper,19/04/1994 (32),€200k,1994,200.0,53,40,50,37
+Uruguay,Liga AUF Intermedio,CA Progreso,-,Agustín Requena,Goalkeeper,09/12/1998 (27),€100k,1998,100.0,48,42,31,48
+Uruguay,Liga AUF Intermedio,CA Progreso,33,Cristian Holguín,Goalkeeper,08/07/2004 (22),€50k,2004,50.0,43,37,37,40
+Uruguay,Liga AUF Intermedio,CA Progreso,13,Hernán Carroso,Centre-Back,06/01/2006 (20),€300k,2006,300.0,53,56,54,64
+Uruguay,Liga AUF Intermedio,CA Progreso,15,Mauro Martín,Centre-Back,29/07/1999 (27),€250k,1999,250.0,54,40,44,58
+Uruguay,Liga AUF Intermedio,CA Progreso,-,Federico Andueza,Centre-Back,25/05/1997 (29),€200k,1997,200.0,53,45,50,49
+Uruguay,Liga AUF Intermedio,CA Progreso,2,Sebastián Cardozo,Centre-Back,09/09/1995 (31),€200k,1995,200.0,53,46,38,53
+Uruguay,Liga AUF Intermedio,CA Progreso,6,Marco Saravia,Centre-Back,06/02/1999 (27),€200k,1999,200.0,52,44,41,39
+Uruguay,Liga AUF Intermedio,CA Progreso,27,Gastón Silva,Centre-Back,05/03/1994 (32),€200k,1994,200.0,53,45,49,50
+Uruguay,Liga AUF Intermedio,CA Progreso,3,Federico García,Centre-Back,15/02/2006 (20),€150k,2006,150.0,49,43,48,52
+Uruguay,Liga AUF Intermedio,CA Progreso,40,Ayrton Cougo,Left-Back,15/06/1996 (30),€300k,1996,300.0,55,50,49,48
+Uruguay,Liga AUF Intermedio,CA Progreso,24,Emiliano Álvarez,Right-Back,06/02/2001 (25),€300k,2001,300.0,55,54,54,55
+Uruguay,Liga AUF Intermedio,CA Progreso,16,Gianfranco Trasante,Right-Back,14/09/1999 (27),€250k,1999,250.0,54,54,46,57
+Uruguay,Liga AUF Intermedio,CA Progreso,5,Agustín Pinheiro,Defensive Midfield,15/03/2002 (24),€400k,2002,400.0,57,54,43,58
+Uruguay,Liga AUF Intermedio,CA Progreso,25,Ramiro Cristóbal,Defensive Midfield,10/04/1996 (30),€225k,1996,225.0,54,36,51,61
+Uruguay,Liga AUF Intermedio,CA Progreso,4,Lorenzo Couture,Central Midfield,22/06/2005 (21),€100k,2005,100.0,47,34,50,36
+Uruguay,Liga AUF Intermedio,CA Progreso,-,Agustin Paz,Central Midfield,14/01/1999 (27),€75k,1999,75.0,46,40,53,36
+Uruguay,Liga AUF Intermedio,CA Progreso,18,Gonzalo Silva,Attacking Midfield,12/07/1999 (27),€150k,1999,150.0,51,45,62,41
+Uruguay,Liga AUF Intermedio,CA Progreso,30,Agustín Codagnone,Attacking Midfield,13/09/2005 (21),€50k,2005,50.0,43,37,40,39
+Uruguay,Liga AUF Intermedio,CA Progreso,7,Agustín Ocampo,Left Winger,23/11/1997 (28),€200k,1997,200.0,53,62,58,46
+Uruguay,Liga AUF Intermedio,CA Progreso,17,Facundo de León,Right Winger,01/05/2004 (22),€250k,2004,250.0,53,49,53,40
+Uruguay,Liga AUF Intermedio,CA Progreso,11,Nahuel Acosta,Right Winger,11/05/1999 (27),€175k,1999,175.0,52,60,50,34
+Uruguay,Liga AUF Intermedio,CA Progreso,21,Santino Bruschi,Right Winger,21/02/2006 (20),€50k,2006,50.0,42,34,50,39
+Uruguay,Liga AUF Intermedio,CA Progreso,19,Joaquín Solleiro,Right Winger,18/02/2006 (20),€25k,2006,25.0,39,48,36,29
+Uruguay,Liga AUF Intermedio,CA Progreso,10,Nahuel López,Second Striker,24/01/2007 (19),€400k,2007,400.0,55,53,56,44
+Uruguay,Liga AUF Intermedio,CA Progreso,8,Maximiliano Juambeltz,Centre-Forward,09/06/2002 (24),€350k,2002,350.0,56,48,35,66
+Uruguay,Liga AUF Intermedio,CA Progreso,14,Lucas Viana,Centre-Forward,09/02/2004 (22),€200k,2004,200.0,52,49,42,50
+Uruguay,Liga AUF Intermedio,CA Progreso,23,Matteo Copelotti,Centre-Forward,16/02/2004 (22),€175k,2004,175.0,51,47,55,55
+Uruguay,Liga AUF Intermedio,CA Progreso,40,Gary Silva,Centre-Forward,09/01/2004 (22),€100k,2004,100.0,47,37,47,51
+Uruguay,Liga AUF Intermedio,CA Progreso,9,Jonathan Dos Santos,Centre-Forward,18/04/1992 (34),€75k,1992,75.0,47,45,52,45

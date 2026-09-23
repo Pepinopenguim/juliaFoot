@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Estonia,Premium Liiga,Kalju FC,1,Henri Perk,Goalkeeper,14/10/1999 (26),€300k,1999,300.0,55,37,50,46
+Estonia,Premium Liiga,Kalju FC,69,Maksim Pavlov,Goalkeeper,17/07/2003 (23),€175k,2003,175.0,51,39,42,50
+Estonia,Premium Liiga,Kalju FC,20,Modou Tambedou,Centre-Back,04/04/2003 (23),€350k,2003,350.0,56,49,51,51
+Estonia,Premium Liiga,Kalju FC,46,Roko Vukušić,Centre-Back,03/07/2004 (22),€250k,2004,250.0,53,49,44,56
+Estonia,Premium Liiga,Kalju FC,5,Uku Korre,Centre-Back,19/04/2000 (26),€175k,2000,175.0,52,36,37,61
+Estonia,Premium Liiga,Kalju FC,50,Maksim Podholjuzin,Centre-Back,13/11/1992 (33),€100k,1992,100.0,49,43,43,54
+Estonia,Premium Liiga,Kalju FC,88,Daniil Sotsugov,Left-Back,15/01/2003 (23),€200k,2003,200.0,52,39,43,47
+Estonia,Premium Liiga,Kalju FC,22,Aleksandr Nikolajev,Left-Back,23/06/2003 (23),€175k,2003,175.0,51,43,47,41
+Estonia,Premium Liiga,Kalju FC,4,Alex Boronilstsikov,Left-Back,11/10/2005 (20),€150k,2005,150.0,49,45,45,42
+Estonia,Premium Liiga,Kalju FC,78,Danyl Mashchenko,Right-Back,30/09/2002 (23),€275k,2002,275.0,54,45,45,37
+Estonia,Premium Liiga,Kalju FC,26,Rommi Siht,Defensive Midfield,30/06/2006 (20),€400k,2006,400.0,55,54,55,51
+Estonia,Premium Liiga,Kalju FC,8,Oleksandr Musolitin,Defensive Midfield,28/09/2004 (21),€250k,2004,250.0,53,45,49,41
+Estonia,Premium Liiga,Kalju FC,59,Bogdan Vastsuk,Central Midfield,04/10/1995 (30),€150k,1995,150.0,51,36,41,48
+Estonia,Premium Liiga,Kalju FC,10,Nikita Ivanov,Attacking Midfield,16/08/2003 (23),€275k,2003,275.0,54,48,54,36
+Estonia,Premium Liiga,Kalju FC,6,Kristjan Kask,Attacking Midfield,05/07/1999 (27),€225k,1999,225.0,53,52,53,34
+Estonia,Premium Liiga,Kalju FC,21,Tiago Baptista,Attacking Midfield,18/03/2006 (20),€75k,2006,75.0,45,39,58,40
+Estonia,Premium Liiga,Kalju FC,52,Idalécio Dias,Left Winger,18/09/2003 (23),€50k,2003,50.0,44,42,41,37
+Estonia,Premium Liiga,Kalju FC,7,Daniil Tarassenkov,Right Winger,25/02/2003 (23),€200k,2003,200.0,52,52,47,43
+Estonia,Premium Liiga,Kalju FC,27,Mattias Männilaan,Centre-Forward,08/09/2001 (25),€350k,2001,350.0,56,44,55,67
+Estonia,Premium Liiga,Kalju FC,11,Mihhail Orlov,Centre-Forward,15/06/2004 (22),€200k,2004,200.0,52,35,45,50
+Estonia,Premium Liiga,Kalju FC,30,Ibrahim Jabir,Centre-Forward,18/11/2005 (20),€100k,2005,100.0,47,46,41,53
+Estonia,Premium Liiga,Kalju FC,17,Enrique Lottar,Centre-Forward,17/10/2003 (22),€25k,2003,25.0,40,35,33,41

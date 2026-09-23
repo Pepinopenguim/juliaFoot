@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,Bundesliga,Austria Vienna,1,Samuel Sahin-Radlinger,Goalkeeper,07/11/1992 (33),€450k,1992,450.0,58,31,46,49
+Austria,Bundesliga,Austria Vienna,99,Mirko Kos,Goalkeeper,12/04/1997 (29),€250k,1997,250.0,54,38,37,54
+Austria,Bundesliga,Austria Vienna,32,Kenan Jusic,Goalkeeper,10/05/2005 (21),€200k,2005,200.0,51,41,51,54
+Austria,Bundesliga,Austria Vienna,13,Lukas Wedl,Goalkeeper,19/10/1995 (30),€75k,1995,75.0,47,27,44,53
+Austria,Bundesliga,Austria Vienna,3,Ibrahim Buhari,Centre-Back,08/10/2001 (24),€1.40m,2001,1400.0,65,48,61,71
+Austria,Bundesliga,Austria Vienna,15,Aleksandar Dragovic,Centre-Back,06/03/1991 (35),€600k,1991,600.0,60,38,43,47
+Austria,Bundesliga,Austria Vienna,28,Philipp Wiesinger,Centre-Back,23/05/1994 (32),€450k,1994,450.0,58,55,42,54
+Austria,Bundesliga,Austria Vienna,46,Johannes Handl,Centre-Back,07/05/1998 (28),€450k,1998,450.0,58,41,47,65
+Austria,Bundesliga,Austria Vienna,44,Valentin Toifl,Centre-Back,21/05/2005 (21),€250k,2005,250.0,53,38,37,60
+Austria,Bundesliga,Austria Vienna,4,Jonas Feddersen,Centre-Back,21/01/2007 (19),€200k,2007,200.0,50,31,43,46
+Austria,Bundesliga,Austria Vienna,17,Tae-seok Lee,Left-Back,28/07/2002 (24),€2.00m,2002,2000.0,67,66,54,55
+Austria,Bundesliga,Austria Vienna,21,Matteo Schablas,Left-Back,14/03/2005 (21),€400k,2005,400.0,56,61,46,49
+Austria,Bundesliga,Austria Vienna,26,Reinhold Ranftl,Right-Back,24/01/1992 (34),€300k,1992,300.0,56,59,55,51
+Austria,Bundesliga,Austria Vienna,40,Daniel Nnodim,Right-Back,06/12/2007 (18),€300k,2007,300.0,53,49,53,37
+Austria,Bundesliga,Austria Vienna,6,Philipp Maybach,Defensive Midfield,14/12/2007 (18),€2.50m,2007,2500.0,67,46,66,57
+Austria,Bundesliga,Austria Vienna,5,Valentino Müller,Defensive Midfield,19/01/1999 (27),€900k,1999,900.0,62,47,57,53
+Austria,Bundesliga,Austria Vienna,16,Kang-hee Lee,Defensive Midfield,24/08/2001 (25),€500k,2001,500.0,58,60,57,49
+Austria,Bundesliga,Austria Vienna,22,Florian Wustinger,Defensive Midfield,21/07/2003 (23),€350k,2003,350.0,56,53,52,54
+Austria,Bundesliga,Austria Vienna,7,Vasilije Markovic,Central Midfield,12/05/2008 (18),€3.00m,2008,3000.0,67,53,56,54
+Austria,Bundesliga,Austria Vienna,33,Marijan Österreicher,Right Midfield,11/01/2006 (20),€300k,2006,300.0,53,52,62,45
+Austria,Bundesliga,Austria Vienna,10,Sanel Saljic,Attacking Midfield,27/11/2005 (20),€2.00m,2005,2000.0,66,60,66,45
+Austria,Bundesliga,Austria Vienna,20,Julian Hettwer,Attacking Midfield,15/06/2003 (23),€900k,2003,900.0,62,56,73,51
+Austria,Bundesliga,Austria Vienna,30,Manfred Fischer,Attacking Midfield,06/08/1995 (31),€700k,1995,700.0,61,54,69,44
+Austria,Bundesliga,Austria Vienna,34,Romeo Mörth,Attacking Midfield,02/03/2007 (19),€300k,2007,300.0,53,35,56,43
+Austria,Bundesliga,Austria Vienna,74,Hasan Deshishku,Right Winger,23/02/2008 (18),€300k,2008,300.0,52,53,52,43
+Austria,Bundesliga,Austria Vienna,19,Johannes Eggestein,Centre-Forward,08/05/1998 (28),€2.20m,1998,2200.0,68,60,60,69
+Austria,Bundesliga,Austria Vienna,9,Noah Botic,Centre-Forward,11/01/2002 (24),€600k,2002,600.0,59,49,52,65
+Austria,Bundesliga,Austria Vienna,11,Manprit Sarkaria,Centre-Forward,26/08/1996 (30),€600k,1996,600.0,60,36,66,62
+Austria,Bundesliga,Austria Vienna,14,Kelvin Boateng,Centre-Forward,24/03/2000 (26),€600k,2000,600.0,59,44,42,56
+Austria,Bundesliga,Austria Vienna,47,Abdoulaye Kanté,Centre-Forward,15/05/2005 (21),€200k,2005,200.0,51,41,54,63

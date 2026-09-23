@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,FC Villefranche-Beaujolais,1,Sullivan Péan,Goalkeeper,27/10/1999 (26),€300k,1999,300.0,55,41,33,45
+France,Ligue 3,FC Villefranche-Beaujolais,16,Titouan Wilzius,Goalkeeper,09/01/2004 (22),-,2004,67.0,45,25,41,52
+France,Ligue 3,FC Villefranche-Beaujolais,4,Marvin Tshibuabua,Centre-Back,08/01/2002 (24),€250k,2002,250.0,54,41,45,50
+France,Ligue 3,FC Villefranche-Beaujolais,5,Boris Moltenis,Centre-Back,08/05/1999 (27),€200k,1999,200.0,52,47,40,45
+France,Ligue 3,FC Villefranche-Beaujolais,23,Dembo Gassama,Centre-Back,16/11/1997 (28),€100k,1997,100.0,48,33,27,49
+France,Ligue 3,FC Villefranche-Beaujolais,20,Yacine Sofiane,Centre-Back,13/04/2005 (21),€50k,2005,50.0,43,34,27,47
+France,Ligue 3,FC Villefranche-Beaujolais,25,Saidou Ouedraogo,Left-Back,17/11/2004 (21),€250k,2004,250.0,53,51,50,53
+France,Ligue 3,FC Villefranche-Beaujolais,12,Fred Ondoa Onambele,Left-Back,26/06/2007 (19),€150k,2007,150.0,49,48,48,44
+France,Ligue 3,FC Villefranche-Beaujolais,8,Maxime Etuin,Left-Back,15/08/1995 (31),€100k,1995,100.0,49,52,36,46
+France,Ligue 3,FC Villefranche-Beaujolais,18,Roman Laspalles,Right-Back,02/11/1996 (29),€150k,1996,150.0,51,38,49,43
+France,Ligue 3,FC Villefranche-Beaujolais,19,Kemryk Nagera,Right-Back,31/05/2005 (21),€75k,2005,75.0,45,45,42,40
+France,Ligue 3,FC Villefranche-Beaujolais,29,Loïc Etoga,Defensive Midfield,01/04/2003 (23),€200k,2003,200.0,52,36,49,50
+France,Ligue 3,FC Villefranche-Beaujolais,22,Paolo Limon,Defensive Midfield,05/12/2005 (20),€150k,2005,150.0,49,45,44,49
+France,Ligue 3,FC Villefranche-Beaujolais,13,Mathieu Cachbach,Central Midfield,23/05/2001 (25),€300k,2001,300.0,55,40,51,48
+France,Ligue 3,FC Villefranche-Beaujolais,7,Mourad Louzif,Central Midfield,11/07/2000 (26),€250k,2000,250.0,54,34,46,28
+France,Ligue 3,FC Villefranche-Beaujolais,10,Léo Yobé,Central Midfield,10/09/1998 (28),€250k,1998,250.0,54,48,53,45
+France,Ligue 3,FC Villefranche-Beaujolais,17,Marvin De Lima,Attacking Midfield,19/04/2004 (22),€100k,2004,100.0,47,39,53,37
+France,Ligue 3,FC Villefranche-Beaujolais,33,Lenny Djouad,Attacking Midfield,06/01/2006 (20),€50k,2006,50.0,42,41,47,33
+France,Ligue 3,FC Villefranche-Beaujolais,27,Adama Diakité,Left Winger,16/07/1999 (27),€150k,1999,150.0,51,50,56,43
+France,Ligue 3,FC Villefranche-Beaujolais,21,Yohan Tadé,Right Winger,19/01/2004 (22),€150k,2004,150.0,50,45,52,44
+France,Ligue 3,FC Villefranche-Beaujolais,26,Nassim Sabihi,Right Winger,18/03/2002 (24),€150k,2002,150.0,50,52,47,46
+France,Ligue 3,FC Villefranche-Beaujolais,11,Malick Assef,Right Winger,12/06/1994 (32),€100k,1994,100.0,49,37,44,44
+France,Ligue 3,FC Villefranche-Beaujolais,9,Loïck Piquionne,Centre-Forward,17/04/2001 (25),€150k,2001,150.0,50,44,37,52
+France,Ligue 3,FC Villefranche-Beaujolais,14,Jean-Pierre Tiéhi,Centre-Forward,24/01/2002 (24),€100k,2002,100.0,48,45,60,46

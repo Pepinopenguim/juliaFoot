@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,30,Jonathan Vaal,Goalkeeper,30/11/2004 (21),€250k,2004,250.0,53,34,42,52
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,21,José Castro,Goalkeeper,30/03/2004 (22),€200k,2004,200.0,52,40,50,45
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,33,Irwin Zamudio,Goalkeeper,15/08/2006 (20),-,2006,106.0,47,36,39,42
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,34,Ismael Flores,Goalkeeper,24/03/2006 (20),-,2006,108.0,47,30,43,46
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,34,Javier Medina,Goalkeeper,31/12/2005 (20),-,2005,102.0,47,38,38,41
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,4,Ramiro Franco,Centre-Back,25/10/2003 (22),€450k,2003,450.0,57,41,56,57
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,26,Édson Gutiérrez,Centre-Back,19/01/1996 (30),€400k,1996,400.0,57,50,43,61
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,20,David Osuna,Centre-Back,01/10/2002 (23),€300k,2002,300.0,55,45,42,54
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,22,Willian González,Centre-Back,28/11/2004 (21),€50k,2004,50.0,43,35,31,50
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,32,Christopher Castro,Centre-Back,24/06/2005 (21),€25k,2005,25.0,39,32,23,28
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,5,Abraham Flores,Left-Back,14/07/2002 (24),€150k,2002,150.0,50,59,38,46
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,18,Sebastián Cervantes,Left-Back,12/12/2006 (19),€100k,2006,100.0,47,45,40,39
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,3,Diego García,Right-Back,22/07/2000 (26),€850k,2000,850.0,62,51,46,55
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,2,Sebastián Yánez,Right-Back,06/04/2003 (23),€375k,2003,375.0,56,53,54,56
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,25,Emiliano Velazco,Right-Back,23/02/2004 (22),€25k,2004,25.0,39,44,25,34
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,6,Dylan Guajardo,Defensive Midfield,08/04/2002 (24),€300k,2002,300.0,55,50,49,54
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,14,Martín Sol,Defensive Midfield,08/01/2003 (23),€25k,2003,25.0,40,42,38,44
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,31,Alan Ramos,Midfielder,20/03/2001 (25),€25k,2001,25.0,40,36,40,32
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,28,Brandon Ordorica,Midfielder,04/10/2005 (20),-,2005,85.0,46,35,50,42
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,17,César Leyva,Central Midfield,05/08/2000 (26),€350k,2000,350.0,56,53,52,49
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,8,Carlos Galicia,Central Midfield,14/02/2004 (22),€75k,2004,75.0,46,34,52,41
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,12,Arath Egaña,Central Midfield,16/04/2003 (23),€50k,2003,50.0,44,41,33,28
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,13,Germán Padilla,Central Midfield,09/08/2007 (19),-,2007,128.0,48,44,42,49
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,-,Fernando González,Left Midfield,26/04/2001 (25),€350k,2001,350.0,56,61,55,40
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,11,Francisco Contreras,Attacking Midfield,16/05/1999 (27),€750k,1999,750.0,61,51,67,59
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,15,Christian Leyva,Attacking Midfield,31/07/2003 (23),€300k,2003,300.0,55,41,57,47
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,7,Jaime Álvarez,Attacking Midfield,20/03/2003 (23),€200k,2003,200.0,52,53,56,43
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,27,Marcos Flores,Attacking Midfield,20/12/2005 (20),-,2005,61.0,44,43,42,32
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,23,Benjamín Sánchez,Centre-Forward,20/01/2001 (25),€450k,2001,450.0,57,37,53,60
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,29,Óscar Coronel,Centre-Forward,06/01/2004 (22),€150k,2004,150.0,50,37,46,52
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,9,Jhan Rengifo,Centre-Forward,16/11/2000 (25),€100k,2000,100.0,48,32,51,42
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,10,Leonardo Vargas,Centre-Forward,16/03/2001 (25),€75k,2001,75.0,46,37,39,58
+Mexico,Liga de Expansión MX Clausura,Dorados de Sinaloa,35,Jakson Porozo,Centre-Forward,26/10/2004 (21),-,2004,76.0,46,40,39,43

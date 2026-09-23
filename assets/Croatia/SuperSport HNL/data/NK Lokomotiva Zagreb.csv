@@ -1,0 +1,44 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,12,Josip Posavec,Goalkeeper,10/03/1996 (30),€300k,1996,300.0,55,34,40,50
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,32,Luka Savatovic,Goalkeeper,06/07/2004 (22),€200k,2004,200.0,52,42,54,50
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,1,Krunoslav Hendija,Goalkeeper,19/03/1989 (37),€50k,1989,50.0,45,36,43,45
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,2,Jakov Gurlica,Centre-Back,10/01/2004 (22),€400k,2004,400.0,56,42,53,68
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,4,Athanasios Triantafyllou,Centre-Back,22/07/2003 (23),€250k,2003,250.0,53,41,35,52
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,21,Teodor Kralevski,Centre-Back,25/01/2007 (19),€50k,2007,50.0,42,39,28,50
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Lorenzo,Centre-Back,15/03/2007 (19),-,2007,76.0,44,29,36,42
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,5,Marijan Cabraja,Left-Back,25/02/1997 (29),€400k,1997,400.0,57,52,43,43
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,33,Dimitrije Kamenovic,Left-Back,16/07/2000 (26),€400k,2000,400.0,57,57,47,46
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,33,Ante Utrobicic,Left-Back,12/07/2006 (20),€400k,2006,400.0,55,57,48,56
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,20,Kristijan Cabrajic,Left-Back,12/06/2004 (22),€350k,2004,350.0,55,56,46,50
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,17,Marko Pajac,Left-Back,11/05/1993 (33),€200k,1993,200.0,53,57,51,46
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,27,Noa Godec,Left-Back,18/05/2007 (19),€150k,2007,150.0,49,44,54,46
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Roko Pavlovic,Left-Back,08/01/2007 (19),-,2007,112.0,47,42,39,32
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,13,Fran Karacic,Right-Back,12/05/1996 (30),€600k,1996,600.0,60,53,63,46
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,19,Franjo Posavac,Right-Back,30/08/2002 (24),€250k,2002,250.0,54,48,49,46
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,23,Marko Vesovic,Right-Back,28/08/1991 (35),€150k,1991,150.0,51,46,50,41
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Luka Curkovic,Right-Back,26/08/2005 (21),€50k,2005,50.0,43,40,43,31
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Petar Zvonimir Kostelac,Right-Back,17/03/2008 (18),€50k,2008,50.0,42,45,38,40
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,13,Mody Boune,Right-Back,08/03/2002 (24),€50k,2002,50.0,44,43,30,40
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,18,Mario Situm,Right-Back,04/04/1992 (34),€50k,1992,50.0,45,42,51,45
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,10,Matija Subotic,Defensive Midfield,18/12/2007 (18),€850k,2007,850.0,60,52,61,64
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,9,Leon Belcar,Defensive Midfield,04/01/2002 (24),€650k,2002,650.0,60,48,56,66
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,6,Feta Fetai,Defensive Midfield,11/05/2005 (21),€600k,2005,600.0,58,49,48,59
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,8,Ivan Katic,Defensive Midfield,25/09/2005 (20),€500k,2005,500.0,57,49,53,44
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Leni Peternac,Midfielder,13/10/2006 (19),-,2006,104.0,47,52,40,40
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Erbol Atabaev,Central Midfield,15/08/2001 (25),€500k,2001,500.0,58,57,67,55
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,25,Pavle Smiljanic,Central Midfield,08/05/2008 (18),€300k,2008,300.0,52,51,52,44
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,14,Marcel Lorber,Central Midfield,26/04/2004 (22),€200k,2004,200.0,52,42,42,50
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,30,Duje Reic,Central Midfield,29/05/2006 (20),€50k,2006,50.0,42,30,49,39
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,29,Jakov-Anton Vasilj,Attacking Midfield,02/06/2002 (24),€400k,2002,400.0,57,45,60,46
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,26,Dardan Morina,Attacking Midfield,14/10/2005 (20),€350k,2005,350.0,55,48,47,47
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Anes Huskic,Attacking Midfield,05/03/2007 (19),€50k,2007,50.0,42,37,40,30
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,7,Dusan Vukovic,Left Winger,06/08/2002 (24),€800k,2002,800.0,61,59,56,43
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,16,Kayke,Left Winger,24/05/2007 (19),-,2007,104.0,46,47,48,34
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,15,Dominik Thaqi,Right Winger,02/02/2007 (19),€350k,2007,350.0,54,63,45,37
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,11,Lovre Kulusic,Centre-Forward,15/11/2006 (19),€400k,2006,400.0,55,42,38,58
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,24,Mirko Marić,Centre-Forward,16/05/1995 (31),€400k,1995,400.0,57,38,59,54
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,22,Mate Antunovic,Centre-Forward,03/03/2004 (22),€300k,2004,300.0,54,39,50,64
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,28,Noel Djurkovic,Centre-Forward,30/11/2006 (19),€300k,2006,300.0,53,44,47,53
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Amad Keita,Striker,22/07/2006 (20),€50k,2006,50.0,42,39,37,35
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Marko Batur,Striker,26/06/2004 (22),-,2004,74.0,46,38,56,43
+Croatia,SuperSport HNL,NK Lokomotiva Zagreb,-,Armando Pernar,Striker,28/04/2007 (19),-,2007,58.0,43,40,44,36

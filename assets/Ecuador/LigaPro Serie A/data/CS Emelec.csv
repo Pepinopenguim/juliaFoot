@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,CS Emelec,90,Eduardo Bores,Goalkeeper,28/10/2002 (23),€600k,2002,600.0,59,45,46,60
+Ecuador,LigaPro Serie A,CS Emelec,12,Pedro Ortiz,Goalkeeper,19/02/1990 (36),€300k,1990,300.0,56,49,44,48
+Ecuador,LigaPro Serie A,CS Emelec,33,Mario Valero,Goalkeeper,21/10/1995 (30),€300k,1995,300.0,55,46,49,44
+Ecuador,LigaPro Serie A,CS Emelec,22,Ezequiel Castañeda,Goalkeeper,20/08/2004 (22),-,2004,93.0,47,37,47,50
+Ecuador,LigaPro Serie A,CS Emelec,4,Estalin Segura,Centre-Back,22/01/2000 (26),€1.20m,2000,1200.0,64,51,54,61
+Ecuador,LigaPro Serie A,CS Emelec,27,Fernando León,Centre-Back,11/04/1993 (33),€400k,1993,400.0,57,47,51,60
+Ecuador,LigaPro Serie A,CS Emelec,51,Stalin Valencia,Centre-Back,10/10/2003 (22),€400k,2003,400.0,56,39,37,62
+Ecuador,LigaPro Serie A,CS Emelec,2,Aníbal Leguizamón,Centre-Back,10/01/1992 (34),€100k,1992,100.0,49,41,40,50
+Ecuador,LigaPro Serie A,CS Emelec,3,Ignacio Guerrico,Left-Back,09/07/1998 (28),€500k,1998,500.0,58,58,38,55
+Ecuador,LigaPro Serie A,CS Emelec,13,Luis Gómez,Right-Back,13/01/2000 (26),€500k,2000,500.0,58,58,54,47
+Ecuador,LigaPro Serie A,CS Emelec,26,Ibrain Cuero,Right-Back,29/08/2005 (21),€250k,2005,250.0,53,43,38,54
+Ecuador,LigaPro Serie A,CS Emelec,80,Orlando Herrera,Right-Back,23/01/2004 (22),€100k,2004,100.0,47,45,55,32
+Ecuador,LigaPro Serie A,CS Emelec,5,Angelo Mina,Defensive Midfield,01/03/1999 (27),€1.00m,1999,1000.0,63,61,63,62
+Ecuador,LigaPro Serie A,CS Emelec,16,Sergio Quintero,Defensive Midfield,12/03/1999 (27),€700k,1999,700.0,60,51,63,61
+Ecuador,LigaPro Serie A,CS Emelec,6,Víctor Griffith,Defensive Midfield,12/12/2000 (25),€350k,2000,350.0,56,50,52,53
+Ecuador,LigaPro Serie A,CS Emelec,32,Jefferson Valverde,Defensive Midfield,04/05/1999 (27),€350k,1999,350.0,56,47,54,53
+Ecuador,LigaPro Serie A,CS Emelec,35,Bolívar Tobar,Defensive Midfield,28/08/2008 (18),-,2008,85.0,45,35,40,48
+Ecuador,LigaPro Serie A,CS Emelec,8,Gonzalo Nápoli,Central Midfield,08/05/2000 (26),€1.20m,2000,1200.0,64,57,50,58
+Ecuador,LigaPro Serie A,CS Emelec,59,Reixon Saya,Attacking Midfield,13/02/2008 (18),€500k,2008,500.0,56,49,59,33
+Ecuador,LigaPro Serie A,CS Emelec,55,José Francisco Cevallos Jr.,Attacking Midfield,18/01/1995 (31),€400k,1995,400.0,57,51,54,33
+Ecuador,LigaPro Serie A,CS Emelec,30,Ariel Mina,Left Winger,22/04/2003 (23),€500k,2003,500.0,58,60,67,48
+Ecuador,LigaPro Serie A,CS Emelec,11,Teodoro Arce,Left Winger,21/01/2000 (26),€350k,2000,350.0,56,68,54,39
+Ecuador,LigaPro Serie A,CS Emelec,24,Andrés Viteri,Left Winger,18/03/2005 (21),€10k,2005,10.0,34,33,38,28
+Ecuador,LigaPro Serie A,CS Emelec,15,Luis Fragozo,Right Winger,08/04/2010 (16),€3.00m,2010,3000.0,67,74,79,52
+Ecuador,LigaPro Serie A,CS Emelec,10,Francisco Pizzini,Right Winger,19/09/1993 (33),€1.20m,1993,1200.0,65,58,57,52
+Ecuador,LigaPro Serie A,CS Emelec,19,Juan Pablo Ruíz,Right Winger,10/01/1994 (32),€250k,1994,250.0,54,47,48,53
+Ecuador,LigaPro Serie A,CS Emelec,9,Ronie Carrillo,Centre-Forward,08/09/1996 (30),€1.20m,1996,1200.0,64,53,60,58
+Ecuador,LigaPro Serie A,CS Emelec,7,Luca Klimowicz,Centre-Forward,19/05/2004 (22),€800k,2004,800.0,61,67,61,61
+Ecuador,LigaPro Serie A,CS Emelec,17,Jaime Ayoví,Centre-Forward,21/02/1988 (38),€50k,1988,50.0,45,43,36,37
+Ecuador,LigaPro Serie A,CS Emelec,20,Jheremy Gonzaga,Centre-Forward,10/02/2006 (20),€25k,2006,25.0,39,18,36,30

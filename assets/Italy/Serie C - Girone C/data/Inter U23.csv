@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone C,Inter U23,91,Alessandro Calligaris,Goalkeeper,07/03/2005 (21),€600k,2005,600.0,58,33,44,53
+Italy,Serie C - Girone C,Inter U23,22,Alain Taho,Goalkeeper,30/04/2007 (19),€300k,2007,300.0,53,38,49,53
+Italy,Serie C - Girone C,Inter U23,1,Riccardo Melgrati,Goalkeeper,17/06/1994 (32),€200k,1994,200.0,53,42,51,56
+Italy,Serie C - Girone C,Inter U23,95,Paolo Raimondi,Goalkeeper,14/05/2005 (21),€100k,2005,100.0,47,27,51,51
+Italy,Serie C - Girone C,Inter U23,86,Leon Jakirović,Centre-Back,16/01/2008 (18),€1.50m,2008,1500.0,63,55,53,70
+Italy,Serie C - Girone C,Inter U23,75,Leonardo Bovio,Centre-Back,04/02/2008 (18),€1.00m,2008,1000.0,60,43,54,66
+Italy,Serie C - Girone C,Inter U23,5,Lorenzo Tosto,Centre-Back,29/01/2006 (20),€900k,2006,900.0,60,41,52,55
+Italy,Serie C - Girone C,Inter U23,15,Francesco Stante,Centre-Back,19/01/2005 (21),€600k,2005,600.0,58,49,46,60
+Italy,Serie C - Girone C,Inter U23,24,Gabriele Re Cecconi,Centre-Back,25/04/2006 (20),€500k,2006,500.0,57,51,44,49
+Italy,Serie C - Girone C,Inter U23,19,Giuseppe Prestia,Centre-Back,13/11/1993 (32),€400k,1993,400.0,57,41,37,50
+Italy,Serie C - Girone C,Inter U23,80,Gabriele Garonetti,Centre-Back,10/03/2006 (20),€75k,2006,75.0,45,37,34,40
+Italy,Serie C - Girone C,Inter U23,78,Alessandro Milani,Left-Back,14/06/2005 (21),€650k,2005,650.0,59,54,48,52
+Italy,Serie C - Girone C,Inter U23,3,Mattia Marello,Left-Back,13/03/2008 (18),-,2008,82.0,44,35,42,34
+Italy,Serie C - Girone C,Inter U23,27,Mike Aidoo,Right-Back,30/05/2005 (21),€400k,2005,400.0,56,40,56,42
+Italy,Serie C - Girone C,Inter U23,2,Tommaso Avitabile,Right-Back,21/09/2006 (20),€150k,2006,150.0,49,49,41,44
+Italy,Serie C - Girone C,Inter U23,6,Charlys,Defensive Midfield,19/02/2004 (22),€500k,2004,500.0,57,39,55,51
+Italy,Serie C - Girone C,Inter U23,14,Leonardo Bovo,Defensive Midfield,07/05/2005 (21),€500k,2005,500.0,57,53,56,56
+Italy,Serie C - Girone C,Inter U23,4,Filippo Cerpelletti,Defensive Midfield,19/06/2007 (19),€300k,2007,300.0,53,38,51,53
+Italy,Serie C - Girone C,Inter U23,8,Luca Fiordilino,Defensive Midfield,25/07/1996 (30),€300k,1996,300.0,55,42,55,50
+Italy,Serie C - Girone C,Inter U23,7,Iwo Kaczmarski,Central Midfield,16/04/2004 (22),€600k,2004,600.0,59,56,58,52
+Italy,Serie C - Girone C,Inter U23,29,Matias Mancuso,Central Midfield,15/03/2007 (19),€500k,2007,500.0,56,50,53,50
+Italy,Serie C - Girone C,Inter U23,16,Matteo Venturini,Central Midfield,15/08/2006 (20),€300k,2006,300.0,53,48,58,42
+Italy,Serie C - Girone C,Inter U23,10,Richi Agbonifo,Right Midfield,08/01/2006 (20),€600k,2006,600.0,58,62,60,42
+Italy,Serie C - Girone C,Inter U23,77,Igor Amerighi,Right Midfield,30/04/2005 (21),€250k,2005,250.0,53,59,51,44
+Italy,Serie C - Girone C,Inter U23,11,Anas El Mahboubi,Left Winger,16/02/2007 (19),€200k,2007,200.0,50,60,55,44
+Italy,Serie C - Girone C,Inter U23,30,Mattia Mosconi,Second Striker,26/03/2007 (19),€1.50m,2007,1500.0,63,56,55,61
+Italy,Serie C - Girone C,Inter U23,9,Jamal Iddrissou,Centre-Forward,22/09/2007 (19),€2.50m,2007,2500.0,67,58,60,57
+Italy,Serie C - Girone C,Inter U23,45,Matteo Lavelli,Centre-Forward,08/12/2006 (19),€700k,2006,700.0,59,50,54,54
+Italy,Serie C - Girone C,Inter U23,99,Tommaso Fumagalli,Centre-Forward,20/02/2000 (26),€300k,2000,300.0,55,61,51,49
+Italy,Serie C - Girone C,Inter U23,11,Jan Żuberek,Centre-Forward,13/03/2004 (22),€250k,2004,250.0,53,45,51,57

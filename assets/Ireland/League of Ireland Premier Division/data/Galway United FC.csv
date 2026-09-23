@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,League of Ireland Premier Division,Galway United FC,16,Hugo Cunha,Goalkeeper,06/09/2001 (25),€100k,2001,100.0,48,24,36,44
+Ireland,League of Ireland Premier Division,Galway United FC,32,Vincent Angelini,Goalkeeper,12/09/2003 (23),-,2003,70.0,46,29,37,37
+Ireland,League of Ireland Premier Division,Galway United FC,35,Eoin Doyle,Goalkeeper,30/03/2008 (18),-,2008,107.0,46,30,30,45
+Ireland,League of Ireland Premier Division,Galway United FC,40,MacDarragh Scanlon,Goalkeeper,11/01/2007 (19),-,2007,51.0,42,23,28,48
+Ireland,League of Ireland Premier Division,Galway United FC,15,Wasiri Williams,Centre-Back,01/04/2000 (26),€175k,2000,175.0,52,39,39,53
+Ireland,League of Ireland Premier Division,Galway United FC,5,Killian Brouder,Centre-Back,20/08/1998 (28),€150k,1998,150.0,51,37,47,45
+Ireland,League of Ireland Premier Division,Galway United FC,12,Gianfranco Facchineri,Centre-Back,27/04/2002 (24),€150k,2002,150.0,50,38,33,50
+Ireland,League of Ireland Premier Division,Galway United FC,19,Leigh Kavanagh,Centre-Back,27/12/2003 (22),€150k,2003,150.0,50,41,35,59
+Ireland,League of Ireland Premier Division,Galway United FC,3,Connor Barratt,Centre-Back,05/04/2004 (22),€125k,2004,125.0,49,42,34,53
+Ireland,League of Ireland Premier Division,Galway United FC,2,Anthony O'Connor,Centre-Back,25/10/1992 (33),€100k,1992,100.0,49,48,46,53
+Ireland,League of Ireland Premier Division,Galway United FC,28,James Morahan,Centre-Back,(-),-,False,96.0,49,37,39,44
+Ireland,League of Ireland Premier Division,Galway United FC,30,Al-Amin Kazeem,Left-Back,06/04/2002 (24),€100k,2002,100.0,48,51,48,47
+Ireland,League of Ireland Premier Division,Galway United FC,17,Junior Thiam,Defensive Midfield,28/10/2006 (19),-,2006,111.0,47,40,44,50
+Ireland,League of Ireland Premier Division,Galway United FC,10,David Hurley,Central Midfield,21/10/1998 (27),€150k,1998,150.0,51,43,57,52
+Ireland,League of Ireland Premier Division,Galway United FC,6,Axel Piesold,Central Midfield,31/03/2005 (21),€125k,2005,125.0,48,40,47,47
+Ireland,League of Ireland Premier Division,Galway United FC,8,Aaron Bolger,Central Midfield,02/02/2000 (26),€125k,2000,125.0,49,46,49,43
+Ireland,League of Ireland Premier Division,Galway United FC,14,Matty Wolfe,Central Midfield,12/06/2000 (26),€125k,2000,125.0,49,41,57,44
+Ireland,League of Ireland Premier Division,Galway United FC,20,Lee Devitt,Central Midfield,03/06/2000 (26),€125k,2000,125.0,49,44,51,34
+Ireland,League of Ireland Premier Division,Galway United FC,4,Jimmy Keohane,Central Midfield,22/01/1991 (35),€75k,1991,75.0,47,41,45,43
+Ireland,League of Ireland Premier Division,Galway United FC,24,Ed McCarthy,Right Midfield,20/04/2001 (25),€125k,2001,125.0,49,38,47,46
+Ireland,League of Ireland Premier Division,Galway United FC,54,Conor Whittaker,Right Midfield,13/11/2008 (17),-,2008,97.0,45,47,53,21
+Ireland,League of Ireland Premier Division,Galway United FC,9,Francely Lomboto,Left Winger,02/07/2000 (26),€100k,2000,100.0,48,53,53,44
+Ireland,League of Ireland Premier Division,Galway United FC,11,Kris Twardek,Right Winger,08/03/1997 (29),€200k,1997,200.0,53,63,42,45
+Ireland,League of Ireland Premier Division,Galway United FC,21,Dylan Connolly,Right Winger,02/05/1995 (31),€125k,1995,125.0,50,51,44,40
+Ireland,League of Ireland Premier Division,Galway United FC,23,Frantz Pierrot,Centre-Forward,20/04/1999 (27),€150k,1999,150.0,51,38,40,62
+Ireland,League of Ireland Premier Division,Galway United FC,27,Dara McGuinness,Centre-Forward,12/02/2004 (22),€75k,2004,75.0,46,34,36,48
+Ireland,League of Ireland Premier Division,Galway United FC,7,Stephen Walsh,Centre-Forward,29/08/1990 (36),€50k,1990,50.0,45,39,44,51
+Ireland,League of Ireland Premier Division,Galway United FC,31,Donnacha Sammon,Centre-Forward,04/04/2007 (19),-,2007,126.0,48,51,46,45

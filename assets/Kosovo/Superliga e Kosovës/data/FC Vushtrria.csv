@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Kosovo,Superliga e Kosovës,FC Vushtrria,99,Dimal Isufi,Goalkeeper,02/11/2002 (23),€10k,2002,10.0,35,19,31,40
+Kosovo,Superliga e Kosovës,FC Vushtrria,91,Marvin Brozi,Goalkeeper,07/07/2001 (25),-,2001,57.0,45,32,38,49
+Kosovo,Superliga e Kosovës,FC Vushtrria,1,Drilon Perquku,Goalkeeper,08/01/2005 (21),-,2005,92.0,47,29,41,41
+Kosovo,Superliga e Kosovës,FC Vushtrria,16,Ardian Gashi,Defender,11/09/2004 (22),-,2004,79.0,46,36,47,52
+Kosovo,Superliga e Kosovës,FC Vushtrria,26,Arbnor Musa,Defender,09/04/2004 (22),-,2004,102.0,48,36,40,55
+Kosovo,Superliga e Kosovës,FC Vushtrria,21,Rigon Spahiu,Centre-Back,18/02/2003 (23),€50k,2003,50.0,44,29,29,42
+Kosovo,Superliga e Kosovës,FC Vushtrria,45,Haris Ibrisagic,Centre-Back,08/02/2005 (21),€25k,2005,25.0,39,21,37,46
+Kosovo,Superliga e Kosovës,FC Vushtrria,5,Klejdi Paloka,Centre-Back,10/05/2002 (24),-,2002,120.0,49,36,39,48
+Kosovo,Superliga e Kosovës,FC Vushtrria,18,Ardi Ajdini,Centre-Back,04/11/2002 (23),-,2002,112.0,49,50,38,43
+Kosovo,Superliga e Kosovës,FC Vushtrria,3,Orik Morina,Centre-Back,08/12/2005 (20),-,2005,68.0,45,38,44,46
+Kosovo,Superliga e Kosovës,FC Vushtrria,4,Jon Miftari,Centre-Back,27/08/2003 (23),-,2003,52.0,44,31,30,52
+Kosovo,Superliga e Kosovës,FC Vushtrria,25,Gentian Emini,Left-Back,03/08/1997 (29),-,1997,74.0,47,51,44,31
+Kosovo,Superliga e Kosovës,FC Vushtrria,27,Leutrim Islami,Right-Back,22/07/2000 (26),-,2000,108.0,49,57,47,45
+Kosovo,Superliga e Kosovës,FC Vushtrria,14,Lis Behrami,Defensive Midfield,27/08/2002 (24),-,2002,123.0,49,38,45,54
+Kosovo,Superliga e Kosovës,FC Vushtrria,34,Kreshnik Bahtiri,Defensive Midfield,29/07/1992 (34),-,1992,96.0,49,38,45,55
+Kosovo,Superliga e Kosovës,FC Vushtrria,2,Bledion Pllana,Midfielder,(-),-,False,50.0,45,40,47,36
+Kosovo,Superliga e Kosovës,FC Vushtrria,8,Anis Kollari,Midfielder,12/02/2007 (19),-,2007,77.0,45,32,41,47
+Kosovo,Superliga e Kosovës,FC Vushtrria,12,Reis Maxhuni,Midfielder,(-),-,False,71.0,47,36,45,34
+Kosovo,Superliga e Kosovës,FC Vushtrria,19,Krenar Halili,Defensive Midfield,01/02/2004 (22),-,2004,77.0,46,35,34,41
+Kosovo,Superliga e Kosovës,FC Vushtrria,23,Andi Mehmeti,Midfielder,24/05/2006 (20),-,2006,112.0,47,45,38,25
+Kosovo,Superliga e Kosovës,FC Vushtrria,28,Rrezon Gashi,Midfielder,11/02/2006 (20),-,2006,110.0,47,32,40,35
+Kosovo,Superliga e Kosovës,FC Vushtrria,29,Erion Dobërdoli,Midfielder,09/07/2006 (20),-,2006,112.0,47,48,46,43
+Kosovo,Superliga e Kosovës,FC Vushtrria,66,Engjëll Sylejmani,Central Midfield,11/04/2005 (21),€25k,2005,25.0,39,35,34,31
+Kosovo,Superliga e Kosovës,FC Vushtrria,10,Albijon Shurdhiqi,Central Midfield,07/03/2002 (24),-,2002,104.0,48,42,51,52
+Kosovo,Superliga e Kosovës,FC Vushtrria,17,Auron Hamiti,Central Midfield,31/12/1999 (26),-,1999,62.0,45,32,39,39
+Kosovo,Superliga e Kosovës,FC Vushtrria,7,Dardan Ademi,Left Winger,07/04/2006 (20),-,2006,50.0,42,45,31,36
+Kosovo,Superliga e Kosovës,FC Vushtrria,11,Lis Demiri,Right Winger,01/05/2001 (25),-,2001,55.0,44,46,50,32
+Kosovo,Superliga e Kosovës,FC Vushtrria,22,Kim Sané,Right Winger,20/01/1995 (31),-,1995,125.0,50,55,58,31
+Kosovo,Superliga e Kosovës,FC Vushtrria,20,Daut Maxhuni,Right Winger,09/12/1990 (35),-,1990,118.0,50,53,51,48
+Kosovo,Superliga e Kosovës,FC Vushtrria,70,Dion Sahiti,Right Winger,05/03/2009 (17),-,2009,76.0,44,40,46,36
+Kosovo,Superliga e Kosovës,FC Vushtrria,9,Urim Statovci,Centre-Forward,11/03/1999 (27),-,1999,106.0,49,40,51,52
+Kosovo,Superliga e Kosovës,FC Vushtrria,24,Ardit Hasani,Striker,(-),-,False,53.0,46,36,43,38

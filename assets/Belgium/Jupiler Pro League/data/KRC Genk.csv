@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belgium,Jupiler Pro League,KRC Genk,1,Tobe Leysen,Goalkeeper,09/03/2002 (24),€5.00m,2002,5000.0,73,54,53,69
+Belgium,Jupiler Pro League,KRC Genk,28,Lucca Brughmans,Goalkeeper,27/06/2008 (18),€4.00m,2008,4000.0,69,48,58,63
+Belgium,Jupiler Pro League,KRC Genk,26,Tobias Lawal,Goalkeeper,07/06/2000 (26),€2.00m,2000,2000.0,67,50,45,68
+Belgium,Jupiler Pro League,KRC Genk,-,Hendrik Van Crombrugge,Goalkeeper,30/04/1993 (33),€900k,1993,900.0,63,40,60,56
+Belgium,Jupiler Pro League,KRC Genk,97,Emile Doucouré,Goalkeeper,28/09/2007 (18),€500k,2007,500.0,56,37,43,49
+Belgium,Jupiler Pro League,KRC Genk,6,Matte Smets,Centre-Back,04/01/2004 (22),€10.00m,2004,10000.0,78,58,55,84
+Belgium,Jupiler Pro League,KRC Genk,44,Josué Kongolo,Centre-Back,13/04/2006 (20),€3.50m,2006,3500.0,69,49,60,70
+Belgium,Jupiler Pro League,KRC Genk,5,Christiaan Ravych,Centre-Back,30/07/2002 (24),€2.50m,2002,2500.0,69,52,54,68
+Belgium,Jupiler Pro League,KRC Genk,73,Elie Mbavu,Centre-Back,20/10/2009 (16),€1.50m,2009,1500.0,63,52,54,66
+Belgium,Jupiler Pro League,KRC Genk,34,Adrián Palacios,Centre-Back,07/06/2004 (22),€800k,2004,800.0,61,55,63,57
+Belgium,Jupiler Pro League,KRC Genk,19,Yaimar Medina,Left-Back,05/11/2004 (21),€4.00m,2004,4000.0,71,66,58,60
+Belgium,Jupiler Pro League,KRC Genk,18,Joris Kayembe,Left-Back,08/08/1994 (32),€2.00m,1994,2000.0,68,72,68,60
+Belgium,Jupiler Pro League,KRC Genk,65,Christian Akpan,Left-Back,29/01/2005 (21),€200k,2005,200.0,51,51,44,47
+Belgium,Jupiler Pro League,KRC Genk,25,Milan Roganovic,Right-Back,28/10/2005 (20),€4.00m,2005,4000.0,71,68,79,52
+Belgium,Jupiler Pro League,KRC Genk,20,Kevin Amaro,Right-Back,03/03/2004 (22),€2.50m,2004,2500.0,68,64,54,58
+Belgium,Jupiler Pro League,KRC Genk,27,Ken Nkuba,Right-Back,21/01/2002 (24),€1.50m,2002,1500.0,65,69,55,57
+Belgium,Jupiler Pro League,KRC Genk,84,Emmanuel Sarfo,Right-Back,12/07/2007 (19),€300k,2007,300.0,53,52,55,48
+Belgium,Jupiler Pro League,KRC Genk,21,Ibrahima Sory Bangoura,Defensive Midfield,05/01/2004 (22),€6.00m,2004,6000.0,74,57,63,72
+Belgium,Jupiler Pro League,KRC Genk,24,Nikolas Sattlberger,Defensive Midfield,18/01/2004 (22),€2.20m,2004,2200.0,67,60,66,64
+Belgium,Jupiler Pro League,KRC Genk,8,Bryan Heynen,Central Midfield,06/02/1997 (29),€8.00m,1997,8000.0,77,65,76,72
+Belgium,Jupiler Pro League,KRC Genk,4,Benjamin Tahirović,Central Midfield,03/03/2003 (23),€4.50m,2003,4500.0,72,51,70,61
+Belgium,Jupiler Pro League,KRC Genk,56,August De Wannemacker,Central Midfield,25/12/2008 (17),€2.00m,2008,2000.0,65,65,57,58
+Belgium,Jupiler Pro League,KRC Genk,86,Kenan Haroun,Central Midfield,05/07/2006 (20),€400k,2006,400.0,55,60,59,47
+Belgium,Jupiler Pro League,KRC Genk,38,Daan Heymans,Attacking Midfield,15/06/1999 (27),€6.00m,1999,6000.0,75,63,77,58
+Belgium,Jupiler Pro League,KRC Genk,11,Jeppe Erenbjerg,Attacking Midfield,29/04/2000 (26),€4.00m,2000,4000.0,72,69,81,58
+Belgium,Jupiler Pro League,KRC Genk,32,Noah Adedeji-Sternberg,Left Winger,19/06/2005 (21),€4.00m,2005,4000.0,71,66,76,55
+Belgium,Jupiler Pro League,KRC Genk,30,Ayumu Yokoyama,Left Winger,04/03/2003 (23),€1.50m,2003,1500.0,65,60,55,57
+Belgium,Jupiler Pro League,KRC Genk,10,Junya Ito,Right Winger,09/03/1993 (33),€3.00m,1993,3000.0,71,65,67,61
+Belgium,Jupiler Pro League,KRC Genk,17,Rafiu Durosinmi,Centre-Forward,01/01/2003 (23),€7.00m,2003,7000.0,76,65,63,76
+Belgium,Jupiler Pro League,KRC Genk,23,Aaron Bibout,Centre-Forward,09/09/2004 (22),€3.50m,2004,3500.0,70,66,74,65
+Belgium,Jupiler Pro League,KRC Genk,33,Jerry Afriyie,Centre-Forward,10/12/2006 (19),€1.20m,2006,1200.0,62,51,61,52

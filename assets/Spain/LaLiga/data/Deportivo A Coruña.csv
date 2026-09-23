@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Deportivo A Coruña,13,Leo Román,Goalkeeper,06/07/2000 (26),€6.00m,2000,6000.0,75,56,54,75
+Spain,LaLiga,Deportivo A Coruña,25,Álvaro Ferllo,Goalkeeper,13/04/1998 (28),€2.00m,1998,2000.0,68,41,61,58
+Spain,LaLiga,Deportivo A Coruña,1,Germán Parreño,Goalkeeper,16/02/1993 (33),€250k,1993,250.0,54,39,43,51
+Spain,LaLiga,Deportivo A Coruña,20,José María Giménez,Centre-Back,20/01/1995 (31),€9.00m,1995,9000.0,78,45,57,73
+Spain,LaLiga,Deportivo A Coruña,4,Lucas Noubi,Centre-Back,15/01/2005 (21),€1.50m,2005,1500.0,64,53,44,69
+Spain,LaLiga,Deportivo A Coruña,5,Dani Barcia,Centre-Back,19/01/2003 (23),€1.20m,2003,1200.0,64,41,42,63
+Spain,LaLiga,Deportivo A Coruña,22,Bright Ede,Centre-Back,18/02/2007 (19),€600k,2007,600.0,57,46,47,59
+Spain,LaLiga,Deportivo A Coruña,3,Arnau Comas,Centre-Back,11/04/2000 (26),€500k,2000,500.0,58,45,49,54
+Spain,LaLiga,Deportivo A Coruña,17,Angeliño,Left-Back,04/01/1997 (29),€4.50m,1997,4500.0,73,85,74,67
+Spain,LaLiga,Deportivo A Coruña,12,Giacomo Quagliata,Left-Back,19/02/2000 (26),€2.00m,2000,2000.0,67,69,59,46
+Spain,LaLiga,Deportivo A Coruña,2,Adrià Altimira,Right-Back,28/03/2001 (25),€1.80m,2001,1800.0,67,58,62,55
+Spain,LaLiga,Deportivo A Coruña,15,Miguel Loureiro,Right-Back,21/11/1996 (29),€1.20m,1996,1200.0,64,51,54,52
+Spain,LaLiga,Deportivo A Coruña,23,Ximo Navarro,Right-Back,23/01/1990 (36),€100k,1990,100.0,49,49,52,38
+Spain,LaLiga,Deportivo A Coruña,6,Marc Casadó,Defensive Midfield,14/09/2003 (23),€18.00m,2003,18000.0,82,54,69,89
+Spain,LaLiga,Deportivo A Coruña,16,Lorenzo Amatucci,Defensive Midfield,05/02/2004 (22),€8.00m,2004,8000.0,76,61,59,75
+Spain,LaLiga,Deportivo A Coruña,14,Riki Rodríguez,Central Midfield,25/09/1997 (28),€1.50m,1997,1500.0,66,51,71,50
+Spain,LaLiga,Deportivo A Coruña,8,Diego Villares,Central Midfield,17/06/1996 (30),€1.00m,1996,1000.0,63,51,59,53
+Spain,LaLiga,Deportivo A Coruña,37,Noé Carrillo,Central Midfield,28/12/2006 (19),€1.00m,2006,1000.0,61,49,61,53
+Spain,LaLiga,Deportivo A Coruña,21,Mario Soriano,Attacking Midfield,22/04/2002 (24),€5.00m,2002,5000.0,73,56,86,59
+Spain,LaLiga,Deportivo A Coruña,18,Jonathan Asp Jensen,Attacking Midfield,14/01/2006 (20),€4.00m,2006,4000.0,70,55,65,53
+Spain,LaLiga,Deportivo A Coruña,10,Yeremay Hernández,Left Winger,10/12/2002 (23),€25.00m,2002,25000.0,85,81,85,65
+Spain,LaLiga,Deportivo A Coruña,24,Adama Traoré,Right Winger,25/01/1996 (30),€6.00m,1996,6000.0,75,75,73,57
+Spain,LaLiga,Deportivo A Coruña,11,David Mella,Right Winger,23/05/2005 (21),€5.00m,2005,5000.0,72,65,75,54
+Spain,LaLiga,Deportivo A Coruña,19,Luismi Cruz,Right Winger,23/05/2001 (25),€2.00m,2001,2000.0,67,69,56,50
+Spain,LaLiga,Deportivo A Coruña,32,Bil Nsongo,Centre-Forward,21/09/2004 (22),€3.00m,2004,3000.0,69,60,63,66
+Spain,LaLiga,Deportivo A Coruña,7,Pierre-Emerick Aubameyang,Centre-Forward,18/06/1989 (37),€2.50m,1989,2500.0,70,62,61,70
+Spain,LaLiga,Deportivo A Coruña,9,Zakaria Eddahchouri,Centre-Forward,11/05/2000 (26),€2.50m,2000,2500.0,69,54,52,66

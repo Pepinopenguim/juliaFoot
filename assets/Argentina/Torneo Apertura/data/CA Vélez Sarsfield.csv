@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA Vélez Sarsfield,23,Facundo Sanguinetti,Goalkeeper,01/03/2001 (25),€2.50m,2001,2500.0,69,63,50,75
+Argentina,Torneo Apertura,CA Vélez Sarsfield,1,Tomás Marchiori,Goalkeeper,20/06/1995 (31),€2.00m,1995,2000.0,68,47,62,68
+Argentina,Torneo Apertura,CA Vélez Sarsfield,34,Álvaro Busso,Goalkeeper,11/10/2006 (19),€100k,2006,100.0,47,35,39,52
+Argentina,Torneo Apertura,CA Vélez Sarsfield,32,Thiago Silvero,Centre-Back,18/04/2006 (20),€5.00m,2006,5000.0,72,62,63,71
+Argentina,Torneo Apertura,CA Vélez Sarsfield,2,Emanuel Mammana,Centre-Back,10/02/1996 (30),€2.50m,1996,2500.0,69,47,54,64
+Argentina,Torneo Apertura,CA Vélez Sarsfield,16,Lisandro Magallán,Centre-Back,27/09/1993 (32),€1.00m,1993,1000.0,63,49,43,68
+Argentina,Torneo Apertura,CA Vélez Sarsfield,19,Leo Cristaldo,Centre-Back,12/01/2009 (17),-,2009,59.0,43,34,31,47
+Argentina,Torneo Apertura,CA Vélez Sarsfield,18,Simón Escobar,Left-Back,17/07/2009 (17),€4.00m,2009,4000.0,69,68,63,57
+Argentina,Torneo Apertura,CA Vélez Sarsfield,3,Elías Gómez,Left-Back,09/06/1994 (32),€1.20m,1994,1200.0,65,63,61,56
+Argentina,Torneo Apertura,CA Vélez Sarsfield,-,Joaquín Vaquero,Left-Back,01/04/2003 (23),€25k,2003,25.0,40,34,28,22
+Argentina,Torneo Apertura,CA Vélez Sarsfield,4,Joaquín García,Right-Back,20/08/2001 (25),€3.00m,2001,3000.0,70,51,58,55
+Argentina,Torneo Apertura,CA Vélez Sarsfield,21,Jano Gordon,Right-Back,16/06/2004 (22),€1.00m,2004,1000.0,62,60,62,57
+Argentina,Torneo Apertura,CA Vélez Sarsfield,5,Claudio Baeza,Defensive Midfield,23/12/1993 (32),€1.20m,1993,1200.0,65,46,64,66
+Argentina,Torneo Apertura,CA Vélez Sarsfield,8,Lucas Robertone,Central Midfield,18/03/1997 (29),€2.00m,1997,2000.0,68,60,72,53
+Argentina,Torneo Apertura,CA Vélez Sarsfield,29,Rodrigo Aliendro,Central Midfield,16/02/1991 (35),€325k,1991,325.0,56,46,54,57
+Argentina,Torneo Apertura,CA Vélez Sarsfield,10,Diego Valdés,Attacking Midfield,30/01/1994 (32),€2.80m,1994,2800.0,70,68,79,60
+Argentina,Torneo Apertura,CA Vélez Sarsfield,22,Manuel Lanzini,Attacking Midfield,15/02/1993 (33),€900k,1993,900.0,63,55,67,61
+Argentina,Torneo Apertura,CA Vélez Sarsfield,48,Luca Feler,Attacking Midfield,26/01/2008 (18),€700k,2008,700.0,58,56,55,42
+Argentina,Torneo Apertura,CA Vélez Sarsfield,35,Matías Arias,Attacking Midfield,08/05/2007 (19),€50k,2007,50.0,42,39,47,44
+Argentina,Torneo Apertura,CA Vélez Sarsfield,37,Juan Cruz Policella,Left Winger,03/08/2009 (17),€500k,2009,500.0,56,50,61,39
+Argentina,Torneo Apertura,CA Vélez Sarsfield,11,Matías Pellegrini,Right Winger,11/03/2000 (26),€1.70m,2000,1700.0,66,73,59,52
+Argentina,Torneo Apertura,CA Vélez Sarsfield,17,Álex Verón,Right Winger,24/10/2008 (17),€1.50m,2008,1500.0,63,59,63,46
+Argentina,Torneo Apertura,CA Vélez Sarsfield,77,Ronaldo Martínez,Centre-Forward,25/04/1996 (30),€4.00m,1996,4000.0,72,59,63,74
+Argentina,Torneo Apertura,CA Vélez Sarsfield,39,Thiago Aguirre,Centre-Forward,14/02/2009 (17),€1.00m,2009,1000.0,60,51,54,58
+Argentina,Torneo Apertura,CA Vélez Sarsfield,15,Dilan Godoy,Centre-Forward,05/02/2006 (20),€700k,2006,700.0,59,44,56,70

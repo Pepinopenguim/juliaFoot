@@ -1,0 +1,22 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,Granada CF,1,Alberto Flores,Goalkeeper,10/11/2003 (22),€300k,2003,300.0,55,39,37,52
+Spain,LaLiga2,Granada CF,13,Raúl Lizoain,Goalkeeper,27/01/1991 (35),€150k,1991,150.0,51,41,50,51
+Spain,LaLiga2,Granada CF,5,Manu Lama,Centre-Back,12/02/2001 (25),€1.50m,2001,1500.0,65,39,56,69
+Spain,LaLiga2,Granada CF,23,Benedikt Gimber,Centre-Back,19/02/1997 (29),€1.50m,1997,1500.0,66,47,48,77
+Spain,LaLiga2,Granada CF,30,Juanjo Flores,Centre-Back,28/01/2007 (19),-,2007,48.0,42,40,40,35
+Spain,LaLiga2,Granada CF,35,Bourama Dembélé,Centre-Back,25/04/2008 (18),-,2008,103.0,46,34,34,47
+Spain,LaLiga2,Granada CF,16,Diego Pampín,Left-Back,15/03/2000 (26),€1.00m,2000,1000.0,63,73,54,62
+Spain,LaLiga2,Granada CF,22,Baïla Diallo,Left-Back,24/06/2001 (25),€800k,2001,800.0,61,52,48,55
+Spain,LaLiga2,Granada CF,3,Diego Hormigo,Left-Back,16/04/2003 (23),€300k,2003,300.0,55,55,57,42
+Spain,LaLiga2,Granada CF,18,Sergio López,Right-Back,08/04/1999 (27),€1.20m,1999,1200.0,64,64,58,57
+Spain,LaLiga2,Granada CF,2,Pau Casadesús,Right-Back,30/10/2003 (22),€300k,2003,300.0,55,51,44,40
+Spain,LaLiga2,Granada CF,6,Gerard Gumbau,Defensive Midfield,18/12/1994 (31),€1.20m,1994,1200.0,65,53,62,52
+Spain,LaLiga2,Granada CF,8,Pedro Alemañ,Central Midfield,21/03/2002 (24),€1.50m,2002,1500.0,65,57,68,51
+Spain,LaLiga2,Granada CF,4,Rubén Alcaraz,Central Midfield,01/05/1991 (35),€300k,1991,300.0,56,52,62,53
+Spain,LaLiga2,Granada CF,17,Abdoul Kader Bamba,Left Winger,25/04/1994 (32),€900k,1994,900.0,63,75,54,57
+Spain,LaLiga2,Granada CF,7,Sergio Rodelas,Left Winger,01/12/2004 (21),€800k,2004,800.0,61,66,60,45
+Spain,LaLiga2,Granada CF,11,José Manuel Arnáiz,Left Winger,15/04/1995 (31),€800k,1995,800.0,62,53,61,48
+Spain,LaLiga2,Granada CF,36,Owen Emeka,Right Winger,18/04/2009 (17),-,2009,77.0,44,40,46,42
+Spain,LaLiga2,Granada CF,10,Jorge Pascual,Centre-Forward,09/04/2003 (23),€1.60m,2003,1600.0,65,61,62,75
+Spain,LaLiga2,Granada CF,9,Alejandro Marqués,Centre-Forward,04/08/2000 (26),€1.50m,2000,1500.0,65,53,59,65
+Spain,LaLiga2,Granada CF,19,Chinaza Onouha,Centre-Forward,10/04/2005 (21),-,2005,59.0,44,38,48,40

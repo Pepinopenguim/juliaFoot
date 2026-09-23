@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovakia,Niké Liga,Slovan Bratislava,71,Dominik Takac,Goalkeeper,12/01/1999 (27),€2.50m,1999,2500.0,69,45,55,72
+Slovakia,Niké Liga,Slovan Bratislava,1,Aleksandar Popovic,Goalkeeper,27/09/1999 (26),€1.50m,1999,1500.0,66,47,56,56
+Slovakia,Niké Liga,Slovan Bratislava,44,Matus Macik,Goalkeeper,19/05/1993 (33),€125k,1993,125.0,50,41,47,46
+Slovakia,Niké Liga,Slovan Bratislava,15,Svetozar Markovic,Centre-Back,23/03/2000 (26),€2.50m,2000,2500.0,69,55,58,59
+Slovakia,Niké Liga,Slovan Bratislava,12,Kenan Bajric,Centre-Back,20/12/1994 (31),€1.50m,1994,1500.0,66,49,45,62
+Slovakia,Niké Liga,Slovan Bratislava,49,Sahmkou Camara,Centre-Back,10/06/2003 (23),€1.20m,2003,1200.0,64,58,58,63
+Slovakia,Niké Liga,Slovan Bratislava,6,Kevin Wimmer,Centre-Back,15/11/1992 (33),€250k,1992,250.0,55,36,46,58
+Slovakia,Niké Liga,Slovan Bratislava,57,Sandro Cruz,Left-Back,12/05/2001 (25),€1.50m,2001,1500.0,65,67,49,57
+Slovakia,Niké Liga,Slovan Bratislava,2,Samuel Kozlovsky,Left-Back,19/11/1999 (26),€600k,1999,600.0,59,54,48,52
+Slovakia,Niké Liga,Slovan Bratislava,28,César Blackman,Right-Back,02/04/1998 (28),€2.50m,1998,2500.0,69,73,64,56
+Slovakia,Niké Liga,Slovan Bratislava,17,Jurij Medvedev,Right-Back,18/06/1996 (30),€150k,1996,150.0,51,46,36,48
+Slovakia,Niké Liga,Slovan Bratislava,3,Peter Pokorný,Defensive Midfield,08/08/2001 (25),€2.00m,2001,2000.0,67,57,47,65
+Slovakia,Niké Liga,Slovan Bratislava,70,Cristian Martínez,Defensive Midfield,06/02/1997 (29),€1.50m,1997,1500.0,66,56,60,55
+Slovakia,Niké Liga,Slovan Bratislava,77,Danylo Ignatenko,Defensive Midfield,13/03/1997 (29),€1.00m,1997,1000.0,63,40,52,54
+Slovakia,Niké Liga,Slovan Bratislava,5,Rahim Ibrahim,Central Midfield,10/06/2001 (25),€1.70m,2001,1700.0,66,60,69,56
+Slovakia,Niké Liga,Slovan Bratislava,88,Daiki Matsuoka,Central Midfield,01/06/2001 (25),€1.00m,2001,1000.0,63,49,64,58
+Slovakia,Niké Liga,Slovan Bratislava,20,Alen Mustafic,Central Midfield,05/07/1999 (27),€350k,1999,350.0,56,45,52,48
+Slovakia,Niké Liga,Slovan Bratislava,8,Artur Gajdos,Attacking Midfield,20/01/2004 (22),€1.00m,2004,1000.0,62,53,64,48
+Slovakia,Niké Liga,Slovan Bratislava,7,Leo Hofstädter,Attacking Midfield,09/10/2009 (16),€100k,2009,100.0,46,37,42,36
+Slovakia,Niké Liga,Slovan Bratislava,10,Nino Marcelli,Left Winger,29/05/2005 (21),€6.50m,2005,6500.0,74,80,69,69
+Slovakia,Niké Liga,Slovan Bratislava,14,Alasana Yirajang,Left Winger,12/11/2004 (21),€1.50m,2004,1500.0,65,61,55,46
+Slovakia,Niké Liga,Slovan Bratislava,29,Alexej Maros,Left Winger,03/01/2005 (21),€400k,2005,400.0,56,56,64,48
+Slovakia,Niké Liga,Slovan Bratislava,24,Matus Tomasko,Left Winger,30/11/2009 (16),€100k,2009,100.0,46,57,46,32
+Slovakia,Niké Liga,Slovan Bratislava,21,Suleiman Camara,Right Winger,07/12/2001 (24),€1.50m,2001,1500.0,65,67,72,44
+Slovakia,Niké Liga,Slovan Bratislava,11,Tigran Barseghyan,Right Winger,22/09/1993 (33),€1.00m,1993,1000.0,63,67,59,42
+Slovakia,Niké Liga,Slovan Bratislava,9,Mykola Kukharevych,Centre-Forward,01/07/2001 (25),€1.50m,2001,1500.0,65,55,54,67
+Slovakia,Niké Liga,Slovan Bratislava,99,Andraz Sporar,Centre-Forward,27/02/1994 (32),€1.50m,1994,1500.0,66,57,57,61
+Slovakia,Niké Liga,Slovan Bratislava,13,Roman Cerepkai,Centre-Forward,06/04/2002 (24),€750k,2002,750.0,61,50,46,57
+Slovakia,Niké Liga,Slovan Bratislava,30,Adam Griger,Centre-Forward,16/03/2004 (22),€350k,2004,350.0,55,41,41,49
+Slovakia,Niké Liga,Slovan Bratislava,19,Manasse Kianga,Centre-Forward,18/03/2002 (24),€100k,2002,100.0,48,42,35,47

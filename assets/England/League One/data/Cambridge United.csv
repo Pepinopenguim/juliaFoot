@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Cambridge United,1,Jake Eastwood,Goalkeeper,03/10/1996 (29),€300k,1996,300.0,55,37,54,45
+England,League One,Cambridge United,25,Ben Hughes,Goalkeeper,15/11/2003 (22),€75k,2003,75.0,46,42,39,46
+England,League One,Cambridge United,13,Gabe Breeze,Goalkeeper,30/12/2003 (22),-,2003,66.0,45,35,40,45
+England,League One,Cambridge United,6,Kell Watts,Centre-Back,03/11/1999 (26),€600k,1999,600.0,59,42,49,56
+England,League One,Cambridge United,5,Patrick Bauer,Centre-Back,28/10/1992 (33),€150k,1992,150.0,51,44,42,50
+England,League One,Cambridge United,15,Cathal Heffernan,Centre-Back,27/04/2005 (21),€125k,2005,125.0,48,34,46,42
+England,League One,Cambridge United,3,Callum Perry,Centre-Back,05/10/2005 (20),-,2005,105.0,47,24,35,54
+England,League One,Cambridge United,22,Zak Bradshaw,Left-Back,22/09/2003 (23),€75k,2003,75.0,46,51,35,42
+England,League One,Cambridge United,2,Liam Bennett,Right-Back,30/11/2001 (24),€450k,2001,450.0,57,68,39,46
+England,League One,Cambridge United,29,Sam Curtis,Right-Back,01/12/2005 (20),€200k,2005,200.0,51,47,55,31
+England,League One,Cambridge United,21,Shane McLoughlin,Right-Back,01/03/1997 (29),€175k,1997,175.0,52,50,47,41
+England,League One,Cambridge United,17,Pelly Ruddock Mpanzu,Defensive Midfield,22/03/1994 (32),€350k,1994,350.0,57,49,51,55
+England,League One,Cambridge United,4,Dominic Ball,Defensive Midfield,02/08/1995 (31),€250k,1995,250.0,54,48,46,58
+England,League One,Cambridge United,8,Owen Moxon,Central Midfield,17/01/1998 (28),€500k,1998,500.0,58,47,52,44
+England,League One,Cambridge United,38,George Hoddle,Central Midfield,27/09/2005 (20),€100k,2005,100.0,47,23,48,32
+England,League One,Cambridge United,10,Ben Knight,Attacking Midfield,14/06/2002 (24),€250k,2002,250.0,54,39,55,52
+England,League One,Cambridge United,27,Glenn McConnell,Attacking Midfield,26/04/2005 (21),€75k,2005,75.0,45,45,46,39
+England,League One,Cambridge United,7,Isaac Heath,Left Winger,28/10/2004 (21),€250k,2004,250.0,53,49,36,44
+England,League One,Cambridge United,11,Sullay Kaikai,Left Winger,26/08/1995 (31),€150k,1995,150.0,51,53,48,45
+England,League One,Cambridge United,44,Ra'ees Bangura-Williams,Right Winger,02/07/2004 (22),€500k,2004,500.0,57,50,57,46
+England,League One,Cambridge United,14,Gassan Ahadme,Centre-Forward,17/11/2000 (25),€600k,2000,600.0,59,62,40,57
+England,League One,Cambridge United,19,Shayne Lavery,Centre-Forward,08/12/1998 (27),€250k,1998,250.0,54,43,48,65
+England,League One,Cambridge United,9,Louis Appéré,Centre-Forward,26/03/1999 (27),€225k,1999,225.0,53,49,48,52
+England,League One,Cambridge United,12,Callum Stead,Centre-Forward,25/12/1999 (26),€200k,1999,200.0,52,48,43,51
+England,League One,Cambridge United,18,Ryan Loft,Centre-Forward,14/09/1997 (29),€125k,1997,125.0,50,46,42,56

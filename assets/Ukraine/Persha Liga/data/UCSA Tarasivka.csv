@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ukraine,Persha Liga,UCSA Tarasivka,1,Oleksandr Postemskyi,Goalkeeper,10/03/2006 (20),€50k,2006,50.0,42,32,38,39
+Ukraine,Persha Liga,UCSA Tarasivka,31,Vadym Yushchyshyn,Goalkeeper,23/11/1999 (26),€50k,1999,50.0,44,22,36,51
+Ukraine,Persha Liga,UCSA Tarasivka,12,Artem Kovalyov,Goalkeeper,05/02/2008 (18),-,2008,115.0,46,38,38,55
+Ukraine,Persha Liga,UCSA Tarasivka,23,Mykhaylo Shershen,Centre-Back,27/04/1995 (31),€300k,1995,300.0,55,39,43,59
+Ukraine,Persha Liga,UCSA Tarasivka,45,Dmytro Sabiyev,Centre-Back,05/07/2004 (22),€75k,2004,75.0,46,32,45,44
+Ukraine,Persha Liga,UCSA Tarasivka,4,Pavlo Zakhidnyi,Centre-Back,10/07/2003 (23),€50k,2003,50.0,44,27,29,48
+Ukraine,Persha Liga,UCSA Tarasivka,42,Dmytro Makhnev,Centre-Back,02/03/1996 (30),€50k,1996,50.0,44,35,44,42
+Ukraine,Persha Liga,UCSA Tarasivka,15,Oleksandr Osman,Left-Back,18/04/1996 (30),€250k,1996,250.0,54,40,44,44
+Ukraine,Persha Liga,UCSA Tarasivka,21,Vladyslav Dvorovenko,Left-Back,25/01/1997 (29),€150k,1997,150.0,51,49,46,42
+Ukraine,Persha Liga,UCSA Tarasivka,97,Oleksandr Shevchuk,Left-Back,19/05/2004 (22),€25k,2004,25.0,39,40,33,30
+Ukraine,Persha Liga,UCSA Tarasivka,6,Roman Yuvkhymets,Right-Back,16/03/2003 (23),€100k,2003,100.0,48,49,47,42
+Ukraine,Persha Liga,UCSA Tarasivka,8,Andriy Kireev,Right-Back,27/09/2001 (24),€50k,2001,50.0,44,43,35,35
+Ukraine,Persha Liga,UCSA Tarasivka,32,Sergiy Petko,Defensive Midfield,23/01/1994 (32),€125k,1994,125.0,50,31,49,49
+Ukraine,Persha Liga,UCSA Tarasivka,49,Vitinho,Defensive Midfield,11/11/2004 (21),€75k,2004,75.0,46,31,42,53
+Ukraine,Persha Liga,UCSA Tarasivka,7,Mykyta Sytnykov,Central Midfield,23/06/2004 (22),€200k,2004,200.0,52,59,58,48
+Ukraine,Persha Liga,UCSA Tarasivka,17,Oleksandr Sklyar,Central Midfield,26/02/1991 (35),€100k,1991,100.0,49,45,51,42
+Ukraine,Persha Liga,UCSA Tarasivka,28,Oleksiy Zhdanovych,Central Midfield,27/09/2003 (22),€75k,2003,75.0,46,41,49,41
+Ukraine,Persha Liga,UCSA Tarasivka,77,Ivane Potskhveria,Central Midfield,24/07/2002 (24),€25k,2002,25.0,40,45,44,34
+Ukraine,Persha Liga,UCSA Tarasivka,73,Pablo Castro,Attacking Midfield,07/02/2001 (25),€200k,2001,200.0,52,43,53,44
+Ukraine,Persha Liga,UCSA Tarasivka,70,Dmitriy Irodovskyi,Attacking Midfield,07/09/2003 (23),€100k,2003,100.0,48,39,47,38
+Ukraine,Persha Liga,UCSA Tarasivka,11,Antony Emere,Attacking Midfield,27/05/2002 (24),€75k,2002,75.0,46,42,47,36
+Ukraine,Persha Liga,UCSA Tarasivka,10,Matheus Pagliarini,Attacking Midfield,17/04/2001 (25),€50k,2001,50.0,44,40,38,34
+Ukraine,Persha Liga,UCSA Tarasivka,87,Vladyslav Voytsekhovskyi,Left Winger,19/04/1993 (33),€75k,1993,75.0,47,50,55,41
+Ukraine,Persha Liga,UCSA Tarasivka,20,Maksym Andrushchenko,Left Winger,05/04/1999 (27),€50k,1999,50.0,44,50,52,34
+Ukraine,Persha Liga,UCSA Tarasivka,19,Gabriel Goulart,Right Winger,10/03/2002 (24),€25k,2002,25.0,40,47,42,30
+Ukraine,Persha Liga,UCSA Tarasivka,9,Oleksiy Khoblenko,Centre-Forward,04/04/1994 (32),€250k,1994,250.0,54,49,44,56

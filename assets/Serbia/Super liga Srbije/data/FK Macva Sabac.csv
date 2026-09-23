@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Serbia,Super liga Srbije,FK Macva Sabac,89,Vukasin Jovanovic,Goalkeeper,30/09/2007 (18),€300k,2007,300.0,53,39,40,42
+Serbia,Super liga Srbije,FK Macva Sabac,12,Kosta Rakonic,Goalkeeper,25/10/2004 (21),€100k,2004,100.0,47,25,53,43
+Serbia,Super liga Srbije,FK Macva Sabac,28,Strahinja Jovic,Goalkeeper,28/01/1999 (27),€50k,1999,50.0,44,40,35,42
+Serbia,Super liga Srbije,FK Macva Sabac,1,Sava Ristivojevic,Goalkeeper,29/07/2008 (18),-,2008,49.0,41,32,28,30
+Serbia,Super liga Srbije,FK Macva Sabac,15,Slobodan Sladojevic,Centre-Back,02/10/2002 (23),€450k,2002,450.0,57,41,49,64
+Serbia,Super liga Srbije,FK Macva Sabac,26,Uros Drezgic,Centre-Back,04/10/2002 (23),€250k,2002,250.0,54,40,49,47
+Serbia,Super liga Srbije,FK Macva Sabac,22,Kristijan Tojcic,Centre-Back,06/12/1999 (26),€150k,1999,150.0,51,44,39,53
+Serbia,Super liga Srbije,FK Macva Sabac,35,Issa Koné,Centre-Back,01/01/2006 (20),€50k,2006,50.0,42,30,28,39
+Serbia,Super liga Srbije,FK Macva Sabac,19,Igor Ristivojevic,Centre-Back,08/08/1988 (38),€25k,1988,25.0,41,33,29,46
+Serbia,Super liga Srbije,FK Macva Sabac,23,Matija Zupanjac,Centre-Back,04/03/2007 (19),-,2007,109.0,47,38,41,51
+Serbia,Super liga Srbije,FK Macva Sabac,44,Nemanja Stevanovic,Left-Back,01/10/2001 (24),€300k,2001,300.0,55,53,50,45
+Serbia,Super liga Srbije,FK Macva Sabac,33,Uros Blagojevic,Left-Back,21/03/2002 (24),€100k,2002,100.0,48,42,51,47
+Serbia,Super liga Srbije,FK Macva Sabac,4,Vladimir Ilic,Right-Back,24/02/1999 (27),€200k,1999,200.0,52,57,51,42
+Serbia,Super liga Srbije,FK Macva Sabac,17,Nikola Lainovic,Right-Back,19/12/2001 (24),€150k,2001,150.0,50,56,52,31
+Serbia,Super liga Srbije,FK Macva Sabac,5,Darko Terzic,Defensive Midfield,17/10/1998 (27),€300k,1998,300.0,55,44,54,56
+Serbia,Super liga Srbije,FK Macva Sabac,34,Danilo Knezevic,Defensive Midfield,04/06/2004 (22),€250k,2004,250.0,53,43,54,50
+Serbia,Super liga Srbije,FK Macva Sabac,70,Milan Gvozdenovic,Defensive Midfield,10/07/2002 (24),€250k,2002,250.0,54,54,51,52
+Serbia,Super liga Srbije,FK Macva Sabac,6,Jaksa Jevremovic,Defensive Midfield,21/10/2003 (22),€225k,2003,225.0,53,52,50,39
+Serbia,Super liga Srbije,FK Macva Sabac,8,Bosko Vrastanovic,Central Midfield,22/04/1995 (31),€200k,1995,200.0,53,46,59,49
+Serbia,Super liga Srbije,FK Macva Sabac,30,Djordje Djordjic,Attacking Midfield,17/12/2004 (21),€350k,2004,350.0,55,54,53,43
+Serbia,Super liga Srbije,FK Macva Sabac,21,Vasilije Djuric,Attacking Midfield,18/07/1998 (28),€300k,1998,300.0,55,44,55,49
+Serbia,Super liga Srbije,FK Macva Sabac,11,Vladimir Rakic,Attacking Midfield,26/06/2007 (19),€150k,2007,150.0,49,41,46,40
+Serbia,Super liga Srbije,FK Macva Sabac,79,Petar Mirkovic,Attacking Midfield,01/03/2009 (17),-,2009,107.0,46,42,49,43
+Serbia,Super liga Srbije,FK Macva Sabac,27,Luka Pejovic,Left Winger,22/06/1999 (27),€450k,1999,450.0,58,55,61,41
+Serbia,Super liga Srbije,FK Macva Sabac,10,Mitar Ergelas,Right Winger,05/08/2002 (24),€600k,2002,600.0,59,54,56,38
+Serbia,Super liga Srbije,FK Macva Sabac,55,Stefan Colovic,Right Winger,16/04/1994 (32),€350k,1994,350.0,57,60,49,40
+Serbia,Super liga Srbije,FK Macva Sabac,7,Sani Abdullahi,Centre-Forward,05/06/2004 (22),€400k,2004,400.0,56,43,45,62
+Serbia,Super liga Srbije,FK Macva Sabac,9,Milan Vidakov,Centre-Forward,19/08/2000 (26),€300k,2000,300.0,55,41,56,55
+Serbia,Super liga Srbije,FK Macva Sabac,50,Bojan Matic,Centre-Forward,22/12/1991 (34),€50k,1991,50.0,45,41,37,39
+Serbia,Super liga Srbije,FK Macva Sabac,99,Niksa Delibasic,Centre-Forward,08/02/2006 (20),€50k,2006,50.0,42,43,34,32

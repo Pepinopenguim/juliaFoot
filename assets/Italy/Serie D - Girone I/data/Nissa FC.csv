@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone I,Nissa FC,1,Damiano Butano,Goalkeeper,02/11/2008 (17),€100k,2008,100.0,46,38,32,41
+Italy,Serie D - Girone I,Nissa FC,22,Alessandro Campolo,Goalkeeper,20/03/2008 (18),€25k,2008,25.0,38,25,26,35
+Italy,Serie D - Girone I,Nissa FC,-,Alessandro Velardita,Goalkeeper,23/05/2009 (17),-,2009,63.0,43,27,33,47
+Italy,Serie D - Girone I,Nissa FC,12,Morkus Ūkelis,Goalkeeper,05/05/2008 (18),-,2008,56.0,42,28,37,37
+Italy,Serie D - Girone I,Nissa FC,98,Riccardo Giacalone,Goalkeeper,27/06/2009 (17),-,2009,117.0,47,34,35,43
+Italy,Serie D - Girone I,Nissa FC,-,Giuseppe Provenza,Defender,25/09/2007 (18),-,2007,105.0,46,30,31,39
+Italy,Serie D - Girone I,Nissa FC,15,Luca Bruno,Centre-Back,24/08/1996 (30),€100k,1996,100.0,48,29,40,58
+Italy,Serie D - Girone I,Nissa FC,63,Francesco Cusumano,Centre-Back,06/02/2001 (25),€100k,2001,100.0,48,44,40,51
+Italy,Serie D - Girone I,Nissa FC,76,Aristide Tamajo,Centre-Back,15/06/2007 (19),€75k,2007,75.0,44,47,37,44
+Italy,Serie D - Girone I,Nissa FC,4,Giuseppe Ferrante,Centre-Back,03/08/1999 (27),€50k,1999,50.0,44,27,44,39
+Italy,Serie D - Girone I,Nissa FC,8,Salvatore Maltese,Centre-Back,03/11/1992 (33),€50k,1992,50.0,45,28,42,48
+Italy,Serie D - Girone I,Nissa FC,92,Mirko Delmiglio,Centre-Back,02/07/2007 (19),€50k,2007,50.0,42,30,26,44
+Italy,Serie D - Girone I,Nissa FC,2,Francesco Distratto,Left-Back,20/02/2007 (19),€75k,2007,75.0,44,51,37,42
+Italy,Serie D - Girone I,Nissa FC,7,Alessandro Calvosa,Left-Back,03/11/2006 (19),€75k,2006,75.0,45,46,39,38
+Italy,Serie D - Girone I,Nissa FC,3,Daniil Dimitrișin,Left-Back,05/05/2007 (19),-,2007,82.0,45,43,44,33
+Italy,Serie D - Girone I,Nissa FC,93,Bryan Bello,Right-Back,08/11/2006 (19),€125k,2006,125.0,48,72,44,44
+Italy,Serie D - Girone I,Nissa FC,31,Francesco Rapisarda,Right-Back,04/06/1992 (34),€75k,1992,75.0,47,51,45,42
+Italy,Serie D - Girone I,Nissa FC,-,Gabriele Massei,Right-Back,09/04/2008 (18),-,2008,57.0,42,46,32,40
+Italy,Serie D - Girone I,Nissa FC,25,Michele Pane,Defensive Midfield,03/07/2002 (24),-,2002,63.0,45,51,48,40
+Italy,Serie D - Girone I,Nissa FC,77,Antonio Riccobene,Midfielder,12/12/2008 (17),-,2008,115.0,46,30,45,37
+Italy,Serie D - Girone I,Nissa FC,23,Marco Palermo,Central Midfield,01/11/1995 (30),€100k,1995,100.0,49,40,44,33
+Italy,Serie D - Girone I,Nissa FC,5,Francesco Agnello,Central Midfield,25/05/1992 (34),€50k,1992,50.0,45,36,46,50
+Italy,Serie D - Girone I,Nissa FC,6,Lamine Fofana,Central Midfield,10/11/1998 (27),€50k,1998,50.0,44,37,42,39
+Italy,Serie D - Girone I,Nissa FC,14,Alessandro Provenzano,Central Midfield,30/07/1991 (35),€50k,1991,50.0,45,32,48,46
+Italy,Serie D - Girone I,Nissa FC,10,Giovanbattista Catalano,Left Winger,22/01/1994 (32),€100k,1994,100.0,49,46,45,31
+Italy,Serie D - Girone I,Nissa FC,19,Andrea Di Grazia,Left Winger,08/05/1996 (30),€100k,1996,100.0,48,50,41,38
+Italy,Serie D - Girone I,Nissa FC,99,Matteo Panattoni,Centre-Forward,19/08/2002 (24),€150k,2002,150.0,50,46,44,48
+Italy,Serie D - Girone I,Nissa FC,17,Pietro Terranova,Centre-Forward,08/10/1994 (31),€100k,1994,100.0,49,31,47,52
+Italy,Serie D - Girone I,Nissa FC,9,Fabio Alagna,Centre-Forward,01/04/2000 (26),€75k,2000,75.0,46,41,42,63
+Italy,Serie D - Girone I,Nissa FC,11,Francesco De Felice,Centre-Forward,20/09/1996 (30),€75k,1996,75.0,47,43,38,39
+Italy,Serie D - Girone I,Nissa FC,-,Zaid Cissé,Striker,01/01/2008 (18),-,2008,94.0,45,47,35,43

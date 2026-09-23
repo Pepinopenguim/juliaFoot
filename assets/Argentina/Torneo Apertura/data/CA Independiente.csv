@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA Independiente,77,Santiago Mele,Goalkeeper,06/09/1997 (29),€2.00m,1997,2000.0,68,49,43,65
+Argentina,Torneo Apertura,CA Independiente,33,Rodrigo Rey,Goalkeeper,08/03/1991 (35),€1.00m,1991,1000.0,64,42,50,60
+Argentina,Torneo Apertura,CA Independiente,1,Joaquín Blázquez,Goalkeeper,28/01/2001 (25),€150k,2001,150.0,50,32,39,49
+Argentina,Torneo Apertura,CA Independiente,35,Juan Miguel Arrayago,Centre-Back,17/11/2008 (17),€2.00m,2008,2000.0,65,47,51,63
+Argentina,Torneo Apertura,CA Independiente,36,Sebastián Valdez,Centre-Back,06/11/1995 (30),€1.50m,1995,1500.0,66,43,45,75
+Argentina,Torneo Apertura,CA Independiente,2,Franco Calderón,Centre-Back,13/05/1998 (28),€1.20m,1998,1200.0,64,44,57,75
+Argentina,Torneo Apertura,CA Independiente,13,Juan Fedorco,Centre-Back,28/11/2000 (25),€700k,2000,700.0,60,60,56,66
+Argentina,Torneo Apertura,CA Independiente,22,Facundo Zabala,Left-Back,02/01/1999 (27),€1.80m,1999,1800.0,67,67,47,65
+Argentina,Torneo Apertura,CA Independiente,3,Jonathan De Irastorza,Left-Back,05/08/2005 (21),€125k,2005,125.0,48,46,44,48
+Argentina,Torneo Apertura,CA Independiente,4,Santiago Arias,Right-Back,13/01/1992 (34),€1.20m,1992,1200.0,65,61,55,60
+Argentina,Torneo Apertura,CA Independiente,29,Leonardo Godoy,Right-Back,28/04/1995 (31),€1.00m,1995,1000.0,63,61,50,53
+Argentina,Torneo Apertura,CA Independiente,32,David Martínez,Defensive Midfield,14/06/2004 (22),€1.20m,2004,1200.0,63,45,57,56
+Argentina,Torneo Apertura,CA Independiente,23,Iván Marcone,Defensive Midfield,03/06/1990 (36),€400k,1990,400.0,58,39,58,57
+Argentina,Torneo Apertura,CA Independiente,37,Joel Medina,Central Midfield,07/07/2007 (19),€50k,2007,50.0,42,36,44,32
+Argentina,Torneo Apertura,CA Independiente,14,Lautaro Millán,Attacking Midfield,16/08/2005 (21),€2.50m,2005,2500.0,68,49,71,52
+Argentina,Torneo Apertura,CA Independiente,16,Mateo Pérez Curci,Attacking Midfield,24/01/2006 (20),€2.50m,2006,2500.0,67,57,58,62
+Argentina,Torneo Apertura,CA Independiente,10,Luciano Cabral,Attacking Midfield,26/04/1995 (31),€750k,1995,750.0,61,56,65,43
+Argentina,Torneo Apertura,CA Independiente,24,Josias Palais,Attacking Midfield,11/04/2006 (20),€300k,2006,300.0,53,40,48,45
+Argentina,Torneo Apertura,CA Independiente,19,Matías Abaldo,Left Winger,03/04/2004 (22),€5.00m,2004,5000.0,73,69,71,63
+Argentina,Torneo Apertura,CA Independiente,-,Rodrigo Márquez,Left Winger,15/02/2002 (24),€100k,2002,100.0,48,42,47,36
+Argentina,Torneo Apertura,CA Independiente,7,Santiago Montiel,Right Winger,22/11/2000 (25),€4.00m,2000,4000.0,72,70,72,61
+Argentina,Torneo Apertura,CA Independiente,8,Maximiliano Meza,Right Winger,15/12/1992 (33),€700k,1992,700.0,61,58,68,35
+Argentina,Torneo Apertura,CA Independiente,15,Imanol Machuca,Right Winger,15/01/2000 (26),-,2000,85.0,47,50,41,33
+Argentina,Torneo Apertura,CA Independiente,9,Iván Morales,Centre-Forward,29/07/1999 (27),€1.50m,1999,1500.0,66,50,54,71
+Argentina,Torneo Apertura,CA Independiente,6,Chimy Ávila,Centre-Forward,06/02/1994 (32),€1.00m,1994,1000.0,63,39,55,69
+Argentina,Torneo Apertura,CA Independiente,34,Felipe Tempone,Centre-Forward,03/02/2006 (20),€100k,2006,100.0,47,32,31,47

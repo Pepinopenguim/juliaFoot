@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Ascenso,Santiago Wanderers,1,Eduardo Miranda,Goalkeeper,03/10/1992 (33),€200k,1992,200.0,53,48,50,46
+Chile,Liga de Ascenso,Santiago Wanderers,36,Bayron Martínez,Goalkeeper,24/01/2001 (25),€175k,2001,175.0,51,38,38,48
+Chile,Liga de Ascenso,Santiago Wanderers,12,Raúl Olivares,Goalkeeper,17/04/1988 (38),€50k,1988,50.0,45,25,35,44
+Chile,Liga de Ascenso,Santiago Wanderers,31,Cristopher Valenzuela,Centre-Back,20/10/2007 (18),€200k,2007,200.0,50,45,30,56
+Chile,Liga de Ascenso,Santiago Wanderers,3,Luis Margas,Centre-Back,12/12/2005 (20),€150k,2005,150.0,49,43,43,44
+Chile,Liga de Ascenso,Santiago Wanderers,4,Víctor Espinoza,Centre-Back,14/03/1999 (27),€125k,1999,125.0,50,41,39,48
+Chile,Liga de Ascenso,Santiago Wanderers,18,Sergio Felipe,Centre-Back,21/02/1991 (35),€100k,1991,100.0,49,33,37,46
+Chile,Liga de Ascenso,Santiago Wanderers,16,Pedro Navarro,Left-Back,30/03/2001 (25),€275k,2001,275.0,54,55,43,49
+Chile,Liga de Ascenso,Santiago Wanderers,24,Alexander Dubó,Left-Back,21/09/2007 (19),€50k,2007,50.0,42,38,41,40
+Chile,Liga de Ascenso,Santiago Wanderers,7,Axel Herrera,Right-Back,09/03/2001 (25),€200k,2001,200.0,52,61,52,41
+Chile,Liga de Ascenso,Santiago Wanderers,17,Cristóbal Cáceres,Defensive Midfield,04/04/1996 (30),€250k,1996,250.0,54,46,50,45
+Chile,Liga de Ascenso,Santiago Wanderers,19,Cristóbal Villarroel,Defensive Midfield,06/02/2007 (19),€175k,2007,175.0,50,40,50,53
+Chile,Liga de Ascenso,Santiago Wanderers,5,Leandro Navarro,Defensive Midfield,16/04/1992 (34),€150k,1992,150.0,51,36,41,54
+Chile,Liga de Ascenso,Santiago Wanderers,15,Martín Villarroel,Defensive Midfield,23/09/2001 (25),€150k,2001,150.0,50,43,37,50
+Chile,Liga de Ascenso,Santiago Wanderers,8,Joaquín Silva,Central Midfield,27/05/2005 (21),€400k,2005,400.0,56,50,60,50
+Chile,Liga de Ascenso,Santiago Wanderers,38,Dylan Portilla,Central Midfield,25/03/2004 (22),€175k,2004,175.0,51,38,57,50
+Chile,Liga de Ascenso,Santiago Wanderers,20,Lucas Avendaño,Central Midfield,07/01/2006 (20),€150k,2006,150.0,49,37,39,49
+Chile,Liga de Ascenso,Santiago Wanderers,14,Cristóbal Ponce,Attacking Midfield,24/11/2006 (19),€225k,2006,225.0,52,52,57,42
+Chile,Liga de Ascenso,Santiago Wanderers,10,Jorge Luna,Attacking Midfield,14/12/1986 (39),€25k,1986,25.0,41,39,44,41
+Chile,Liga de Ascenso,Santiago Wanderers,37,Denilson San Martín,Left Winger,07/03/2008 (18),€250k,2008,250.0,51,52,60,46
+Chile,Liga de Ascenso,Santiago Wanderers,23,Ignacio Flores,Right Winger,02/02/2007 (19),€175k,2007,175.0,50,55,47,32
+Chile,Liga de Ascenso,Santiago Wanderers,27,Vicente Vera,Right Winger,09/08/2004 (22),€150k,2004,150.0,50,52,45,40
+Chile,Liga de Ascenso,Santiago Wanderers,32,Vicente Vargas,Right Winger,06/01/2007 (19),€125k,2007,125.0,47,45,48,34
+Chile,Liga de Ascenso,Santiago Wanderers,9,Marcos Camarda,Centre-Forward,22/11/2000 (25),€450k,2000,450.0,58,45,61,66
+Chile,Liga de Ascenso,Santiago Wanderers,29,Christian Silva,Centre-Forward,19/02/2008 (18),€125k,2008,125.0,47,38,41,48
+Chile,Liga de Ascenso,Santiago Wanderers,22,Javier Parraguez,Centre-Forward,31/12/1989 (36),€75k,1989,75.0,47,30,44,50

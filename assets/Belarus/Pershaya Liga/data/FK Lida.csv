@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Pershaya Liga,FK Lida,25,Evgeniy Gremza,Goalkeeper,26/02/1995 (31),€100k,1995,100.0,49,41,35,50
+Belarus,Pershaya Liga,FK Lida,1,Vladislav Vasilyuchek,Goalkeeper,28/03/1994 (32),€50k,1994,50.0,45,44,38,46
+Belarus,Pershaya Liga,FK Lida,16,Artem Yanushko,Goalkeeper,04/09/2007 (19),-,2007,123.0,47,37,48,53
+Belarus,Pershaya Liga,FK Lida,4,Mikhail Orekhvo,Defender,14/06/2007 (19),-,2007,93.0,46,26,37,41
+Belarus,Pershaya Liga,FK Lida,27,Georgiy Belov,Defender,07/05/2007 (19),-,2007,66.0,44,46,51,53
+Belarus,Pershaya Liga,FK Lida,3,Aleksey Legchilin,Centre-Back,11/04/1992 (34),€50k,1992,50.0,45,33,33,51
+Belarus,Pershaya Liga,FK Lida,5,Igor Tymonyuk,Centre-Back,31/03/1994 (32),€50k,1994,50.0,45,37,39,47
+Belarus,Pershaya Liga,FK Lida,2,Artem Poluyanov,Centre-Back,29/02/2008 (18),€25k,2008,25.0,38,30,27,30
+Belarus,Pershaya Liga,FK Lida,15,Artem Salygo,Centre-Back,19/04/2002 (24),-,2002,123.0,49,26,33,48
+Belarus,Pershaya Liga,FK Lida,15,Eduard Korostelev,Centre-Back,03/09/2004 (22),-,2004,67.0,45,37,41,43
+Belarus,Pershaya Liga,FK Lida,6,Maksim Katsynel,Left-Back,13/07/2005 (21),€75k,2005,75.0,45,31,34,26
+Belarus,Pershaya Liga,FK Lida,18,Zakhar Dyatlov,Left-Back,22/03/2007 (19),€25k,2007,25.0,38,35,27,32
+Belarus,Pershaya Liga,FK Lida,4,Vadim Ivanovskiy,Right-Back,27/01/2003 (23),€75k,2003,75.0,46,33,43,38
+Belarus,Pershaya Liga,FK Lida,14,Denis Khodyko,Right-Back,19/02/2005 (21),€25k,2005,25.0,39,49,36,37
+Belarus,Pershaya Liga,FK Lida,13,Evgeniy Karpovich,Defensive Midfield,04/07/2001 (25),€125k,2001,125.0,49,29,43,47
+Belarus,Pershaya Liga,FK Lida,22,Denis Khvostovich,Defensive Midfield,20/07/2001 (25),€75k,2001,75.0,46,32,47,51
+Belarus,Pershaya Liga,FK Lida,23,Maks Zhestarev,Defensive Midfield,01/08/2002 (24),€50k,2002,50.0,44,22,43,43
+Belarus,Pershaya Liga,FK Lida,7,Nikita Zaytsev,Midfielder,22/09/2008 (18),-,2008,71.0,44,43,48,43
+Belarus,Pershaya Liga,FK Lida,8,Arseniy Galushko,Central Midfield,09/06/2003 (23),€75k,2003,75.0,46,48,50,36
+Belarus,Pershaya Liga,FK Lida,10,Aleksey Chernodarov,Right Midfield,29/07/2001 (25),€100k,2001,100.0,48,41,35,41
+Belarus,Pershaya Liga,FK Lida,17,Aleksandr Puzach,Right Midfield,29/09/1995 (30),€100k,1995,100.0,49,43,43,37
+Belarus,Pershaya Liga,FK Lida,9,Ivan Kontsevoy,Left Midfield,19/10/2006 (19),€75k,2006,75.0,45,37,38,41
+Belarus,Pershaya Liga,FK Lida,20,Alfred Mazurich,Attacking Midfield,05/12/2003 (22),-,2003,110.0,48,44,52,35
+Belarus,Pershaya Liga,FK Lida,7,Artem Drozdovich,Right Winger,14/10/1998 (27),€100k,1998,100.0,48,49,45,40
+Belarus,Pershaya Liga,FK Lida,27,Dmitriy Vashkevich,Centre-Forward,07/01/2000 (26),€75k,2000,75.0,46,42,45,48
+Belarus,Pershaya Liga,FK Lida,11,Daniil Chergeyko,Centre-Forward,28/04/2008 (18),€50k,2008,50.0,42,38,28,44
+Belarus,Pershaya Liga,FK Lida,21,Sergey Zhurnevich,Centre-Forward,17/02/2007 (19),€25k,2007,25.0,38,27,28,39
+Belarus,Pershaya Liga,FK Lida,24,Egor Zaytsev,Striker,12/02/2007 (19),-,2007,78.0,45,35,46,45

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,MTK Budapest,1,Patrik Demjén,Goalkeeper,22/03/1998 (28),€600k,1998,600.0,60,39,49,60
+Hungary,Nemzeti Bajnokság,MTK Budapest,24,Tamás Fadgyas,Goalkeeper,20/11/1995 (30),€200k,1995,200.0,53,40,55,51
+Hungary,Nemzeti Bajnokság,MTK Budapest,29,József Balázs,Goalkeeper,02/12/2003 (22),-,2003,111.0,48,25,32,47
+Hungary,Nemzeti Bajnokság,MTK Budapest,12,Marcell Mácsik,Goalkeeper,10/03/2010 (16),-,2010,73.0,44,28,25,49
+Hungary,Nemzeti Bajnokság,MTK Budapest,55,Stipe Radic,Centre-Back,10/06/2000 (26),€1.00m,2000,1000.0,63,53,49,58
+Hungary,Nemzeti Bajnokság,MTK Budapest,4,Ilia Beriashvili,Centre-Back,09/07/1998 (28),€600k,1998,600.0,60,59,39,62
+Hungary,Nemzeti Bajnokság,MTK Budapest,26,Vilius Armalas,Centre-Back,21/07/2000 (26),€600k,2000,600.0,59,42,43,59
+Hungary,Nemzeti Bajnokság,MTK Budapest,5,Dániel Horváth,Centre-Back,14/05/2001 (25),€200k,2001,200.0,52,36,40,53
+Hungary,Nemzeti Bajnokság,MTK Budapest,27,Patrik Kovács,Left-Back,09/02/2005 (21),€600k,2005,600.0,58,61,38,45
+Hungary,Nemzeti Bajnokság,MTK Budapest,13,Timóteus Mikolay,Left-Back,02/02/2006 (20),€100k,2006,100.0,47,43,41,51
+Hungary,Nemzeti Bajnokság,MTK Budapest,2,Benedek Varju,Right-Back,21/05/2001 (25),€500k,2001,500.0,58,68,50,46
+Hungary,Nemzeti Bajnokság,MTK Budapest,17,Kristóf Hinora,Right-Back,05/02/1998 (28),€250k,1998,250.0,54,62,53,48
+Hungary,Nemzeti Bajnokság,MTK Budapest,80,Adrian Zeljkovic,Defensive Midfield,19/08/2002 (24),€1.80m,2002,1800.0,66,49,63,60
+Hungary,Nemzeti Bajnokság,MTK Budapest,6,Mihály Kata,Defensive Midfield,13/04/2002 (24),€900k,2002,900.0,62,47,54,46
+Hungary,Nemzeti Bajnokság,MTK Budapest,29,Soma Szuhodovszki,Central Midfield,30/12/1999 (26),€400k,1999,400.0,57,52,58,58
+Hungary,Nemzeti Bajnokság,MTK Budapest,16,Krisztián László,Central Midfield,23/03/2007 (19),€100k,2007,100.0,46,41,38,46
+Hungary,Nemzeti Bajnokság,MTK Budapest,10,István Bognár,Attacking Midfield,05/05/1991 (35),€300k,1991,300.0,56,51,59,40
+Hungary,Nemzeti Bajnokság,MTK Budapest,30,Sámuel Bakó,Attacking Midfield,22/06/2006 (20),€75k,2006,75.0,45,37,38,25
+Hungary,Nemzeti Bajnokság,MTK Budapest,20,Zalán Kerezsi,Left Winger,17/07/2003 (23),€600k,2003,600.0,59,55,58,50
+Hungary,Nemzeti Bajnokság,MTK Budapest,77,György Komáromi,Left Winger,19/01/2002 (24),€300k,2002,300.0,55,62,55,48
+Hungary,Nemzeti Bajnokság,MTK Budapest,11,Gábor Jurek,Right Winger,04/06/2004 (22),€700k,2004,700.0,60,55,60,49
+Hungary,Nemzeti Bajnokság,MTK Budapest,8,Ádám Zubor,Right Winger,14/03/2008 (18),€100k,2008,100.0,46,49,42,39
+Hungary,Nemzeti Bajnokság,MTK Budapest,-,Marin Jurina,Centre-Forward,26/11/1993 (32),€200k,1993,200.0,53,34,51,52
+Hungary,Nemzeti Bajnokság,MTK Budapest,9,Milán Klausz,Centre-Forward,24/02/2005 (21),€200k,2005,200.0,51,39,42,58
+Hungary,Nemzeti Bajnokság,MTK Budapest,7,Dániel Zsóri,Centre-Forward,14/10/2000 (25),€150k,2000,150.0,51,41,54,51
+Hungary,Nemzeti Bajnokság,MTK Budapest,37,Ádám Nyers,Centre-Forward,09/01/2008 (18),€150k,2008,150.0,48,48,44,45

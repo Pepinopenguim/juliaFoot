@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Switzerland,Super League,FC Vaduz,25,Leon Schaffran,Goalkeeper,31/07/1998 (28),€400k,1998,400.0,57,35,37,54
+Switzerland,Super League,FC Vaduz,1,Benjamin Büchel,Goalkeeper,04/07/1989 (37),€50k,1989,50.0,45,31,34,35
+Switzerland,Super League,FC Vaduz,21,Tim-Tiado Oehri,Goalkeeper,15/12/2003 (22),€50k,2003,50.0,44,38,44,47
+Switzerland,Super League,FC Vaduz,38,Nico Föllmi,Goalkeeper,03/06/2005 (21),-,2005,105.0,47,42,41,57
+Switzerland,Super League,FC Vaduz,27,Niklas Lang,Centre-Back,13/06/2002 (24),€350k,2002,350.0,56,36,35,54
+Switzerland,Super League,FC Vaduz,5,Liridon Berisha,Centre-Back,13/09/1997 (29),€300k,1997,300.0,55,47,50,64
+Switzerland,Super League,FC Vaduz,14,Mischa Beeli,Centre-Back,05/02/2004 (22),€250k,2004,250.0,53,43,34,62
+Switzerland,Super League,FC Vaduz,37,Luca Celentano,Centre-Back,21/10/2006 (19),€100k,2006,100.0,47,34,41,50
+Switzerland,Super League,FC Vaduz,6,Denis Simani,Centre-Back,13/10/1991 (34),€50k,1991,50.0,45,35,39,46
+Switzerland,Super League,FC Vaduz,29,Malik Sawadogo,Left-Back,12/07/2003 (23),€200k,2003,200.0,52,52,46,52
+Switzerland,Super League,FC Vaduz,20,Luca Mack,Defensive Midfield,25/05/2000 (26),€500k,2000,500.0,58,41,52,57
+Switzerland,Super League,FC Vaduz,23,Mats Hammerich,Defensive Midfield,12/02/1998 (28),€250k,1998,250.0,54,54,63,58
+Switzerland,Super League,FC Vaduz,30,Mattia Walker,Defensive Midfield,11/02/2005 (21),€200k,2005,200.0,51,39,38,64
+Switzerland,Super League,FC Vaduz,8,Stephan Seiler,Central Midfield,16/09/2000 (26),€400k,2000,400.0,57,50,60,57
+Switzerland,Super League,FC Vaduz,17,Julian Stark,Central Midfield,08/03/2001 (25),€350k,2001,350.0,56,49,50,48
+Switzerland,Super League,FC Vaduz,22,Mischa Eberhard,Central Midfield,11/04/2002 (24),€200k,2002,200.0,52,51,50,42
+Switzerland,Super League,FC Vaduz,4,Nicolas Hasler,Central Midfield,04/05/1991 (35),€50k,1991,50.0,45,41,46,37
+Switzerland,Super League,FC Vaduz,7,Dominik Schwizer,Left Midfield,25/06/1996 (30),€300k,1996,300.0,55,43,55,34
+Switzerland,Super League,FC Vaduz,11,Lutfi Dalipi,Attacking Midfield,23/05/2006 (20),€1.50m,2006,1500.0,64,53,66,57
+Switzerland,Super League,FC Vaduz,10,Juan Cabrera,Attacking Midfield,27/02/2003 (23),€900k,2003,900.0,62,58,64,44
+Switzerland,Super League,FC Vaduz,28,Milos Cocic,Attacking Midfield,05/06/2003 (23),€500k,2003,500.0,58,53,55,53
+Switzerland,Super League,FC Vaduz,9,Marcel Monsberger,Centre-Forward,12/03/2001 (25),€300k,2001,300.0,55,50,57,52
+Switzerland,Super League,FC Vaduz,16,Ranjan Neelakandan,Centre-Forward,20/01/2005 (21),€200k,2005,200.0,51,51,45,61
+Switzerland,Super League,FC Vaduz,18,Daniel Kasper,Centre-Forward,23/06/2002 (24),€200k,2002,200.0,52,41,39,53
+Switzerland,Super League,FC Vaduz,24,Lado Akhalaia,Centre-Forward,01/07/2002 (24),€200k,2002,200.0,52,46,50,49
+Switzerland,Super League,FC Vaduz,19,Dejan Djokic,Centre-Forward,26/09/2000 (25),€150k,2000,150.0,51,41,48,66
+Switzerland,Super League,FC Vaduz,39,Dejan Sorgic,Centre-Forward,15/09/1989 (37),€100k,1989,100.0,49,35,50,51

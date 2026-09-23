@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,Ljungskile SK,1,Lukas Eriksson,Goalkeeper,09/09/2003 (23),€300k,2003,300.0,55,41,48,60
+Sweden,Superettan,Ljungskile SK,20,Cameron Hogg,Goalkeeper,18/07/1995 (31),€75k,1995,75.0,47,49,40,47
+Sweden,Superettan,Ljungskile SK,37,William Henriksson Liljedahl,Goalkeeper,29/08/2004 (22),-,2004,52.0,44,33,32,46
+Sweden,Superettan,Ljungskile SK,60,Gideon Mensah,Centre-Back,09/10/2000 (25),€400k,2000,400.0,57,41,42,60
+Sweden,Superettan,Ljungskile SK,12,Ivan Maric,Centre-Back,11/03/2002 (24),€350k,2002,350.0,56,43,56,55
+Sweden,Superettan,Ljungskile SK,3,Gustav Johanströmmer Hedin,Centre-Back,04/06/2003 (23),€125k,2003,125.0,49,40,36,56
+Sweden,Superettan,Ljungskile SK,5,Filip Örnblom,Centre-Back,11/03/1999 (27),€75k,1999,75.0,46,30,48,46
+Sweden,Superettan,Ljungskile SK,-,Mateus Lyrio,Centre-Back,13/02/2006 (20),-,2006,73.0,45,33,36,47
+Sweden,Superettan,Ljungskile SK,23,Mehmet Uzel,Left-Back,09/04/2002 (24),€150k,2002,150.0,50,59,44,46
+Sweden,Superettan,Ljungskile SK,16,Emilio Reljanovic,Right-Back,14/08/2001 (25),€200k,2001,200.0,52,50,50,40
+Sweden,Superettan,Ljungskile SK,2,Rasmus Nåfors Dahlin,Right-Back,02/04/2007 (19),€25k,2007,25.0,38,36,31,25
+Sweden,Superettan,Ljungskile SK,10,Filip Ambroz,Defensive Midfield,01/12/2003 (22),€400k,2003,400.0,56,39,53,49
+Sweden,Superettan,Ljungskile SK,22,Samuel Adrian,Defensive Midfield,02/03/1998 (28),€125k,1998,125.0,50,43,42,65
+Sweden,Superettan,Ljungskile SK,-,Ludvig Jagdell,Midfielder,02/11/2007 (18),-,2007,65.0,44,33,43,43
+Sweden,Superettan,Ljungskile SK,22,Ailo Zackrisson,Midfielder,20/01/2007 (19),-,2007,57.0,43,43,58,30
+Sweden,Superettan,Ljungskile SK,14,Daniel Lagerlöf,Central Midfield,07/04/2004 (22),€500k,2004,500.0,57,53,52,44
+Sweden,Superettan,Ljungskile SK,15,David Frisk,Central Midfield,14/08/2002 (24),€150k,2002,150.0,50,40,47,41
+Sweden,Superettan,Ljungskile SK,71,Daniel Ljung,Attacking Midfield,29/11/1998 (27),€300k,1998,300.0,55,41,57,46
+Sweden,Superettan,Ljungskile SK,8,Vilmer Tyrén,Attacking Midfield,03/05/2005 (21),€125k,2005,125.0,48,42,43,43
+Sweden,Superettan,Ljungskile SK,21,Alfons Borén,Right Winger,13/09/2006 (20),€150k,2006,150.0,49,48,40,38
+Sweden,Superettan,Ljungskile SK,99,Lukas Lindholm Corner,Centre-Forward,14/01/1999 (27),€250k,1999,250.0,54,53,44,60
+Sweden,Superettan,Ljungskile SK,7,Jonathan Liljedahl,Centre-Forward,02/12/2001 (24),€100k,2001,100.0,48,50,38,49
+Sweden,Superettan,Ljungskile SK,19,Elton Hedström,Centre-Forward,11/07/2003 (23),€100k,2003,100.0,48,37,46,60
+Sweden,Superettan,Ljungskile SK,9,Alex Rasheed,Centre-Forward,22/08/2005 (21),€75k,2005,75.0,45,38,44,40
+Sweden,Superettan,Ljungskile SK,11,Shakur Omar,Centre-Forward,31/03/2004 (22),€75k,2004,75.0,46,36,33,52
+Sweden,Superettan,Ljungskile SK,13,William Nilsson,Centre-Forward,24/10/2004 (21),€75k,2004,75.0,46,37,48,36
+Sweden,Superettan,Ljungskile SK,19,Isaac Shears,Striker,09/06/2000 (26),€75k,2000,75.0,46,56,40,48
+Sweden,Superettan,Ljungskile SK,18,Hugo Borstam,Striker,12/07/2003 (23),€25k,2003,25.0,40,28,29,34

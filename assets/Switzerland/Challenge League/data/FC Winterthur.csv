@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Switzerland,Challenge League,FC Winterthur,75,Antonio Spagnoli,Goalkeeper,31/05/2005 (21),€100k,2005,100.0,47,37,36,51
+Switzerland,Challenge League,FC Winterthur,1,Markus Kuster,Goalkeeper,22/02/1994 (32),€50k,1994,50.0,45,31,41,44
+Switzerland,Challenge League,FC Winterthur,30,Noah Brogli,Goalkeeper,28/05/2008 (18),-,2008,86.0,45,31,28,51
+Switzerland,Challenge League,FC Winterthur,16,Remo Arnold,Centre-Back,17/01/1997 (29),€400k,1997,400.0,57,51,45,62
+Switzerland,Challenge League,FC Winterthur,33,Tibault Citherlet,Centre-Back,05/03/2005 (21),€300k,2005,300.0,54,35,46,59
+Switzerland,Challenge League,FC Winterthur,26,Ledjan Sahitaj,Centre-Back,12/01/2004 (22),€150k,2004,150.0,50,40,43,55
+Switzerland,Challenge League,FC Winterthur,4,Sambou Camara,Centre-Back,20/04/2007 (19),€100k,2007,100.0,46,42,36,50
+Switzerland,Challenge League,FC Winterthur,18,Souleymane Diaby,Left-Back,08/10/1999 (26),€300k,1999,300.0,55,50,42,39
+Switzerland,Challenge League,FC Winterthur,40,Tobias Okafor,Left-Back,11/10/2006 (19),€100k,2006,100.0,47,37,40,30
+Switzerland,Challenge League,FC Winterthur,21,Severin Ottiger,Right-Back,20/04/2003 (23),€400k,2003,400.0,56,62,44,44
+Switzerland,Challenge League,FC Winterthur,70,Giuliano Foro,Defensive Midfield,01/09/2007 (19),-,2007,111.0,47,30,48,44
+Switzerland,Challenge League,FC Winterthur,19,Yannis Odin,Central Midfield,19/08/2008 (18),€500k,2008,500.0,56,50,62,45
+Switzerland,Challenge League,FC Winterthur,45,Alexandre Jankewitz,Central Midfield,25/12/2001 (24),€400k,2001,400.0,57,48,66,49
+Switzerland,Challenge League,FC Winterthur,44,Stéphane Cueni,Central Midfield,14/03/2001 (25),€300k,2001,300.0,55,47,58,46
+Switzerland,Challenge League,FC Winterthur,6,Emmanuel Essiam,Central Midfield,19/12/2003 (22),€200k,2003,200.0,52,47,48,43
+Switzerland,Challenge League,FC Winterthur,7,Luca Zuffi,Central Midfield,27/03/1990 (36),€100k,1990,100.0,49,52,45,37
+Switzerland,Challenge League,FC Winterthur,37,Elias Maluvunu,Right Midfield,03/08/2004 (22),€400k,2004,400.0,56,52,50,48
+Switzerland,Challenge League,FC Winterthur,27,Fabian Rohner,Right Midfield,17/08/1998 (28),€250k,1998,250.0,54,57,55,48
+Switzerland,Challenge League,FC Winterthur,8,Théo Golliard,Attacking Midfield,27/09/2002 (23),€500k,2002,500.0,58,51,58,36
+Switzerland,Challenge League,FC Winterthur,20,Antonio Marchesano,Attacking Midfield,18/01/1991 (35),€100k,1991,100.0,49,47,49,46
+Switzerland,Challenge League,FC Winterthur,10,Nishan Burkart,Left Winger,31/01/2000 (26),€500k,2000,500.0,58,59,55,47
+Switzerland,Challenge League,FC Winterthur,11,Emilio Kehrer,Right Winger,20/03/2002 (24),€400k,2002,400.0,57,58,53,45
+Switzerland,Challenge League,FC Winterthur,68,Brian Beyer,Centre-Forward,15/10/1996 (29),€300k,1996,300.0,55,40,51,52
+Switzerland,Challenge League,FC Winterthur,14,Francis Momoh,Centre-Forward,25/03/2001 (25),€200k,2001,200.0,52,40,53,53
+Switzerland,Challenge League,FC Winterthur,17,Leandro Maksutaj,Centre-Forward,18/06/2007 (19),€200k,2007,200.0,50,41,52,54
+Switzerland,Challenge League,FC Winterthur,9,Roman Buess,Centre-Forward,21/09/1992 (34),€100k,1992,100.0,49,34,46,43
+Switzerland,Challenge League,FC Winterthur,22,Aldin Turkes,Centre-Forward,22/04/1996 (30),€100k,1996,100.0,48,36,46,52
+Switzerland,Challenge League,FC Winterthur,81,Niko Cavka,Centre-Forward,15/01/2010 (16),-,2010,65.0,43,40,40,37

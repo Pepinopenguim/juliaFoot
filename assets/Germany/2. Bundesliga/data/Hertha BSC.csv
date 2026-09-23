@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,2. Bundesliga,Hertha BSC,35,Marius Gersbeck,Goalkeeper,20/06/1995 (31),€350k,1995,350.0,56,34,37,52
+Germany,2. Bundesliga,Hertha BSC,43,Tim Goller,Goalkeeper,26/01/2005 (21),€350k,2005,350.0,55,35,42,56
+Germany,2. Bundesliga,Hertha BSC,13,Konstantin Heide,Goalkeeper,27/01/2006 (20),€300k,2006,300.0,53,43,38,53
+Germany,2. Bundesliga,Hertha BSC,44,Linus Gechter,Centre-Back,27/02/2004 (22),€3.50m,2004,3500.0,70,49,56,72
+Germany,2. Bundesliga,Hertha BSC,31,Márton Dárdai,Centre-Back,12/02/2002 (24),€2.50m,2002,2500.0,69,56,49,64
+Germany,2. Bundesliga,Hertha BSC,41,Pascal Klemens,Centre-Back,23/02/2005 (21),€2.00m,2005,2000.0,66,58,52,65
+Germany,2. Bundesliga,Hertha BSC,27,Niklas Kolbe,Centre-Back,27/12/1996 (29),€700k,1996,700.0,61,44,48,52
+Germany,2. Bundesliga,Hertha BSC,29,Jerome Diallo,Centre-Back,13/06/2009 (17),-,2009,69.0,43,35,32,48
+Germany,2. Bundesliga,Hertha BSC,22,Mads Pedersen,Left-Back,01/09/1996 (30),€800k,1996,800.0,62,55,62,58
+Germany,2. Bundesliga,Hertha BSC,34,Mayson Grothe,Left-Back,21/01/2009 (17),-,2009,89.0,45,39,43,37
+Germany,2. Bundesliga,Hertha BSC,2,Julian Eitschberger,Right-Back,05/03/2004 (22),€1.00m,2004,1000.0,62,61,53,61
+Germany,2. Bundesliga,Hertha BSC,42,Deyovaisio Zeefuik,Right-Back,11/03/1998 (28),€1.00m,1998,1000.0,63,61,54,59
+Germany,2. Bundesliga,Hertha BSC,21,Boris Mamuzah Lum,Defensive Midfield,02/10/2007 (18),€1.00m,2007,1000.0,61,44,52,64
+Germany,2. Bundesliga,Hertha BSC,47,Selim Telib,Defensive Midfield,14/03/2006 (20),€200k,2006,200.0,51,44,42,56
+Germany,2. Bundesliga,Hertha BSC,8,Kevin Sessa,Central Midfield,06/07/2000 (26),€700k,2000,700.0,60,55,69,62
+Germany,2. Bundesliga,Hertha BSC,30,Paul Seguin,Central Midfield,29/03/1995 (31),€700k,1995,700.0,61,47,58,53
+Germany,2. Bundesliga,Hertha BSC,33,Soufian Gouram,Central Midfield,01/05/2006 (20),€125k,2006,125.0,48,45,47,39
+Germany,2. Bundesliga,Hertha BSC,36,Kian Todorovic,Central Midfield,18/04/2007 (19),-,2007,113.0,47,39,43,40
+Germany,2. Bundesliga,Hertha BSC,19,Oluwaseun Adewumi,Attacking Midfield,23/02/2005 (21),€800k,2005,800.0,60,51,58,46
+Germany,2. Bundesliga,Hertha BSC,7,Josip Brekalo,Left Winger,23/06/1998 (28),€2.00m,1998,2000.0,68,68,64,51
+Germany,2. Bundesliga,Hertha BSC,23,Jón Dagur Thorsteinsson,Left Winger,26/11/1998 (27),€800k,1998,800.0,61,56,60,41
+Germany,2. Bundesliga,Hertha BSC,20,Farid Alfa-Ruprecht,Right Winger,28/03/2006 (20),€3.00m,2006,3000.0,68,63,77,60
+Germany,2. Bundesliga,Hertha BSC,28,Jelani Ndi,Right Winger,04/08/2007 (19),€150k,2007,150.0,49,49,47,49
+Germany,2. Bundesliga,Hertha BSC,9,Gustaf Nilsson,Centre-Forward,23/05/1997 (29),€1.80m,1997,1800.0,67,49,57,77
+Germany,2. Bundesliga,Hertha BSC,18,Luca Schuler,Centre-Forward,22/03/1999 (27),€800k,1999,800.0,61,57,56,62
+Germany,2. Bundesliga,Hertha BSC,17,Sebastian Grönning,Centre-Forward,03/02/1997 (29),€500k,1997,500.0,59,53,50,66
+Germany,2. Bundesliga,Hertha BSC,26,Niklas Hildebrandt,Centre-Forward,08/07/2008 (18),€75k,2008,75.0,44,33,37,44

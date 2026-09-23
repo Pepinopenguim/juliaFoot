@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Lithuania,I Lyga,FK Neptunas Klaipeda,1,Daniel Bukel,Goalkeeper,10/12/2003 (22),-,2003,101.0,48,45,42,49
+Lithuania,I Lyga,FK Neptunas Klaipeda,99,Dilonas Matuškevičius,Goalkeeper,05/05/2006 (20),-,2006,81.0,45,31,29,49
+Lithuania,I Lyga,FK Neptunas Klaipeda,14,Mantas Česnokovas,Defender,(-),-,False,95.0,49,38,37,54
+Lithuania,I Lyga,FK Neptunas Klaipeda,3,Olaide Badmus,Centre-Back,12/03/1999 (27),-,1999,106.0,49,27,40,52
+Lithuania,I Lyga,FK Neptunas Klaipeda,19,Aironas Trakšelis,Centre-Back,25/01/2005 (21),-,2005,101.0,47,29,41,58
+Lithuania,I Lyga,FK Neptunas Klaipeda,39,Vilius Stonys,Centre-Back,(-),-,False,86.0,48,39,43,35
+Lithuania,I Lyga,FK Neptunas Klaipeda,24,Kostyantin Shults,Left-Back,24/06/1993 (33),-,1993,99.0,49,44,47,42
+Lithuania,I Lyga,FK Neptunas Klaipeda,23,Aurimas Skurdelis,Right-Back,06/03/1994 (32),-,1994,55.0,45,37,42,41
+Lithuania,I Lyga,FK Neptunas Klaipeda,4,Samson Bolaji,Defensive Midfield,03/03/1999 (27),-,1999,131.0,50,32,37,43
+Lithuania,I Lyga,FK Neptunas Klaipeda,6,Vadim Šulžickij,Defensive Midfield,31/05/2005 (21),-,2005,100.0,47,24,46,51
+Lithuania,I Lyga,FK Neptunas Klaipeda,9,Mantas Rusys,Central Midfield,08/02/1999 (27),-,1999,133.0,50,45,46,51
+Lithuania,I Lyga,FK Neptunas Klaipeda,33,Adomas Ankudinovas,Central Midfield,28/02/2000 (26),-,2000,119.0,49,39,49,44
+Lithuania,I Lyga,FK Neptunas Klaipeda,90,Oleksandr Dovgyi,Central Midfield,24/07/1997 (29),-,1997,116.0,49,43,52,37
+Lithuania,I Lyga,FK Neptunas Klaipeda,29,Darius Jurgelevičius,Right Midfield,24/02/2003 (23),-,2003,54.0,44,46,37,38
+Lithuania,I Lyga,FK Neptunas Klaipeda,92,Nikita Bondarev,Left Midfield,10/07/2005 (21),-,2005,52.0,43,38,37,37
+Lithuania,I Lyga,FK Neptunas Klaipeda,42,Jonas Vaitkus,Attacking Midfield,23/09/2006 (19),-,2006,60.0,44,31,46,32
+Lithuania,I Lyga,FK Neptunas Klaipeda,17,Nojus Lukšys,Left Winger,19/06/2004 (22),€125k,2004,125.0,49,60,47,39
+Lithuania,I Lyga,FK Neptunas Klaipeda,26,Juozas Lubas,Left Winger,22/05/2002 (24),-,2002,89.0,47,43,48,42
+Lithuania,I Lyga,FK Neptunas Klaipeda,77,Simonas Urbys,Second Striker,07/11/1995 (30),-,1995,93.0,48,48,42,32
+Lithuania,I Lyga,FK Neptunas Klaipeda,11,Darius Zubauskas,Centre-Forward,11/04/2000 (26),-,2000,77.0,47,43,42,43
+Lithuania,I Lyga,FK Neptunas Klaipeda,15,Emilijus Jermolajev,Centre-Forward,04/08/2006 (20),-,2006,75.0,45,32,42,46
+Lithuania,I Lyga,FK Neptunas Klaipeda,22,Nojus Penikas,Striker,24/09/2005 (20),-,2005,53.0,43,32,44,35

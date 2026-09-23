@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,Liga Pro Serie B,Cuenca Juniors,1,Denzel Quiñónez,Goalkeeper,16/03/2002 (24),€200k,2002,200.0,52,38,45,53
+Ecuador,Liga Pro Serie B,Cuenca Juniors,12,Jonathan Villafuerte,Goalkeeper,21/04/1999 (27),€175k,1999,175.0,52,46,48,55
+Ecuador,Liga Pro Serie B,Cuenca Juniors,57,Martín Oleas,Goalkeeper,03/07/2005 (21),-,2005,67.0,45,26,39,40
+Ecuador,Liga Pro Serie B,Cuenca Juniors,20,Elías Garcete,Centre-Back,29/12/2000 (25),€300k,2000,300.0,55,41,34,60
+Ecuador,Liga Pro Serie B,Cuenca Juniors,14,Bryan González,Centre-Back,30/09/1997 (28),€75k,1997,75.0,47,36,40,45
+Ecuador,Liga Pro Serie B,Cuenca Juniors,3,Kevin Nazareno,Centre-Back,09/05/1999 (27),€25k,1999,25.0,40,21,26,46
+Ecuador,Liga Pro Serie B,Cuenca Juniors,13,Marcelo Jaramillo,Left-Back,28/06/2001 (25),€150k,2001,150.0,50,46,39,52
+Ecuador,Liga Pro Serie B,Cuenca Juniors,19,Julio César Arzú,Left-Back,25/01/2003 (23),-,2003,100.0,48,51,29,42
+Ecuador,Liga Pro Serie B,Cuenca Juniors,25,David Ortiz,Right-Back,09/10/2004 (21),€150k,2004,150.0,50,51,49,38
+Ecuador,Liga Pro Serie B,Cuenca Juniors,33,Henrry Mercado,Right-Back,26/07/1997 (29),€125k,1997,125.0,50,45,42,37
+Ecuador,Liga Pro Serie B,Cuenca Juniors,7,Edwin Zambrano,Midfielder,27/12/1997 (28),€50k,1997,50.0,44,33,39,38
+Ecuador,Liga Pro Serie B,Cuenca Juniors,55,Stick Mosquera,Defensive Midfield,21/04/2006 (20),€50k,2006,50.0,42,35,32,37
+Ecuador,Liga Pro Serie B,Cuenca Juniors,99,Darwin Bone,Defensive Midfield,11/11/2005 (20),€50k,2005,50.0,43,33,35,48
+Ecuador,Liga Pro Serie B,Cuenca Juniors,5,John Medina,Defensive Midfield,13/10/1992 (33),€25k,1992,25.0,41,31,47,30
+Ecuador,Liga Pro Serie B,Cuenca Juniors,50,Sairy Márquez,Midfielder,02/03/2004 (22),€10k,2004,10.0,34,33,26,32
+Ecuador,Liga Pro Serie B,Cuenca Juniors,-,Jordy Mosquera,Midfielder,30/07/2006 (20),-,2006,56.0,43,34,39,45
+Ecuador,Liga Pro Serie B,Cuenca Juniors,16,Juan Guillén,Midfielder,07/10/2003 (22),-,2003,80.0,46,30,46,37
+Ecuador,Liga Pro Serie B,Cuenca Juniors,54,Adalberto Bennet,Midfielder,20/07/2004 (22),-,2004,66.0,45,34,48,44
+Ecuador,Liga Pro Serie B,Cuenca Juniors,21,Stalin Morocho,Central Midfield,18/05/1998 (28),€250k,1998,250.0,54,49,58,40
+Ecuador,Liga Pro Serie B,Cuenca Juniors,18,Xavier Armijos,Central Midfield,13/07/2000 (26),€125k,2000,125.0,49,52,50,44
+Ecuador,Liga Pro Serie B,Cuenca Juniors,8,Alan Valencia,Attacking Midfield,24/03/2006 (20),€75k,2006,75.0,45,31,51,33
+Ecuador,Liga Pro Serie B,Cuenca Juniors,10,Jonny Uchuari,Left Winger,19/01/1994 (32),€125k,1994,125.0,50,55,29,49
+Ecuador,Liga Pro Serie B,Cuenca Juniors,27,Josué Manzano,Left Winger,27/08/2005 (21),-,2005,99.0,47,45,47,29
+Ecuador,Liga Pro Serie B,Cuenca Juniors,21,Kevin Valencia,Centre-Forward,03/06/2000 (26),€200k,2000,200.0,52,42,45,51
+Ecuador,Liga Pro Serie B,Cuenca Juniors,11,Byron Angulo,Centre-Forward,15/10/1996 (29),€175k,1996,175.0,52,36,41,55
+Ecuador,Liga Pro Serie B,Cuenca Juniors,22,Gonzalo Maldonado,Centre-Forward,26/02/2003 (23),€25k,2003,25.0,40,35,34,39
+Ecuador,Liga Pro Serie B,Cuenca Juniors,77,Alberto Pirela,Striker,20/12/2005 (20),€10k,2005,10.0,34,24,31,29

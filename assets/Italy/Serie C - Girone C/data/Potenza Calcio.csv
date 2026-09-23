@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone C,Potenza Calcio,17,Tommaso Cucchietti,Goalkeeper,24/01/1998 (28),€200k,1998,200.0,53,48,39,50
+Italy,Serie C - Girone C,Potenza Calcio,22,Denis Franchi,Goalkeeper,22/10/2002 (23),€75k,2002,75.0,46,38,42,46
+Italy,Serie C - Girone C,Potenza Calcio,-,Elio Landi,Defender,24/10/2006 (19),-,2006,80.0,45,34,28,50
+Italy,Serie C - Girone C,Potenza Calcio,35,Davide Giannini,Centre-Back,09/04/2005 (21),€200k,2005,200.0,51,31,45,56
+Italy,Serie C - Girone C,Potenza Calcio,47,Raul Alessandro Bura,Centre-Back,26/03/2004 (22),€200k,2004,200.0,52,40,32,49
+Italy,Serie C - Girone C,Potenza Calcio,6,Giuseppe Loiacono,Centre-Back,06/10/1991 (34),€125k,1991,125.0,50,38,41,52
+Italy,Serie C - Girone C,Potenza Calcio,3,Luca Russo,Left-Back,30/09/1999 (26),€500k,1999,500.0,58,56,51,46
+Italy,Serie C - Girone C,Potenza Calcio,98,Claud Adjapong,Right-Back,06/05/1998 (28),€225k,1998,225.0,53,47,42,46
+Italy,Serie C - Girone C,Potenza Calcio,26,Niko Kirwan,Right-Back,04/09/1995 (31),€200k,1995,200.0,53,47,60,38
+Italy,Serie C - Girone C,Potenza Calcio,2,Nicolò Verza,Right-Back,08/04/2005 (21),€150k,2005,150.0,49,49,36,50
+Italy,Serie C - Girone C,Potenza Calcio,25,Cornelius Staver,Right-Back,08/03/2003 (23),€75k,2003,75.0,46,36,49,35
+Italy,Serie C - Girone C,Potenza Calcio,32,Vincenzo Galletta,Right-Back,25/08/2003 (23),€25k,2003,25.0,40,36,35,29
+Italy,Serie C - Girone C,Potenza Calcio,24,Augusto Bando,Defensive Midfield,24/10/2006 (19),€175k,2006,175.0,50,41,52,51
+Italy,Serie C - Girone C,Potenza Calcio,4,Lorenzo Ferro,Defensive Midfield,30/08/2003 (23),€100k,2003,100.0,48,43,46,42
+Italy,Serie C - Girone C,Potenza Calcio,14,Andrea Franzolini,Central Midfield,06/09/2003 (23),€300k,2003,300.0,55,39,53,51
+Italy,Serie C - Girone C,Potenza Calcio,23,Antonino De Marco,Central Midfield,12/09/2004 (22),€225k,2004,225.0,52,40,64,42
+Italy,Serie C - Girone C,Potenza Calcio,8,Manuele Castorani,Central Midfield,07/10/1999 (26),€200k,1999,200.0,52,42,63,45
+Italy,Serie C - Girone C,Potenza Calcio,21,Matteo Manfredonia,Central Midfield,21/07/2004 (22),€100k,2004,100.0,47,40,40,44
+Italy,Serie C - Girone C,Potenza Calcio,77,Matteo Ghisolfi,Central Midfield,25/05/2002 (24),€100k,2002,100.0,48,41,50,50
+Italy,Serie C - Girone C,Potenza Calcio,10,Gianluca D'Auria,Left Winger,28/10/1996 (29),€275k,1996,275.0,55,58,52,47
+Italy,Serie C - Girone C,Potenza Calcio,7,Nicolò Bruschi,Left Winger,12/08/1998 (28),€225k,1998,225.0,53,57,50,53
+Italy,Serie C - Girone C,Potenza Calcio,11,Luca Mazzeo,Left Winger,07/12/2005 (20),€50k,2005,50.0,43,51,38,34
+Italy,Serie C - Girone C,Potenza Calcio,30,Luca Petrungaro,Right Winger,30/01/2000 (26),€225k,2000,225.0,53,64,54,47
+Italy,Serie C - Girone C,Potenza Calcio,80,Matheus dos Santos,Right Winger,21/06/2002 (24),€150k,2002,150.0,50,43,48,37
+Italy,Serie C - Girone C,Potenza Calcio,9,Jacopo Murano,Centre-Forward,14/02/1990 (36),€200k,1990,200.0,53,47,51,53
+Italy,Serie C - Girone C,Potenza Calcio,70,Gabriele Selleri,Centre-Forward,13/06/2003 (23),€125k,2003,125.0,49,40,32,52

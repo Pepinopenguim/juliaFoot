@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,US Sassuolo,49,Arijanet Murić,Goalkeeper,07/11/1998 (27),€7.50m,1998,7500.0,77,56,67,89
+Italy,Serie A,US Sassuolo,80,Stefano Turati,Goalkeeper,05/09/2001 (25),€3.00m,2001,3000.0,70,50,62,62
+Italy,Serie A,US Sassuolo,12,Giacomo Satalino,Goalkeeper,20/05/1999 (27),€400k,1999,400.0,57,44,46,59
+Italy,Serie A,US Sassuolo,22,Lorenzo Nyarko,Goalkeeper,20/10/2007 (18),€100k,2007,100.0,46,30,40,42
+Italy,Serie A,US Sassuolo,21,Jay Idzes,Centre-Back,02/06/2000 (26),€14.00m,2000,14000.0,81,62,61,93
+Italy,Serie A,US Sassuolo,16,Fedde Leysen,Centre-Back,09/07/2003 (23),€7.00m,2003,7000.0,76,59,68,80
+Italy,Serie A,US Sassuolo,5,Fali Candé,Centre-Back,24/01/1998 (28),€3.00m,1998,3000.0,70,52,60,77
+Italy,Serie A,US Sassuolo,15,Duje Caleta-Car,Centre-Back,17/09/1996 (30),€2.80m,1996,2800.0,70,60,53,75
+Italy,Serie A,US Sassuolo,26,Cas Odenthal,Centre-Back,26/09/2000 (25),€1.20m,2000,1200.0,64,52,41,68
+Italy,Serie A,US Sassuolo,36,Giorgio Vezzosi,Centre-Back,14/01/2007 (19),€250k,2007,250.0,52,44,40,52
+Italy,Serie A,US Sassuolo,33,Rafa Obrador,Left-Back,24/02/2004 (22),€5.00m,2004,5000.0,73,68,73,61
+Italy,Serie A,US Sassuolo,3,Josh Doig,Left-Back,18/05/2002 (24),€4.50m,2002,4500.0,73,70,69,72
+Italy,Serie A,US Sassuolo,-,Edoardo Pieragnolo,Left-Back,03/01/2003 (23),€2.00m,2003,2000.0,67,70,60,65
+Italy,Serie A,US Sassuolo,6,Sebastian Walukiewicz,Right-Back,05/04/2000 (26),€5.00m,2000,5000.0,74,75,77,61
+Italy,Serie A,US Sassuolo,20,Ignace Van der Brempt,Right-Back,01/04/2002 (24),€5.00m,2002,5000.0,73,67,60,61
+Italy,Serie A,US Sassuolo,27,Yeferson Paz,Right-Back,13/06/2002 (24),€400k,2002,400.0,57,56,45,41
+Italy,Serie A,US Sassuolo,35,Luca Lipani,Defensive Midfield,18/05/2005 (21),€7.50m,2005,7500.0,75,61,73,68
+Italy,Serie A,US Sassuolo,55,Ibrahim Sulemana,Defensive Midfield,22/05/2003 (23),€6.00m,2003,6000.0,74,54,62,69
+Italy,Serie A,US Sassuolo,11,Daniel Boloca,Defensive Midfield,22/12/1998 (27),€4.00m,1998,4000.0,72,54,59,66
+Italy,Serie A,US Sassuolo,18,Nemanja Matić,Defensive Midfield,01/08/1988 (38),€1.60m,1988,1600.0,67,49,60,73
+Italy,Serie A,US Sassuolo,8,Andrea Ghion,Defensive Midfield,23/02/2000 (26),€800k,2000,800.0,61,57,51,45
+Italy,Serie A,US Sassuolo,90,Ismaël Koné,Central Midfield,16/06/2002 (24),€25.00m,2002,25000.0,85,83,85,68
+Italy,Serie A,US Sassuolo,50,Darryl Bakola,Central Midfield,30/11/2007 (18),€15.00m,2007,15000.0,79,71,81,68
+Italy,Serie A,US Sassuolo,42,Kristian Thorstvedt,Central Midfield,13/03/1999 (27),€10.00m,1999,10000.0,78,64,84,60
+Italy,Serie A,US Sassuolo,46,Simone Cinquegrano,Right Midfield,25/06/2004 (22),€2.50m,2004,2500.0,68,59,61,52
+Italy,Serie A,US Sassuolo,17,Vasilije Adžić,Attacking Midfield,12/05/2006 (20),€15.00m,2006,15000.0,79,64,81,59
+Italy,Serie A,US Sassuolo,45,Armand Laurienté,Left Winger,04/12/1998 (27),€19.00m,1998,19000.0,83,84,87,70
+Italy,Serie A,US Sassuolo,25,Benja Domínguez,Left Winger,19/09/2003 (23),€9.00m,2003,9000.0,77,79,73,53
+Italy,Serie A,US Sassuolo,7,Cristian Volpato,Right Winger,15/11/2003 (22),€10.00m,2003,10000.0,78,76,72,55
+Italy,Serie A,US Sassuolo,10,Domenico Berardi,Right Winger,01/08/1994 (32),€7.00m,1994,7000.0,77,70,74,56
+Italy,Serie A,US Sassuolo,77,Nicholas Pierini,Right Winger,06/08/1998 (28),€1.60m,1998,1600.0,66,68,66,50
+Italy,Serie A,US Sassuolo,94,Sebastiano Esposito,Second Striker,02/07/2002 (24),€15.00m,2002,15000.0,81,67,84,73
+Italy,Serie A,US Sassuolo,9,Kieron Bowie,Centre-Forward,21/09/2002 (24),€8.00m,2002,8000.0,77,66,64,73
+Italy,Serie A,US Sassuolo,19,Laurs Skjellerup,Centre-Forward,12/08/2002 (24),€1.30m,2002,1300.0,64,51,61,59

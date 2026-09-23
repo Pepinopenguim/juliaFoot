@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,Vasas FC,26,János Uram,Goalkeeper,09/02/2001 (25),€200k,2001,200.0,52,25,39,42
+Hungary,Nemzeti Bajnokság,Vasas FC,87,Márk Engedi,Goalkeeper,07/09/2006 (20),€200k,2006,200.0,51,31,39,55
+Hungary,Nemzeti Bajnokság,Vasas FC,31,Zsombor Molnár,Goalkeeper,01/07/2003 (23),€100k,2003,100.0,48,36,30,51
+Hungary,Nemzeti Bajnokság,Vasas FC,17,Dániel Csóka,Centre-Back,04/04/2000 (26),€300k,2000,300.0,55,41,38,54
+Hungary,Nemzeti Bajnokság,Vasas FC,4,Bence Pávkovics,Centre-Back,27/03/1997 (29),€250k,1997,250.0,54,49,50,50
+Hungary,Nemzeti Bajnokság,Vasas FC,57,Patrick Iyinbor,Centre-Back,07/01/2002 (24),€200k,2002,200.0,52,45,51,47
+Hungary,Nemzeti Bajnokság,Vasas FC,34,Kenny Otigba,Centre-Back,29/08/1992 (34),€100k,1992,100.0,49,43,34,49
+Hungary,Nemzeti Bajnokság,Vasas FC,36,Botond Baráth,Centre-Back,21/04/1992 (34),€100k,1992,100.0,49,42,40,51
+Hungary,Nemzeti Bajnokság,Vasas FC,23,Viktor Gey,Right-Back,02/02/1996 (30),€400k,1996,400.0,57,54,47,44
+Hungary,Nemzeti Bajnokság,Vasas FC,68,Attila Girsik,Right-Back,01/02/2006 (20),€250k,2006,250.0,52,63,45,52
+Hungary,Nemzeti Bajnokság,Vasas FC,15,Sándor Hidi M.,Defensive Midfield,20/02/2001 (25),€300k,2001,300.0,55,45,51,46
+Hungary,Nemzeti Bajnokság,Vasas FC,16,Boldizsár Rab,Defensive Midfield,24/09/2005 (20),€250k,2005,250.0,53,46,53,51
+Hungary,Nemzeti Bajnokság,Vasas FC,88,Jozef Urblik,Central Midfield,22/08/1996 (30),€700k,1996,700.0,61,50,57,57
+Hungary,Nemzeti Bajnokság,Vasas FC,24,Szabolcs Mezei,Central Midfield,18/10/2000 (25),€500k,2000,500.0,58,43,59,45
+Hungary,Nemzeti Bajnokság,Vasas FC,6,Dominik Sztojka,Central Midfield,23/12/2003 (22),€175k,2003,175.0,51,37,49,45
+Hungary,Nemzeti Bajnokság,Vasas FC,19,György Ottucsák,Central Midfield,23/11/2007 (18),€100k,2007,100.0,46,47,45,46
+Hungary,Nemzeti Bajnokság,Vasas FC,94,Benjámin Cseke,Central Midfield,22/07/1994 (32),€100k,1994,100.0,49,39,54,39
+Hungary,Nemzeti Bajnokság,Vasas FC,14,Áron Doktorics,Left Midfield,21/11/2001 (24),€300k,2001,300.0,55,49,50,40
+Hungary,Nemzeti Bajnokság,Vasas FC,8,Bence Banó-Szabó,Attacking Midfield,25/07/1999 (27),€300k,1999,300.0,55,54,61,47
+Hungary,Nemzeti Bajnokság,Vasas FC,10,Márk Kovácsréti,Left Winger,01/09/2000 (26),€400k,2000,400.0,57,58,55,45
+Hungary,Nemzeti Bajnokság,Vasas FC,7,András Radó,Left Winger,09/09/1993 (33),€150k,1993,150.0,51,54,54,41
+Hungary,Nemzeti Bajnokság,Vasas FC,46,Barnabás Barkóczi,Left Winger,12/07/2007 (19),€150k,2007,150.0,49,49,39,27
+Hungary,Nemzeti Bajnokság,Vasas FC,84,Rajmund Horváth,Left Winger,23/09/2003 (22),€150k,2003,150.0,50,54,38,43
+Hungary,Nemzeti Bajnokság,Vasas FC,89,Csaba Molnár,Left Winger,24/06/2006 (20),€150k,2006,150.0,49,50,48,36
+Hungary,Nemzeti Bajnokság,Vasas FC,9,Márk Koszta,Centre-Forward,26/09/1996 (29),€500k,1996,500.0,59,60,54,54
+Hungary,Nemzeti Bajnokság,Vasas FC,77,Milán Tóth,Centre-Forward,06/02/2002 (24),€350k,2002,350.0,56,39,54,58
+Hungary,Nemzeti Bajnokság,Vasas FC,18,Gergő Pálinkás,Centre-Forward,22/12/1996 (29),€300k,1996,300.0,55,38,64,45
+Hungary,Nemzeti Bajnokság,Vasas FC,83,Patrik Kovács,Centre-Forward,15/08/2007 (19),€250k,2007,250.0,52,49,47,42
+Hungary,Nemzeti Bajnokság,Vasas FC,29,Bence Pethő,Centre-Forward,01/11/1998 (27),€200k,1998,200.0,53,43,46,56

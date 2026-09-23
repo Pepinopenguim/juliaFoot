@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,1,Cleiton,Goalkeeper,19/08/1997 (29),€5.00m,1997,5000.0,74,58,59,67
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,18,Tiago Volpi,Goalkeeper,19/12/1990 (35),€900k,1990,900.0,63,54,57,66
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,37,Fabrício,Goalkeeper,15/06/2000 (26),€100k,2000,100.0,48,38,37,44
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,56,Gustavo Reis,Goalkeeper,10/06/2005 (21),-,2005,73.0,45,25,37,41
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,16,Gustavo Marques,Centre-Back,09/10/2001 (24),€5.00m,2001,5000.0,73,58,61,81
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,2,Guzmán Rodríguez,Centre-Back,08/02/2000 (26),€3.50m,2000,3500.0,71,55,55,70
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,4,Alix,Centre-Back,06/11/1999 (26),€3.00m,1999,3000.0,70,57,55,71
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,3,Eduardo,Centre-Back,28/11/1997 (28),€750k,1997,750.0,61,45,46,64
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,29,Juninho Capixaba,Left-Back,06/07/1997 (29),€8.00m,1997,8000.0,77,82,76,59
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,12,Vanderlan,Left-Back,07/09/2002 (24),€3.00m,2002,3000.0,70,74,66,41
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,51,Cauê Nascimento,Left-Back,13/12/2006 (19),€500k,2006,500.0,57,58,53,50
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,23,Agustín Sant'Anna,Right-Back,27/09/1997 (28),€3.50m,1997,3500.0,71,68,63,65
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,34,José Andrés Hurtado,Right-Back,23/12/2001 (24),€3.00m,2001,3000.0,70,62,63,64
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,52,Ryan Augusto,Right-Back,04/09/2007 (19),€1.00m,2007,1000.0,61,52,48,52
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,5,Fabinho,Defensive Midfield,09/04/2002 (24),€5.00m,2002,5000.0,73,62,72,76
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,-,Patrick,Defensive Midfield,19/03/2004 (22),€1.50m,2004,1500.0,65,53,73,63
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,35,Matheus Fernandes,Defensive Midfield,30/06/1998 (28),€1.00m,1998,1000.0,63,45,61,63
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,6,Gabriel,Defensive Midfield,10/07/1992 (34),€900k,1992,900.0,63,49,44,59
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,15,Ignacio Sosa,Central Midfield,31/08/2003 (23),€5.00m,2003,5000.0,73,56,76,54
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,7,Eric Ramires,Central Midfield,10/08/2000 (26),€3.50m,2000,3500.0,71,58,82,65
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,22,Gustavo Neves,Central Midfield,23/04/2004 (22),€3.50m,2004,3500.0,70,65,62,58
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,25,Praxedes,Central Midfield,08/02/2002 (24),€1.20m,2002,1200.0,64,48,58,61
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,20,Rodriguinho,Attacking Midfield,16/03/2004 (22),€6.00m,2004,6000.0,74,66,73,58
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,19,Bruninho,Attacking Midfield,14/03/2003 (23),€1.00m,2003,1000.0,62,43,61,53
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,57,Marcelinho Braz,Attacking Midfield,16/08/2004 (22),€400k,2004,400.0,56,54,63,53
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,17,Vinicinho,Left Winger,20/02/2004 (22),€3.50m,2004,3500.0,70,67,64,63
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,30,Henry Mosquera,Left Winger,15/11/2001 (24),€3.50m,2001,3500.0,71,65,64,51
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,27,Davi Gomes,Left Winger,06/06/2005 (21),€400k,2005,400.0,56,58,63,51
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,21,Lucas Barbosa,Right Winger,22/02/2001 (25),€6.00m,2001,6000.0,75,81,59,65
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,32,José Herrera,Right Winger,16/04/2003 (23),€2.50m,2003,2500.0,68,68,74,60
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,-,Kawê,Right Winger,22/06/2002 (24),€300k,2002,300.0,55,55,45,41
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,9,Isidro Pitta,Centre-Forward,14/08/1999 (27),€7.50m,1999,7500.0,76,58,73,74
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,47,Wallace Yan,Centre-Forward,08/02/2005 (21),€5.00m,2005,5000.0,72,60,68,76
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,11,Fernando,Centre-Forward,01/03/1999 (27),€1.50m,1999,1500.0,66,59,60,71
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,8,Eduardo Sasha,Centre-Forward,24/02/1992 (34),€800k,1992,800.0,62,41,59,72
+Brazil,Campeonato Brasileiro Série A,Red Bull Bragantino,-,Gabriel Novaes,Centre-Forward,05/04/1999 (27),€600k,1999,600.0,59,42,58,62

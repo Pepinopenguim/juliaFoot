@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,Liga 2,FC Metaloglobus Bucharest,1,George Gavrilaș,Goalkeeper,15/12/1990 (35),€50k,1990,50.0,45,34,38,50
+Romania,Liga 2,FC Metaloglobus Bucharest,33,Alexandru Soare,Goalkeeper,13/05/2005 (21),€10k,2005,10.0,34,16,26,33
+Romania,Liga 2,FC Metaloglobus Bucharest,34,Ionuț Ailenei,Goalkeeper,30/01/2001 (25),€10k,2001,10.0,35,32,32,36
+Romania,Liga 2,FC Metaloglobus Bucharest,-,Tudor Nicolae,Goalkeeper,10/05/2006 (20),-,2006,82.0,45,29,30,42
+Romania,Liga 2,FC Metaloglobus Bucharest,4,George Caramalău,Centre-Back,23/06/1995 (31),€125k,1995,125.0,50,27,36,56
+Romania,Liga 2,FC Metaloglobus Bucharest,2,Dinis Ieseanu,Centre-Back,18/02/2000 (26),€75k,2000,75.0,46,27,27,40
+Romania,Liga 2,FC Metaloglobus Bucharest,5,Tudor Pojar,Centre-Back,02/05/2006 (20),€25k,2006,25.0,39,32,37,42
+Romania,Liga 2,FC Metaloglobus Bucharest,30,Matko Zirdum,Centre-Back,21/07/1998 (28),€10k,1998,10.0,35,30,26,30
+Romania,Liga 2,FC Metaloglobus Bucharest,75,Erico,Centre-Back,20/07/1989 (37),€10k,1989,10.0,36,24,34,38
+Romania,Liga 2,FC Metaloglobus Bucharest,13,Andrei Sava,Left-Back,07/05/1991 (35),€50k,1991,50.0,45,49,51,30
+Romania,Liga 2,FC Metaloglobus Bucharest,12,Júnior Morais,Left-Back,22/07/1986 (40),€25k,1986,25.0,41,39,44,28
+Romania,Liga 2,FC Metaloglobus Bucharest,21,Marius Martac,Right-Back,05/07/1991 (35),€100k,1991,100.0,49,52,44,46
+Romania,Liga 2,FC Metaloglobus Bucharest,20,Laurențiu Corbu,Right-Back,10/05/1994 (32),€25k,1994,25.0,40,50,32,33
+Romania,Liga 2,FC Metaloglobus Bucharest,-,Luca Banu,Defensive Midfield,31/01/2005 (21),€150k,2005,150.0,49,40,43,63
+Romania,Liga 2,FC Metaloglobus Bucharest,18,Luca Stoica,Defensive Midfield,29/05/2008 (18),€75k,2008,75.0,44,24,43,41
+Romania,Liga 2,FC Metaloglobus Bucharest,11,Alexandru Irimia,Central Midfield,12/05/2006 (20),€175k,2006,175.0,50,39,46,38
+Romania,Liga 2,FC Metaloglobus Bucharest,8,Andrei Pandele,Central Midfield,09/07/2003 (23),€75k,2003,75.0,46,43,48,36
+Romania,Liga 2,FC Metaloglobus Bucharest,-,Jonathan Rodríguez,Central Midfield,07/06/1990 (36),€10k,1990,10.0,36,38,26,31
+Romania,Liga 2,FC Metaloglobus Bucharest,-,Andrei Oancea,Central Midfield,31/10/2008 (17),€10k,2008,10.0,33,25,24,26
+Romania,Liga 2,FC Metaloglobus Bucharest,8,Costin Leonte,Central Midfield,20/06/2006 (20),€10k,2006,10.0,34,26,53,38
+Romania,Liga 2,FC Metaloglobus Bucharest,60,Liviu Pancișin,Central Midfield,02/06/2003 (23),-,2003,90.0,47,37,39,39
+Romania,Liga 2,FC Metaloglobus Bucharest,22,Robert Neacșu,Left Midfield,30/01/2000 (26),€125k,2000,125.0,49,43,44,33
+Romania,Liga 2,FC Metaloglobus Bucharest,8,Florin Purece,Attacking Midfield,06/11/1991 (34),€150k,1991,150.0,51,45,51,40
+Romania,Liga 2,FC Metaloglobus Bucharest,16,Andrei Dumitru,Attacking Midfield,28/10/2006 (19),€100k,2006,100.0,47,42,40,45
+Romania,Liga 2,FC Metaloglobus Bucharest,78,Vlad Stancovici,Attacking Midfield,21/02/2007 (19),€50k,2007,50.0,42,35,33,31
+Romania,Liga 2,FC Metaloglobus Bucharest,17,Ime Ndon,Left Winger,07/06/2003 (23),€200k,2003,200.0,52,44,60,31
+Romania,Liga 2,FC Metaloglobus Bucharest,7,Jordan Gutiérrez,Right Winger,08/07/1998 (28),€100k,1998,100.0,48,50,51,45
+Romania,Liga 2,FC Metaloglobus Bucharest,9,Nicolas Constantinescu,Centre-Forward,01/09/2006 (20),€100k,2006,100.0,47,34,43,54
+Romania,Liga 2,FC Metaloglobus Bucharest,77,Vlăduț Tiță,Centre-Forward,22/02/2009 (17),€50k,2009,50.0,42,38,39,46
+Romania,Liga 2,FC Metaloglobus Bucharest,19,Ștefan Todoran,Centre-Forward,03/12/2008 (17),€10k,2008,10.0,33,29,32,41

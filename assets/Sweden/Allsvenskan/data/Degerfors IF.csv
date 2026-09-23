@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,Degerfors IF,38,Matvei Igonen,Goalkeeper,02/10/1996 (29),€400k,1996,400.0,57,38,44,54
+Sweden,Allsvenskan,Degerfors IF,1,Wille Jakobsson,Goalkeeper,07/01/2002 (24),€200k,2002,200.0,52,36,38,44
+Sweden,Allsvenskan,Degerfors IF,5,Juhani Pikkarainen,Centre-Back,30/07/1998 (28),€550k,1998,550.0,59,56,48,62
+Sweden,Allsvenskan,Degerfors IF,3,Nikolai Skuseth,Centre-Back,18/05/2004 (22),€300k,2004,300.0,54,34,49,65
+Sweden,Allsvenskan,Degerfors IF,2,Ahmad Faqa,Centre-Back,10/01/2003 (23),€275k,2003,275.0,54,51,44,53
+Sweden,Allsvenskan,Degerfors IF,15,Nasiru Moro,Centre-Back,24/09/1996 (29),€150k,1996,150.0,51,54,35,53
+Sweden,Allsvenskan,Degerfors IF,7,Sebastian Ohlsson,Centre-Back,31/12/1992 (33),€125k,1992,125.0,50,35,44,53
+Sweden,Allsvenskan,Degerfors IF,28,Jesús Hernández,Centre-Back,29/12/2003 (22),€75k,2003,75.0,46,31,46,46
+Sweden,Allsvenskan,Degerfors IF,18,Samba Diatara,Left-Back,17/01/2004 (22),€200k,2004,200.0,52,59,44,31
+Sweden,Allsvenskan,Degerfors IF,6,Daniel Sundgren,Right-Back,22/11/1990 (35),€125k,1990,125.0,50,45,41,49
+Sweden,Allsvenskan,Degerfors IF,14,Ludvig Fritzson,Defensive Midfield,25/08/1995 (31),€150k,1995,150.0,51,35,49,42
+Sweden,Allsvenskan,Degerfors IF,4,Kazper Karlsson,Central Midfield,21/03/2005 (21),€600k,2005,600.0,58,43,63,52
+Sweden,Allsvenskan,Degerfors IF,22,Nahom Girmai Netabay,Central Midfield,28/08/1994 (32),€450k,1994,450.0,58,62,66,55
+Sweden,Allsvenskan,Degerfors IF,23,Robin Dzabic,Central Midfield,03/04/2001 (25),€325k,2001,325.0,55,43,54,50
+Sweden,Allsvenskan,Degerfors IF,8,Bilal Hussein,Central Midfield,22/04/2000 (26),€275k,2000,275.0,54,35,57,51
+Sweden,Allsvenskan,Degerfors IF,16,Sebastian Ohlsson,Right Midfield,26/05/1993 (33),€275k,1993,275.0,55,44,51,52
+Sweden,Allsvenskan,Degerfors IF,20,Elias Barsoum,Left Midfield,19/07/2002 (24),€400k,2002,400.0,57,59,53,43
+Sweden,Allsvenskan,Degerfors IF,13,Gideon Yiriyon,Attacking Midfield,07/06/2007 (19),€250k,2007,250.0,52,44,56,50
+Sweden,Allsvenskan,Degerfors IF,10,Noel Milleskog,Right Winger,08/05/2002 (24),€700k,2002,700.0,60,67,61,50
+Sweden,Allsvenskan,Degerfors IF,17,Arman Taranis,Centre-Forward,30/07/2001 (25),€350k,2001,350.0,56,50,52,58
+Sweden,Allsvenskan,Degerfors IF,11,Dijan Vukojevic,Centre-Forward,12/09/1995 (31),€250k,1995,250.0,54,35,49,53
+Sweden,Allsvenskan,Degerfors IF,9,Karim Boutera,Centre-Forward,04/08/2005 (21),€50k,2005,50.0,43,41,32,53

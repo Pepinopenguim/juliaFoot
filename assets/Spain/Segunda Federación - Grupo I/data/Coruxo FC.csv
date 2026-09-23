@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Segunda Federación - Grupo I,Coruxo FC,1,Pablo Cacharrón,Goalkeeper,12/06/1997 (29),€100k,1997,100.0,48,36,37,51
+Spain,Segunda Federación - Grupo I,Coruxo FC,13,Asier Troncoso,Goalkeeper,01/01/2006 (20),-,2006,118.0,48,25,46,46
+Spain,Segunda Federación - Grupo I,Coruxo FC,16,David Fernández,Centre-Back,28/03/2001 (25),€150k,2001,150.0,50,33,33,49
+Spain,Segunda Federación - Grupo I,Coruxo FC,15,Juan Rodríguez,Centre-Back,01/03/2002 (24),€100k,2002,100.0,48,36,42,55
+Spain,Segunda Federación - Grupo I,Coruxo FC,17,Adrián Gómez,Centre-Back,02/08/2002 (24),€50k,2002,50.0,44,33,42,44
+Spain,Segunda Federación - Grupo I,Coruxo FC,6,Miguel Raimúndez,Centre-Back,20/11/2004 (21),€25k,2004,25.0,39,33,29,38
+Spain,Segunda Federación - Grupo I,Coruxo FC,18,Álvaro Naveira,Left-Back,05/05/1997 (29),€150k,1997,150.0,51,54,41,43
+Spain,Segunda Federación - Grupo I,Coruxo FC,3,Xavier Cidre,Left-Back,15/09/2006 (20),€100k,2006,100.0,47,47,43,45
+Spain,Segunda Federación - Grupo I,Coruxo FC,2,Figueiredo,Right-Back,05/05/2005 (21),-,2005,126.0,48,41,37,50
+Spain,Segunda Federación - Grupo I,Coruxo FC,4,Guido Fernández,Central Midfield,20/11/2003 (22),€150k,2003,150.0,50,43,47,35
+Spain,Segunda Federación - Grupo I,Coruxo FC,8,Guille Pinín,Central Midfield,08/03/1998 (28),€100k,1998,100.0,48,42,58,44
+Spain,Segunda Federación - Grupo I,Coruxo FC,14,Nacho Fariña,Central Midfield,07/11/1998 (27),€100k,1998,100.0,48,31,53,37
+Spain,Segunda Federación - Grupo I,Coruxo FC,5,Álex Barba,Central Midfield,11/08/2001 (25),€50k,2001,50.0,44,40,49,33
+Spain,Segunda Federación - Grupo I,Coruxo FC,21,Rareș Mezdrea,Central Midfield,09/02/2002 (24),€25k,2002,25.0,40,46,44,22
+Spain,Segunda Federación - Grupo I,Coruxo FC,7,Guram Khvedelidze,Central Midfield,20/01/2002 (24),-,2002,66.0,45,31,46,55
+Spain,Segunda Federación - Grupo I,Coruxo FC,22,Iker Rodríguez,Attacking Midfield,11/07/2006 (20),-,2006,91.0,46,39,53,35
+Spain,Segunda Federación - Grupo I,Coruxo FC,23,Izan González,Left Winger,03/11/1997 (28),€50k,1997,50.0,44,54,43,37
+Spain,Segunda Federación - Grupo I,Coruxo FC,10,David Añón,Right Winger,03/04/1989 (37),€25k,1989,25.0,41,34,44,31
+Spain,Segunda Federación - Grupo I,Coruxo FC,26,Gael Martínez,Right Winger,09/10/2008 (17),-,2008,46.0,41,47,43,30
+Spain,Segunda Federación - Grupo I,Coruxo FC,11,Ivan Breñé,Centre-Forward,13/01/2001 (25),€100k,2001,100.0,48,32,48,47
+Spain,Segunda Federación - Grupo I,Coruxo FC,24,Hugo Matos,Centre-Forward,07/02/2004 (22),€100k,2004,100.0,47,36,36,49
+Spain,Segunda Federación - Grupo I,Coruxo FC,20,Jon Arruabarrena,Centre-Forward,29/05/2001 (25),€50k,2001,50.0,44,36,39,50
+Spain,Segunda Federación - Grupo I,Coruxo FC,9,Dani Rosas,Centre-Forward,10/01/2005 (21),€25k,2005,25.0,39,25,30,42
+Spain,Segunda Federación - Grupo I,Coruxo FC,19,Santos Fonterigo,Striker,06/12/2003 (22),€25k,2003,25.0,40,33,29,33

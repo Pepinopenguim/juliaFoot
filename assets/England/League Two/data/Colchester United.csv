@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,Colchester United,22,Thimothée Lo-Tutala,Goalkeeper,13/02/2003 (23),€400k,2003,400.0,56,23,47,42
+England,League Two,Colchester United,1,Tom Smith,Goalkeeper,30/01/2002 (24),€75k,2002,75.0,46,28,43,45
+England,League Two,Colchester United,5,Jack Tucker,Centre-Back,12/11/1999 (26),€350k,1999,350.0,56,44,51,53
+England,League Two,Colchester United,20,Sean Raggett,Centre-Back,25/01/1994 (32),€150k,1994,150.0,51,45,40,48
+England,League Two,Colchester United,24,Frankie Terry,Centre-Back,30/01/2004 (22),€100k,2004,100.0,47,32,32,45
+England,League Two,Colchester United,44,Samuel Kuffour Jr.,Centre-Back,25/10/2003 (22),€50k,2003,50.0,44,36,37,39
+England,League Two,Colchester United,3,Ellis Iandolo,Left-Back,22/08/1997 (29),€200k,1997,200.0,53,49,46,47
+England,League Two,Colchester United,21,Jake Leake,Left-Back,20/02/2003 (23),€75k,2003,75.0,46,39,42,36
+England,League Two,Colchester United,2,Rob Hunt,Right-Back,07/07/1995 (31),€150k,1995,150.0,51,52,34,44
+England,League Two,Colchester United,30,Kane Vincent-Young,Right-Back,15/03/1996 (30),€125k,1996,125.0,50,44,36,45
+England,League Two,Colchester United,26,Jay Williams,Defensive Midfield,04/10/2000 (25),€200k,2000,200.0,52,43,39,54
+England,League Two,Colchester United,6,Paul Digby,Defensive Midfield,02/02/1995 (31),€100k,1995,100.0,49,35,47,51
+England,League Two,Colchester United,12,Moses Sesay,Defensive Midfield,05/01/2007 (19),-,2007,91.0,46,36,52,49
+England,League Two,Colchester United,8,Teddy Bishop,Central Midfield,15/07/1996 (30),€200k,1996,200.0,53,46,65,51
+England,League Two,Colchester United,4,Ben Perry,Central Midfield,01/12/2004 (21),€100k,2004,100.0,47,43,49,37
+England,League Two,Colchester United,10,Jack Payne,Attacking Midfield,25/10/1994 (31),€275k,1994,275.0,55,46,49,28
+England,League Two,Colchester United,7,Harry Anderson,Right Winger,09/01/1997 (29),€275k,1997,275.0,55,53,64,38
+England,League Two,Colchester United,27,Oscar Thorn,Right Winger,22/03/2004 (22),€125k,2004,125.0,49,48,48,40
+England,League Two,Colchester United,23,Adrian Akande,Right Winger,22/10/2003 (22),€75k,2003,75.0,46,45,47,32
+England,League Two,Colchester United,11,Leon Chiwome,Centre-Forward,10/01/2006 (20),€500k,2006,500.0,57,47,52,64
+England,League Two,Colchester United,14,Kylian Kouassi,Centre-Forward,18/06/2003 (23),€250k,2003,250.0,53,47,39,51
+England,League Two,Colchester United,17,Jaden Williams,Centre-Forward,06/09/2004 (22),€125k,2004,125.0,49,43,49,57
+England,League Two,Colchester United,9,Bradley Ihionvien,Centre-Forward,23/12/2003 (22),€75k,2003,75.0,46,38,39,39

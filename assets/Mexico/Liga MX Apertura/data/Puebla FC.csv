@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Apertura,Puebla FC,28,Daniel Gutiérrez,Goalkeeper,17/06/1997 (29),€1.00m,1997,1000.0,63,36,49,65
+Mexico,Liga MX Apertura,Puebla FC,33,Jesús Rodríguez,Goalkeeper,21/05/1993 (33),€350k,1993,350.0,57,36,58,61
+Mexico,Liga MX Apertura,Puebla FC,5,Facundo Almada,Centre-Back,10/07/1998 (28),€1.80m,1998,1800.0,67,56,51,76
+Mexico,Liga MX Apertura,Puebla FC,13,Eduardo Navarro,Centre-Back,12/07/2004 (22),€1.50m,2004,1500.0,65,53,55,66
+Mexico,Liga MX Apertura,Puebla FC,20,José Pachuca,Centre-Back,24/07/2005 (21),€1.00m,2005,1000.0,62,57,55,66
+Mexico,Liga MX Apertura,Puebla FC,4,Juan Pablo Vargas,Centre-Back,06/06/1995 (31),€800k,1995,800.0,62,45,48,71
+Mexico,Liga MX Apertura,Puebla FC,2,Ángel Leyva,Centre-Back,13/10/2006 (19),€100k,2006,100.0,47,38,47,44
+Mexico,Liga MX Apertura,Puebla FC,7,Fernando Monárrez,Left-Back,22/07/1999 (27),€1.00m,1999,1000.0,63,73,48,46
+Mexico,Liga MX Apertura,Puebla FC,6,Jair Díaz,Left-Back,21/08/1998 (28),€900k,1998,900.0,62,61,57,51
+Mexico,Liga MX Apertura,Puebla FC,15,Óscar Villa,Left-Back,24/02/2001 (25),€250k,2001,250.0,54,55,52,49
+Mexico,Liga MX Apertura,Puebla FC,12,Íker Moreno,Right-Back,14/09/2003 (23),€1.00m,2003,1000.0,62,58,61,41
+Mexico,Liga MX Apertura,Puebla FC,3,Alberto Herrera,Defensive Midfield,23/02/2001 (25),€650k,2001,650.0,60,46,58,65
+Mexico,Liga MX Apertura,Puebla FC,16,Alonso Ramírez,Defensive Midfield,20/08/2001 (25),€300k,2001,300.0,55,48,52,58
+Mexico,Liga MX Apertura,Puebla FC,34,Lucas Camilo,Defensive Midfield,25/05/2006 (20),-,2006,124.0,48,39,47,44
+Mexico,Liga MX Apertura,Puebla FC,14,Eduardo Armenta,Central Midfield,16/12/2001 (24),€600k,2001,600.0,59,55,65,46
+Mexico,Liga MX Apertura,Puebla FC,21,Sergio Sanabria,Central Midfield,16/05/1999 (27),€250k,1999,250.0,54,47,42,47
+Mexico,Liga MX Apertura,Puebla FC,10,Mathías Tomás,Attacking Midfield,30/01/2001 (25),€1.30m,2001,1300.0,64,58,68,46
+Mexico,Liga MX Apertura,Puebla FC,8,Omar Moreno,Attacking Midfield,30/01/2005 (21),€1.00m,2005,1000.0,62,53,55,50
+Mexico,Liga MX Apertura,Puebla FC,22,Carlos Baltazar,Attacking Midfield,24/02/1997 (29),€1.00m,1997,1000.0,63,50,65,52
+Mexico,Liga MX Apertura,Puebla FC,24,Alejandro Organista,Attacking Midfield,02/06/2000 (26),€1.00m,2000,1000.0,63,44,47,38
+Mexico,Liga MX Apertura,Puebla FC,17,Raúl Castillo,Attacking Midfield,30/05/2001 (25),€800k,2001,800.0,61,47,65,58
+Mexico,Liga MX Apertura,Puebla FC,-,Heriberto Jurado,Left Winger,03/01/2005 (21),€700k,2005,700.0,59,68,56,52
+Mexico,Liga MX Apertura,Puebla FC,26,Kevin Velasco,Right Winger,30/04/1997 (29),€1.00m,1997,1000.0,63,66,66,42
+Mexico,Liga MX Apertura,Puebla FC,27,Brayan Garnica,Right Winger,27/05/1996 (30),€1.00m,1996,1000.0,63,76,60,53
+Mexico,Liga MX Apertura,Puebla FC,19,Ignacio Maestro Puch,Centre-Forward,13/08/2003 (23),€600k,2003,600.0,59,60,60,50
+Mexico,Liga MX Apertura,Puebla FC,9,Luifer Hernández,Centre-Forward,28/04/2001 (25),€550k,2001,550.0,59,60,57,66
+Mexico,Liga MX Apertura,Puebla FC,29,Eduardo Mustre,Centre-Forward,21/01/2003 (23),€25k,2003,25.0,40,31,41,49

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,Bundesliga,LASK,1,Lukas Jungwirth,Goalkeeper,30/04/2004 (22),€3.00m,2004,3000.0,69,41,59,59
+Austria,Bundesliga,LASK,33,Tobias Schützenauer,Goalkeeper,19/05/1997 (29),€250k,1997,250.0,54,45,40,50
+Austria,Bundesliga,LASK,50,Fabian Schillinger,Goalkeeper,24/05/2007 (19),-,2007,116.0,47,39,36,46
+Austria,Bundesliga,LASK,23,Daniel Elfadli,Centre-Back,06/04/1997 (29),€3.00m,1997,3000.0,70,72,50,69
+Austria,Bundesliga,LASK,16,Andrés Andrade,Centre-Back,16/10/1998 (27),€2.50m,1998,2500.0,69,54,54,71
+Austria,Bundesliga,LASK,43,João Tornich,Centre-Back,06/11/2002 (23),€2.50m,2002,2500.0,69,60,51,66
+Austria,Bundesliga,LASK,4,Xavier Mbuyamba,Centre-Back,31/12/2001 (24),€1.50m,2001,1500.0,65,41,62,69
+Austria,Bundesliga,LASK,21,Manoël Verhaeghe,Centre-Back,25/03/2008 (18),€1.20m,2008,1200.0,61,60,47,49
+Austria,Bundesliga,LASK,52,Cheikne Kébé,Centre-Back,26/11/2005 (20),€250k,2005,250.0,53,43,39,56
+Austria,Bundesliga,LASK,3,Miguel Freckleton,Centre-Back,06/08/2003 (23),€200k,2003,200.0,52,42,43,56
+Austria,Bundesliga,LASK,2,George Bello,Left-Back,22/01/2002 (24),€3.00m,2002,3000.0,70,63,52,65
+Austria,Bundesliga,LASK,25,Yvan Dibango,Left-Back,10/03/2002 (24),€1.30m,2002,1300.0,64,52,58,61
+Austria,Bundesliga,LASK,20,Kasper Jørgensen,Right-Back,07/11/1999 (26),€4.00m,1999,4000.0,72,69,60,66
+Austria,Bundesliga,LASK,6,Melayro Bogarde,Defensive Midfield,28/05/2002 (24),€4.00m,2002,4000.0,72,51,64,73
+Austria,Bundesliga,LASK,5,Art Smakaj,Defensive Midfield,04/02/2003 (23),€600k,2003,600.0,59,48,50,64
+Austria,Bundesliga,LASK,10,Robert Ljubicic,Central Midfield,14/07/1999 (27),€3.00m,1999,3000.0,70,59,74,52
+Austria,Bundesliga,LASK,30,Sascha Horvath,Central Midfield,22/08/1996 (30),€2.00m,1996,2000.0,68,55,73,64
+Austria,Bundesliga,LASK,18,Alessandro Schöpf,Central Midfield,07/02/1994 (32),€800k,1994,800.0,62,50,63,61
+Austria,Bundesliga,LASK,29,Florian Flecker,Right Midfield,29/10/1995 (30),€500k,1995,500.0,59,50,55,46
+Austria,Bundesliga,LASK,9,Krystof Danek,Attacking Midfield,05/01/2003 (23),€2.00m,2003,2000.0,67,56,72,49
+Austria,Bundesliga,LASK,45,Nael Kane,Right Winger,12/04/2006 (20),€150k,2006,150.0,49,53,47,38
+Austria,Bundesliga,LASK,8,Moses Usor,Centre-Forward,05/02/2002 (24),€6.00m,2002,6000.0,75,57,55,76
+Austria,Bundesliga,LASK,11,Sasa Kalajdzic,Centre-Forward,07/07/1997 (29),€4.00m,1997,4000.0,72,48,65,68
+Austria,Bundesliga,LASK,7,Samuel Adeniran,Centre-Forward,30/09/1998 (27),€3.00m,1998,3000.0,70,67,69,73
+Austria,Bundesliga,LASK,22,Ramiz Harakaté,Centre-Forward,13/07/2002 (24),€1.50m,2002,1500.0,65,55,56,62
+Austria,Bundesliga,LASK,27,Christoph Lang,Centre-Forward,07/01/2002 (24),€800k,2002,800.0,61,46,55,58

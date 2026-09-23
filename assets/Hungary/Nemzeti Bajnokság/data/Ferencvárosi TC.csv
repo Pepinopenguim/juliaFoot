@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,90,Dénes Dibusz,Goalkeeper,16/11/1990 (35),€1.00m,1990,1000.0,64,47,58,68
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,1,Ádám Varga,Goalkeeper,12/02/1999 (27),€450k,1999,450.0,58,48,41,54
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,63,Dániel Radnóti,Goalkeeper,01/10/2006 (19),€100k,2006,100.0,47,34,40,48
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,29,Gergő Szécsi,Goalkeeper,07/02/1989 (37),€50k,1989,50.0,45,32,47,36
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,33,Levente Őri,Goalkeeper,29/04/2003 (23),€50k,2003,50.0,44,35,33,42
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,28,Toon Raemaekers,Centre-Back,09/09/2000 (26),€3.00m,2000,3000.0,70,56,54,77
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,4,Mariano Gómez,Centre-Back,05/02/1999 (27),€2.50m,1999,2500.0,69,63,47,72
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,5,Nathan Zohoré,Centre-Back,17/11/2000 (25),€800k,2000,800.0,61,37,50,56
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,71,Csongor Lakatos,Centre-Back,29/03/2006 (20),€150k,2006,150.0,49,40,43,51
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,20,Cadu,Left-Back,08/08/1997 (29),€1.50m,1997,1500.0,66,59,63,59
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,77,Barnabás Nagy,Left-Back,05/09/2000 (26),€400k,2000,400.0,57,55,53,48
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,14,Attila Osváth,Right-Back,10/12/1995 (30),€700k,1995,700.0,61,62,45,56
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,21,Endre Botka,Right-Back,25/08/1994 (32),€300k,1994,300.0,56,50,51,46
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,54,Olivér Nagy,Right-Back,12/03/2003 (23),€200k,2003,200.0,52,49,46,49
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,80,Habib Maïga,Defensive Midfield,01/01/1996 (30),€1.30m,1996,1300.0,65,47,66,66
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,23,Bence Ötvös,Defensive Midfield,13/03/1998 (28),€900k,1998,900.0,62,48,50,63
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,6,Ádám Nagy,Defensive Midfield,17/06/1995 (31),€500k,1995,500.0,59,47,58,56
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,8,Naby Keïta,Central Midfield,10/02/1995 (31),€1.50m,1995,1500.0,66,53,66,64
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,22,Matus Bero,Central Midfield,06/09/1995 (31),€1.00m,1995,1000.0,63,54,66,55
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,88,Philippe Rommens,Central Midfield,20/08/1997 (29),€500k,1997,500.0,59,60,62,54
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,72,Ádám Madarász,Central Midfield,16/02/2007 (19),€300k,2007,300.0,53,35,52,39
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,-,Isaac Pappoe,Central Midfield,20/12/2003 (22),€200k,2003,200.0,52,42,50,36
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,47,Callum O'Dowda,Left Midfield,23/04/1995 (31),€900k,1995,900.0,63,63,58,41
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,17,Marius Corbu,Attacking Midfield,07/05/2002 (24),€1.70m,2002,1700.0,66,51,68,53
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,76,Krisztián Lisztes,Attacking Midfield,06/05/2005 (21),€1.50m,2005,1500.0,64,49,60,45
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,18,Ádám Bagi,Attacking Midfield,15/09/2006 (20),€200k,2006,200.0,51,44,62,45
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,7,Veljko Birmancevic,Left Winger,05/03/1998 (28),€3.50m,1998,3500.0,71,76,71,63
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,11,Bamidele Yusuf,Left Winger,22/02/2001 (25),€2.70m,2001,2700.0,69,63,71,52
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,16,Kristoffer Zachariassen,Right Winger,27/01/1994 (32),€2.50m,1994,2500.0,69,72,71,55
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,10,Jonathan Levi,Right Winger,23/01/1996 (30),€1.00m,1996,1000.0,63,63,53,63
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,15,Daniel Arzani,Right Winger,04/01/1999 (27),€500k,1999,500.0,58,47,66,40
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,74,Szilárd Szabó,Right Winger,01/10/2006 (19),€300k,2006,300.0,53,51,47,29
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,68,Zétény Varga,Right Winger,19/07/2006 (20),€150k,2006,150.0,49,59,32,43
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,75,Lenny Joseph,Centre-Forward,12/10/2000 (25),€4.00m,2000,4000.0,72,52,66,69
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,19,Franko Kovacevic,Centre-Forward,08/08/1999 (27),€1.80m,1999,1800.0,67,51,63,78
+Hungary,Nemzeti Bajnokság,Ferencvárosi TC,26,Benjámin Gólik,Centre-Forward,19/01/2008 (18),€100k,2008,100.0,46,39,36,39

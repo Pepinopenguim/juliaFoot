@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,SSC Napoli,32,Vanja Milinković-Savić,Goalkeeper,20/02/1997 (29),€15.00m,1997,15000.0,82,57,64,80
+Italy,Serie A,SSC Napoli,1,Alex Meret,Goalkeeper,22/03/1997 (29),€8.00m,1997,8000.0,77,54,67,75
+Italy,Serie A,SSC Napoli,14,Nikita Contini,Goalkeeper,21/05/1996 (30),€400k,1996,400.0,57,45,45,59
+Italy,Serie A,SSC Napoli,12,Claudio Pugliese,Goalkeeper,15/04/2008 (18),€100k,2008,100.0,46,28,36,39
+Italy,Serie A,SSC Napoli,4,Alessandro Buongiorno,Centre-Back,06/06/1999 (27),€25.00m,1999,25000.0,85,62,72,88
+Italy,Serie A,SSC Napoli,31,Sam Beukema,Centre-Back,17/11/1998 (27),€18.00m,1998,18000.0,83,76,69,87
+Italy,Serie A,SSC Napoli,16,Rafa Marín,Centre-Back,19/05/2002 (24),€16.00m,2002,16000.0,81,60,61,77
+Italy,Serie A,SSC Napoli,5,Benoît Badiashile,Centre-Back,26/03/2001 (25),€15.00m,2001,15000.0,81,59,59,81
+Italy,Serie A,SSC Napoli,13,Amir Rrahmani,Centre-Back,24/02/1994 (32),€10.00m,1994,10000.0,79,58,54,78
+Italy,Serie A,SSC Napoli,35,Luca Marianucci,Centre-Back,23/07/2004 (22),€7.00m,2004,7000.0,75,54,60,84
+Italy,Serie A,SSC Napoli,17,Mathías Olivera,Left-Back,31/10/1997 (28),€15.00m,1997,15000.0,82,76,78,72
+Italy,Serie A,SSC Napoli,37,Leonardo Spinazzola,Left-Back,25/03/1993 (33),€3.50m,1993,3500.0,72,85,66,55
+Italy,Serie A,SSC Napoli,2,Costantino Favasuli,Right-Back,26/04/2004 (22),€8.00m,2004,8000.0,76,72,70,72
+Italy,Serie A,SSC Napoli,22,Giovanni Di Lorenzo,Right-Back,04/08/1993 (33),€7.50m,1993,7500.0,77,80,68,64
+Italy,Serie A,SSC Napoli,6,Billy Gilmour,Defensive Midfield,11/06/2001 (25),€20.00m,2001,20000.0,83,67,75,68
+Italy,Serie A,SSC Napoli,68,Stanislav Lobotka,Defensive Midfield,25/11/1994 (31),€10.00m,1994,10000.0,79,61,71,87
+Italy,Serie A,SSC Napoli,8,Scott McTominay,Central Midfield,08/12/1996 (29),€40.00m,1996,40000.0,89,76,88,65
+Italy,Serie A,SSC Napoli,99,Frank Anguissa,Central Midfield,16/11/1995 (30),€15.00m,1995,15000.0,82,61,77,67
+Italy,Serie A,SSC Napoli,26,Antonio Vergara,Attacking Midfield,16/01/2003 (23),€20.00m,2003,20000.0,83,77,91,61
+Italy,Serie A,SSC Napoli,11,Kevin De Bruyne,Attacking Midfield,28/06/1991 (35),€8.00m,1991,8000.0,78,64,86,68
+Italy,Serie A,SSC Napoli,27,Alisson Santos,Left Winger,27/09/2002 (23),€28.00m,2002,28000.0,85,91,78,66
+Italy,Serie A,SSC Napoli,70,Noa Lang,Left Winger,17/06/1999 (27),€20.00m,1999,20000.0,83,75,78,61
+Italy,Serie A,SSC Napoli,7,David Neres,Right Winger,03/03/1997 (29),€18.00m,1997,18000.0,83,86,78,58
+Italy,Serie A,SSC Napoli,21,Matteo Politano,Right Winger,03/08/1993 (33),€5.00m,1993,5000.0,74,76,63,53
+Italy,Serie A,SSC Napoli,19,Rasmus Højlund,Centre-Forward,04/02/2003 (23),€60.00m,2003,60000.0,91,77,80,86
+Italy,Serie A,SSC Napoli,20,Lorenzo Lucca,Centre-Forward,10/09/2000 (26),€20.00m,2000,20000.0,83,74,75,96
+Italy,Serie A,SSC Napoli,23,Giovane,Centre-Forward,24/11/2003 (22),€12.00m,2003,12000.0,79,64,79,69

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Montenegro,2. CFL,Kom Podgorica,1,Ognjen Milovic,Goalkeeper,14/03/2006 (20),€10k,2006,10.0,34,32,31,22
+Montenegro,2. CFL,Kom Podgorica,12,Mario Camaj,Goalkeeper,08/11/2006 (19),-,2006,106.0,47,32,39,45
+Montenegro,2. CFL,Kom Podgorica,4,Risto Vujovic,Centre-Back,02/12/2003 (22),-,2003,108.0,48,22,32,58
+Montenegro,2. CFL,Kom Podgorica,16,Romario Camaj,Centre-Back,06/06/2005 (21),-,2005,74.0,45,39,35,49
+Montenegro,2. CFL,Kom Podgorica,23,Aleksandar Sofranac,Centre-Back,21/10/1990 (35),-,1990,97.0,49,42,35,39
+Montenegro,2. CFL,Kom Podgorica,33,Ermin Alic,Centre-Back,23/02/1992 (34),-,1992,58.0,46,34,35,46
+Montenegro,2. CFL,Kom Podgorica,-,Jovan Kecojević,Centre-Back,18/01/2005 (21),-,2005,88.0,46,36,40,47
+Montenegro,2. CFL,Kom Podgorica,3,Danilo Bracanovic,Left-Back,09/04/2000 (26),-,2000,60.0,45,43,38,40
+Montenegro,2. CFL,Kom Podgorica,22,Vojin Jeknic,Right-Back,24/05/1994 (32),-,1994,109.0,49,50,35,49
+Montenegro,2. CFL,Kom Podgorica,77,Petar Prelevic,Right-Back,10/10/2001 (24),-,2001,112.0,49,58,57,45
+Montenegro,2. CFL,Kom Podgorica,6,Filip Mujovic,Defensive Midfield,04/10/2006 (19),-,2006,105.0,47,38,36,46
+Montenegro,2. CFL,Kom Podgorica,8,Bosko Ljumovic,Defensive Midfield,28/04/2003 (23),-,2003,55.0,44,27,36,50
+Montenegro,2. CFL,Kom Podgorica,11,Marko Pejovic,Midfielder,(-),-,False,45.0,45,40,40,37
+Montenegro,2. CFL,Kom Podgorica,-,Andrija Krivokapic,Central Midfield,23/06/2001 (25),-,2001,65.0,45,41,55,42
+Montenegro,2. CFL,Kom Podgorica,7,Djordje Stešević,Central Midfield,02/06/2002 (24),-,2002,53.0,44,36,52,43
+Montenegro,2. CFL,Kom Podgorica,10,Marko Burzanovic,Central Midfield,13/01/1998 (28),-,1998,83.0,47,45,51,44
+Montenegro,2. CFL,Kom Podgorica,14,Andrej Bozovic,Central Midfield,25/11/2007 (18),-,2007,124.0,47,42,53,42
+Montenegro,2. CFL,Kom Podgorica,25,Milos Zecevic,Attacking Midfield,28/01/1999 (27),-,1999,118.0,49,37,53,35
+Montenegro,2. CFL,Kom Podgorica,19,Simon Offei,Left Winger,13/09/1999 (27),-,1999,73.0,46,44,36,28
+Montenegro,2. CFL,Kom Podgorica,88,Sava Milic,Left Winger,23/01/2003 (23),-,2003,64.0,45,35,58,35
+Montenegro,2. CFL,Kom Podgorica,17,Hinata Sakamaki,Left Winger,16/09/2001 (25),-,2001,56.0,45,47,53,23
+Montenegro,2. CFL,Kom Podgorica,9,Vukota Knezevic,Centre-Forward,24/07/2008 (18),-,2008,66.0,43,37,35,38
+Montenegro,2. CFL,Kom Podgorica,29,Jovan Mickovic,Striker,04/05/2006 (20),-,2006,75.0,45,36,43,41
+Montenegro,2. CFL,Kom Podgorica,99,Kiyotaka Hosono,Centre-Forward,16/11/2002 (23),-,2002,107.0,48,35,36,43

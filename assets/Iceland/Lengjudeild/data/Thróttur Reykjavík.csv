@@ -1,0 +1,21 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Iceland,Lengjudeild,Thróttur Reykjavík,12,Aron Dagur Birnuson,Goalkeeper,03/07/1999 (27),€50k,1999,50.0,44,36,35,48
+Iceland,Lengjudeild,Thróttur Reykjavík,1,Thórhallur Ísak Gudmundsson,Goalkeeper,12/11/1999 (26),€25k,1999,25.0,40,37,35,40
+Iceland,Lengjudeild,Thróttur Reykjavík,-,Hilmar Örn Pétursson,Goalkeeper,16/08/2005 (21),-,2005,72.0,45,36,37,51
+Iceland,Lengjudeild,Thróttur Reykjavík,25,Hlynur Thórhallsson,Centre-Back,18/04/2005 (21),€100k,2005,100.0,47,34,49,44
+Iceland,Lengjudeild,Thróttur Reykjavík,4,Njördur Thórhallsson,Centre-Back,25/08/1995 (31),€50k,1995,50.0,44,27,33,32
+Iceland,Lengjudeild,Thróttur Reykjavík,5,Kolbeinn Nói Gudbergsson,Centre-Back,14/11/2007 (18),€25k,2007,25.0,38,33,35,26
+Iceland,Lengjudeild,Thróttur Reykjavík,3,Stefán Thórdur Stefánsson,Left-Back,11/03/2002 (24),€10k,2002,10.0,35,39,44,33
+Iceland,Lengjudeild,Thróttur Reykjavík,2,Eiríkur Thorsteinsson Blöndal,Right-Back,11/09/2001 (25),€75k,2001,75.0,46,53,34,32
+Iceland,Lengjudeild,Thróttur Reykjavík,20,Viktor Steinarsson,Right-Back,29/12/2004 (21),€25k,2004,25.0,39,29,32,37
+Iceland,Lengjudeild,Thróttur Reykjavík,21,Brynjar Gautur Hardarson,Defensive Midfield,01/04/2004 (22),€100k,2004,100.0,47,38,45,46
+Iceland,Lengjudeild,Thróttur Reykjavík,27,Örn Bragi Hinriksson,Midfielder,11/08/2007 (19),€75k,2007,75.0,44,31,44,39
+Iceland,Lengjudeild,Thróttur Reykjavík,8,Baldur Hannes Stefánsson,Defensive Midfield,11/03/2002 (24),€50k,2002,50.0,44,40,32,40
+Iceland,Lengjudeild,Thróttur Reykjavík,33,Unnar Steinn Ingvarsson,Defensive Midfield,12/11/2000 (25),€50k,2000,50.0,44,29,35,39
+Iceland,Lengjudeild,Thróttur Reykjavík,-,Kári Kristjánsson,Central Midfield,24/07/2004 (22),€100k,2004,100.0,47,39,60,39
+Iceland,Lengjudeild,Thróttur Reykjavík,7,Tryggvi Snær Geirsson,Central Midfield,11/06/2000 (26),€10k,2000,10.0,35,32,39,34
+Iceland,Lengjudeild,Thróttur Reykjavík,45,Vilhjálmur Kaldal Sigurdsson,Attacking Midfield,28/10/1998 (27),€100k,1998,100.0,48,38,51,29
+Iceland,Lengjudeild,Thróttur Reykjavík,-,Magnús Thórdarson,Attacking Midfield,22/11/1999 (26),€75k,1999,75.0,46,32,49,41
+Iceland,Lengjudeild,Thróttur Reykjavík,10,Sigurður Egill Lárusson,Left Winger,22/01/1992 (34),€75k,1992,75.0,47,57,46,41
+Iceland,Lengjudeild,Thróttur Reykjavík,32,Aron Snaer Ingason,Right Winger,26/10/2001 (24),€75k,2001,75.0,46,45,43,34
+Iceland,Lengjudeild,Thróttur Reykjavík,-,Adam Árni Róbertsson,Second Striker,12/01/1999 (27),€50k,1999,50.0,44,46,59,23

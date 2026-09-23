@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,Örgryte IS,44,Hampus Gustafsson,Goalkeeper,20/06/2001 (25),€500k,2001,500.0,58,35,48,53
+Sweden,Allsvenskan,Örgryte IS,30,Mathias Nilsson,Goalkeeper,23/02/1999 (27),€150k,1999,150.0,51,46,53,52
+Sweden,Allsvenskan,Örgryte IS,30,Alex Rahm,Goalkeeper,10/08/2003 (23),€75k,2003,75.0,46,39,41,46
+Sweden,Allsvenskan,Örgryte IS,2,Michael Parker,Centre-Back,18/12/2004 (21),€2.00m,2004,2000.0,67,54,52,72
+Sweden,Allsvenskan,Örgryte IS,5,Christoffer Styffe,Centre-Back,28/09/2001 (24),€400k,2001,400.0,57,37,42,66
+Sweden,Allsvenskan,Örgryte IS,25,Johan Hammar,Centre-Back,22/02/1994 (32),€350k,1994,350.0,57,45,40,51
+Sweden,Allsvenskan,Örgryte IS,33,Sebastian Lagerlund,Centre-Back,14/09/2002 (24),€350k,2002,350.0,56,45,47,50
+Sweden,Allsvenskan,Örgryte IS,3,Jonathan Azulay,Centre-Back,05/05/1993 (33),€175k,1993,175.0,52,52,40,52
+Sweden,Allsvenskan,Örgryte IS,6,Mikael Dyrestam,Centre-Back,10/12/1991 (34),€100k,1991,100.0,49,38,36,51
+Sweden,Allsvenskan,Örgryte IS,24,William Svensson,Left-Back,21/08/2002 (24),€325k,2002,325.0,55,49,45,39
+Sweden,Allsvenskan,Örgryte IS,16,Hampus Dahlqvist,Left-Back,21/04/1997 (29),€25k,1997,25.0,40,42,30,34
+Sweden,Allsvenskan,Örgryte IS,18,Adam Andersson,Right-Back,11/11/1996 (29),€200k,1996,200.0,53,55,52,50
+Sweden,Allsvenskan,Örgryte IS,21,William Kenndal,Defensive Midfield,04/04/1996 (30),€150k,1996,150.0,51,41,61,43
+Sweden,Allsvenskan,Örgryte IS,31,Aydarus Abukar,Defensive Midfield,28/11/2002 (23),€100k,2002,100.0,48,40,37,30
+Sweden,Allsvenskan,Örgryte IS,23,Owen Parker-Price,Central Midfield,10/12/1998 (27),€600k,1998,600.0,60,56,55,51
+Sweden,Allsvenskan,Örgryte IS,8,Benjamin Laturnus,Central Midfield,30/12/2003 (22),€500k,2003,500.0,58,52,62,45
+Sweden,Allsvenskan,Örgryte IS,19,Anton Andreasson,Central Midfield,26/07/1993 (33),€225k,1993,225.0,54,32,63,46
+Sweden,Allsvenskan,Örgryte IS,7,Charlie Vindehall,Central Midfield,08/05/1996 (30),€175k,1996,175.0,52,43,47,47
+Sweden,Allsvenskan,Örgryte IS,22,Tobias Sana,Left Winger,11/07/1989 (37),€100k,1989,100.0,49,45,43,48
+Sweden,Allsvenskan,Örgryte IS,29,Marlon Ebietomere,Left Winger,09/06/2009 (17),€100k,2009,100.0,46,54,46,31
+Sweden,Allsvenskan,Örgryte IS,11,David Obou,Left Winger,16/11/2005 (20),-,2005,131.0,49,50,52,36
+Sweden,Allsvenskan,Örgryte IS,10,Rasmus Alm,Right Winger,17/08/1995 (31),€650k,1995,650.0,60,59,59,40
+Sweden,Allsvenskan,Örgryte IS,14,Daniel Paulson,Right Winger,23/09/1995 (30),€275k,1995,275.0,55,48,53,40
+Sweden,Allsvenskan,Örgryte IS,32,Viktor Ekblom,Centre-Forward,15/07/1998 (28),€300k,1998,300.0,55,48,51,54
+Sweden,Allsvenskan,Örgryte IS,17,William Hofvander,Centre-Forward,31/12/2001 (24),€200k,2001,200.0,52,43,46,50
+Sweden,Allsvenskan,Örgryte IS,15,Jerome Tibbling Ugwo,Centre-Forward,12/11/1998 (27),€100k,1998,100.0,48,39,38,46
+Sweden,Allsvenskan,Örgryte IS,9,Liam Filip Andersson,Striker,30/01/2003 (23),€25k,2003,25.0,40,40,37,29

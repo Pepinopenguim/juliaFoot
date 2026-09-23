@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Reading FC,1,Joel Pereira,Goalkeeper,28/06/1996 (30),€325k,1996,325.0,56,36,43,49
+England,League One,Reading FC,25,Jack Stevens,Goalkeeper,02/08/1997 (29),€125k,1997,125.0,50,42,33,44
+England,League One,Reading FC,48,Matthew Rowley,Goalkeeper,14/10/2003 (22),-,2003,59.0,45,32,44,50
+England,League One,Reading FC,-,Josh Knight,Centre-Back,07/09/1997 (29),€800k,1997,800.0,62,41,48,61
+England,League One,Reading FC,15,Paudie O'Connor,Centre-Back,14/07/1997 (29),€650k,1997,650.0,60,36,46,54
+England,League One,Reading FC,2,Udoka Godwin-Malife,Centre-Back,09/05/2000 (26),€550k,2000,550.0,59,47,52,58
+England,League One,Reading FC,3,Jeriel Dorsett,Centre-Back,04/05/2002 (24),€450k,2002,450.0,57,42,51,53
+England,League One,Reading FC,16,Benn Ward,Centre-Back,31/10/2003 (22),€175k,2003,175.0,51,38,48,50
+England,League One,Reading FC,23,Conor Masterson,Centre-Back,08/09/1998 (28),€175k,1998,175.0,52,47,40,55
+England,League One,Reading FC,42,Boyd Beacroft,Centre-Back,22/11/2005 (20),-,2005,79.0,46,28,40,57
+England,League One,Reading FC,5,Haydon Roberts,Left-Back,10/05/2002 (24),€1.00m,2002,1000.0,62,59,66,51
+England,League One,Reading FC,39,Ashqar Ahmed,Right-Back,31/08/2007 (19),€200k,2007,200.0,50,48,46,42
+England,League One,Reading FC,6,Liam Fraser,Defensive Midfield,13/02/1998 (28),€550k,1998,550.0,59,47,56,62
+England,League One,Reading FC,8,Charlie Savage,Central Midfield,02/05/2003 (23),€900k,2003,900.0,62,54,60,61
+England,League One,Reading FC,10,Lewis Wing,Central Midfield,23/06/1995 (31),€700k,1995,700.0,61,48,62,50
+England,League One,Reading FC,4,Andy Rinomhota,Central Midfield,21/04/1997 (29),€450k,1997,450.0,58,57,61,44
+England,League One,Reading FC,11,Daniel Kyerewaa,Left Midfield,05/10/2001 (24),€650k,2001,650.0,60,62,48,41
+England,League One,Reading FC,14,Randell Williams,Left Midfield,30/12/1996 (29),€200k,1996,200.0,53,46,49,47
+England,League One,Reading FC,17,George Earthy,Attacking Midfield,05/09/2004 (22),€1.80m,2004,1800.0,66,63,69,54
+England,League One,Reading FC,28,Josh Stokes,Attacking Midfield,29/04/2004 (22),€400k,2004,400.0,56,48,60,43
+England,League One,Reading FC,32,Paddy Lane,Right Winger,18/02/2001 (25),€550k,2001,550.0,59,62,50,42
+England,League One,Reading FC,19,Kyreece Lisbie,Right Winger,01/12/2003 (22),€150k,2003,150.0,50,49,41,41
+England,League One,Reading FC,18,Jacob Brown,Centre-Forward,10/04/1998 (28),€1.00m,1998,1000.0,63,49,54,59
+England,League One,Reading FC,7,Jack Marriott,Centre-Forward,09/09/1994 (32),€400k,1994,400.0,57,53,54,54
+England,League One,Reading FC,9,Jamie Reid,Centre-Forward,15/07/1994 (32),€200k,1994,200.0,53,46,51,58
+England,League One,Reading FC,22,Sean Patton,Centre-Forward,25/07/2006 (20),-,2006,90.0,46,46,40,49

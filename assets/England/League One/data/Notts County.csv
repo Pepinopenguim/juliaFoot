@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Notts County,1,James Belshaw,Goalkeeper,12/10/1990 (35),€25k,1990,25.0,41,31,31,39
+England,League One,Notts County,21,Harry Griffiths,Goalkeeper,04/05/2005 (21),-,2005,116.0,48,39,44,34
+England,League One,Notts County,4,Jacob Bedeau,Centre-Back,24/12/1999 (26),€350k,1999,350.0,56,36,39,58
+England,League One,Notts County,5,Matty Platt,Centre-Back,03/10/1997 (28),€325k,1997,325.0,56,41,41,49
+England,League One,Notts County,28,Lewis Macari,Centre-Back,08/02/2002 (24),€300k,2002,300.0,55,30,53,50
+England,League One,Notts County,44,Matthew Baker,Centre-Back,06/02/2003 (23),€300k,2003,300.0,55,42,53,48
+England,League One,Notts County,12,Lucas Ness,Centre-Back,07/02/2002 (24),€150k,2002,150.0,50,35,31,56
+England,League One,Notts County,3,Rod McDonald,Centre-Back,11/04/1992 (34),€50k,1992,50.0,45,31,31,53
+England,League One,Notts County,23,Luke Browne,Centre-Back,06/10/2005 (20),€50k,2005,50.0,43,36,42,39
+England,League One,Notts County,26,Ishé Samuels-Smith,Left-Back,05/06/2006 (20),€700k,2006,700.0,59,62,46,52
+England,League One,Notts County,10,Rosaire Longelo,Left-Back,20/10/1999 (26),€250k,1999,250.0,54,59,51,50
+England,League One,Notts County,2,James Gibbons,Right-Back,16/03/1998 (28),€300k,1998,300.0,55,56,51,42
+England,League One,Notts County,16,Dean Campbell,Defensive Midfield,19/03/2001 (25),€400k,2001,400.0,57,45,56,52
+England,League One,Notts County,20,Scott Robertson,Defensive Midfield,27/07/2001 (25),€250k,2001,250.0,54,38,52,55
+England,League One,Notts County,15,Jack Evans,Defensive Midfield,10/08/2000 (26),€150k,2000,150.0,51,29,48,44
+England,League One,Notts County,27,Rory Finneran,Defensive Midfield,29/02/2008 (18),-,2008,67.0,43,29,38,47
+England,League One,Notts County,6,Max Sanders,Central Midfield,04/01/1999 (27),€400k,1999,400.0,57,52,67,39
+England,League One,Notts County,18,Matt Palmer,Central Midfield,27/02/1995 (31),€250k,1995,250.0,54,46,55,52
+England,League One,Notts County,14,Darius Lipsiuc,Central Midfield,16/09/2005 (21),-,2005,102.0,47,39,43,39
+England,League One,Notts County,25,Nick Tsaroulla,Left Midfield,29/03/1999 (27),€275k,1999,275.0,54,41,54,34
+England,League One,Notts County,11,Conor Grant,Left Midfield,23/07/2001 (25),€225k,2001,225.0,53,36,46,48
+England,League One,Notts County,8,Oliver Cooper,Attacking Midfield,14/12/1999 (26),€1.50m,1999,1500.0,66,57,62,52
+England,League One,Notts County,42,Hindolo Mustapha,Attacking Midfield,29/07/2006 (20),€100k,2006,100.0,47,40,49,32
+England,League One,Notts County,17,Maziar Kouhyar,Right Winger,30/09/1997 (28),€150k,1997,150.0,51,53,44,37
+England,League One,Notts County,7,Callum Roberts,Right Winger,14/04/1997 (29),-,1997,93.0,48,40,58,37
+England,League One,Notts County,9,Daniel Kanu,Centre-Forward,14/11/2004 (21),€600k,2004,600.0,59,48,61,58
+England,League One,Notts County,33,Emile Acquah,Centre-Forward,13/07/2000 (26),€200k,2000,200.0,52,51,47,66
+England,League One,Notts County,19,Luka Smyth,Centre-Forward,25/02/2004 (22),€100k,2004,100.0,47,36,36,48
+England,League One,Notts County,39,Lee Ndlovu,Centre-Forward,08/12/1994 (31),€100k,1994,100.0,49,45,51,54
+England,League One,Notts County,22,Beck-Ray Enoru,Centre-Forward,25/08/2002 (24),€50k,2002,50.0,44,34,42,46

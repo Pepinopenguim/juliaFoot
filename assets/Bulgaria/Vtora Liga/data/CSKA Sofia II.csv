@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bulgaria,Vtora Liga,CSKA Sofia II,1,Daniel Nikolov,Goalkeeper,14/12/2005 (20),€150k,2005,150.0,49,36,31,48
+Bulgaria,Vtora Liga,CSKA Sofia II,12,Martin Kaishev,Goalkeeper,28/12/2006 (19),€100k,2006,100.0,47,31,39,47
+Bulgaria,Vtora Liga,CSKA Sofia II,99,Georgi Gerginov,Goalkeeper,18/04/2006 (20),€50k,2006,50.0,42,20,28,44
+Bulgaria,Vtora Liga,CSKA Sofia II,15,Aleks Tunchev,Centre-Back,19/12/2008 (17),€100k,2008,100.0,46,44,30,58
+Bulgaria,Vtora Liga,CSKA Sofia II,3,Lachezar Ivanov,Centre-Back,02/06/2005 (21),€50k,2005,50.0,43,40,37,47
+Bulgaria,Vtora Liga,CSKA Sofia II,13,Dimitar Nikolov,Centre-Back,14/08/2007 (19),-,2007,68.0,44,33,26,45
+Bulgaria,Vtora Liga,CSKA Sofia II,4,Simeon Chatov,Left-Back,03/01/2001 (25),€175k,2001,175.0,51,52,46,37
+Bulgaria,Vtora Liga,CSKA Sofia II,98,Bozhidar Petrov,Left-Back,09/02/2007 (19),€50k,2007,50.0,42,40,50,44
+Bulgaria,Vtora Liga,CSKA Sofia II,20,Martin Stoychev,Right-Back,17/10/2003 (22),€250k,2003,250.0,53,44,44,33
+Bulgaria,Vtora Liga,CSKA Sofia II,14,Iliyan Dimitrov,Right-Back,02/01/2006 (20),€25k,2006,25.0,39,39,36,31
+Bulgaria,Vtora Liga,CSKA Sofia II,6,Svetozar Evtov,Defensive Midfield,30/03/2006 (20),-,2006,129.0,48,35,41,41
+Bulgaria,Vtora Liga,CSKA Sofia II,17,Teodor Apostolov,Central Midfield,25/11/2005 (20),€50k,2005,50.0,43,36,31,27
+Bulgaria,Vtora Liga,CSKA Sofia II,22,Radostin Georgiev,Central Midfield,18/01/2007 (19),€10k,2007,10.0,33,31,40,28
+Bulgaria,Vtora Liga,CSKA Sofia II,11,Vasil Kaymakanov,Attacking Midfield,01/01/2007 (19),€100k,2007,100.0,46,41,43,44
+Bulgaria,Vtora Liga,CSKA Sofia II,47,Alesandro Nikolov,Attacking Midfield,16/11/2005 (20),€50k,2005,50.0,43,46,39,32
+Bulgaria,Vtora Liga,CSKA Sofia II,77,Yulian Gilov,Left Winger,13/07/2007 (19),€50k,2007,50.0,42,37,34,41
+Bulgaria,Vtora Liga,CSKA Sofia II,35,Georgi Yomov,Right Winger,06/07/1997 (29),-,1997,56.0,45,46,38,32
+Bulgaria,Vtora Liga,CSKA Sofia II,23,Martin Sorakov,Centre-Forward,23/10/2003 (22),€250k,2003,250.0,53,46,49,56
+Bulgaria,Vtora Liga,CSKA Sofia II,10,Radoslav Zhivkov,Centre-Forward,27/03/1999 (27),€150k,1999,150.0,51,44,51,41
+Bulgaria,Vtora Liga,CSKA Sofia II,18,Lyubomir Kostov,Centre-Forward,08/07/2005 (21),€50k,2005,50.0,43,39,33,35
+Bulgaria,Vtora Liga,CSKA Sofia II,32,Konstantin Yordanov,Centre-Forward,13/06/2005 (21),€25k,2005,25.0,39,34,37,32
+Bulgaria,Vtora Liga,CSKA Sofia II,9,Aleksandar Georgiev,Centre-Forward,29/03/2004 (22),€10k,2004,10.0,34,24,30,40
+Bulgaria,Vtora Liga,CSKA Sofia II,16,Emil Naydenov,Centre-Forward,12/02/2007 (19),€10k,2007,10.0,33,30,27,21
+Bulgaria,Vtora Liga,CSKA Sofia II,27,Kaloyan Pulev,Centre-Forward,27/12/2008 (17),-,2008,98.0,46,40,31,52

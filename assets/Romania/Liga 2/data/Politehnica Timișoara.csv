@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,Liga 2,Politehnica Timișoara,30,Tudor Coșa,Goalkeeper,22/03/2009 (17),€100k,2009,100.0,46,32,40,52
+Romania,Liga 2,Politehnica Timișoara,1,Sebastian Micu,Goalkeeper,19/05/2001 (25),€75k,2001,75.0,46,22,42,41
+Romania,Liga 2,Politehnica Timișoara,-,Ionuț Rus,Goalkeeper,20/01/2000 (26),€25k,2000,25.0,40,26,44,28
+Romania,Liga 2,Politehnica Timișoara,23,Luca Ungureanu,Goalkeeper,29/04/2008 (18),€10k,2008,10.0,33,27,23,39
+Romania,Liga 2,Politehnica Timișoara,30,Mihai Pînzariu,Goalkeeper,14/09/2004 (22),-,2004,52.0,44,36,44,36
+Romania,Liga 2,Politehnica Timișoara,6,András Huszti,Centre-Back,29/01/2001 (25),€275k,2001,275.0,54,51,46,58
+Romania,Liga 2,Politehnica Timișoara,4,Pedro Paul,Centre-Back,05/07/2002 (24),€125k,2002,125.0,49,37,41,43
+Romania,Liga 2,Politehnica Timișoara,15,Aurel Vlaicu,Centre-Back,01/08/2006 (20),€75k,2006,75.0,45,44,29,50
+Romania,Liga 2,Politehnica Timișoara,3,Cornel Ene,Centre-Back,21/07/1993 (33),€50k,1993,50.0,45,35,29,40
+Romania,Liga 2,Politehnica Timișoara,-,Alin Techereș,Left-Back,05/01/2007 (19),€400k,2007,400.0,55,56,50,51
+Romania,Liga 2,Politehnica Timișoara,22,Ștefan Ștefanovici,Left-Back,20/02/2002 (24),€275k,2002,275.0,54,54,47,43
+Romania,Liga 2,Politehnica Timișoara,-,Radu Ciurel,Left-Back,26/07/2005 (21),€50k,2005,50.0,43,48,33,27
+Romania,Liga 2,Politehnica Timișoara,19,Călin Toma,Left-Back,18/02/1992 (34),€50k,1992,50.0,45,33,29,41
+Romania,Liga 2,Politehnica Timișoara,20,Romario Benzar,Right-Back,26/03/1992 (34),€50k,1992,50.0,45,32,41,34
+Romania,Liga 2,Politehnica Timișoara,27,Ovidiu Popescu,Defensive Midfield,27/02/1994 (32),€450k,1994,450.0,58,57,57,61
+Romania,Liga 2,Politehnica Timișoara,18,Andrei Artean,Defensive Midfield,14/08/1993 (33),€400k,1993,400.0,57,42,56,54
+Romania,Liga 2,Politehnica Timișoara,28,Mihai Dolghi,Defensive Midfield,08/07/2002 (24),€175k,2002,175.0,51,45,51,56
+Romania,Liga 2,Politehnica Timișoara,25,Iosif Rotariu,Defensive Midfield,11/06/2002 (24),€100k,2002,100.0,48,34,50,45
+Romania,Liga 2,Politehnica Timișoara,-,Eric Adam,Central Midfield,05/01/2007 (19),€10k,2007,10.0,33,36,35,28
+Romania,Liga 2,Politehnica Timișoara,-,Raul Ailenei,Central Midfield,09/05/2007 (19),-,2007,63.0,43,37,45,44
+Romania,Liga 2,Politehnica Timișoara,-,Alexandru Micșa,Central Midfield,25/08/2006 (20),-,2006,101.0,47,31,38,43
+Romania,Liga 2,Politehnica Timișoara,-,Robert Dîrlea,Central Midfield,14/03/2008 (18),-,2008,49.0,41,37,42,34
+Romania,Liga 2,Politehnica Timișoara,7,Stephan Drăghici,Right Midfield,30/01/1998 (28),€225k,1998,225.0,53,56,56,47
+Romania,Liga 2,Politehnica Timișoara,5,Robert Burlacu-Luca,Left Midfield,09/06/2008 (18),€125k,2008,125.0,47,47,46,40
+Romania,Liga 2,Politehnica Timișoara,24,Ianis Doană,Attacking Midfield,12/10/2007 (18),€400k,2007,400.0,55,47,53,52
+Romania,Liga 2,Politehnica Timișoara,10,Fabian Marincu,Attacking Midfield,01/08/2005 (21),€25k,2005,25.0,39,32,36,27
+Romania,Liga 2,Politehnica Timișoara,29,Dan Spătaru,Right Winger,29/03/2005 (21),€150k,2005,150.0,49,53,47,40
+Romania,Liga 2,Politehnica Timișoara,16,Ion Vasluian,Right Winger,07/06/2002 (24),€100k,2002,100.0,48,58,49,38
+Romania,Liga 2,Politehnica Timișoara,9,Aurelian Chițu,Centre-Forward,25/03/1991 (35),€200k,1991,200.0,53,55,43,49
+Romania,Liga 2,Politehnica Timișoara,14,Kevin Nyarko,Centre-Forward,18/02/2002 (24),€100k,2002,100.0,48,39,42,48
+Romania,Liga 2,Politehnica Timișoara,8,David Popa,Centre-Forward,09/12/1997 (28),€50k,1997,50.0,44,32,30,40
+Romania,Liga 2,Politehnica Timișoara,11,Vlad Morar,Centre-Forward,01/08/1993 (33),€25k,1993,25.0,41,31,43,50
+Romania,Liga 2,Politehnica Timișoara,17,Mihai Bonț,Centre-Forward,03/12/2006 (19),-,2006,100.0,47,30,48,45

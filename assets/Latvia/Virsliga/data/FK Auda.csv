@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Latvia,Virsliga,FK Auda,98,Nils Purins,Goalkeeper,01/08/1998 (28),€300k,1998,300.0,55,42,41,59
+Latvia,Virsliga,FK Auda,1,Raivo Sturins,Goalkeeper,14/04/2004 (22),€150k,2004,150.0,50,29,44,49
+Latvia,Virsliga,FK Auda,29,Niks Aleksandrovs,Goalkeeper,05/05/2002 (24),€75k,2002,75.0,46,38,30,42
+Latvia,Virsliga,FK Auda,4,Moussa Ouedraogo,Centre-Back,15/04/2004 (22),€400k,2004,400.0,56,42,46,54
+Latvia,Virsliga,FK Auda,3,Daniels Balodis,Centre-Back,10/06/1998 (28),€225k,1998,225.0,53,42,39,56
+Latvia,Virsliga,FK Auda,6,Ralfs Kragliks,Centre-Back,06/02/2004 (22),€200k,2004,200.0,52,33,33,54
+Latvia,Virsliga,FK Auda,18,Ariel Arroyo,Centre-Back,23/01/2005 (21),€200k,2005,200.0,51,40,37,51
+Latvia,Virsliga,FK Auda,80,Sebastián Aranda,Left-Back,07/10/2003 (22),€300k,2003,300.0,55,64,45,50
+Latvia,Virsliga,FK Auda,71,Oskars Rubenis,Left-Back,03/02/1999 (27),€225k,1999,225.0,53,43,56,36
+Latvia,Virsliga,FK Auda,2,Tin Hrvoj,Right-Back,06/06/2001 (25),€350k,2001,350.0,56,52,53,55
+Latvia,Virsliga,FK Auda,66,Alvis Jaunzems,Right-Back,16/06/1999 (27),€300k,1999,300.0,55,60,54,53
+Latvia,Virsliga,FK Auda,22,Alexander Ogunji,Right-Back,20/01/2001 (25),€250k,2001,250.0,54,52,46,47
+Latvia,Virsliga,FK Auda,20,Youba Traoré,Defensive Midfield,05/10/2005 (20),€200k,2005,200.0,51,45,54,54
+Latvia,Virsliga,FK Auda,79,Ibrahim Pekegnon Kone,Defensive Midfield,21/01/2002 (24),€200k,2002,200.0,52,43,36,53
+Latvia,Virsliga,FK Auda,42,Mohamed Fofana,Central Midfield,19/05/2008 (18),-,2008,124.0,47,34,48,45
+Latvia,Virsliga,FK Auda,21,Roberts Bocs,Right Midfield,03/07/2006 (20),€25k,2006,25.0,39,31,36,27
+Latvia,Virsliga,FK Auda,30,Brian Peña,Attacking Midfield,20/06/2002 (24),€400k,2002,400.0,57,55,59,35
+Latvia,Virsliga,FK Auda,8,Edvin Bongemba,Attacking Midfield,14/01/2004 (22),€250k,2004,250.0,53,50,47,46
+Latvia,Virsliga,FK Auda,10,Wally Fofana,Attacking Midfield,04/05/2002 (24),€250k,2002,250.0,54,42,51,46
+Latvia,Virsliga,FK Auda,14,Hussaini Ibrahim,Attacking Midfield,19/04/2006 (20),€250k,2006,250.0,52,38,53,45
+Latvia,Virsliga,FK Auda,77,Jevgenijs Minins,Attacking Midfield,17/03/2002 (24),€125k,2002,125.0,49,51,56,28
+Latvia,Virsliga,FK Auda,13,Ratmirs Trifonovs,Attacking Midfield,04/08/2007 (19),-,2007,117.0,47,45,46,44
+Latvia,Virsliga,FK Auda,17,Eduards Daskevics,Left Winger,12/07/2002 (24),€700k,2002,700.0,60,54,55,49
+Latvia,Virsliga,FK Auda,46,Jayen Gerold,Right Winger,30/06/2004 (22),€300k,2004,300.0,54,49,56,38
+Latvia,Virsliga,FK Auda,25,Barthélémy Diedhiou,Right Winger,02/01/2001 (25),€250k,2001,250.0,54,59,53,42
+Latvia,Virsliga,FK Auda,-,Thauan,Right Winger,17/04/2004 (22),€200k,2004,200.0,52,53,58,46
+Latvia,Virsliga,FK Auda,9,Meleye Diagne,Right Winger,24/11/2002 (23),€125k,2002,125.0,49,39,50,30
+Latvia,Virsliga,FK Auda,7,Andrews Appiah,Right Winger,27/05/2008 (18),-,2008,96.0,45,43,43,35
+Latvia,Virsliga,FK Auda,23,Mohamoud Fofana,Right Winger,28/04/2006 (20),-,2006,93.0,46,36,49,42
+Latvia,Virsliga,FK Auda,47,Kader Kone,Centre-Forward,08/07/2006 (20),€275k,2006,275.0,53,39,52,54
+Latvia,Virsliga,FK Auda,-,Sidy Koumé,Centre-Forward,01/01/2007 (19),-,2007,128.0,48,31,42,37
+Latvia,Virsliga,FK Auda,26,Hénoc Lusweki,Centre-Forward,09/02/2006 (20),-,2006,88.0,46,38,37,55

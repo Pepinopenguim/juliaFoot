@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,Virtus Entella,22,Federico Del Frate,Goalkeeper,21/12/1995 (30),€200k,1995,200.0,53,40,45,40
+Italy,Serie B,Virtus Entella,91,Simone Colombi,Goalkeeper,01/07/1991 (35),€200k,1991,200.0,53,33,43,47
+Italy,Serie B,Virtus Entella,12,Edoardo Torrielli,Goalkeeper,08/08/2006 (20),€125k,2006,125.0,48,30,35,49
+Italy,Serie B,Virtus Entella,6,Andrea Tiritiello,Centre-Back,28/03/1995 (31),€400k,1995,400.0,57,41,41,55
+Italy,Serie B,Virtus Entella,23,Luca Parodi,Centre-Back,06/04/1995 (31),€350k,1995,350.0,56,40,39,57
+Italy,Serie B,Virtus Entella,39,Mattia Motolese,Centre-Back,13/04/2004 (22),€200k,2004,200.0,52,29,40,50
+Italy,Serie B,Virtus Entella,15,Ivan Marconi,Centre-Back,25/10/1989 (36),€150k,1989,150.0,52,37,52,62
+Italy,Serie B,Virtus Entella,27,Mattia Alborghetti,Right-Back,01/10/1998 (27),€300k,1998,300.0,55,55,67,53
+Italy,Serie B,Virtus Entella,3,Nicolas Previtali,Right-Back,20/11/2004 (21),€250k,2004,250.0,53,41,43,50
+Italy,Serie B,Virtus Entella,5,Niccolò Squizzato,Defensive Midfield,07/01/2002 (24),€900k,2002,900.0,62,54,57,70
+Italy,Serie B,Virtus Entella,55,Lucas Felippe,Defensive Midfield,03/05/2000 (26),€350k,2000,350.0,56,50,48,57
+Italy,Serie B,Virtus Entella,80,Leonardo Benedetti,Central Midfield,06/06/2000 (26),€700k,2000,700.0,60,53,64,53
+Italy,Serie B,Virtus Entella,28,Mattia Valori,Central Midfield,15/03/2005 (21),€150k,2005,150.0,49,38,49,35
+Italy,Serie B,Virtus Entella,40,Gabriele Costa,Central Midfield,10/12/2004 (21),€75k,2004,75.0,46,43,48,29
+Italy,Serie B,Virtus Entella,18,Tommaso Annoni,Central Midfield,17/12/2007 (18),€25k,2007,25.0,38,34,45,27
+Italy,Serie B,Virtus Entella,94,Francesco Mezzoni,Right Midfield,27/05/2000 (26),€500k,2000,500.0,58,57,50,52
+Italy,Serie B,Virtus Entella,8,Luca Vignali,Right Midfield,11/01/1996 (30),€300k,1996,300.0,55,52,55,47
+Italy,Serie B,Virtus Entella,7,Davide Bariti,Right Midfield,07/09/1991 (35),€175k,1991,175.0,52,56,52,52
+Italy,Serie B,Virtus Entella,26,Stefano Di Mario,Left Midfield,17/10/2004 (21),€2.00m,2004,2000.0,67,59,66,49
+Italy,Serie B,Virtus Entella,16,Riccardo Turicchia,Left Midfield,05/02/2003 (23),€500k,2003,500.0,58,58,58,50
+Italy,Serie B,Virtus Entella,70,Marwane Kritta,Left Midfield,08/02/2002 (24),€450k,2002,450.0,57,49,54,36
+Italy,Serie B,Virtus Entella,24,Andrea Franzoni,Attacking Midfield,24/03/1997 (29),€600k,1997,600.0,60,55,71,48
+Italy,Serie B,Virtus Entella,11,Bernat Guiu,Centre-Forward,20/09/2000 (26),€500k,2000,500.0,58,42,52,51
+Italy,Serie B,Virtus Entella,9,Giacomo Corona,Centre-Forward,24/02/2004 (22),€450k,2004,450.0,57,40,47,50
+Italy,Serie B,Virtus Entella,10,Luigi Cuppone,Centre-Forward,06/08/1997 (29),€450k,1997,450.0,58,48,62,54
+Italy,Serie B,Virtus Entella,17,Mattia Tirelli,Centre-Forward,30/06/2002 (24),€250k,2002,250.0,54,45,50,51
+Italy,Serie B,Virtus Entella,32,Francesco Forte,Centre-Forward,01/05/1993 (33),€175k,1993,175.0,52,45,54,56

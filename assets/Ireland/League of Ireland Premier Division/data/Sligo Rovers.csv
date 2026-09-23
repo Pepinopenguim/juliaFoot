@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ireland,League of Ireland Premier Division,Sligo Rovers,29,Sam Sargeant,Goalkeeper,23/09/1997 (28),€125k,1997,125.0,50,29,40,39
+Ireland,League of Ireland Premier Division,Sligo Rovers,1,Liam Hughes,Goalkeeper,19/08/2001 (25),€100k,2001,100.0,48,33,35,55
+Ireland,League of Ireland Premier Division,Sligo Rovers,13,Richard Brush,Goalkeeper,26/11/1984 (41),-,1984,24.0,41,26,34,43
+Ireland,League of Ireland Premier Division,Sligo Rovers,32,Charlie McGarvey,Goalkeeper,11/04/2010 (16),-,2010,48.0,41,21,35,34
+Ireland,League of Ireland Premier Division,Sligo Rovers,15,Ollie Denham,Centre-Back,04/05/2002 (24),€150k,2002,150.0,50,34,39,51
+Ireland,League of Ireland Premier Division,Sligo Rovers,52,Gareth McElroy,Centre-Back,24/11/2004 (21),€150k,2004,150.0,50,44,37,49
+Ireland,League of Ireland Premier Division,Sligo Rovers,38,David Jonathan,Centre-Back,12/04/2007 (19),-,2007,50.0,42,27,46,44
+Ireland,League of Ireland Premier Division,Sligo Rovers,49,Jamie O'Malley,Centre-Back,(-),-,False,35.0,43,38,39,48
+Ireland,League of Ireland Premier Division,Sligo Rovers,3,Sean Stewart,Left-Back,21/01/2003 (23),€125k,2003,125.0,49,47,52,38
+Ireland,League of Ireland Premier Division,Sligo Rovers,4,Seb Quirk,Left-Back,05/12/2001 (24),€100k,2001,100.0,48,47,35,32
+Ireland,League of Ireland Premier Division,Sligo Rovers,33,Jeannot Esua,Right-Back,06/08/1996 (30),€200k,1996,200.0,53,53,56,43
+Ireland,League of Ireland Premier Division,Sligo Rovers,46,Conor Reynolds,Right-Back,16/12/2006 (19),€100k,2006,100.0,47,38,45,37
+Ireland,League of Ireland Premier Division,Sligo Rovers,51,Aidan Gabbidon,Right-Back,23/01/2009 (17),-,2009,50.0,42,52,35,38
+Ireland,League of Ireland Premier Division,Sligo Rovers,16,Carl McHugh,Defensive Midfield,05/02/1993 (33),€275k,1993,275.0,55,52,43,63
+Ireland,League of Ireland Premier Division,Sligo Rovers,50,Seamus Maughan,Defensive Midfield,22/10/2009 (16),-,2009,71.0,44,32,29,36
+Ireland,League of Ireland Premier Division,Sligo Rovers,61,Conor Cannon,Midfielder,30/06/2006 (20),-,2006,53.0,43,38,32,40
+Ireland,League of Ireland Premier Division,Sligo Rovers,14,James McManus,Central Midfield,16/03/2005 (21),€150k,2005,150.0,49,48,49,34
+Ireland,League of Ireland Premier Division,Sligo Rovers,6,Luke Young,Central Midfield,22/02/1993 (33),€75k,1993,75.0,47,47,46,33
+Ireland,League of Ireland Premier Division,Sligo Rovers,50,Reuben Gillespie,Central Midfield,28/03/2007 (19),-,2007,110.0,47,39,46,39
+Ireland,League of Ireland Premier Division,Sligo Rovers,7,Jack Shorrock,Left Midfield,28/04/2007 (19),€125k,2007,125.0,47,41,47,42
+Ireland,League of Ireland Premier Division,Sligo Rovers,43,Callum Lynch,Left Midfield,15/10/2007 (18),-,2007,88.0,45,48,47,38
+Ireland,League of Ireland Premier Division,Sligo Rovers,8,Jad Hakiki,Attacking Midfield,23/06/2004 (22),€200k,2004,200.0,52,44,51,39
+Ireland,League of Ireland Premier Division,Sligo Rovers,10,Archie Meekison,Attacking Midfield,04/05/2002 (24),€175k,2002,175.0,51,41,55,31
+Ireland,League of Ireland Premier Division,Sligo Rovers,71,Daire Patton,Attacking Midfield,15/01/2006 (20),€100k,2006,100.0,47,38,52,42
+Ireland,League of Ireland Premier Division,Sligo Rovers,23,Kyle McDonagh,Attacking Midfield,23/01/2006 (20),€75k,2006,75.0,45,19,48,39
+Ireland,League of Ireland Premier Division,Sligo Rovers,20,Trey George,Attacking Midfield,24/05/2006 (20),-,2006,57.0,43,42,48,37
+Ireland,League of Ireland Premier Division,Sligo Rovers,49,Oisin Kelly,Attacking Midfield,(-),-,False,74.0,48,41,50,29
+Ireland,League of Ireland Premier Division,Sligo Rovers,19,Alex Nolan,Left Winger,20/03/2003 (23),€125k,2003,125.0,49,52,55,32
+Ireland,League of Ireland Premier Division,Sligo Rovers,28,Ryan O'Kane,Left Winger,16/08/2003 (23),€125k,2003,125.0,49,44,44,24
+Ireland,League of Ireland Premier Division,Sligo Rovers,41,Kaiyne Woolery,Left Winger,11/01/1995 (31),€50k,1995,50.0,44,45,45,26
+Ireland,League of Ireland Premier Division,Sligo Rovers,77,Kevin Zefi,Second Striker,11/02/2005 (21),€50k,2005,50.0,43,32,46,42
+Ireland,League of Ireland Premier Division,Sligo Rovers,11,Cian Kavanagh,Centre-Forward,03/01/2003 (23),€125k,2003,125.0,49,31,33,47
+Ireland,League of Ireland Premier Division,Sligo Rovers,9,Luke Pearce,Centre-Forward,08/06/2004 (22),€50k,2004,50.0,43,35,31,46
+Ireland,League of Ireland Premier Division,Sligo Rovers,24,Jamie O'Donnell,Centre-Forward,25/05/2010 (16),-,2010,106.0,46,37,36,47

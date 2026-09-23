@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA Barracas Central,30,Marcelo Miño,Goalkeeper,21/08/1997 (29),€800k,1997,800.0,62,44,57,57
+Argentina,Torneo Apertura,CA Barracas Central,1,Juan Espínola,Goalkeeper,02/11/1994 (31),€700k,1994,700.0,61,44,54,58
+Argentina,Torneo Apertura,CA Barracas Central,38,Juan Pablo Insúa,Goalkeeper,04/01/2005 (21),-,2005,114.0,48,32,39,51
+Argentina,Torneo Apertura,CA Barracas Central,14,Kevin Jappert,Centre-Back,25/02/2004 (22),€3.20m,2004,3200.0,70,60,59,65
+Argentina,Torneo Apertura,CA Barracas Central,31,Nicolás Demartini,Centre-Back,04/11/1999 (26),€1.00m,1999,1000.0,63,41,53,55
+Argentina,Torneo Apertura,CA Barracas Central,2,Nicolás Capraro,Centre-Back,03/03/1998 (28),€750k,1998,750.0,61,48,46,64
+Argentina,Torneo Apertura,CA Barracas Central,15,Yonatthan Rak,Centre-Back,18/08/1993 (33),€200k,1993,200.0,53,42,41,60
+Argentina,Torneo Apertura,CA Barracas Central,32,Fernando Tobio,Centre-Back,18/10/1989 (36),€125k,1989,125.0,51,37,35,49
+Argentina,Torneo Apertura,CA Barracas Central,37,Gastón Campi,Centre-Back,06/04/1991 (35),€125k,1991,125.0,50,32,43,44
+Argentina,Torneo Apertura,CA Barracas Central,6,Rodrigo Insúa,Left-Back,16/12/1997 (28),€2.00m,1997,2000.0,68,71,67,53
+Argentina,Torneo Apertura,CA Barracas Central,17,Elías Pereyra,Left-Back,15/02/1999 (27),€400k,1999,400.0,57,59,49,57
+Argentina,Torneo Apertura,CA Barracas Central,4,Damián Martínez,Right-Back,31/01/1990 (36),€100k,1990,100.0,49,53,50,51
+Argentina,Torneo Apertura,CA Barracas Central,13,Rafael Barrios,Right-Back,23/05/1993 (33),€75k,1993,75.0,47,36,39,39
+Argentina,Torneo Apertura,CA Barracas Central,35,Esteban Rolón,Defensive Midfield,25/03/1995 (31),€275k,1995,275.0,55,38,51,52
+Argentina,Torneo Apertura,CA Barracas Central,25,Yeison Gordillo,Defensive Midfield,25/06/1992 (34),€100k,1992,100.0,49,43,37,43
+Argentina,Torneo Apertura,CA Barracas Central,5,Dardo Miloc,Defensive Midfield,16/10/1990 (35),€75k,1990,75.0,47,37,44,44
+Argentina,Torneo Apertura,CA Barracas Central,19,Carlos Arce,Defensive Midfield,16/09/1990 (36),€25k,1990,25.0,41,28,57,35
+Argentina,Torneo Apertura,CA Barracas Central,16,Iván Guaraz,Central Midfield,11/03/2005 (21),€250k,2005,250.0,53,50,46,47
+Argentina,Torneo Apertura,CA Barracas Central,79,Maximiliano Puig,Central Midfield,18/09/2000 (26),€25k,2000,25.0,40,33,41,33
+Argentina,Torneo Apertura,CA Barracas Central,8,Tomás Porra,Attacking Midfield,09/01/2004 (22),€2.50m,2004,2500.0,68,67,81,54
+Argentina,Torneo Apertura,CA Barracas Central,33,Gonzalo Maroni,Attacking Midfield,18/03/1999 (27),€2.00m,1999,2000.0,67,64,69,55
+Argentina,Torneo Apertura,CA Barracas Central,10,Iván Tapia,Attacking Midfield,23/11/1998 (27),€1.20m,1998,1200.0,64,59,61,59
+Argentina,Torneo Apertura,CA Barracas Central,28,Rodrigo Bogarín,Attacking Midfield,24/05/1997 (29),€350k,1997,350.0,56,40,60,39
+Argentina,Torneo Apertura,CA Barracas Central,18,Manuel Duarte,Attacking Midfield,23/08/2001 (25),€200k,2001,200.0,52,32,47,39
+Argentina,Torneo Apertura,CA Barracas Central,36,Tomás Lavezzi,Attacking Midfield,10/05/2005 (21),-,2005,70.0,45,42,42,28
+Argentina,Torneo Apertura,CA Barracas Central,11,Norberto Briasco,Right Winger,29/02/1996 (30),€200k,1996,200.0,53,53,53,33
+Argentina,Torneo Apertura,CA Barracas Central,24,Enzo Taborda,Right Winger,20/05/2005 (21),€100k,2005,100.0,47,48,33,40
+Argentina,Torneo Apertura,CA Barracas Central,77,Facundo Bruera,Centre-Forward,23/09/1998 (28),€1.80m,1998,1800.0,67,60,68,72
+Argentina,Torneo Apertura,CA Barracas Central,9,Gonzalo Morales,Centre-Forward,04/03/2003 (23),€900k,2003,900.0,62,52,53,67
+Argentina,Torneo Apertura,CA Barracas Central,20,Jhonatan Candia,Centre-Forward,15/03/1995 (31),€700k,1995,700.0,61,56,57,60
+Argentina,Torneo Apertura,CA Barracas Central,34,Nicolás Orsini,Centre-Forward,12/09/1994 (32),€250k,1994,250.0,54,44,41,60
+Argentina,Torneo Apertura,CA Barracas Central,7,Juan Barbieri,Centre-Forward,17/09/1996 (30),€175k,1996,175.0,52,36,43,39
+Argentina,Torneo Apertura,CA Barracas Central,23,Wilfredo Rivera,Centre-Forward,14/10/2003 (22),€100k,2003,100.0,48,37,35,44
+Argentina,Torneo Apertura,CA Barracas Central,21,Lucas Gamba,Centre-Forward,24/06/1987 (39),€50k,1987,50.0,45,38,43,45

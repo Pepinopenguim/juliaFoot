@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Azerbaijan,Premyer Liqa,Shafa Baku,1,Nicat Mehbaliyev,Goalkeeper,11/09/2000 (26),€200k,2000,200.0,52,42,38,54
+Azerbaijan,Premyer Liqa,Shafa Baku,99,Mammad Hüseynov,Goalkeeper,29/05/1999 (27),€125k,1999,125.0,50,37,43,43
+Azerbaijan,Premyer Liqa,Shafa Baku,12,Alirza Müshtabazada,Goalkeeper,05/12/2001 (24),-,2001,87.0,47,32,45,51
+Azerbaijan,Premyer Liqa,Shafa Baku,5,Arsen Agcabayov,Centre-Back,11/09/2000 (26),€600k,2000,600.0,59,42,47,61
+Azerbaijan,Premyer Liqa,Shafa Baku,4,Maudo Jarjué,Centre-Back,30/09/1997 (28),€300k,1997,300.0,55,42,47,64
+Azerbaijan,Premyer Liqa,Shafa Baku,34,Christopher Mamengi,Centre-Back,03/04/2001 (25),€300k,2001,300.0,55,48,43,53
+Azerbaijan,Premyer Liqa,Shafa Baku,28,Murad Musayev,Centre-Back,13/06/1994 (32),€125k,1994,125.0,50,42,41,43
+Azerbaijan,Premyer Liqa,Shafa Baku,3,Tarlan Quliyev,Centre-Back,19/04/1992 (34),-,1992,120.0,50,33,39,51
+Azerbaijan,Premyer Liqa,Shafa Baku,22,Oumar Diaw,Centre-Back,21/07/2001 (25),-,2001,99.0,48,45,37,49
+Azerbaijan,Premyer Liqa,Shafa Baku,11,Andrei Dragu,Left-Back,07/10/1999 (26),€400k,1999,400.0,57,53,49,50
+Azerbaijan,Premyer Liqa,Shafa Baku,21,Ismayil Zülfüqarly,Left-Back,16/04/2001 (25),-,2001,104.0,48,47,34,41
+Azerbaijan,Premyer Liqa,Shafa Baku,55,Rauf Hüseynli,Right-Back,25/01/2000 (26),€550k,2000,550.0,59,58,54,53
+Azerbaijan,Premyer Liqa,Shafa Baku,83,Nihad Quliyev,Defensive Midfield,19/07/2001 (25),-,2001,73.0,46,35,44,48
+Azerbaijan,Premyer Liqa,Shafa Baku,8,Vlad Pop,Central Midfield,31/08/2000 (26),€350k,2000,350.0,56,49,53,51
+Azerbaijan,Premyer Liqa,Shafa Baku,6,Farid Yusifli,Central Midfield,20/02/2002 (24),€150k,2002,150.0,50,41,49,41
+Azerbaijan,Premyer Liqa,Shafa Baku,19,Ramin Nasirli,Right Midfield,24/09/2002 (23),-,2002,125.0,49,39,38,44
+Azerbaijan,Premyer Liqa,Shafa Baku,17,Moussa Guel,Attacking Midfield,23/06/1999 (27),€300k,1999,300.0,55,54,63,43
+Azerbaijan,Premyer Liqa,Shafa Baku,10,Dylan Mertens,Attacking Midfield,20/07/1995 (31),€200k,1995,200.0,53,44,60,35
+Azerbaijan,Premyer Liqa,Shafa Baku,20,Elmir Tagiyev,Attacking Midfield,23/05/2000 (26),-,2000,119.0,49,39,62,42
+Azerbaijan,Premyer Liqa,Shafa Baku,18,Bafodé Dansoko,Left Winger,28/12/1995 (30),€300k,1995,300.0,55,47,47,37
+Azerbaijan,Premyer Liqa,Shafa Baku,23,Nahid Aliyev,Left Winger,02/02/2005 (21),-,2005,62.0,44,48,48,42
+Azerbaijan,Premyer Liqa,Shafa Baku,7,Tray Fuller,Right Winger,25/06/2002 (24),€125k,2002,125.0,49,44,50,32
+Azerbaijan,Premyer Liqa,Shafa Baku,42,Elnur Cafarov,Right Winger,28/03/1997 (29),-,1997,104.0,49,51,39,38
+Azerbaijan,Premyer Liqa,Shafa Baku,9,Luis Felipe,Centre-Forward,21/11/2000 (25),€175k,2000,175.0,52,32,48,59

@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Veikkausliiga,Kuopion Palloseura,1,Johannes Kreidl,Goalkeeper,07/03/1996 (30),€500k,1996,500.0,59,40,42,53
+Finland,Veikkausliiga,Kuopion Palloseura,12,Hemmo Riihimäki,Goalkeeper,03/06/2003 (23),€50k,2003,50.0,44,36,35,44
+Finland,Veikkausliiga,Kuopion Palloseura,37,Kasperi Silen,Goalkeeper,17/02/2009 (17),-,2009,111.0,46,29,35,44
+Finland,Veikkausliiga,Kuopion Palloseura,4,Kasim Adams,Centre-Back,22/06/1995 (31),€400k,1995,400.0,57,47,46,61
+Finland,Veikkausliiga,Kuopion Palloseura,33,Taneli Hämäläinen,Centre-Back,16/04/2001 (25),€250k,2001,250.0,54,45,43,53
+Finland,Veikkausliiga,Kuopion Palloseura,28,Brahima Magassa,Centre-Back,17/04/1997 (29),€200k,1997,200.0,53,38,33,61
+Finland,Veikkausliiga,Kuopion Palloseura,23,Arttu Lötjönen,Centre-Back,28/01/2004 (22),€150k,2004,150.0,50,37,43,41
+Finland,Veikkausliiga,Kuopion Palloseura,25,Clinton Antwi,Left-Back,06/11/1999 (26),€300k,1999,300.0,55,49,52,44
+Finland,Veikkausliiga,Kuopion Palloseura,30,Jorginho,Left-Back,27/06/1998 (28),€250k,1998,250.0,54,55,43,48
+Finland,Veikkausliiga,Kuopion Palloseura,32,Rasmus Tikkanen,Left-Back,10/05/2007 (19),€25k,2007,25.0,38,36,35,36
+Finland,Veikkausliiga,Kuopion Palloseura,3,Saku Heiskanen,Right-Back,29/09/2001 (24),€250k,2001,250.0,54,58,42,55
+Finland,Veikkausliiga,Kuopion Palloseura,6,Saku Savolainen,Right-Back,13/08/1996 (30),€250k,1996,250.0,54,59,51,53
+Finland,Veikkausliiga,Kuopion Palloseura,29,Akseli Puukko,Right-Back,24/08/2006 (20),€150k,2006,150.0,49,50,49,35
+Finland,Veikkausliiga,Kuopion Palloseura,34,Julius Eskesen,Central Midfield,16/03/1999 (27),€750k,1999,750.0,61,57,65,58
+Finland,Veikkausliiga,Kuopion Palloseura,16,Tommi Jyry,Central Midfield,16/08/1999 (27),€700k,1999,700.0,60,47,69,44
+Finland,Veikkausliiga,Kuopion Palloseura,10,Valentín Gasc,Central Midfield,09/10/2000 (25),€300k,2000,300.0,55,51,57,50
+Finland,Veikkausliiga,Kuopion Palloseura,13,Niilo Kujasalo,Central Midfield,17/03/2004 (22),€200k,2004,200.0,52,48,53,39
+Finland,Veikkausliiga,Kuopion Palloseura,22,Saikou Touray,Central Midfield,06/06/2000 (26),€200k,2000,200.0,52,50,52,48
+Finland,Veikkausliiga,Kuopion Palloseura,7,Jerry Voutilainen,Central Midfield,29/03/1995 (31),€150k,1995,150.0,51,43,48,35
+Finland,Veikkausliiga,Kuopion Palloseura,8,Petteri Pennanen,Central Midfield,19/09/1990 (36),€100k,1990,100.0,49,45,50,53
+Finland,Veikkausliiga,Kuopion Palloseura,14,Samuel Pasanen,Central Midfield,02/01/2006 (20),€100k,2006,100.0,47,39,44,35
+Finland,Veikkausliiga,Kuopion Palloseura,26,Aaro Toivonen,Central Midfield,19/04/2005 (21),€50k,2005,50.0,43,38,44,32
+Finland,Veikkausliiga,Kuopion Palloseura,17,Arttu Heinonen,Attacking Midfield,22/04/1999 (27),€100k,1999,100.0,48,44,58,51
+Finland,Veikkausliiga,Kuopion Palloseura,18,Eemil Tanninen,Attacking Midfield,04/04/2007 (19),€25k,2007,25.0,38,35,38,32
+Finland,Veikkausliiga,Kuopion Palloseura,19,Calvin Kabuye,Left Winger,28/03/2003 (23),€300k,2003,300.0,55,55,54,40
+Finland,Veikkausliiga,Kuopion Palloseura,24,Bob Nii Armah,Left Winger,20/01/2004 (22),€300k,2004,300.0,54,59,49,38
+Finland,Veikkausliiga,Kuopion Palloseura,15,Ayman Aiki,Right Winger,25/06/2005 (21),€250k,2005,250.0,53,53,48,39
+Finland,Veikkausliiga,Kuopion Palloseura,21,Joslyn Luyeye-Lutumba,Right Winger,07/12/2002 (23),€250k,2002,250.0,54,55,52,40
+Finland,Veikkausliiga,Kuopion Palloseura,20,Piotr Parzyszek,Centre-Forward,08/09/1993 (33),€350k,1993,350.0,57,59,58,75
+Finland,Veikkausliiga,Kuopion Palloseura,11,Jaime Moreno,Centre-Forward,30/03/1995 (31),€250k,1995,250.0,54,48,51,61
+Finland,Veikkausliiga,Kuopion Palloseura,9,Gustav Engvall,Centre-Forward,29/04/1996 (30),€150k,1996,150.0,51,43,42,49

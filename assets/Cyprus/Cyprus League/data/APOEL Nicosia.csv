@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Cyprus,Cyprus League,APOEL Nicosia,1,Oliver Zelenika,Goalkeeper,14/05/1993 (33),€300k,1993,300.0,56,48,40,52
+Cyprus,Cyprus League,APOEL Nicosia,27,Vid Belec,Goalkeeper,06/06/1990 (36),€225k,1990,225.0,54,37,48,51
+Cyprus,Cyprus League,APOEL Nicosia,78,Savvas Michos,Goalkeeper,03/12/2007 (18),€75k,2007,75.0,44,30,32,53
+Cyprus,Cyprus League,APOEL Nicosia,91,Stratos Voniatis,Goalkeeper,15/01/2009 (17),-,2009,98.0,46,39,37,57
+Cyprus,Cyprus League,APOEL Nicosia,34,Konstantinos Laifis,Centre-Back,19/05/1993 (33),€900k,1993,900.0,63,51,47,64
+Cyprus,Cyprus League,APOEL Nicosia,16,Álvaro Carrillo,Centre-Back,06/04/2002 (24),€600k,2002,600.0,59,43,52,55
+Cyprus,Cyprus League,APOEL Nicosia,5,Milos Degenek,Centre-Back,28/04/1994 (32),€450k,1994,450.0,58,49,41,64
+Cyprus,Cyprus League,APOEL Nicosia,4,Georgios Nikolas Angelopoulos,Centre-Back,05/05/2004 (22),€400k,2004,400.0,56,45,53,53
+Cyprus,Cyprus League,APOEL Nicosia,45,Konstantinos Giannakou,Centre-Back,25/04/2005 (21),€175k,2005,175.0,50,43,50,52
+Cyprus,Cyprus League,APOEL Nicosia,3,Konstantinos Stafylidis,Left-Back,02/12/1993 (32),€375k,1993,375.0,57,56,52,45
+Cyprus,Cyprus League,APOEL Nicosia,14,Ángel García,Left-Back,03/02/1993 (33),€225k,1993,225.0,54,50,41,43
+Cyprus,Cyprus League,APOEL Nicosia,25,Joan Sastre,Right-Back,30/04/1997 (29),€800k,1997,800.0,62,71,57,55
+Cyprus,Cyprus League,APOEL Nicosia,21,Konstantinos Poursaitidis,Right-Back,24/01/2006 (20),€250k,2006,250.0,52,56,54,37
+Cyprus,Cyprus League,APOEL Nicosia,84,Marios Filippidis,Defensive Midfield,07/05/2009 (17),-,2009,47.0,41,37,43,30
+Cyprus,Cyprus League,APOEL Nicosia,8,Dálcio,Central Midfield,22/05/1996 (30),€1.00m,1996,1000.0,63,58,63,58
+Cyprus,Cyprus League,APOEL Nicosia,99,Facundo Pérez,Central Midfield,31/07/1999 (27),€600k,1999,600.0,59,53,59,54
+Cyprus,Cyprus League,APOEL Nicosia,6,Stylianos Vrontis,Central Midfield,05/11/2004 (21),€200k,2004,200.0,52,46,58,51
+Cyprus,Cyprus League,APOEL Nicosia,32,Ioannis Avramidis,Central Midfield,30/01/2006 (20),-,2006,128.0,48,45,45,52
+Cyprus,Cyprus League,APOEL Nicosia,9,Anastasios Bakasetas,Attacking Midfield,28/06/1993 (33),€3.00m,1993,3000.0,71,65,76,62
+Cyprus,Cyprus League,APOEL Nicosia,31,Filip Djuricic,Attacking Midfield,30/01/1992 (34),€800k,1992,800.0,62,44,64,47
+Cyprus,Cyprus League,APOEL Nicosia,72,Antonín Barák,Attacking Midfield,03/12/1994 (31),€800k,1994,800.0,62,61,64,44
+Cyprus,Cyprus League,APOEL Nicosia,23,Panagiotis Kattirtzis,Attacking Midfield,12/04/2006 (20),€275k,2006,275.0,53,46,53,39
+Cyprus,Cyprus League,APOEL Nicosia,10,Marquinhos,Left Winger,26/01/1997 (29),€1.00m,1997,1000.0,63,67,61,52
+Cyprus,Cyprus League,APOEL Nicosia,77,Daniel Mancini,Right Winger,11/11/1996 (29),€1.80m,1996,1800.0,67,68,74,44
+Cyprus,Cyprus League,APOEL Nicosia,18,Dimitrios Limnios,Right Winger,27/05/1998 (28),€1.30m,1998,1300.0,65,58,67,52
+Cyprus,Cyprus League,APOEL Nicosia,11,Gabriel Maioli,Right Winger,02/02/2003 (23),€500k,2003,500.0,58,69,56,51
+Cyprus,Cyprus League,APOEL Nicosia,70,Stavros Georgiou,Right Winger,19/10/2004 (21),€450k,2004,450.0,57,62,55,48
+Cyprus,Cyprus League,APOEL Nicosia,79,Pieros Sotiriou,Centre-Forward,13/01/1993 (33),€700k,1993,700.0,61,53,54,62
+Cyprus,Cyprus League,APOEL Nicosia,15,Fabricio Pedrozo,Centre-Forward,06/11/1992 (33),€150k,1992,150.0,51,40,44,46
+Cyprus,Cyprus League,APOEL Nicosia,19,Gustavo Manduca,Centre-Forward,22/06/2008 (18),€50k,2008,50.0,42,35,43,40

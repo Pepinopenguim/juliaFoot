@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Premier League,Manchester United,1,Senne Lammens,Goalkeeper,07/07/2002 (24),€35.00m,2002,35000.0,87,63,79,85
+England,Premier League,Manchester United,12,Karl Darlow,Goalkeeper,08/10/1990 (35),€200k,1990,200.0,53,41,47,47
+England,Premier League,Manchester United,22,Tom Heaton,Goalkeeper,15/04/1986 (40),€100k,1986,100.0,49,45,37,55
+England,Premier League,Manchester United,45,Dermot Mee,Goalkeeper,20/11/2002 (23),-,2002,62.0,45,33,28,56
+England,Premier League,Manchester United,15,Leny Yoro,Centre-Back,13/11/2005 (20),€50.00m,2005,50000.0,88,70,64,83
+England,Premier League,Manchester United,6,Lisandro Martínez,Centre-Back,18/01/1998 (28),€45.00m,1998,45000.0,89,70,71,95
+England,Premier League,Manchester United,4,Matthijs de Ligt,Centre-Back,12/08/1999 (27),€30.00m,1999,30000.0,86,67,74,84
+England,Premier League,Manchester United,26,Ayden Heaven,Centre-Back,22/09/2006 (20),€30.00m,2006,30000.0,84,54,65,72
+England,Premier League,Manchester United,5,Harry Maguire,Centre-Back,05/03/1993 (33),€8.00m,1993,8000.0,78,51,64,86
+England,Premier League,Manchester United,23,Luke Shaw,Left-Back,12/07/1995 (31),€8.00m,1995,8000.0,77,70,72,65
+England,Premier League,Manchester United,41,Harry Amass,Left-Back,16/03/2007 (19),€7.00m,2007,7000.0,74,72,67,63
+England,Premier League,Manchester United,2,Diogo Dalot,Right-Back,18/03/1999 (27),€30.00m,1999,30000.0,86,82,77,70
+England,Premier League,Manchester United,3,Noussair Mazraoui,Right-Back,14/11/1997 (28),€18.00m,1997,18000.0,83,91,72,62
+England,Premier League,Manchester United,20,Carlos Baleba,Defensive Midfield,03/01/2004 (22),€55.00m,2004,55000.0,90,71,90,96
+England,Premier League,Manchester United,17,Andrey Santos,Defensive Midfield,03/05/2004 (22),€40.00m,2004,40000.0,87,62,85,89
+England,Premier League,Manchester United,25,Manuel Ugarte,Defensive Midfield,11/04/2001 (25),€25.00m,2001,25000.0,85,70,80,76
+England,Premier League,Manchester United,37,Kobbie Mainoo,Central Midfield,19/04/2005 (21),€70.00m,2005,70000.0,91,85,87,73
+England,Premier League,Manchester United,18,Youri Tielemans,Central Midfield,07/05/1997 (29),€40.00m,1997,40000.0,89,78,91,78
+England,Premier League,Manchester United,39,Tyler Fletcher,Central Midfield,19/03/2007 (19),€1.50m,2007,1500.0,63,51,65,55
+England,Premier League,Manchester United,8,Bruno Fernandes,Attacking Midfield,08/09/1994 (32),€35.00m,1994,35000.0,88,62,93,79
+England,Premier League,Manchester United,7,Mason Mount,Attacking Midfield,10/01/1999 (27),€25.00m,1999,25000.0,85,67,81,79
+England,Premier League,Manchester United,9,Marcus Rashford,Left Winger,31/10/1997 (28),€40.00m,1997,40000.0,89,87,83,63
+England,Premier League,Manchester United,13,Patrick Dorgu,Left Winger,26/10/2004 (21),€35.00m,2004,35000.0,86,91,90,53
+England,Premier League,Manchester United,19,Bryan Mbeumo,Right Winger,07/08/1999 (27),€75.00m,1999,75000.0,93,100,84,78
+England,Premier League,Manchester United,16,Amad Diallo,Right Winger,11/07/2002 (24),€45.00m,2002,45000.0,89,91,81,55
+England,Premier League,Manchester United,31,Shea Lacey,Right Winger,14/04/2007 (19),€5.00m,2007,5000.0,71,68,67,52
+England,Premier League,Manchester United,10,Matheus Cunha,Centre-Forward,27/05/1999 (27),€75.00m,1999,75000.0,93,76,86,88
+England,Premier League,Manchester United,30,Benjamin Sesko,Centre-Forward,31/05/2003 (23),€75.00m,2003,75000.0,92,76,89,88
+England,Premier League,Manchester United,11,Joshua Zirkzee,Centre-Forward,22/05/2001 (25),€20.00m,2001,20000.0,83,67,65,85

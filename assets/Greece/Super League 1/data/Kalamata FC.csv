@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 1,Kalamata FC,40,Nikola Vasiljevic,Goalkeeper,24/06/1996 (30),€350k,1996,350.0,56,29,48,52
+Greece,Super League 1,Kalamata FC,26,Panagiotis Ginis,Goalkeeper,23/01/1999 (27),€250k,1999,250.0,54,38,54,42
+Greece,Super League 1,Kalamata FC,1,Giannis Gelios,Goalkeeper,24/04/1992 (34),€175k,1992,175.0,52,23,42,43
+Greece,Super League 1,Kalamata FC,70,Pavlos Varelas,Goalkeeper,15/01/2008 (18),-,2008,55.0,42,26,24,47
+Greece,Super League 1,Kalamata FC,97,Rodrigues,Centre-Back,10/10/1997 (28),€700k,1997,700.0,61,51,38,64
+Greece,Super League 1,Kalamata FC,4,Stefanos Stroungis,Centre-Back,09/10/1997 (28),€350k,1997,350.0,56,44,60,53
+Greece,Super League 1,Kalamata FC,18,Panagiotis Panagiotou,Centre-Back,16/01/2002 (24),€300k,2002,300.0,55,48,45,56
+Greece,Super League 1,Kalamata FC,44,Axel Guessand,Centre-Back,06/11/2004 (21),€300k,2004,300.0,54,33,46,48
+Greece,Super League 1,Kalamata FC,19,Junior Bakayoko,Centre-Back,02/12/1994 (31),€100k,1994,100.0,49,41,38,58
+Greece,Super League 1,Kalamata FC,3,Álex Pérez,Centre-Back,10/05/2006 (20),€25k,2006,25.0,39,32,35,42
+Greece,Super League 1,Kalamata FC,17,Julio Alonso,Left-Back,14/12/1998 (27),€600k,1998,600.0,60,58,53,55
+Greece,Super League 1,Kalamata FC,12,Ilias Chatzitheodoridis,Left-Back,05/11/1997 (28),€500k,1997,500.0,59,54,62,47
+Greece,Super League 1,Kalamata FC,42,Dimitrios Naoumis,Left-Back,03/08/2004 (22),€100k,2004,100.0,47,45,37,42
+Greece,Super League 1,Kalamata FC,29,Uros Ignjatovic,Right-Back,18/02/2001 (25),€600k,2001,600.0,59,49,53,52
+Greece,Super League 1,Kalamata FC,22,Petros Kaloutsikidis,Right-Back,28/03/2001 (25),€450k,2001,450.0,57,62,58,43
+Greece,Super League 1,Kalamata FC,21,Marcelino Carreazo,Defensive Midfield,17/12/1999 (26),€1.00m,1999,1000.0,63,47,47,61
+Greece,Super League 1,Kalamata FC,8,Argyrios Liatsikouras,Defensive Midfield,20/12/2006 (19),€300k,2006,300.0,53,46,53,57
+Greece,Super League 1,Kalamata FC,23,Gonzalo Piñeiro,Defensive Midfield,03/10/2000 (25),€225k,2000,225.0,53,50,46,55
+Greece,Super League 1,Kalamata FC,5,Aarón Martin,Central Midfield,24/11/2006 (19),€800k,2006,800.0,60,57,66,42
+Greece,Super League 1,Kalamata FC,7,Juan Cataldi,Central Midfield,17/12/1998 (27),€300k,1998,300.0,55,43,54,49
+Greece,Super League 1,Kalamata FC,6,Djibril Diarra,Central Midfield,30/04/2004 (22),€250k,2004,250.0,53,41,49,44
+Greece,Super League 1,Kalamata FC,16,Eugene Frimpong,Central Midfield,02/02/2003 (23),€150k,2003,150.0,50,44,54,48
+Greece,Super League 1,Kalamata FC,14,Ben Zidane,Central Midfield,01/10/2005 (20),€100k,2005,100.0,47,39,50,50
+Greece,Super League 1,Kalamata FC,24,Erik Hamza,Attacking Midfield,24/08/2007 (19),-,2007,89.0,45,43,39,28
+Greece,Super League 1,Kalamata FC,10,Arnór Sigurdsson,Left Winger,15/05/1999 (27),€1.50m,1999,1500.0,66,58,70,55
+Greece,Super League 1,Kalamata FC,11,Josete Miranda,Left Winger,22/07/1998 (28),€350k,1998,350.0,56,57,55,48
+Greece,Super League 1,Kalamata FC,20,Ahmad Mendes Moreira,Left Winger,27/06/1995 (31),€350k,1995,350.0,56,62,58,54
+Greece,Super League 1,Kalamata FC,77,Kenneth Vargas,Right Winger,17/04/2002 (24),€700k,2002,700.0,60,60,57,44
+Greece,Super League 1,Kalamata FC,32,Julián Bonetto,Right Winger,10/06/1994 (32),€200k,1994,200.0,53,60,52,41
+Greece,Super League 1,Kalamata FC,9,Jovanny Bolívar,Centre-Forward,16/12/2001 (24),€650k,2001,650.0,60,49,57,66
+Greece,Super League 1,Kalamata FC,91,Dawid Kurminowski,Centre-Forward,24/02/1999 (27),€250k,1999,250.0,54,46,49,53
+Greece,Super League 1,Kalamata FC,64,Savvas Mouzakis,Centre-Forward,06/11/2004 (21),€25k,2004,25.0,39,38,43,32
+Greece,Super League 1,Kalamata FC,99,Stavros Angelis,Centre-Forward,18/12/1999 (26),-,1999,55.0,45,35,35,53

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Veikkausliiga,Turun Palloseura,1,Elmo Henriksson,Goalkeeper,10/03/2003 (23),€150k,2003,150.0,50,32,44,43
+Finland,Veikkausliiga,Turun Palloseura,35,Dan Lauri,Goalkeeper,17/07/2009 (17),€50k,2009,50.0,42,19,39,38
+Finland,Veikkausliiga,Turun Palloseura,12,Henrik Asula,Goalkeeper,10/04/2009 (17),-,2009,76.0,44,34,40,39
+Finland,Veikkausliiga,Turun Palloseura,14,Matej Hradecky,Centre-Back,17/04/1995 (31),€150k,1995,150.0,51,48,41,50
+Finland,Veikkausliiga,Turun Palloseura,15,Charlemagne Azongnitode,Centre-Back,08/08/2001 (25),€150k,2001,150.0,50,45,38,48
+Finland,Veikkausliiga,Turun Palloseura,24,Nikolas Talo,Centre-Back,24/03/2003 (23),€150k,2003,150.0,50,50,41,51
+Finland,Veikkausliiga,Turun Palloseura,17,Atte Sihvonen,Centre-Back,18/02/1996 (30),€100k,1996,100.0,48,31,45,49
+Finland,Veikkausliiga,Turun Palloseura,25,Abdoulie Tamba,Centre-Back,11/01/2006 (20),€50k,2006,50.0,42,39,32,44
+Finland,Veikkausliiga,Turun Palloseura,3,Eetu Turkki,Left-Back,31/01/2007 (19),€200k,2007,200.0,50,49,42,50
+Finland,Veikkausliiga,Turun Palloseura,2,Oscar Häggström,Right-Back,24/04/2004 (22),€100k,2004,100.0,47,46,40,48
+Finland,Veikkausliiga,Turun Palloseura,77,Tobias Karkulowski,Right-Back,09/10/2004 (21),€50k,2004,50.0,43,55,40,41
+Finland,Veikkausliiga,Turun Palloseura,22,Timo Zaal,Defensive Midfield,09/02/2004 (22),€200k,2004,200.0,52,35,51,43
+Finland,Veikkausliiga,Turun Palloseura,6,Pau Juvanteny,Central Midfield,24/05/2000 (26),€100k,2000,100.0,48,50,54,39
+Finland,Veikkausliiga,Turun Palloseura,26,Lasse Ikonen,Central Midfield,19/01/2003 (23),€100k,2003,100.0,48,41,48,41
+Finland,Veikkausliiga,Turun Palloseura,28,Tomi Väkiparta,Central Midfield,06/01/2008 (18),€25k,2008,25.0,38,36,38,38
+Finland,Veikkausliiga,Turun Palloseura,10,Marius Könkkölä,Attacking Midfield,31/10/2003 (22),€150k,2003,150.0,50,48,47,33
+Finland,Veikkausliiga,Turun Palloseura,11,Elmer Vauhkonen,Left Winger,03/01/2006 (20),€100k,2006,100.0,47,44,54,44
+Finland,Veikkausliiga,Turun Palloseura,41,Samuel Anini Jr.,Left Winger,07/09/2002 (24),€25k,2002,25.0,40,39,36,30
+Finland,Veikkausliiga,Turun Palloseura,29,Albijon Muzaci,Right Winger,11/06/1996 (30),€100k,1996,100.0,48,57,46,34
+Finland,Veikkausliiga,Turun Palloseura,20,Miika Kauppila,Right Winger,28/07/2000 (26),€50k,2000,50.0,44,54,41,35
+Finland,Veikkausliiga,Turun Palloseura,7,Rasmus Harjanne,Right Winger,07/05/2007 (19),-,2007,82.0,45,43,53,41
+Finland,Veikkausliiga,Turun Palloseura,9,Luke Ivanovic,Centre-Forward,06/06/2000 (26),€150k,2000,150.0,51,44,50,49
+Finland,Veikkausliiga,Turun Palloseura,44,Nils Veinbergs,Centre-Forward,20/07/2007 (19),€125k,2007,125.0,47,41,42,47
+Finland,Veikkausliiga,Turun Palloseura,99,Kian Visser,Centre-Forward,05/12/2001 (24),€125k,2001,125.0,49,45,44,52

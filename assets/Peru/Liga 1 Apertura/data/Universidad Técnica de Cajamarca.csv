@@ -1,0 +1,22 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,1,Ángelo Campos,Goalkeeper,27/04/1993 (33),€275k,1993,275.0,55,37,50,55
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,29,Ignacio Barrios,Goalkeeper,26/10/1992 (33),€225k,1992,225.0,54,39,46,55
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,21,Ricardo Bettocchi,Goalkeeper,29/12/2001 (24),€125k,2001,125.0,49,25,35,45
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,3,Manuel Ganoza,Centre-Back,09/06/1999 (27),€300k,1999,300.0,55,47,43,44
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,2,Bruno Duarte,Centre-Back,20/06/1995 (31),€275k,1995,275.0,55,45,33,56
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,6,Francesco Cavagna,Centre-Back,16/09/2000 (26),€250k,2000,250.0,54,32,37,49
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,13,Dylan Caro,Left-Back,23/03/1999 (27),€250k,1999,250.0,54,61,40,44
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,5,Junior Huerto,Left-Back,26/04/1999 (27),€175k,1999,175.0,52,46,48,50
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,17,Luis Garro,Right-Back,20/07/1996 (30),€275k,1996,275.0,55,43,47,45
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,35,Gilmar Paredes,Right-Back,08/01/2003 (23),€275k,2003,275.0,54,55,51,50
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,8,David Dioses,Defensive Midfield,20/02/1996 (30),€225k,1996,225.0,54,47,50,54
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,88,Luis Arce,Defensive Midfield,03/12/1993 (32),€225k,1993,225.0,54,41,51,46
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,15,Joshua Cantt,Defensive Midfield,10/03/2003 (23),€125k,2003,125.0,49,35,55,50
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,16,Arquímedes Figuera,Defensive Midfield,06/10/1989 (36),€50k,1989,50.0,45,48,36,49
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,10,Marcos Lliuya,Attacking Midfield,27/03/1992 (34),€200k,1992,200.0,53,49,51,47
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,19,Adolfo Muñoz,Left Winger,12/12/1997 (28),€350k,1997,350.0,56,62,57,50
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,7,Jhosep Núñez,Left Winger,04/11/2003 (22),€275k,2003,275.0,54,52,47,38
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,22,David Camacho,Right Winger,12/06/1997 (29),€350k,1997,350.0,56,46,52,41
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,18,Santiago Gálvez,Right Winger,03/01/2004 (22),€150k,2004,150.0,50,46,53,42
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,9,Marlon de Jesús,Centre-Forward,04/09/1991 (35),€175k,1991,175.0,52,43,40,56
+Peru,Liga 1 Apertura,Universidad Técnica de Cajamarca,11,Abdiel Arroyo,Centre-Forward,13/12/1993 (32),€100k,1993,100.0,49,47,41,48

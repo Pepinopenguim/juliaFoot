@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Estonia,Premium Liiga,FCI Levadia,99,Karl Andre Vallner,Goalkeeper,28/02/1998 (28),€325k,1998,325.0,56,32,51,55
+Estonia,Premium Liiga,FCI Levadia,1,Oliver Ani,Goalkeeper,14/08/1998 (28),€100k,1998,100.0,48,26,46,46
+Estonia,Premium Liiga,FCI Levadia,6,Rasmus Peetson,Centre-Back,03/05/1995 (31),€300k,1995,300.0,55,37,45,54
+Estonia,Premium Liiga,FCI Levadia,35,Victory Iboro,Centre-Back,16/01/2005 (21),€300k,2005,300.0,54,38,48,47
+Estonia,Premium Liiga,FCI Levadia,4,Tanel Tammik,Centre-Back,14/06/2002 (24),€250k,2002,250.0,54,33,44,59
+Estonia,Premium Liiga,FCI Levadia,20,Abraham Nwankwo,Centre-Back,22/07/2001 (25),€150k,2001,150.0,50,43,37,46
+Estonia,Premium Liiga,FCI Levadia,29,Joseph Saliste,Left-Back,10/04/1995 (31),€275k,1995,275.0,55,50,53,34
+Estonia,Premium Liiga,FCI Levadia,23,Frank Liivak,Right-Back,07/07/1996 (30),€175k,1996,175.0,52,44,49,54
+Estonia,Premium Liiga,FCI Levadia,71,Kauã Davi,Right-Back,17/01/2004 (22),€25k,2004,25.0,39,36,26,27
+Estonia,Premium Liiga,FCI Levadia,18,Alexandre,Defensive Midfield,17/01/2003 (23),€200k,2003,200.0,52,48,51,54
+Estonia,Premium Liiga,FCI Levadia,11,Mihkel Ainsalu,Central Midfield,08/03/1996 (30),€350k,1996,350.0,56,48,62,47
+Estonia,Premium Liiga,FCI Levadia,8,Aleksandr Zakarlyuka,Central Midfield,24/06/1995 (31),€50k,1995,50.0,44,31,49,37
+Estonia,Premium Liiga,FCI Levadia,21,Maksimilian Skvortsov,Attacking Midfield,20/12/2007 (18),€250k,2007,250.0,52,46,52,34
+Estonia,Premium Liiga,FCI Levadia,33,Enock Otoo,Left Winger,28/06/2004 (22),€150k,2004,150.0,50,49,46,39
+Estonia,Premium Liiga,FCI Levadia,19,Geovani,Right Winger,15/05/2001 (25),€400k,2001,400.0,57,50,52,47
+Estonia,Premium Liiga,FCI Levadia,36,João Pedro,Right Winger,08/02/2002 (24),€325k,2002,325.0,55,51,53,38
+Estonia,Premium Liiga,FCI Levadia,5,Mark Oliver Roosnupp,Right Winger,12/05/1997 (29),€225k,1997,225.0,53,53,54,38
+Estonia,Premium Liiga,FCI Levadia,10,Wendell,Centre-Forward,17/02/2004 (22),€200k,2004,200.0,52,35,48,45
+Estonia,Premium Liiga,FCI Levadia,22,Mollo Bessala,Centre-Forward,10/10/2003 (22),€200k,2003,200.0,52,38,36,52
+Estonia,Premium Liiga,FCI Levadia,9,Nikoloz Kutateladze,Centre-Forward,19/03/2001 (25),€75k,2001,75.0,46,40,45,55
+Estonia,Premium Liiga,FCI Levadia,17,Robert Kirss,Centre-Forward,03/09/1994 (32),€75k,1994,75.0,47,29,35,49
+Estonia,Premium Liiga,FCI Levadia,7,Gregor Lehtmets,Centre-Forward,15/01/2004 (22),€10k,2004,10.0,34,20,32,38

@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Stockport County,26,Luca Ashby-Hammond,Goalkeeper,25/03/2001 (25),€300k,2001,300.0,55,39,42,53
+England,League One,Stockport County,32,Andrew Wogan,Goalkeeper,01/12/2005 (20),€50k,2005,50.0,43,28,28,43
+England,League One,Stockport County,1,Oliver Whatmuff,Goalkeeper,06/11/2007 (18),-,2007,104.0,46,27,44,48
+England,League One,Stockport County,5,Ethan Pye,Centre-Back,27/01/2003 (23),€900k,2003,900.0,62,41,50,69
+England,League One,Stockport County,33,Brad Hills,Centre-Back,10/03/2004 (22),€650k,2004,650.0,59,48,42,62
+England,League One,Stockport County,6,Eoghan O'Connell,Centre-Back,13/08/1995 (31),€400k,1995,400.0,57,41,45,65
+England,League One,Stockport County,25,Mamadou Jobe,Centre-Back,02/03/2003 (23),€400k,2003,400.0,56,43,49,62
+England,League One,Stockport County,12,Tom Wilson-Brown,Centre-Back,05/10/2004 (21),€100k,2004,100.0,47,35,35,54
+England,League One,Stockport County,24,Kyron Gordon,Centre-Back,24/05/2002 (24),-,2002,86.0,47,30,40,47
+England,League One,Stockport County,14,Tayo Edun,Left-Back,14/05/1998 (28),€250k,1998,250.0,54,47,55,48
+England,League One,Stockport County,17,Ryan Rydel,Left-Back,09/02/2001 (25),€150k,2001,150.0,50,40,61,49
+England,League One,Stockport County,2,Josh Dacres-Cogley,Right-Back,12/03/1996 (30),€500k,1996,500.0,59,61,46,41
+England,League One,Stockport County,-,Jay Mingi,Right-Back,22/10/2000 (25),€150k,2000,150.0,51,55,52,43
+England,League One,Stockport County,23,Ben Osborn,Central Midfield,05/08/1994 (32),€700k,1994,700.0,61,55,58,48
+England,League One,Stockport County,4,Lewis Bate,Central Midfield,28/10/2002 (23),€550k,2002,550.0,59,51,52,36
+England,League One,Stockport County,18,Lewis Fiorini,Central Midfield,17/05/2002 (24),€550k,2002,550.0,59,44,53,61
+England,League One,Stockport County,8,Callum Camps,Central Midfield,30/11/1995 (30),€250k,1995,250.0,54,45,48,56
+England,League One,Stockport County,10,Oliver Norwood,Central Midfield,12/04/1991 (35),€200k,1991,200.0,53,47,44,42
+England,League One,Stockport County,16,Harry Wood,Attacking Midfield,02/08/2002 (24),€325k,2002,325.0,55,49,55,46
+England,League One,Stockport County,20,Jason Adigun,Attacking Midfield,02/12/2003 (22),-,2003,124.0,49,41,51,44
+England,League One,Stockport County,7,Jack Diamond,Left Winger,12/01/2000 (26),€700k,2000,700.0,60,64,53,49
+England,League One,Stockport County,15,Ryan Glover,Right Winger,09/11/2000 (25),€350k,2000,350.0,56,51,60,40
+England,League One,Stockport County,30,Ethan Ennis,Right Winger,11/12/2004 (21),€250k,2004,250.0,53,56,44,47
+England,League One,Stockport County,28,Che Gardner,Right Winger,02/06/2007 (19),-,2007,51.0,42,45,45,21
+England,League One,Stockport County,19,Kyle Wootton,Centre-Forward,11/10/1996 (29),€700k,1996,700.0,61,51,52,58
+England,League One,Stockport County,9,Benoný Breki Andrésson,Centre-Forward,03/08/2005 (21),€400k,2005,400.0,56,50,57,51
+England,League One,Stockport County,29,Adama Sidibeh,Centre-Forward,27/03/1998 (28),€400k,1998,400.0,57,50,43,48
+England,League One,Stockport County,22,Mikael Mandron,Centre-Forward,11/10/1994 (31),€100k,1994,100.0,49,38,44,44

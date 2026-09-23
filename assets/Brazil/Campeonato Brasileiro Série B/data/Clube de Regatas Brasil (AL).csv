@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),12,Matheus Albino,Goalkeeper,04/02/1995 (31),€400k,1995,400.0,57,55,46,61
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),1,Vitor Caetano,Goalkeeper,01/07/1999 (27),€100k,1999,100.0,48,33,41,44
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),23,Fábio Henrique,Goalkeeper,20/10/2002 (23),€50k,2002,50.0,44,36,51,42
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),-,Pablo,Goalkeeper,24/05/2004 (22),-,2004,130.0,49,38,47,38
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),44,Henri,Centre-Back,19/02/2002 (24),€1.00m,2002,1000.0,62,51,48,64
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),27,Fábio Alemão,Centre-Back,08/10/1996 (29),€300k,1996,300.0,55,47,44,53
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),-,Darlisson,Centre-Back,01/12/2003 (22),€250k,2003,250.0,53,43,41,49
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),22,Bressan,Centre-Back,15/01/1993 (33),€200k,1993,200.0,53,40,42,50
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),33,Lyncon,Centre-Back,07/05/2005 (21),€100k,2005,100.0,47,36,48,54
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),36,Lucas Lovat,Left-Back,15/01/1997 (29),€600k,1997,600.0,60,63,48,55
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),6,Reverson,Left-Back,02/02/1997 (29),€300k,1997,300.0,55,49,46,49
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),77,Léo Campos,Left-Back,03/07/1992 (34),€50k,1992,50.0,45,43,47,36
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),32,Hereda,Right-Back,20/09/1998 (28),€800k,1998,800.0,61,55,60,56
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),2,Kevin,Right-Back,07/09/1997 (29),€150k,1997,150.0,51,53,38,45
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),45,Patrick de Lucca,Defensive Midfield,02/03/2000 (26),€900k,2000,900.0,62,45,53,61
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),-,Lucas Kallyel,Defensive Midfield,01/03/2004 (22),€350k,2004,350.0,55,47,48,58
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),50,Luizão,Defensive Midfield,20/02/1998 (28),€250k,1998,250.0,54,37,46,52
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),8,Crystopher,Central Midfield,07/06/1998 (28),€400k,1998,400.0,57,53,49,55
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),18,Geovane,Central Midfield,02/03/1999 (27),€400k,1999,400.0,57,44,69,47
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),21,Pedro Castro,Central Midfield,05/02/1993 (33),€200k,1993,200.0,53,49,49,46
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),-,Anderson Dias,Central Midfield,29/04/2005 (21),-,2005,76.0,45,35,48,40
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),10,Danielzinho,Attacking Midfield,11/01/1996 (30),€1.20m,1996,1200.0,64,50,64,49
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),26,Estêvão,Attacking Midfield,03/02/2002 (24),-,2002,64.0,45,40,52,40
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),11,Guilherme Pato,Left Winger,17/02/2001 (25),€250k,2001,250.0,54,58,45,40
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),95,Ygor Catatau,Left Winger,01/07/1995 (31),-,1995,111.0,49,49,45,32
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),17,Thiaguinho,Right Winger,13/03/2001 (25),€800k,2001,800.0,61,66,63,52
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),7,Douglas Baggio,Right Winger,02/02/1995 (31),€500k,1995,500.0,59,61,59,54
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),97,Dadá Belmonte,Right Winger,08/02/1997 (29),€300k,1997,300.0,55,65,48,50
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),-,Rodriguinho,Right Winger,22/12/2004 (21),€200k,2004,200.0,52,56,54,44
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),20,Vinícius Barata,Right Winger,12/02/1999 (27),€50k,1999,50.0,44,51,48,31
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),28,Mikael,Centre-Forward,28/05/1999 (27),€800k,1999,800.0,61,42,53,59
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),19,Luiz Phellype,Centre-Forward,27/09/1993 (32),€400k,1993,400.0,57,46,47,64
+Brazil,Campeonato Brasileiro Série B,Clube de Regatas Brasil (AL),9,João Neto,Centre-Forward,10/07/2003 (23),€150k,2003,150.0,50,37,45,55

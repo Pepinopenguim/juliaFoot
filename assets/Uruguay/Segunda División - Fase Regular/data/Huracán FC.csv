@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Segunda División - Fase Regular,Huracán FC,25,Nicolás Gentilio,Goalkeeper,13/04/1987 (39),€10k,1987,10.0,36,30,29,35
+Uruguay,Segunda División - Fase Regular,Huracán FC,1,Aarón Soria,Goalkeeper,06/01/1999 (27),-,1999,60.0,45,34,43,45
+Uruguay,Segunda División - Fase Regular,Huracán FC,12,Maximiliano Barrios,Goalkeeper,29/09/1999 (26),-,1999,65.0,46,34,34,37
+Uruguay,Segunda División - Fase Regular,Huracán FC,-,Alejandro Moreira,Defender,20/05/2003 (23),-,2003,91.0,47,48,46,65
+Uruguay,Segunda División - Fase Regular,Huracán FC,-,Fabricio Silveira,Centre-Back,18/09/2004 (22),€100k,2004,100.0,47,33,44,46
+Uruguay,Segunda División - Fase Regular,Huracán FC,4,Joaquín Machado,Centre-Back,05/05/2000 (26),€100k,2000,100.0,48,37,29,52
+Uruguay,Segunda División - Fase Regular,Huracán FC,17,Federico Alonso,Centre-Back,04/04/1991 (35),€50k,1991,50.0,45,32,31,51
+Uruguay,Segunda División - Fase Regular,Huracán FC,2,Felipe Celli,Centre-Back,13/07/2002 (24),€25k,2002,25.0,40,24,27,39
+Uruguay,Segunda División - Fase Regular,Huracán FC,3,Emiliano García,Centre-Back,26/11/1989 (36),€25k,1989,25.0,41,31,35,41
+Uruguay,Segunda División - Fase Regular,Huracán FC,15,Leonardo Osorio,Centre-Back,21/01/2003 (23),-,2003,56.0,44,37,40,54
+Uruguay,Segunda División - Fase Regular,Huracán FC,6,Julián Pedrosa,Left-Back,30/05/2003 (23),€75k,2003,75.0,46,42,50,30
+Uruguay,Segunda División - Fase Regular,Huracán FC,13,Axel Müller,Left-Back,02/10/1996 (29),€50k,1996,50.0,44,37,31,32
+Uruguay,Segunda División - Fase Regular,Huracán FC,21,Joaquín Robatto,Right-Back,02/11/2003 (22),€125k,2003,125.0,49,52,37,33
+Uruguay,Segunda División - Fase Regular,Huracán FC,8,Jairo Coronel,Defensive Midfield,04/03/1996 (30),€150k,1996,150.0,51,37,41,48
+Uruguay,Segunda División - Fase Regular,Huracán FC,26,Facundo Greno,Defensive Midfield,16/01/2001 (25),€50k,2001,50.0,44,37,43,43
+Uruguay,Segunda División - Fase Regular,Huracán FC,5,Iván Salazar,Central Midfield,28/01/1998 (28),€100k,1998,100.0,48,43,55,43
+Uruguay,Segunda División - Fase Regular,Huracán FC,11,Maximiliano Rodríguez,Central Midfield,06/06/1999 (27),€100k,1999,100.0,48,43,45,38
+Uruguay,Segunda División - Fase Regular,Huracán FC,10,Keiner Pérez,Central Midfield,02/02/2002 (24),€25k,2002,25.0,40,36,41,35
+Uruguay,Segunda División - Fase Regular,Huracán FC,-,Dilan Flores,Central Midfield,11/12/2005 (20),-,2005,53.0,43,28,44,38
+Uruguay,Segunda División - Fase Regular,Huracán FC,80,Franco Mederos,Left Midfield,27/08/2001 (25),€300k,2001,300.0,55,48,50,43
+Uruguay,Segunda División - Fase Regular,Huracán FC,16,Maximiliano Lombardi,Attacking Midfield,11/05/1987 (39),€10k,1987,10.0,36,37,41,25
+Uruguay,Segunda División - Fase Regular,Huracán FC,28,Santiago Syzard,Attacking Midfield,14/08/2007 (19),-,2007,114.0,47,34,51,40
+Uruguay,Segunda División - Fase Regular,Huracán FC,24,Facundo Silvera,Left Winger,18/11/2001 (24),€200k,2001,200.0,52,52,46,37
+Uruguay,Segunda División - Fase Regular,Huracán FC,7,Anthony Cutti,Left Winger,30/07/2000 (26),€100k,2000,100.0,48,42,41,40
+Uruguay,Segunda División - Fase Regular,Huracán FC,-,Adriano Bispo,Left Winger,11/07/2005 (21),-,2005,127.0,48,48,38,37
+Uruguay,Segunda División - Fase Regular,Huracán FC,27,David Juárez,Right Winger,24/11/2007 (18),€25k,2007,25.0,38,27,30,26
+Uruguay,Segunda División - Fase Regular,Huracán FC,18,Rodrigo Rey,Centre-Forward,18/10/2004 (21),€175k,2004,175.0,51,51,36,53
+Uruguay,Segunda División - Fase Regular,Huracán FC,9,Sergio Cortelezzi,Centre-Forward,09/09/1994 (32),€100k,1994,100.0,49,41,40,54
+Uruguay,Segunda División - Fase Regular,Huracán FC,19,Mateo Aramburu,Centre-Forward,10/03/1998 (28),€50k,1998,50.0,44,39,35,39
+Uruguay,Segunda División - Fase Regular,Huracán FC,-,Joaquín Gómez Mattar,Centre-Forward,21/03/2005 (21),-,2005,74.0,45,38,30,49

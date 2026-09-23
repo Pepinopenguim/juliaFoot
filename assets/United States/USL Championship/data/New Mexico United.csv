@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,USL Championship,New Mexico United,56,Raiko Arozarena,Goalkeeper,27/03/1997 (29),€150k,1997,150.0,51,38,36,54
+United States,USL Championship,New Mexico United,13,Kris Shakes,Goalkeeper,27/04/2001 (25),€125k,2001,125.0,49,37,43,50
+United States,USL Championship,New Mexico United,54,Edwin Ortiz,Goalkeeper,(-),-,False,44.0,44,30,35,38
+United States,USL Championship,New Mexico United,4,Kipp Keller,Centre-Back,14/07/2000 (26),€150k,2000,150.0,51,41,42,63
+United States,USL Championship,New Mexico United,27,Maliek Howell,Centre-Back,27/01/1999 (27),€150k,1999,150.0,51,39,44,52
+United States,USL Championship,New Mexico United,24,Tyler Blackett,Centre-Back,02/04/1994 (32),€125k,1994,125.0,50,34,37,48
+United States,USL Championship,New Mexico United,2,Niko Hämäläinen,Left-Back,05/03/1997 (29),€250k,1997,250.0,54,64,48,48
+United States,USL Championship,New Mexico United,3,Chris Gloster,Left-Back,28/07/2000 (26),€250k,2000,250.0,54,55,40,50
+United States,USL Championship,New Mexico United,19,Zico Bailey,Defensive Midfield,27/08/2000 (26),€200k,2000,200.0,52,41,44,56
+United States,USL Championship,New Mexico United,6,Gedion Zelalem,Defensive Midfield,26/01/1997 (29),€175k,1997,175.0,52,37,47,46
+United States,USL Championship,New Mexico United,15,Ousman Jabang,Defensive Midfield,24/03/2001 (25),€150k,2001,150.0,50,34,49,56
+United States,USL Championship,New Mexico United,21,Valentin Noël,Central Midfield,27/04/1999 (27),€300k,1999,300.0,55,48,57,52
+United States,USL Championship,New Mexico United,18,Sofiane Djeffal,Central Midfield,09/04/1999 (27),€200k,1999,200.0,52,50,55,44
+United States,USL Championship,New Mexico United,16,Will Seymore,Central Midfield,29/02/1992 (34),€100k,1992,100.0,49,50,63,44
+United States,USL Championship,New Mexico United,28,Cam Wilkerson,Central Midfield,07/09/2004 (22),€100k,2004,100.0,47,41,49,43
+United States,USL Championship,New Mexico United,7,Niall Reid-Stephen,Right Midfield,08/09/2001 (25),€200k,2001,200.0,52,51,55,48
+United States,USL Championship,New Mexico United,14,Charlie Dennis,Attacking Midfield,28/09/1995 (30),€175k,1995,175.0,52,39,47,47
+United States,USL Championship,New Mexico United,11,Cristian Nava,Left Winger,02/09/2003 (23),€75k,2003,75.0,46,38,44,40
+United States,USL Championship,New Mexico United,5,Dayonn Harris,Right Winger,29/08/1997 (29),€125k,1997,125.0,50,48,44,41
+United States,USL Championship,New Mexico United,17,Jake LaCava,Right Winger,12/01/2001 (25),€125k,2001,125.0,49,46,38,32
+United States,USL Championship,New Mexico United,10,Greg Hurst,Centre-Forward,08/04/1997 (29),€250k,1997,250.0,54,41,40,52
+United States,USL Championship,New Mexico United,9,Justin Rennicks,Centre-Forward,20/03/1999 (27),€200k,1999,200.0,52,38,44,56
+United States,USL Championship,New Mexico United,29,Luther Archimède,Centre-Forward,17/09/1999 (27),€100k,1999,100.0,48,42,43,49
+United States,USL Championship,New Mexico United,31,Joseph Melto Quiah,Striker,29/10/2004 (21),-,2004,70.0,45,36,45,50
+United States,USL Championship,New Mexico United,48,Grady Gilchrist,Striker,10/04/2006 (20),-,2006,118.0,48,54,55,47

@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,US Cremonese,1,Andrea Fulignati,Goalkeeper,31/10/1994 (31),€750k,1994,750.0,61,40,53,62
+Italy,Serie B,US Cremonese,22,Federico Agazzi,Goalkeeper,13/11/2004 (21),€275k,2004,275.0,54,34,52,57
+Italy,Serie B,US Cremonese,12,Marco Festa,Goalkeeper,06/06/1992 (34),€200k,1992,200.0,53,36,38,43
+Italy,Serie B,US Cremonese,5,Sebastiano Luperto,Centre-Back,06/09/1996 (30),€4.00m,1996,4000.0,72,59,58,73
+Italy,Serie B,US Cremonese,6,Federico Baschirotto,Centre-Back,20/09/1996 (30),€3.50m,1996,3500.0,72,49,53,73
+Italy,Serie B,US Cremonese,13,Fellipe Jack,Centre-Back,12/01/2006 (20),€2.50m,2006,2500.0,67,53,57,78
+Italy,Serie B,US Cremonese,38,Alessandro Vogliacco,Centre-Back,14/09/1998 (28),€2.50m,1998,2500.0,69,49,45,66
+Italy,Serie B,US Cremonese,15,Matteo Bianchetti,Centre-Back,17/03/1993 (33),€800k,1993,800.0,62,36,49,59
+Italy,Serie B,US Cremonese,3,Giuseppe Pezzella,Left-Back,29/11/1997 (28),€2.00m,1997,2000.0,68,67,54,59
+Italy,Serie B,US Cremonese,21,Yuri Rocchetti,Left-Back,15/06/2003 (23),€700k,2003,700.0,60,56,54,41
+Italy,Serie B,US Cremonese,4,Tommaso Barbieri,Right-Back,26/08/2002 (24),€3.80m,2002,3800.0,71,82,60,46
+Italy,Serie B,US Cremonese,33,Alberto Grassi,Defensive Midfield,07/03/1995 (31),€1.40m,1995,1400.0,65,54,66,62
+Italy,Serie B,US Cremonese,16,Fabio Gerli,Defensive Midfield,23/12/1996 (29),€1.00m,1996,1000.0,63,53,61,65
+Italy,Serie B,US Cremonese,8,Simone Lottici Tessadri,Defensive Midfield,30/06/2006 (20),€200k,2006,200.0,51,46,57,51
+Italy,Serie B,US Cremonese,27,Jari Vandeputte,Central Midfield,14/02/1996 (30),€3.00m,1996,3000.0,71,66,71,57
+Italy,Serie B,US Cremonese,2,Morten Thorsby,Central Midfield,05/05/1996 (30),€2.80m,1996,2800.0,70,68,74,53
+Italy,Serie B,US Cremonese,18,Michele Collocolo,Central Midfield,08/11/1999 (26),€2.40m,1999,2400.0,69,58,77,70
+Italy,Serie B,US Cremonese,20,Simone Pontisso,Central Midfield,20/03/1997 (29),€1.20m,1997,1200.0,64,59,62,61
+Italy,Serie B,US Cremonese,25,Dachi Lordkipanidze,Central Midfield,08/03/2005 (21),€450k,2005,450.0,56,59,50,54
+Italy,Serie B,US Cremonese,71,Salvatore Elia,Right Midfield,30/06/1999 (27),€2.20m,1999,2200.0,68,64,73,61
+Italy,Serie B,US Cremonese,14,Tommaso Berti,Attacking Midfield,07/03/2004 (22),€5.50m,2004,5500.0,73,62,77,66
+Italy,Serie B,US Cremonese,10,Adin Licina,Right Winger,06/01/2007 (19),€1.80m,2007,1800.0,64,63,62,45
+Italy,Serie B,US Cremonese,17,Adrian Lickūnas,Right Winger,28/03/2006 (20),€75k,2006,75.0,45,43,42,37
+Italy,Serie B,US Cremonese,90,Federico Bonazzoli,Centre-Forward,21/05/1997 (29),€2.50m,1997,2500.0,69,56,65,81
+Italy,Serie B,US Cremonese,19,Marco Nasti,Centre-Forward,17/09/2003 (23),€1.40m,2003,1400.0,65,59,57,71
+Italy,Serie B,US Cremonese,9,Manuel De Luca,Centre-Forward,17/07/1998 (28),€1.30m,1998,1300.0,65,56,52,68
+Italy,Serie B,US Cremonese,11,Milan Djuric,Centre-Forward,22/05/1990 (36),€1.00m,1990,1000.0,64,58,54,66
+Italy,Serie B,US Cremonese,7,David Stückler,Centre-Forward,07/10/2004 (21),€500k,2004,500.0,57,40,50,56

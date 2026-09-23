@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,2. Bundesliga,VfL Bochum,1,Timo Horn,Goalkeeper,12/05/1993 (33),€600k,1993,600.0,60,45,45,59
+Germany,2. Bundesliga,VfL Bochum,16,Tino Casali,Goalkeeper,14/11/1995 (30),€200k,1995,200.0,53,31,40,47
+Germany,2. Bundesliga,VfL Bochum,38,Hugo Rölleke,Goalkeeper,06/05/2005 (21),€50k,2005,50.0,43,29,34,45
+Germany,2. Bundesliga,VfL Bochum,15,Michael Steinwender,Centre-Back,04/05/2000 (26),€1.20m,2000,1200.0,64,46,53,59
+Germany,2. Bundesliga,VfL Bochum,3,Philipp Strompf,Centre-Back,23/04/1998 (28),€1.00m,1998,1000.0,63,38,47,69
+Germany,2. Bundesliga,VfL Bochum,5,Karol Mets,Centre-Back,16/05/1993 (33),€600k,1993,600.0,60,50,39,50
+Germany,2. Bundesliga,VfL Bochum,4,Yiğit Karademir,Centre-Back,10/04/2004 (22),€350k,2004,350.0,55,47,45,67
+Germany,2. Bundesliga,VfL Bochum,32,Maximilian Wittek,Left-Back,21/08/1995 (31),€900k,1995,900.0,63,56,40,48
+Germany,2. Bundesliga,VfL Bochum,31,Leon Sawas,Left-Back,11/07/2007 (19),€50k,2007,50.0,42,40,34,28
+Germany,2. Bundesliga,VfL Bochum,13,Oliver Olsen,Right-Back,13/08/2000 (26),€1.50m,2000,1500.0,65,60,51,52
+Germany,2. Bundesliga,VfL Bochum,8,Jean Manuel Mbom,Right-Back,24/02/2000 (26),€1.20m,2000,1200.0,64,63,52,51
+Germany,2. Bundesliga,VfL Bochum,2,Sean Klaiber,Right-Back,31/07/1994 (32),€900k,1994,900.0,63,58,59,65
+Germany,2. Bundesliga,VfL Bochum,6,Enis Cokaj,Defensive Midfield,23/02/1999 (27),€1.00m,1999,1000.0,63,43,67,70
+Germany,2. Bundesliga,VfL Bochum,39,Lasse Isbruch,Defensive Midfield,15/06/2008 (18),€500k,2008,500.0,56,49,40,56
+Germany,2. Bundesliga,VfL Bochum,24,Mats Pannewig,Central Midfield,28/10/2004 (21),€3.00m,2004,3000.0,69,57,58,54
+Germany,2. Bundesliga,VfL Bochum,28,Charlie Patiño,Central Midfield,17/10/2003 (22),€600k,2003,600.0,59,56,64,47
+Germany,2. Bundesliga,VfL Bochum,34,Tom Meyer,Central Midfield,22/12/2007 (18),€300k,2007,300.0,53,52,53,57
+Germany,2. Bundesliga,VfL Bochum,23,Koji Miyoshi,Right Midfield,26/03/1997 (29),€1.00m,1997,1000.0,63,66,61,46
+Germany,2. Bundesliga,VfL Bochum,10,Berkan Taz,Attacking Midfield,19/12/1998 (27),€700k,1998,700.0,61,57,55,41
+Germany,2. Bundesliga,VfL Bochum,17,Gerrit Holtmann,Left Winger,25/03/1995 (31),€700k,1995,700.0,61,52,56,51
+Germany,2. Bundesliga,VfL Bochum,37,Alessandro Crimaldi,Left Winger,28/09/2007 (18),€150k,2007,150.0,49,48,48,36
+Germany,2. Bundesliga,VfL Bochum,14,Jarne Steuckers,Right Winger,04/02/2002 (24),€5.00m,2002,5000.0,73,79,66,54
+Germany,2. Bundesliga,VfL Bochum,7,Christian Rasmussen,Right Winger,19/01/2003 (23),€1.20m,2003,1200.0,64,62,66,54
+Germany,2. Bundesliga,VfL Bochum,27,Babis Drakas,Right Winger,04/02/2003 (23),€175k,2003,175.0,51,63,44,39
+Germany,2. Bundesliga,VfL Bochum,19,Daniel Hanslik,Centre-Forward,06/10/1996 (29),€800k,1996,800.0,62,47,52,57
+Germany,2. Bundesliga,VfL Bochum,29,Mansour Ouro-Tagba,Centre-Forward,17/12/2004 (21),€600k,2004,600.0,59,44,48,61
+Germany,2. Bundesliga,VfL Bochum,33,Philipp Hofmann,Centre-Forward,30/03/1993 (33),€600k,1993,600.0,60,52,51,56
+Germany,2. Bundesliga,VfL Bochum,36,Luis Pick,Centre-Forward,05/11/2007 (18),-,2007,51.0,42,38,28,39

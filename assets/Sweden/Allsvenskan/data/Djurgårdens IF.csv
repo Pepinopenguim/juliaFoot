@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,Djurgårdens IF,35,Jacob Rinne,Goalkeeper,20/06/1993 (33),€400k,1993,400.0,57,40,50,62
+Sweden,Allsvenskan,Djurgårdens IF,30,Lukas Jonsson,Goalkeeper,21/10/1992 (33),€200k,1992,200.0,53,44,41,43
+Sweden,Allsvenskan,Djurgårdens IF,5,Miro Tenho,Centre-Back,02/04/1995 (31),€750k,1995,750.0,61,42,45,66
+Sweden,Allsvenskan,Djurgårdens IF,4,Jacob Une,Centre-Back,08/04/1994 (32),€550k,1994,550.0,59,46,51,60
+Sweden,Allsvenskan,Djurgårdens IF,21,Mikael Marqués,Centre-Back,08/09/2001 (25),€500k,2001,500.0,58,40,44,52
+Sweden,Allsvenskan,Djurgårdens IF,25,Daryl Tschoumy-Nana,Centre-Back,17/01/2007 (19),-,2007,71.0,44,33,34,43
+Sweden,Allsvenskan,Djurgårdens IF,24,Max Larsson,Left-Back,07/07/2003 (23),€1.00m,2003,1000.0,62,72,52,51
+Sweden,Allsvenskan,Djurgårdens IF,-,Lucca Gentil,Left-Back,10/11/2007 (18),-,2007,101.0,46,51,40,30
+Sweden,Allsvenskan,Djurgårdens IF,18,Adam Ståhl,Right-Back,08/10/1994 (31),€900k,1994,900.0,63,62,66,47
+Sweden,Allsvenskan,Djurgårdens IF,2,Piotr Johansson,Right-Back,28/02/1995 (31),€700k,1995,700.0,61,56,63,47
+Sweden,Allsvenskan,Djurgårdens IF,13,Daniel Stensson,Defensive Midfield,24/03/1997 (29),€500k,1997,500.0,59,45,55,63
+Sweden,Allsvenskan,Djurgårdens IF,20,Matias Siltanen,Central Midfield,29/03/2007 (19),€10.00m,2007,10000.0,76,64,75,63
+Sweden,Allsvenskan,Djurgårdens IF,6,Peter Langhoff,Central Midfield,09/01/2004 (22),€850k,2004,850.0,61,43,67,59
+Sweden,Allsvenskan,Djurgårdens IF,7,Christos Almyras,Central Midfield,18/07/2005 (21),€500k,2005,500.0,57,53,61,56
+Sweden,Allsvenskan,Djurgårdens IF,29,Alexander Johansson,Central Midfield,03/09/2009 (17),-,2009,84.0,45,39,39,34
+Sweden,Allsvenskan,Djurgårdens IF,8,Patric Åslund,Right Midfield,01/08/2002 (24),€900k,2002,900.0,62,53,54,57
+Sweden,Allsvenskan,Djurgårdens IF,16,Bo Hegland,Attacking Midfield,18/06/2004 (22),€7.00m,2004,7000.0,75,58,74,62
+Sweden,Allsvenskan,Djurgårdens IF,10,Abdul Abdulmalik,Left Winger,21/04/2003 (23),€2.00m,2003,2000.0,67,68,61,58
+Sweden,Allsvenskan,Djurgårdens IF,19,Jeppe Okkels,Left Winger,27/07/1999 (27),€2.00m,1999,2000.0,67,75,70,47
+Sweden,Allsvenskan,Djurgårdens IF,11,Oskar Fallenius,Left Winger,01/11/2001 (24),€400k,2001,400.0,57,57,56,41
+Sweden,Allsvenskan,Djurgårdens IF,27,Sander Ringberg,Left Winger,12/08/1999 (27),€200k,1999,200.0,52,54,53,49
+Sweden,Allsvenskan,Djurgårdens IF,26,Angelo Agbejoye,Right Winger,07/09/2007 (19),-,2007,118.0,47,40,61,32
+Sweden,Allsvenskan,Djurgårdens IF,28,Alexander Andersson,Right Winger,25/04/2010 (16),-,2010,94.0,45,45,45,33
+Sweden,Allsvenskan,Djurgårdens IF,9,Kristian Strømland Lien,Centre-Forward,30/09/2001 (24),€3.50m,2001,3500.0,71,67,59,74
+Sweden,Allsvenskan,Djurgårdens IF,14,Charlie Rosenqvist,Centre-Forward,01/05/2007 (19),€2.50m,2007,2500.0,67,57,60,65

@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Israel,Ligat ha'Al,Maccabi Tel Aviv,22,Ofek Melika,Goalkeeper,23/01/2005 (21),€1.20m,2005,1200.0,63,45,64,69
+Israel,Ligat ha'Al,Maccabi Tel Aviv,90,Roi Mishpati,Goalkeeper,23/11/1992 (33),€175k,1992,175.0,52,35,39,41
+Israel,Ligat ha'Al,Maccabi Tel Aviv,50,Idan Trau,Goalkeeper,16/09/2007 (19),-,2007,73.0,44,22,40,41
+Israel,Ligat ha'Al,Maccabi Tel Aviv,51,Shalev Saadya,Goalkeeper,23/02/2006 (20),-,2006,86.0,46,31,49,40
+Israel,Ligat ha'Al,Maccabi Tel Aviv,6,Tyrese Asante,Centre-Back,09/04/2002 (24),€2.70m,2002,2700.0,69,59,58,69
+Israel,Ligat ha'Al,Maccabi Tel Aviv,5,Mohamed Camara,Centre-Back,28/08/1997 (29),€1.40m,1997,1400.0,65,54,48,67
+Israel,Ligat ha'Al,Maccabi Tel Aviv,13,Raz Shlomo,Centre-Back,13/08/1999 (27),€800k,1999,800.0,61,47,42,60
+Israel,Ligat ha'Al,Maccabi Tel Aviv,41,Itay Ben Hemo,Centre-Back,06/02/2002 (24),€350k,2002,350.0,56,42,42,54
+Israel,Ligat ha'Al,Maccabi Tel Aviv,25,Shahar Rosen,Left-Back,29/09/2002 (23),€375k,2002,375.0,56,59,49,42
+Israel,Ligat ha'Al,Maccabi Tel Aviv,14,Denny Gropper,Left-Back,16/03/1999 (27),€300k,1999,300.0,55,55,53,48
+Israel,Ligat ha'Al,Maccabi Tel Aviv,21,Noam Ben Harush,Right-Back,13/05/2005 (21),€1.20m,2005,1200.0,63,59,68,58
+Israel,Ligat ha'Al,Maccabi Tel Aviv,2,James Tavernier,Right-Back,31/10/1991 (34),€500k,1991,500.0,59,62,61,43
+Israel,Ligat ha'Al,Maccabi Tel Aviv,17,Kristijan Belic,Defensive Midfield,25/03/2001 (25),€2.50m,2001,2500.0,69,57,69,72
+Israel,Ligat ha'Al,Maccabi Tel Aviv,28,Issouf Sissokho,Defensive Midfield,30/01/2002 (24),€1.70m,2002,1700.0,66,49,54,64
+Israel,Ligat ha'Al,Maccabi Tel Aviv,30,Itamar Noy,Defensive Midfield,28/04/2001 (25),€700k,2001,700.0,60,49,55,59
+Israel,Ligat ha'Al,Maccabi Tel Aviv,18,Dan Glazer,Defensive Midfield,20/09/1996 (30),€600k,1996,600.0,60,50,52,62
+Israel,Ligat ha'Al,Maccabi Tel Aviv,53,Roei Magor,Defensive Midfield,12/03/2007 (19),-,2007,60.0,43,38,54,50
+Israel,Ligat ha'Al,Maccabi Tel Aviv,16,Gabi Kanichowsky,Central Midfield,24/08/1997 (29),€2.50m,1997,2500.0,69,59,72,58
+Israel,Ligat ha'Al,Maccabi Tel Aviv,36,Ido Shahar,Central Midfield,20/08/2001 (25),€1.50m,2001,1500.0,65,50,66,58
+Israel,Ligat ha'Al,Maccabi Tel Aviv,42,Dor Peretz,Attacking Midfield,17/05/1995 (31),€1.60m,1995,1600.0,66,62,72,47
+Israel,Ligat ha'Al,Maccabi Tel Aviv,60,Ilay Ben Simon,Attacking Midfield,30/03/2009 (17),€750k,2009,750.0,58,50,54,55
+Israel,Ligat ha'Al,Maccabi Tel Aviv,29,Hélio Varela,Left Winger,03/05/2002 (24),€3.40m,2002,3400.0,71,66,74,54
+Israel,Ligat ha'Al,Maccabi Tel Aviv,33,Hisham Layous,Left Winger,13/11/2000 (25),€700k,2000,700.0,60,64,56,52
+Israel,Ligat ha'Al,Maccabi Tel Aviv,77,Osher Davida,Right Winger,18/02/2001 (25),€1.50m,2001,1500.0,65,53,61,50
+Israel,Ligat ha'Al,Maccabi Tel Aviv,11,Sagiv Jehezkel,Right Winger,21/03/1995 (31),€375k,1995,375.0,57,58,44,46
+Israel,Ligat ha'Al,Maccabi Tel Aviv,9,Ester Sokler,Centre-Forward,04/06/1999 (27),€1.50m,1999,1500.0,66,59,62,72
+Israel,Ligat ha'Al,Maccabi Tel Aviv,19,Elad Madmon,Centre-Forward,10/02/2004 (22),€1.20m,2004,1200.0,63,52,64,61
+Israel,Ligat ha'Al,Maccabi Tel Aviv,98,Ion Nicolaescu,Centre-Forward,07/09/1998 (28),€1.00m,1998,1000.0,63,61,43,54

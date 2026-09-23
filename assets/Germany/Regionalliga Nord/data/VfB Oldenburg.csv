@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Nord,VfB Oldenburg,1,Jhonny Peitzmeier,Goalkeeper,04/11/2000 (25),€150k,2000,150.0,51,30,49,43
+Germany,Regionalliga Nord,VfB Oldenburg,25,Ole Springer,Goalkeeper,29/11/1991 (34),-,1991,104.0,49,26,36,50
+Germany,Regionalliga Nord,VfB Oldenburg,12,Hugo Jung,Goalkeeper,05/03/2008 (18),-,2008,85.0,45,19,37,40
+Germany,Regionalliga Nord,VfB Oldenburg,20,Marc Schröder,Centre-Back,08/12/2001 (24),€125k,2001,125.0,49,37,34,48
+Germany,Regionalliga Nord,VfB Oldenburg,4,Leon Deichmann,Centre-Back,24/02/1997 (29),€100k,1997,100.0,48,38,33,44
+Germany,Regionalliga Nord,VfB Oldenburg,34,Ermal Pepshi,Centre-Back,14/04/2004 (22),€50k,2004,50.0,43,38,31,42
+Germany,Regionalliga Nord,VfB Oldenburg,3,Nico Mai,Left-Back,09/03/2001 (25),€100k,2001,100.0,48,49,38,40
+Germany,Regionalliga Nord,VfB Oldenburg,44,Nico Knystock,Left-Back,19/10/1995 (30),€50k,1995,50.0,44,41,44,41
+Germany,Regionalliga Nord,VfB Oldenburg,5,Anouar Adam,Right-Back,09/02/1999 (27),€75k,1999,75.0,46,51,40,45
+Germany,Regionalliga Nord,VfB Oldenburg,33,Ngufor Anubodem,Right-Back,01/05/2004 (22),€75k,2004,75.0,46,41,33,46
+Germany,Regionalliga Nord,VfB Oldenburg,17,Patrick Möschl,Right-Back,06/03/1993 (33),€50k,1993,50.0,45,49,35,37
+Germany,Regionalliga Nord,VfB Oldenburg,23,Louis Hajdinaj,Right-Back,11/08/2005 (21),€25k,2005,25.0,39,39,35,37
+Germany,Regionalliga Nord,VfB Oldenburg,21,Nick Otto,Defensive Midfield,27/05/1999 (27),€75k,1999,75.0,46,31,42,41
+Germany,Regionalliga Nord,VfB Oldenburg,24,Dominik Kasper,Central Midfield,01/03/2004 (22),€100k,2004,100.0,47,33,46,43
+Germany,Regionalliga Nord,VfB Oldenburg,14,Nelio Hemberger,Central Midfield,02/05/2007 (19),€10k,2007,10.0,33,25,27,29
+Germany,Regionalliga Nord,VfB Oldenburg,9,Drilon Demaj,Attacking Midfield,27/12/2000 (25),€125k,2000,125.0,49,43,47,36
+Germany,Regionalliga Nord,VfB Oldenburg,7,Vjekoslav Taritas,Attacking Midfield,27/09/1999 (26),€100k,1999,100.0,48,43,55,39
+Germany,Regionalliga Nord,VfB Oldenburg,19,Vincent Hagen,Attacking Midfield,15/03/2006 (20),€10k,2006,10.0,34,31,34,20
+Germany,Regionalliga Nord,VfB Oldenburg,8,Rafael Brand,Left Winger,09/09/1994 (32),€100k,1994,100.0,49,51,48,37
+Germany,Regionalliga Nord,VfB Oldenburg,27,Abdul-Hussein Trad,Left Winger,11/12/2007 (18),€10k,2007,10.0,33,34,33,24
+Germany,Regionalliga Nord,VfB Oldenburg,13,Linus Schäfer,Right Winger,06/06/2003 (23),€100k,2003,100.0,48,48,55,36
+Germany,Regionalliga Nord,VfB Oldenburg,18,Glory Kiveta,Right Winger,11/07/2005 (21),€100k,2005,100.0,47,38,47,39
+Germany,Regionalliga Nord,VfB Oldenburg,11,Kai Pröger,Centre-Forward,15/05/1992 (34),€200k,1992,200.0,53,49,50,52
+Germany,Regionalliga Nord,VfB Oldenburg,10,Leon Demaj,Centre-Forward,28/11/1997 (28),€175k,1997,175.0,52,51,44,43
+Germany,Regionalliga Nord,VfB Oldenburg,29,Mats Facklam,Centre-Forward,22/08/1996 (30),€150k,1996,150.0,51,46,49,50
+Germany,Regionalliga Nord,VfB Oldenburg,30,Moses Otuali,Centre-Forward,27/08/2002 (24),€50k,2002,50.0,44,40,35,47
+Germany,Regionalliga Nord,VfB Oldenburg,22,Samuel Pfluger,Centre-Forward,20/02/2007 (19),€10k,2007,10.0,33,22,19,27

@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,25,Diego Segovia,Goalkeeper,15/05/2000 (26),€400k,2000,400.0,57,44,52,56
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,1,Adriano Freitas,Goalkeeper,17/06/1997 (29),€250k,1997,250.0,54,38,50,46
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,34,Nicolás Forastiero,Goalkeeper,15/07/1998 (28),€225k,1998,225.0,53,36,40,51
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,2,Nicolás Fuica,Centre-Back,03/05/2004 (22),€300k,2004,300.0,54,33,39,43
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,42,Joaquín Fernández,Centre-Back,22/01/1999 (27),€300k,1999,300.0,55,53,34,56
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,32,Hernán Petryk,Centre-Back,21/10/1994 (31),€125k,1994,125.0,50,47,38,56
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,3,Hernán Menosse,Centre-Back,28/04/1987 (39),€10k,1987,10.0,36,26,23,34
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,19,Facundo Tealde,Centre-Back,15/03/1989 (37),€10k,1989,10.0,36,29,22,36
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,20,Sebastián Tormo,Left-Back,28/12/2000 (25),€325k,2000,325.0,55,44,47,39
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,22,Juan Ramos,Left-Back,01/09/1996 (30),€300k,1996,300.0,55,52,45,44
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,4,Juan Martín Ginzo,Right-Back,05/03/2002 (24),€450k,2002,450.0,57,61,55,44
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,18,Camilo Mayada,Right-Back,08/01/1991 (35),€100k,1991,100.0,49,53,44,45
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,31,Franco Marino,Right-Back,23/02/2007 (19),€25k,2007,25.0,38,35,35,24
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,28,Santiago Cartagena,Defensive Midfield,01/09/2002 (24),€500k,2002,500.0,58,46,50,61
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,8,Maximiliano González,Defensive Midfield,04/05/2004 (22),€450k,2004,450.0,57,41,49,54
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,15,Sebastián González,Defensive Midfield,11/02/2000 (26),€275k,2000,275.0,54,43,59,48
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,5,Lucas Núñez,Defensive Midfield,09/06/2001 (25),€250k,2001,250.0,54,54,53,55
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,23,Adrian Vila,Central Midfield,01/01/2002 (24),€175k,2002,175.0,51,54,48,47
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,80,Bruno Centeno,Right Midfield,20/03/2005 (21),€25k,2005,25.0,39,34,42,30
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,27,Gonzalo Sosa,Attacking Midfield,05/03/2005 (21),€150k,2005,150.0,49,50,51,34
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,17,Santiago Ramírez,Left Winger,03/09/2001 (25),€450k,2001,450.0,57,57,64,52
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,11,Guillermo López,Left Winger,15/01/2003 (23),€300k,2003,300.0,55,61,51,39
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,7,Gonzalo Larrazábal,Left Winger,04/11/2002 (23),€250k,2002,250.0,54,57,60,41
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,30,Lautaro Ibáñez,Left Winger,13/10/2003 (22),-,2003,102.0,48,54,52,31
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,14,Christian Tabó,Right Winger,23/11/1993 (32),€250k,1993,250.0,54,56,55,31
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,16,Renato César,Right Winger,16/08/1993 (33),€200k,1993,200.0,53,64,48,27
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,10,Maximiliano Noble,Second Striker,13/09/1997 (29),€500k,1997,500.0,59,56,52,52
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,9,Cayetano Bolzán,Centre-Forward,14/03/2006 (20),€100k,2006,100.0,47,40,45,40
+Uruguay,Liga AUF Intermedio,Club Deportivo Maldonado,29,Emiliano Mozzone,Centre-Forward,23/04/1998 (28),€25k,1998,25.0,40,27,39,41

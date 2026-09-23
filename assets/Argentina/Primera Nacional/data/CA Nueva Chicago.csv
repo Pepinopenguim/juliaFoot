@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,CA Nueva Chicago,-,Luciano Jachfe,Goalkeeper,18/07/2001 (25),€375k,2001,375.0,56,32,43,62
+Argentina,Primera Nacional,CA Nueva Chicago,-,Facundo Masuero,Goalkeeper,23/05/2000 (26),€200k,2000,200.0,52,37,41,44
+Argentina,Primera Nacional,CA Nueva Chicago,-,Gonzalo Paz,Centre-Back,06/06/1993 (33),€150k,1993,150.0,51,33,41,52
+Argentina,Primera Nacional,CA Nueva Chicago,-,Román Zalazar,Centre-Back,03/01/2005 (21),€75k,2005,75.0,45,29,34,45
+Argentina,Primera Nacional,CA Nueva Chicago,-,Dylan Gissi,Centre-Back,27/04/1991 (35),€50k,1991,50.0,45,32,39,48
+Argentina,Primera Nacional,CA Nueva Chicago,-,Elías Machuca,Centre-Back,28/03/2003 (23),-,2003,114.0,49,27,37,46
+Argentina,Primera Nacional,CA Nueva Chicago,-,Gerónimo Velozo,Centre-Back,07/07/2003 (23),-,2003,64.0,45,28,35,50
+Argentina,Primera Nacional,CA Nueva Chicago,-,Gonzalo Trindade,Left-Back,14/05/2004 (22),€125k,2004,125.0,49,45,45,34
+Argentina,Primera Nacional,CA Nueva Chicago,-,Diego Arroyo,Left-Back,07/02/2003 (23),€100k,2003,100.0,48,57,40,32
+Argentina,Primera Nacional,CA Nueva Chicago,-,Guillermo Ferracuti,Left-Back,11/02/1991 (35),€75k,1991,75.0,47,42,44,37
+Argentina,Primera Nacional,CA Nueva Chicago,-,Ian Silveira,Left-Back,21/02/2006 (20),-,2006,114.0,47,53,36,41
+Argentina,Primera Nacional,CA Nueva Chicago,-,Bruno Palazzo,Right-Back,18/11/2000 (25),€300k,2000,300.0,55,63,50,35
+Argentina,Primera Nacional,CA Nueva Chicago,-,Iván Antunes,Right-Back,23/04/1998 (28),€175k,1998,175.0,52,47,47,38
+Argentina,Primera Nacional,CA Nueva Chicago,-,Matías Vera,Right-Back,20/08/1998 (28),€50k,1998,50.0,44,37,33,35
+Argentina,Primera Nacional,CA Nueva Chicago,-,Nazareno Petrecca,Midfielder,24/04/2006 (20),€25k,2006,25.0,39,31,47,42
+Argentina,Primera Nacional,CA Nueva Chicago,-,Emiliano Méndez,Defensive Midfield,15/02/1989 (37),€10k,1989,10.0,36,35,36,35
+Argentina,Primera Nacional,CA Nueva Chicago,-,Lucas Vázquez,Defensive Midfield,15/01/2004 (22),€10k,2004,10.0,34,33,36,35
+Argentina,Primera Nacional,CA Nueva Chicago,-,Germán Mansilla,Midfielder,24/03/1998 (28),-,1998,58.0,45,35,38,32
+Argentina,Primera Nacional,CA Nueva Chicago,-,Enzo Roldán,Central Midfield,08/12/2000 (25),€200k,2000,200.0,52,56,52,38
+Argentina,Primera Nacional,CA Nueva Chicago,-,Tomás Rodriguez,Central Midfield,21/02/2002 (24),€175k,2002,175.0,51,41,46,43
+Argentina,Primera Nacional,CA Nueva Chicago,-,Gabriel Vega,Central Midfield,18/04/2002 (24),€125k,2002,125.0,49,35,47,47
+Argentina,Primera Nacional,CA Nueva Chicago,-,Rodrigo Ramírez,Central Midfield,02/01/2000 (26),€100k,2000,100.0,48,37,39,42
+Argentina,Primera Nacional,CA Nueva Chicago,-,Javier Pereyra,Central Midfield,02/05/2001 (25),-,2001,122.0,49,42,46,38
+Argentina,Primera Nacional,CA Nueva Chicago,-,Ramiro Balbuena,Right Midfield,28/02/2000 (26),€50k,2000,50.0,44,51,33,34
+Argentina,Primera Nacional,CA Nueva Chicago,-,Lucas López,Right Midfield,28/04/1998 (28),€10k,1998,10.0,35,40,32,31
+Argentina,Primera Nacional,CA Nueva Chicago,-,Alan Ruiz,Attacking Midfield,19/08/1993 (33),€275k,1993,275.0,55,51,55,51
+Argentina,Primera Nacional,CA Nueva Chicago,-,Tomás Orqueida,Attacking Midfield,23/08/2003 (23),-,2003,131.0,49,38,57,34
+Argentina,Primera Nacional,CA Nueva Chicago,-,Lucas Ambrogio,Left Winger,14/07/1999 (27),€375k,1999,375.0,56,65,53,43
+Argentina,Primera Nacional,CA Nueva Chicago,-,Evelio Cardozo,Left Winger,06/02/2001 (25),€150k,2001,150.0,50,45,49,43
+Argentina,Primera Nacional,CA Nueva Chicago,-,Matías Bergara,Right Winger,14/01/2004 (22),€225k,2004,225.0,52,57,48,45
+Argentina,Primera Nacional,CA Nueva Chicago,-,Thiago Ocampo,Right Winger,07/09/2008 (18),€200k,2008,200.0,50,44,44,44
+Argentina,Primera Nacional,CA Nueva Chicago,-,Diego Barros,Right Winger,28/11/2005 (20),€25k,2005,25.0,39,36,45,31
+Argentina,Primera Nacional,CA Nueva Chicago,-,Maximiliano Rogoski,Second Striker,17/06/1994 (32),€100k,1994,100.0,49,45,43,50
+Argentina,Primera Nacional,CA Nueva Chicago,-,Sebastián Cocimano,Centre-Forward,19/05/2000 (26),€300k,2000,300.0,55,46,46,57
+Argentina,Primera Nacional,CA Nueva Chicago,-,Facundo Castro,Centre-Forward,28/02/1996 (30),€175k,1996,175.0,52,30,40,54
+Argentina,Primera Nacional,CA Nueva Chicago,-,Mauro Pérez,Centre-Forward,17/02/2003 (23),€125k,2003,125.0,49,32,43,49

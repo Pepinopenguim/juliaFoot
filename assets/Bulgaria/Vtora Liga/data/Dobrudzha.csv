@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bulgaria,Vtora Liga,Dobrudzha,1,Dimitar Iliev,Goalkeeper,16/03/1993 (33),€75k,1993,75.0,47,31,42,51
+Bulgaria,Vtora Liga,Dobrudzha,12,Denislav Stoychev,Goalkeeper,01/12/2005 (20),-,2005,92.0,47,29,32,49
+Bulgaria,Vtora Liga,Dobrudzha,13,Marek Chuba,Goalkeeper,04/08/2008 (18),-,2008,126.0,47,45,35,42
+Bulgaria,Vtora Liga,Dobrudzha,3,Miroslav Pushkarov,Centre-Back,16/04/1995 (31),€200k,1995,200.0,53,45,48,49
+Bulgaria,Vtora Liga,Dobrudzha,77,Petar Vutsov,Centre-Back,07/08/2000 (26),€125k,2000,125.0,49,44,44,52
+Bulgaria,Vtora Liga,Dobrudzha,6,Ivan Aleksiev,Centre-Back,04/04/2003 (23),€50k,2003,50.0,44,23,36,40
+Bulgaria,Vtora Liga,Dobrudzha,45,Kristiyan Beshev,Centre-Back,21/02/1999 (27),€25k,1999,25.0,40,30,30,32
+Bulgaria,Vtora Liga,Dobrudzha,70,Dimitar Gospodinov,Left-Back,19/08/2003 (23),€25k,2003,25.0,40,35,34,31
+Bulgaria,Vtora Liga,Dobrudzha,22,Iulian Carabela,Left-Back,11/04/1996 (30),-,1996,63.0,46,47,43,39
+Bulgaria,Vtora Liga,Dobrudzha,27,Borislav Vakadinov,Right-Back,31/01/1999 (27),€200k,1999,200.0,52,48,42,54
+Bulgaria,Vtora Liga,Dobrudzha,23,Malick Fall,Defensive Midfield,07/09/2002 (24),€300k,2002,300.0,55,38,49,52
+Bulgaria,Vtora Liga,Dobrudzha,8,Nikola Vladev,Defensive Midfield,15/06/2004 (22),€10k,2004,10.0,34,25,30,30
+Bulgaria,Vtora Liga,Dobrudzha,21,Hristodar Hristov,Midfielder,13/10/2006 (19),€10k,2006,10.0,34,42,24,34
+Bulgaria,Vtora Liga,Dobrudzha,4,Kaloyan Stiliyanov,Midfielder,08/11/2009 (16),-,2009,86.0,45,36,43,42
+Bulgaria,Vtora Liga,Dobrudzha,11,Viktor Mitev,Left Midfield,15/02/1992 (34),€25k,1992,25.0,41,40,35,37
+Bulgaria,Vtora Liga,Dobrudzha,28,Teodor Slavov,Left Midfield,29/11/2004 (21),€10k,2004,10.0,34,36,25,21
+Bulgaria,Vtora Liga,Dobrudzha,10,Aymen Souda,Attacking Midfield,28/02/1993 (33),€100k,1993,100.0,49,45,58,42
+Bulgaria,Vtora Liga,Dobrudzha,17,Kristiyan Yovov,Attacking Midfield,13/02/2006 (20),€25k,2006,25.0,39,38,50,37
+Bulgaria,Vtora Liga,Dobrudzha,44,Vladimir Medved,Left Winger,04/10/1999 (26),€100k,1999,100.0,48,41,38,28
+Bulgaria,Vtora Liga,Dobrudzha,20,Martin Petkov,Right Winger,08/02/2006 (20),-,2006,122.0,48,47,49,32
+Bulgaria,Vtora Liga,Dobrudzha,31,Andrian Dimitrov,Centre-Forward,03/10/1999 (26),€200k,1999,200.0,52,35,49,47
+Bulgaria,Vtora Liga,Dobrudzha,9,Daniel Halachev,Centre-Forward,08/03/2005 (21),€100k,2005,100.0,47,33,35,42
+Bulgaria,Vtora Liga,Dobrudzha,7,Petar Prindzhev,Centre-Forward,20/01/2004 (22),€25k,2004,25.0,39,37,33,38
+Bulgaria,Vtora Liga,Dobrudzha,99,Konstantin Patroklov,Centre-Forward,07/07/2008 (18),-,2008,65.0,43,37,34,54

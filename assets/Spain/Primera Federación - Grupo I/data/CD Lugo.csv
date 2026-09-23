@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Primera Federación - Grupo I,CD Lugo,1,Marc Martínez,Goalkeeper,04/04/1990 (36),€50k,1990,50.0,45,20,37,38
+Spain,Primera Federación - Grupo I,CD Lugo,25,Fernando Embadje,Goalkeeper,06/07/2003 (23),€25k,2003,25.0,40,33,32,33
+Spain,Primera Federación - Grupo I,CD Lugo,13,Jorge Candal,Goalkeeper,19/06/2006 (20),-,2006,110.0,47,41,42,43
+Spain,Primera Federación - Grupo I,CD Lugo,18,Kike Hermoso,Centre-Back,10/08/1999 (27),€300k,1999,300.0,55,43,40,60
+Spain,Primera Federación - Grupo I,CD Lugo,5,Pol Moreno,Centre-Back,09/05/1994 (32),€275k,1994,275.0,55,35,40,58
+Spain,Primera Federación - Grupo I,CD Lugo,4,Ibaider Garriz,Centre-Back,03/02/2001 (25),€200k,2001,200.0,52,43,46,44
+Spain,Primera Federación - Grupo I,CD Lugo,23,Hugo Pascual,Centre-Back,17/08/2005 (21),€150k,2005,150.0,49,46,39,45
+Spain,Primera Federación - Grupo I,CD Lugo,24,Simón Luca Pérez,Left-Back,02/11/1999 (26),€100k,1999,100.0,48,54,48,34
+Spain,Primera Federación - Grupo I,CD Lugo,3,Pere Haro,Left-Back,20/05/2004 (22),€50k,2004,50.0,43,42,36,30
+Spain,Primera Federación - Grupo I,CD Lugo,19,Rufino Lucero,Right-Back,01/02/2002 (24),€300k,2002,300.0,55,56,53,44
+Spain,Primera Federación - Grupo I,CD Lugo,2,Achore Sánchez,Right-Back,10/02/2005 (21),-,2005,52.0,43,46,37,26
+Spain,Primera Federación - Grupo I,CD Lugo,8,Antonio Perera,Central Midfield,08/06/1997 (29),€200k,1997,200.0,53,49,50,44
+Spain,Primera Federación - Grupo I,CD Lugo,20,Alberto Ulloa,Central Midfield,30/09/2003 (22),€200k,2003,200.0,52,45,50,46
+Spain,Primera Federación - Grupo I,CD Lugo,6,Kevin Presa,Central Midfield,15/05/1994 (32),€100k,1994,100.0,49,41,52,48
+Spain,Primera Federación - Grupo I,CD Lugo,15,Pablo Parrilla,Central Midfield,14/01/2003 (23),€100k,2003,100.0,48,35,44,39
+Spain,Primera Federación - Grupo I,CD Lugo,-,Mario Nájera,Attacking Midfield,23/02/2003 (23),€300k,2003,300.0,55,52,58,40
+Spain,Primera Federación - Grupo I,CD Lugo,21,Guille Berzal,Attacking Midfield,11/01/2005 (21),€250k,2005,250.0,53,47,59,40
+Spain,Primera Federación - Grupo I,CD Lugo,16,Arturo Palma,Left Winger,16/01/2002 (24),€800k,2002,800.0,61,75,65,51
+Spain,Primera Federación - Grupo I,CD Lugo,7,Tornike Morchiladze,Left Winger,10/01/2002 (24),€350k,2002,350.0,56,57,46,40
+Spain,Primera Federación - Grupo I,CD Lugo,17,Chiqui,Left Winger,07/10/1997 (28),€250k,1997,250.0,54,53,46,48
+Spain,Primera Federación - Grupo I,CD Lugo,11,Mo Dauda,Left Winger,20/02/1998 (28),€175k,1998,175.0,52,59,53,51
+Spain,Primera Federación - Grupo I,CD Lugo,14,Álex Gallar,Left Winger,19/03/1992 (34),€75k,1992,75.0,47,46,46,31
+Spain,Primera Federación - Grupo I,CD Lugo,10,Alan Godoy,Centre-Forward,04/05/2003 (23),€300k,2003,300.0,55,50,57,45
+Spain,Primera Federación - Grupo I,CD Lugo,9,Álex Costa,Centre-Forward,12/01/2003 (23),€250k,2003,250.0,53,50,42,50
+Spain,Primera Federación - Grupo I,CD Lugo,22,Mateo Muñoz,Striker,02/06/2007 (19),-,2007,119.0,47,38,50,50

@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Estonia,Premium Liiga,Pärnu JK Vaprus,16,Ott Nomm,Goalkeeper,23/10/2004 (21),€200k,2004,200.0,52,42,39,63
+Estonia,Premium Liiga,Pärnu JK Vaprus,1,Hendrik Vainu,Goalkeeper,03/04/1996 (30),€25k,1996,25.0,40,33,31,32
+Estonia,Premium Liiga,Pärnu JK Vaprus,12,Markkus Ristimets,Goalkeeper,19/08/2008 (18),-,2008,112.0,46,25,52,41
+Estonia,Premium Liiga,Pärnu JK Vaprus,4,Magnus Villota,Centre-Back,11/02/1998 (28),€150k,1998,150.0,51,36,47,56
+Estonia,Premium Liiga,Pärnu JK Vaprus,43,Markkus Seppik,Centre-Back,16/04/2001 (25),€125k,2001,125.0,49,36,44,45
+Estonia,Premium Liiga,Pärnu JK Vaprus,28,Marko Lipp,Centre-Back,19/03/1999 (27),€100k,1999,100.0,48,40,40,42
+Estonia,Premium Liiga,Pärnu JK Vaprus,64,Johann Gregor Allas,Centre-Back,06/11/2008 (17),€25k,2008,25.0,38,34,31,44
+Estonia,Premium Liiga,Pärnu JK Vaprus,88,Ekke Kesküla,Centre-Back,22/06/2008 (18),€10k,2008,10.0,33,26,32,40
+Estonia,Premium Liiga,Pärnu JK Vaprus,-,Uku Nomm,Centre-Back,05/06/2009 (17),-,2009,106.0,46,33,34,44
+Estonia,Premium Liiga,Pärnu JK Vaprus,15,Kevin Aloe,Left-Back,07/05/1995 (31),€150k,1995,150.0,51,53,42,38
+Estonia,Premium Liiga,Pärnu JK Vaprus,90,Joonas Sild,Right-Back,19/11/2000 (25),€125k,2000,125.0,49,44,40,44
+Estonia,Premium Liiga,Pärnu JK Vaprus,5,Siim Aer,Right-Back,22/07/2001 (25),€50k,2001,50.0,44,38,42,34
+Estonia,Premium Liiga,Pärnu JK Vaprus,3,Karl Tristan Rand,Right-Back,08/08/2006 (20),-,2006,117.0,48,54,45,38
+Estonia,Premium Liiga,Pärnu JK Vaprus,8,Tristan Pajo,Central Midfield,19/11/2005 (20),€200k,2005,200.0,51,47,51,47
+Estonia,Premium Liiga,Pärnu JK Vaprus,24,Mathias Villota,Central Midfield,28/06/2005 (21),€100k,2005,100.0,47,32,51,43
+Estonia,Premium Liiga,Pärnu JK Vaprus,20,Henri Välja,Attacking Midfield,04/11/2001 (24),€250k,2001,250.0,54,43,55,54
+Estonia,Premium Liiga,Pärnu JK Vaprus,47,Sander Kolvart,Attacking Midfield,05/12/2006 (19),€25k,2006,25.0,39,43,35,24
+Estonia,Premium Liiga,Pärnu JK Vaprus,14,Rasmus Orm,Attacking Midfield,29/01/2008 (18),€10k,2008,10.0,33,28,38,19
+Estonia,Premium Liiga,Pärnu JK Vaprus,10,Sten Jakob Viidas,Left Winger,24/02/2003 (23),€150k,2003,150.0,50,46,42,46
+Estonia,Premium Liiga,Pärnu JK Vaprus,86,Raul Roosson,Left Winger,06/04/2008 (18),€10k,2008,10.0,33,30,30,24
+Estonia,Premium Liiga,Pärnu JK Vaprus,17,Sander Kapper,Right Winger,08/12/1994 (31),€125k,1994,125.0,50,47,40,41
+Estonia,Premium Liiga,Pärnu JK Vaprus,7,Virgo Vallik,Right Winger,03/02/2003 (23),€100k,2003,100.0,48,53,51,37
+Estonia,Premium Liiga,Pärnu JK Vaprus,9,Joosep Poder,Right Winger,31/05/2005 (21),€50k,2005,50.0,43,43,45,27
+Estonia,Premium Liiga,Pärnu JK Vaprus,19,Ako Korre,Right Winger,01/08/2009 (17),€10k,2009,10.0,33,33,22,19
+Estonia,Premium Liiga,Pärnu JK Vaprus,81,Emil Dolgov,Right Winger,10/05/2008 (18),-,2008,92.0,45,42,40,30
+Estonia,Premium Liiga,Pärnu JK Vaprus,22,Mark Anders Lepik,Centre-Forward,10/09/2000 (26),€150k,2000,150.0,51,46,46,48
+Estonia,Premium Liiga,Pärnu JK Vaprus,42,Matthias Limberg,Centre-Forward,13/02/2007 (19),€150k,2007,150.0,49,37,51,44
+Estonia,Premium Liiga,Pärnu JK Vaprus,11,Kevin Kauber,Centre-Forward,23/03/1995 (31),€100k,1995,100.0,49,29,52,48
+Estonia,Premium Liiga,Pärnu JK Vaprus,74,Kerdo Kutsar,Centre-Forward,14/02/2007 (19),-,2007,66.0,44,51,37,41

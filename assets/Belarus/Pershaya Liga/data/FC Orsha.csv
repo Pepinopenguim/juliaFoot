@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Pershaya Liga,FC Orsha,1,Artem Volodkov,Goalkeeper,29/11/2001 (24),€75k,2001,75.0,46,40,44,48
+Belarus,Pershaya Liga,FC Orsha,52,Roman Kravchenko,Goalkeeper,16/02/2004 (22),-,2004,83.0,46,24,39,42
+Belarus,Pershaya Liga,FC Orsha,5,Nikita Tarbyakov,Centre-Back,02/06/2002 (24),€75k,2002,75.0,46,30,30,51
+Belarus,Pershaya Liga,FC Orsha,18,Nikita Volchenko,Centre-Back,01/11/2002 (23),€75k,2002,75.0,46,32,31,39
+Belarus,Pershaya Liga,FC Orsha,82,Vitaliy Shalychev,Centre-Back,28/02/2001 (25),€75k,2001,75.0,46,50,36,48
+Belarus,Pershaya Liga,FC Orsha,3,Nikita Bykov,Centre-Back,14/04/2005 (21),€25k,2005,25.0,39,29,22,37
+Belarus,Pershaya Liga,FC Orsha,11,Danila Stain,Right-Back,15/03/2002 (24),€75k,2002,75.0,46,53,43,34
+Belarus,Pershaya Liga,FC Orsha,14,Artem Dambrovskiy,Right-Back,24/09/2005 (20),-,2005,64.0,44,46,44,40
+Belarus,Pershaya Liga,FC Orsha,10,Ivan Ageev,Defensive Midfield,21/04/2005 (21),€25k,2005,25.0,39,23,28,32
+Belarus,Pershaya Liga,FC Orsha,13,Vladislav Mitrofanov,Midfielder,09/09/2009 (17),-,2009,104.0,46,41,53,41
+Belarus,Pershaya Liga,FC Orsha,98,Andrey Romanov,Midfielder,22/07/1998 (28),-,1998,121.0,49,43,42,39
+Belarus,Pershaya Liga,FC Orsha,93,Pavel Bordukov,Central Midfield,10/04/1993 (33),€75k,1993,75.0,47,36,36,47
+Belarus,Pershaya Liga,FC Orsha,7,Nikita Bobchenok,Central Midfield,04/09/1999 (27),€50k,1999,50.0,44,42,47,40
+Belarus,Pershaya Liga,FC Orsha,8,Ivan Berezun,Central Midfield,19/08/1997 (29),€50k,1997,50.0,44,40,34,43
+Belarus,Pershaya Liga,FC Orsha,80,Yan Komarov,Central Midfield,04/07/2003 (23),€25k,2003,25.0,40,30,37,36
+Belarus,Pershaya Liga,FC Orsha,13,Danila Strebtsov,Central Midfield,31/07/2004 (22),-,2004,66.0,45,45,43,26
+Belarus,Pershaya Liga,FC Orsha,77,Gleb Zheleznikov,Right Midfield,31/07/1997 (29),€75k,1997,75.0,47,32,42,38
+Belarus,Pershaya Liga,FC Orsha,22,Egor Kudinov,Right Midfield,13/07/2000 (26),€25k,2000,25.0,40,39,47,36
+Belarus,Pershaya Liga,FC Orsha,69,Stanislav Bulakhov,Right Midfield,08/09/2007 (19),€25k,2007,25.0,38,35,28,31
+Belarus,Pershaya Liga,FC Orsha,88,Denis Rudenok,Right Midfield,31/08/1998 (28),€25k,1998,25.0,40,38,39,30
+Belarus,Pershaya Liga,FC Orsha,-,Zakhar Korenkov,Left Midfield,31/12/2008 (17),-,2008,51.0,42,34,39,32
+Belarus,Pershaya Liga,FC Orsha,10,Aleksandr Aleksandrovich,Attacking Midfield,06/07/1997 (29),€50k,1997,50.0,44,34,41,47
+Belarus,Pershaya Liga,FC Orsha,19,Veniamin Kostyukovich,Attacking Midfield,13/04/2007 (19),-,2007,84.0,45,39,34,35
+Belarus,Pershaya Liga,FC Orsha,17,Yaroslav Kulesh,Left Winger,17/05/2006 (20),€50k,2006,50.0,42,44,43,23
+Belarus,Pershaya Liga,FC Orsha,16,Maksim Pashkevich,Centre-Forward,03/04/2002 (24),€100k,2002,100.0,48,50,40,45
+Belarus,Pershaya Liga,FC Orsha,9,Dmitriy Tikhomirov,Centre-Forward,21/04/1999 (27),€50k,1999,50.0,44,33,28,41

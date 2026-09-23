@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Nord,SSV Jeddeloh II,1,Moritz Onken,Goalkeeper,01/08/2003 (23),€100k,2003,100.0,48,41,42,52
+Germany,Regionalliga Nord,SSV Jeddeloh II,25,Thure Fengler,Goalkeeper,09/04/2005 (21),€25k,2005,25.0,39,30,36,46
+Germany,Regionalliga Nord,SSV Jeddeloh II,12,Oskar Saathoff,Goalkeeper,05/04/2007 (19),-,2007,66.0,44,32,27,49
+Germany,Regionalliga Nord,SSV Jeddeloh II,4,Philip Gramberg,Centre-Back,09/03/2005 (21),€100k,2005,100.0,47,39,35,49
+Germany,Regionalliga Nord,SSV Jeddeloh II,28,Niklas von Aschwege,Centre-Back,28/08/1998 (28),€75k,1998,75.0,47,37,34,48
+Germany,Regionalliga Nord,SSV Jeddeloh II,47,Gazi Siala,Centre-Back,09/11/1994 (31),€50k,1994,50.0,45,31,40,55
+Germany,Regionalliga Nord,SSV Jeddeloh II,23,Tom Kanowski,Left-Back,04/06/2003 (23),€25k,2003,25.0,40,44,32,33
+Germany,Regionalliga Nord,SSV Jeddeloh II,2,Kingsley Marcinek,Right-Back,07/12/2001 (24),€10k,2001,10.0,35,32,40,19
+Germany,Regionalliga Nord,SSV Jeddeloh II,5,Keita Taguchi,Defensive Midfield,14/08/1998 (28),€100k,1998,100.0,48,36,44,52
+Germany,Regionalliga Nord,SSV Jeddeloh II,16,Robin Krolikowski,Defensive Midfield,02/03/1999 (27),€75k,1999,75.0,46,39,43,52
+Germany,Regionalliga Nord,SSV Jeddeloh II,6,Fynn Friedrichs,Defensive Midfield,27/04/2000 (26),€50k,2000,50.0,44,34,34,41
+Germany,Regionalliga Nord,SSV Jeddeloh II,19,Adrian Asani,Defensive Midfield,25/05/2000 (26),€25k,2000,25.0,40,36,39,42
+Germany,Regionalliga Nord,SSV Jeddeloh II,8,Moritz Brinkmann,Central Midfield,26/01/2001 (25),€75k,2001,75.0,46,37,46,48
+Germany,Regionalliga Nord,SSV Jeddeloh II,18,Ismail H'Maidat,Central Midfield,16/06/1995 (31),€75k,1995,75.0,47,44,49,38
+Germany,Regionalliga Nord,SSV Jeddeloh II,20,Tim Janßen,Left Midfield,18/04/1999 (27),€50k,1999,50.0,44,53,40,32
+Germany,Regionalliga Nord,SSV Jeddeloh II,10,Kamer Krasniqi,Attacking Midfield,11/01/1996 (30),€125k,1996,125.0,50,48,46,34
+Germany,Regionalliga Nord,SSV Jeddeloh II,15,Hugo Brandes,Attacking Midfield,08/12/2006 (19),€25k,2006,25.0,39,27,42,38
+Germany,Regionalliga Nord,SSV Jeddeloh II,27,Diego Raykov,Attacking Midfield,25/09/2006 (19),€10k,2006,10.0,34,38,33,28
+Germany,Regionalliga Nord,SSV Jeddeloh II,27,Pascal Steinwender,Right Winger,02/08/1996 (30),€75k,1996,75.0,47,54,37,32
+Germany,Regionalliga Nord,SSV Jeddeloh II,9,Simon Brinkmann,Centre-Forward,26/01/2001 (25),€100k,2001,100.0,48,41,40,43
+Germany,Regionalliga Nord,SSV Jeddeloh II,37,Haris Hyseni,Centre-Forward,14/09/1992 (34),€100k,1992,100.0,49,40,44,55
+Germany,Regionalliga Nord,SSV Jeddeloh II,11,Tobias Bothe,Centre-Forward,06/03/2006 (20),€50k,2006,50.0,42,37,37,48
+Germany,Regionalliga Nord,SSV Jeddeloh II,26,Affam Ifeadigo,Centre-Forward,13/07/1996 (30),€25k,1996,25.0,40,26,35,41
+Germany,Regionalliga Nord,SSV Jeddeloh II,17,Ole Böttcher,Centre-Forward,21/04/2004 (22),€10k,2004,10.0,34,25,27,35

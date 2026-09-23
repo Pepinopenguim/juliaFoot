@@ -1,0 +1,39 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone C,Giugliano Calcio 1928,77,Stefano Greco,Goalkeeper,21/02/1999 (27),€225k,1999,225.0,53,29,41,46
+Italy,Serie C - Girone C,Giugliano Calcio 1928,1,Luca Bolletta,Goalkeeper,26/11/2004 (21),€125k,2004,125.0,49,38,41,58
+Italy,Serie C - Girone C,Giugliano Calcio 1928,12,Lorenzo Santarelli,Goalkeeper,28/12/2001 (24),€25k,2001,25.0,40,28,34,42
+Italy,Serie C - Girone C,Giugliano Calcio 1928,-,Matteo Antignani,Goalkeeper,19/05/2004 (22),-,2004,80.0,46,32,42,41
+Italy,Serie C - Girone C,Giugliano Calcio 1928,-,Manuel La Matta,Goalkeeper,27/03/2007 (19),-,2007,113.0,47,32,39,41
+Italy,Serie C - Girone C,Giugliano Calcio 1928,5,Pedro Justiniano,Centre-Back,18/04/2000 (26),€250k,2000,250.0,54,44,49,61
+Italy,Serie C - Girone C,Giugliano Calcio 1928,15,Luigi D'Avino,Centre-Back,08/12/2005 (20),€250k,2005,250.0,53,43,50,49
+Italy,Serie C - Girone C,Giugliano Calcio 1928,23,Giuliano Laezza,Centre-Back,23/12/1993 (32),€200k,1993,200.0,53,40,41,49
+Italy,Serie C - Girone C,Giugliano Calcio 1928,24,Marco Caldore,Centre-Back,28/02/1994 (32),€175k,1994,175.0,52,43,47,55
+Italy,Serie C - Girone C,Giugliano Calcio 1928,26,Alessandro Minelli,Centre-Back,23/07/1999 (27),€150k,1999,150.0,51,47,44,51
+Italy,Serie C - Girone C,Giugliano Calcio 1928,-,Francesco De Francesco,Centre-Back,14/03/2002 (24),-,2002,113.0,49,39,33,51
+Italy,Serie C - Girone C,Giugliano Calcio 1928,3,Ciro Panico,Left-Back,03/08/1999 (27),€150k,1999,150.0,51,54,50,43
+Italy,Serie C - Girone C,Giugliano Calcio 1928,33,Salvatore La Vardera,Left-Back,07/03/2002 (24),€100k,2002,100.0,48,39,42,39
+Italy,Serie C - Girone C,Giugliano Calcio 1928,36,Mattia Rigo,Left-Back,16/10/2004 (21),€100k,2004,100.0,47,49,44,39
+Italy,Serie C - Girone C,Giugliano Calcio 1928,-,Ardit Nuredini,Left-Back,11/03/2005 (21),€50k,2005,50.0,43,50,36,33
+Italy,Serie C - Girone C,Giugliano Calcio 1928,79,Giovanni Basile,Right-Back,09/07/2007 (19),€125k,2007,125.0,47,50,46,59
+Italy,Serie C - Girone C,Giugliano Calcio 1928,-,Antonio Scaravilli,Right-Back,14/05/2005 (21),€100k,2005,100.0,47,40,38,40
+Italy,Serie C - Girone C,Giugliano Calcio 1928,-,Matteo Marchisano,Right-Back,06/10/2004 (21),€75k,2004,75.0,46,46,43,42
+Italy,Serie C - Girone C,Giugliano Calcio 1928,19,Antonio Cimmaruta,Defensive Midfield,14/11/2007 (18),€75k,2007,75.0,44,41,47,46
+Italy,Serie C - Girone C,Giugliano Calcio 1928,31,Luigi Giordano,Midfielder,07/01/2007 (19),-,2007,49.0,42,37,42,28
+Italy,Serie C - Girone C,Giugliano Calcio 1928,4,Roberto Zammarini,Central Midfield,05/07/1996 (30),€300k,1996,300.0,55,41,57,46
+Italy,Serie C - Girone C,Giugliano Calcio 1928,8,Roberto De Rosa,Central Midfield,21/10/1994 (31),€250k,1994,250.0,54,48,46,43
+Italy,Serie C - Girone C,Giugliano Calcio 1928,64,Ivan Varone,Central Midfield,11/10/1992 (33),€225k,1992,225.0,54,51,54,55
+Italy,Serie C - Girone C,Giugliano Calcio 1928,44,Luciano Peluso,Central Midfield,22/04/2005 (21),€150k,2005,150.0,49,45,50,42
+Italy,Serie C - Girone C,Giugliano Calcio 1928,6,Jérémie Broh,Central Midfield,21/03/1997 (29),€125k,1997,125.0,50,38,48,42
+Italy,Serie C - Girone C,Giugliano Calcio 1928,21,Luigi Forciniti,Central Midfield,24/02/2006 (20),€75k,2006,75.0,45,45,60,45
+Italy,Serie C - Girone C,Giugliano Calcio 1928,-,Alessio Minei,Left Midfield,03/06/2006 (20),€25k,2006,25.0,39,34,36,38
+Italy,Serie C - Girone C,Giugliano Calcio 1928,30,Marco Borgnino,Attacking Midfield,25/10/1997 (28),€250k,1997,250.0,54,44,52,42
+Italy,Serie C - Girone C,Giugliano Calcio 1928,16,Riccardo Improta,Left Winger,19/12/1993 (32),€200k,1993,200.0,53,55,54,37
+Italy,Serie C - Girone C,Giugliano Calcio 1928,17,Gennaro Esposito,Left Winger,01/07/2007 (19),€100k,2007,100.0,46,56,38,36
+Italy,Serie C - Girone C,Giugliano Calcio 1928,7,Umberto Galletta,Left Winger,06/10/2005 (20),€25k,2005,25.0,39,48,42,23
+Italy,Serie C - Girone C,Giugliano Calcio 1928,9,Chinaecherem Ibe,Centre-Forward,25/04/1998 (28),€175k,1998,175.0,52,40,50,53
+Italy,Serie C - Girone C,Giugliano Calcio 1928,10,Ibourahima Baldé,Centre-Forward,23/03/1999 (27),€175k,1999,175.0,52,38,51,53
+Italy,Serie C - Girone C,Giugliano Calcio 1928,47,King Udoh,Centre-Forward,05/09/1997 (29),€175k,1997,175.0,52,35,53,56
+Italy,Serie C - Girone C,Giugliano Calcio 1928,90,Roberto Ogunseye,Centre-Forward,16/05/1995 (31),€100k,1995,100.0,49,44,50,57
+Italy,Serie C - Girone C,Giugliano Calcio 1928,-,Umberto Camelio,Centre-Forward,10/02/2006 (20),-,2006,109.0,47,36,38,48
+Italy,Serie C - Girone C,Giugliano Calcio 1928,86,Vincenzo Ponte,Striker,01/08/2008 (18),-,2008,123.0,47,42,47,41
+Italy,Serie C - Girone C,Giugliano Calcio 1928,99,Salvatore Cuomo,Striker,16/02/2007 (19),-,2007,92.0,46,35,45,46

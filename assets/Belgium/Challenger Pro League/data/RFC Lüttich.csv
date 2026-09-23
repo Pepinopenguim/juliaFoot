@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belgium,Challenger Pro League,RFC Lüttich,1,Alexis André Jr.,Goalkeeper,31/05/1997 (29),€150k,1997,150.0,51,35,48,52
+Belgium,Challenger Pro League,RFC Lüttich,12,Oregan Ravet,Goalkeeper,13/07/2001 (25),-,2001,66.0,45,30,26,49
+Belgium,Challenger Pro League,RFC Lüttich,22,Joshua Mpenza,Goalkeeper,16/11/2005 (20),-,2005,100.0,47,24,31,45
+Belgium,Challenger Pro League,RFC Lüttich,21,Thomas Wauters,Goalkeeper,09/04/2008 (18),-,2008,52.0,42,37,42,47
+Belgium,Challenger Pro League,RFC Lüttich,16,Eric N'Jo,Centre-Back,01/06/2004 (22),€300k,2004,300.0,54,44,41,58
+Belgium,Challenger Pro League,RFC Lüttich,5,Pierre-Yves Ngawa,Centre-Back,09/02/1992 (34),€150k,1992,150.0,51,25,38,45
+Belgium,Challenger Pro League,RFC Lüttich,2,Ilunga Kitoko,Centre-Back,21/02/2004 (22),-,2004,107.0,48,42,28,45
+Belgium,Challenger Pro League,RFC Lüttich,25,Jonathan D'Ostilio,Left-Back,24/02/1994 (32),€250k,1994,250.0,54,45,46,50
+Belgium,Challenger Pro League,RFC Lüttich,23,Stephen Reynaerts,Left-Back,17/06/2005 (21),€150k,2005,150.0,49,37,54,49
+Belgium,Challenger Pro League,RFC Lüttich,13,Damien Mouchamps,Right-Back,10/01/1996 (30),€200k,1996,200.0,53,54,52,54
+Belgium,Challenger Pro League,RFC Lüttich,28,Reno Wilmots,Defensive Midfield,16/03/1997 (29),€400k,1997,400.0,57,48,60,50
+Belgium,Challenger Pro League,RFC Lüttich,6,Kevin Shkurti,Defensive Midfield,19/07/2004 (22),€250k,2004,250.0,53,37,52,51
+Belgium,Challenger Pro League,RFC Lüttich,17,Afonso N'Salambi,Defensive Midfield,25/01/2006 (20),-,2006,98.0,46,35,55,42
+Belgium,Challenger Pro League,RFC Lüttich,26,Biran Wane,Midfielder,30/11/2004 (21),-,2004,62.0,45,50,44,39
+Belgium,Challenger Pro League,RFC Lüttich,18,Simon Paulet,Central Midfield,15/02/2000 (26),€250k,2000,250.0,54,45,52,36
+Belgium,Challenger Pro League,RFC Lüttich,8,Kays Ruiz-Atil,Central Midfield,26/08/2002 (24),€200k,2002,200.0,52,49,47,43
+Belgium,Challenger Pro League,RFC Lüttich,14,Valentin Guillaume,Central Midfield,17/04/2001 (25),-,2001,82.0,47,38,44,44
+Belgium,Challenger Pro League,RFC Lüttich,7,Benoît Bruggeman,Left Winger,05/02/1997 (29),€300k,1997,300.0,55,56,64,41
+Belgium,Challenger Pro League,RFC Lüttich,10,Kylian Hazard,Left Winger,05/08/1995 (31),€250k,1995,250.0,54,57,54,45
+Belgium,Challenger Pro League,RFC Lüttich,19,Adham Refai,Left Winger,29/09/2007 (18),€150k,2007,150.0,49,48,51,39
+Belgium,Challenger Pro League,RFC Lüttich,24,Ousmane Camara,Right Winger,01/01/2006 (20),€175k,2006,175.0,50,57,43,30
+Belgium,Challenger Pro League,RFC Lüttich,11,Nacim Dendani,Right Winger,30/04/2006 (20),-,2006,120.0,48,52,52,43
+Belgium,Challenger Pro League,RFC Lüttich,-,Harrison Ondo-Eyi,Centre-Forward,26/01/2005 (21),€150k,2005,150.0,49,39,45,58
+Belgium,Challenger Pro League,RFC Lüttich,15,Ryan Ogam,Centre-Forward,21/12/2004 (21),€100k,2004,100.0,47,49,55,58
+Belgium,Challenger Pro League,RFC Lüttich,9,Arnold Qevani,Centre-Forward,27/09/2007 (18),€75k,2007,75.0,44,37,42,47
+Belgium,Challenger Pro League,RFC Lüttich,20,Naël Lawson,Striker,20/02/2008 (18),-,2008,95.0,45,37,38,39

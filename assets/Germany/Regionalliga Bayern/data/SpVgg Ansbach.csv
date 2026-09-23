@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Bayern,SpVgg Ansbach,1,Heiko Schiefer,Goalkeeper,01/07/1999 (27),€50k,1999,50.0,44,25,38,34
+Germany,Regionalliga Bayern,SpVgg Ansbach,30,Nils Leidenberger,Goalkeeper,07/06/2002 (24),€25k,2002,25.0,40,30,37,34
+Germany,Regionalliga Bayern,SpVgg Ansbach,-,Diego Collura,Defender,(-),-,False,44.0,44,38,36,41
+Germany,Regionalliga Bayern,SpVgg Ansbach,25,Eric Weeger,Centre-Back,02/02/1997 (29),€75k,1997,75.0,47,35,40,44
+Germany,Regionalliga Bayern,SpVgg Ansbach,2,Lucas Beetz,Centre-Back,14/09/2005 (21),€50k,2005,50.0,43,42,27,35
+Germany,Regionalliga Bayern,SpVgg Ansbach,15,Lukas Oberseider,Centre-Back,29/06/2004 (22),€50k,2004,50.0,43,32,27,45
+Germany,Regionalliga Bayern,SpVgg Ansbach,23,Matthias Hahn,Centre-Back,14/04/2000 (26),€10k,2000,10.0,35,26,24,40
+Germany,Regionalliga Bayern,SpVgg Ansbach,29,Riko Manz,Left-Back,25/09/1999 (26),€75k,1999,75.0,46,45,40,44
+Germany,Regionalliga Bayern,SpVgg Ansbach,21,Mirko Puscher,Right-Back,12/12/2001 (24),€50k,2001,50.0,44,44,40,34
+Germany,Regionalliga Bayern,SpVgg Ansbach,6,Tobias Dietrich,Defensive Midfield,25/10/1996 (29),€75k,1996,75.0,47,41,34,42
+Germany,Regionalliga Bayern,SpVgg Ansbach,24,Ben Müller,Defensive Midfield,24/02/1998 (28),€75k,1998,75.0,47,36,35,35
+Germany,Regionalliga Bayern,SpVgg Ansbach,18,Luis Althaus,Defensive Midfield,10/05/2006 (20),€50k,2006,50.0,42,33,41,30
+Germany,Regionalliga Bayern,SpVgg Ansbach,16,Janis Gesell,Defensive Midfield,21/06/2005 (21),€10k,2005,10.0,34,23,34,31
+Germany,Regionalliga Bayern,SpVgg Ansbach,27,Leon Stauber,Midfielder,27/04/2007 (19),€10k,2007,10.0,33,41,33,32
+Germany,Regionalliga Bayern,SpVgg Ansbach,-,Christopher Krez,Midfielder,09/03/2007 (19),-,2007,79.0,45,44,41,38
+Germany,Regionalliga Bayern,SpVgg Ansbach,8,Björn Angermeier,Central Midfield,30/09/2002 (23),€50k,2002,50.0,44,38,46,44
+Germany,Regionalliga Bayern,SpVgg Ansbach,-,Niklas Seefried,Right Midfield,04/07/2000 (26),€75k,2000,75.0,46,46,38,38
+Germany,Regionalliga Bayern,SpVgg Ansbach,31,Tarkan Üçüncü,Attacking Midfield,27/12/2002 (23),€50k,2002,50.0,44,34,44,32
+Germany,Regionalliga Bayern,SpVgg Ansbach,11,Ken Mata,Left Winger,02/09/2003 (23),€75k,2003,75.0,46,45,38,32
+Germany,Regionalliga Bayern,SpVgg Ansbach,17,Lukas Schmidt,Left Winger,29/11/1996 (29),€50k,1996,50.0,44,43,42,34
+Germany,Regionalliga Bayern,SpVgg Ansbach,28,Nico Hayer,Left Winger,02/04/2005 (21),€50k,2005,50.0,43,50,45,33
+Germany,Regionalliga Bayern,SpVgg Ansbach,20,Tyron Koomson,Right Winger,26/06/2006 (20),€10k,2006,10.0,34,35,40,18
+Germany,Regionalliga Bayern,SpVgg Ansbach,7,Dino Nuhanovic,Centre-Forward,25/08/2003 (23),€75k,2003,75.0,46,31,35,43
+Germany,Regionalliga Bayern,SpVgg Ansbach,10,Patrick Kroiß,Centre-Forward,04/09/1994 (32),€75k,1994,75.0,47,38,43,55
+Germany,Regionalliga Bayern,SpVgg Ansbach,9,Üveys Ayan,Centre-Forward,21/05/2008 (18),€10k,2008,10.0,33,29,32,30
+Germany,Regionalliga Bayern,SpVgg Ansbach,-,Dennis Stauber,Striker,27/04/2007 (19),-,2007,58.0,43,34,41,42

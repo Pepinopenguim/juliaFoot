@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Nord,Kickers Emden,1,Luca Petzold,Goalkeeper,10/12/2001 (24),€50k,2001,50.0,44,33,29,45
+Germany,Regionalliga Nord,Kickers Emden,24,Isaak Djokovic,Goalkeeper,26/05/2002 (24),-,2002,99.0,48,30,36,44
+Germany,Regionalliga Nord,Kickers Emden,12,Tjark Gaßner,Goalkeeper,04/05/2008 (18),-,2008,80.0,44,30,45,47
+Germany,Regionalliga Nord,Kickers Emden,29,Jubes Ticha,Centre-Back,20/02/2004 (22),€75k,2004,75.0,46,39,30,50
+Germany,Regionalliga Nord,Kickers Emden,34,Ole Kühling,Centre-Back,15/01/2007 (19),€75k,2007,75.0,44,34,31,46
+Germany,Regionalliga Nord,Kickers Emden,44,Jamil Najjar,Centre-Back,08/09/2003 (23),€50k,2003,50.0,44,39,32,46
+Germany,Regionalliga Nord,Kickers Emden,4,Fabian Herbst,Centre-Back,21/05/2000 (26),€25k,2000,25.0,40,33,38,42
+Germany,Regionalliga Nord,Kickers Emden,57,Ibrahim Touray,Centre-Back,19/04/2006 (20),€25k,2006,25.0,39,20,35,35
+Germany,Regionalliga Nord,Kickers Emden,3,Toshiaki Miyamoto,Left-Back,04/06/1999 (27),€50k,1999,50.0,44,49,39,31
+Germany,Regionalliga Nord,Kickers Emden,15,Bent Andresen,Left-Back,07/01/2003 (23),€50k,2003,50.0,44,40,43,28
+Germany,Regionalliga Nord,Kickers Emden,17,Sandro Plechaty,Right-Back,24/08/1997 (29),€100k,1997,100.0,48,48,44,41
+Germany,Regionalliga Nord,Kickers Emden,5,Peer Mahncke,Defensive Midfield,14/05/2002 (24),€50k,2002,50.0,44,27,50,39
+Germany,Regionalliga Nord,Kickers Emden,23,Jannes Warnken,Defensive Midfield,03/03/2006 (20),€50k,2006,50.0,42,29,32,38
+Germany,Regionalliga Nord,Kickers Emden,6,Moritz Busch,Defensive Midfield,09/11/2005 (20),€25k,2005,25.0,39,33,28,45
+Germany,Regionalliga Nord,Kickers Emden,8,Bogdan Shubin,Central Midfield,28/02/2003 (23),€50k,2003,50.0,44,38,42,33
+Germany,Regionalliga Nord,Kickers Emden,7,Ayukayoh Mengot,Left Midfield,28/01/2004 (22),€50k,2004,50.0,43,41,45,35
+Germany,Regionalliga Nord,Kickers Emden,11,Matti Tjaden,Attacking Midfield,28/06/2006 (20),€50k,2006,50.0,42,35,40,25
+Germany,Regionalliga Nord,Kickers Emden,39,Nick Stepantsev,Left Winger,08/06/2002 (24),€75k,2002,75.0,46,55,43,42
+Germany,Regionalliga Nord,Kickers Emden,19,Marvin Benjamins,Left Winger,25/09/2002 (23),€50k,2002,50.0,44,50,38,36
+Germany,Regionalliga Nord,Kickers Emden,18,Michael Igwe,Right Winger,30/09/2002 (23),€50k,2002,50.0,44,42,42,41
+Germany,Regionalliga Nord,Kickers Emden,14,Luc Ihorst,Centre-Forward,07/03/2000 (26),€200k,2000,200.0,52,52,49,51
+Germany,Regionalliga Nord,Kickers Emden,9,Theo Schröder,Centre-Forward,14/04/2002 (24),€50k,2002,50.0,44,30,39,41
+Germany,Regionalliga Nord,Kickers Emden,10,Semin Kojic,Centre-Forward,28/10/2004 (21),€25k,2004,25.0,39,41,41,38

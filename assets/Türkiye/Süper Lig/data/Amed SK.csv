@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,Süper Lig,Amed SK,40,Alban Lafont,Goalkeeper,23/01/1999 (27),€3.00m,1999,3000.0,70,46,58,69
+Türkiye,Süper Lig,Amed SK,27,Burak Bozan,Goalkeeper,23/08/2000 (26),€600k,2000,600.0,59,40,47,57
+Türkiye,Süper Lig,Amed SK,-,Veysel Sapan,Goalkeeper,11/01/1996 (30),€100k,1996,100.0,48,28,40,45
+Türkiye,Süper Lig,Amed SK,95,Muhammed Damar,Goalkeeper,26/02/2008 (18),-,2008,90.0,45,28,35,37
+Türkiye,Süper Lig,Amed SK,4,David Bates,Centre-Back,05/10/1996 (29),€1.80m,1996,1800.0,67,57,54,74
+Türkiye,Süper Lig,Amed SK,5,Lumbardh Dellova,Centre-Back,01/01/1999 (27),€1.50m,1999,1500.0,66,52,53,61
+Türkiye,Süper Lig,Amed SK,21,Mehmet Yeşil,Centre-Back,31/05/1998 (28),€900k,1998,900.0,62,51,41,67
+Türkiye,Süper Lig,Amed SK,33,Amadou Cissé,Centre-Back,27/02/2006 (20),€200k,2006,200.0,51,39,39,51
+Türkiye,Süper Lig,Amed SK,3,Miraç Acer,Centre-Back,03/08/1996 (30),€125k,1996,125.0,50,49,37,53
+Türkiye,Süper Lig,Amed SK,47,Kahraman Demirtaş,Centre-Back,01/05/1994 (32),€100k,1994,100.0,49,30,34,52
+Türkiye,Süper Lig,Amed SK,-,Berat Perçin,Centre-Back,20/09/2005 (21),-,2005,115.0,48,37,31,51
+Türkiye,Süper Lig,Amed SK,17,Umut Meraş,Left-Back,20/12/1995 (30),€400k,1995,400.0,57,56,49,55
+Türkiye,Süper Lig,Amed SK,81,Ali Turap Bülbül,Right-Back,25/01/2005 (21),€600k,2005,600.0,58,53,62,47
+Türkiye,Süper Lig,Amed SK,18,Gökhan Gül,Defensive Midfield,17/07/1998 (28),€1.30m,1998,1300.0,65,51,69,66
+Türkiye,Süper Lig,Amed SK,22,Rayan Raveloson,Defensive Midfield,16/01/1997 (29),€1.00m,1997,1000.0,63,45,56,64
+Türkiye,Süper Lig,Amed SK,6,Cem Üstündag,Central Midfield,20/01/2001 (25),€550k,2001,550.0,59,51,53,58
+Türkiye,Süper Lig,Amed SK,8,Furkan Soyalp,Central Midfield,12/06/1995 (31),€400k,1995,400.0,57,38,67,47
+Türkiye,Süper Lig,Amed SK,93,Rayan Lutin,Attacking Midfield,16/01/2003 (23),€800k,2003,800.0,61,58,64,44
+Türkiye,Süper Lig,Amed SK,91,Dia Saba,Attacking Midfield,18/11/1992 (33),€700k,1992,700.0,61,53,62,45
+Türkiye,Süper Lig,Amed SK,11,Yira Sor,Left Winger,24/07/2000 (26),€2.50m,2000,2500.0,69,71,65,54
+Türkiye,Süper Lig,Amed SK,7,Ermal Krasniqi,Left Winger,07/09/1998 (28),€1.00m,1998,1000.0,63,60,56,53
+Türkiye,Süper Lig,Amed SK,74,Mohamed Khalil,Left Winger,08/11/2000 (25),€250k,2000,250.0,54,47,52,44
+Türkiye,Süper Lig,Amed SK,19,Hasan Yıldırım,Left Winger,10/10/2005 (20),-,2005,128.0,49,47,45,37
+Türkiye,Süper Lig,Amed SK,10,Samuel Ballet,Right Winger,12/03/2001 (25),€2.00m,2001,2000.0,67,67,70,52
+Türkiye,Süper Lig,Amed SK,-,Dilhan Demir,Right Winger,28/06/2003 (23),€100k,2003,100.0,48,67,47,38
+Türkiye,Süper Lig,Amed SK,97,Berk Kızıldemir,Right Winger,11/12/2006 (19),-,2006,66.0,44,37,46,30
+Türkiye,Süper Lig,Amed SK,99,Gift Orban,Centre-Forward,17/07/2002 (24),€7.00m,2002,7000.0,76,61,60,75
+Türkiye,Süper Lig,Amed SK,45,Mbaye Diagne,Centre-Forward,28/10/1991 (34),€700k,1991,700.0,61,54,64,58

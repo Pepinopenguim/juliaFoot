@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,Landskrona BoIS,30,Marcus Pettersson,Goalkeeper,20/03/2005 (21),€325k,2005,325.0,54,33,38,51
+Sweden,Superettan,Landskrona BoIS,1,Amr Kaddoura,Goalkeeper,01/07/1994 (32),€250k,1994,250.0,54,31,36,43
+Sweden,Superettan,Landskrona BoIS,31,Albin Andersson,Goalkeeper,16/03/2008 (18),-,2008,112.0,46,31,42,54
+Sweden,Superettan,Landskrona BoIS,28,Maximilian Milosevic,Defender,07/05/2007 (19),-,2007,77.0,45,40,27,48
+Sweden,Superettan,Landskrona BoIS,6,Tobias Karlsson,Centre-Back,23/06/1998 (28),€400k,1998,400.0,57,38,41,51
+Sweden,Superettan,Landskrona BoIS,3,Gustaf Westström,Centre-Back,18/01/2004 (22),€350k,2004,350.0,55,36,46,50
+Sweden,Superettan,Landskrona BoIS,18,André Álvarez Pérez,Centre-Back,23/03/2005 (21),€250k,2005,250.0,53,44,32,49
+Sweden,Superettan,Landskrona BoIS,12,Emmanuel Moungam,Centre-Back,26/04/2006 (20),€200k,2006,200.0,51,33,45,44
+Sweden,Superettan,Landskrona BoIS,26,Andreas Murbeck,Centre-Back,01/05/1998 (28),€200k,1998,200.0,53,33,50,45
+Sweden,Superettan,Landskrona BoIS,2,William Åkesson,Left-Back,11/04/2005 (21),-,2005,125.0,48,43,52,32
+Sweden,Superettan,Landskrona BoIS,4,Gustaf Bruzelius,Right-Back,24/08/2002 (24),€600k,2002,600.0,59,56,58,49
+Sweden,Superettan,Landskrona BoIS,36,Enes Hebibović,Midfielder,30/11/2007 (18),€125k,2007,125.0,47,40,51,47
+Sweden,Superettan,Landskrona BoIS,8,Allen Smajic,Defensive Midfield,12/01/2006 (20),€50k,2006,50.0,42,43,41,49
+Sweden,Superettan,Landskrona BoIS,5,Adam Egnell,Central Midfield,30/09/1999 (26),€1.00m,1999,1000.0,63,55,63,57
+Sweden,Superettan,Landskrona BoIS,13,Kota Sakurai,Central Midfield,26/05/1999 (27),€275k,1999,275.0,54,48,58,41
+Sweden,Superettan,Landskrona BoIS,15,Max'Med Omar Mohamed,Central Midfield,10/07/2001 (25),€75k,2001,75.0,46,31,45,41
+Sweden,Superettan,Landskrona BoIS,23,Zakaria Loukili,Attacking Midfield,25/01/2006 (20),€600k,2006,600.0,58,38,58,45
+Sweden,Superettan,Landskrona BoIS,10,Constantino Capotondi,Attacking Midfield,07/10/2000 (25),€550k,2000,550.0,59,54,52,41
+Sweden,Superettan,Landskrona BoIS,21,Kevin Jensen,Left Winger,15/06/2001 (25),€250k,2001,250.0,54,56,49,41
+Sweden,Superettan,Landskrona BoIS,9,Edi Sylisufaj,Centre-Forward,08/03/2000 (26),€700k,2000,700.0,60,55,65,63
+Sweden,Superettan,Landskrona BoIS,27,Roni Arabaci,Centre-Forward,14/02/2001 (25),€250k,2001,250.0,54,46,42,50
+Sweden,Superettan,Landskrona BoIS,7,Salomo Ojala,Centre-Forward,17/04/1997 (29),€150k,1997,150.0,51,31,40,49
+Sweden,Superettan,Landskrona BoIS,14,Mathias Andreasen,Centre-Forward,16/07/2003 (23),€150k,2003,150.0,50,36,37,49

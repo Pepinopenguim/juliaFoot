@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie C - Girone C,Scafatese Calcio 1922,12,Domenico Lamberti,Goalkeeper,07/12/2004 (21),€125k,2004,125.0,49,44,32,43
+Italy,Serie C - Girone C,Scafatese Calcio 1922,22,Francesco Forte,Goalkeeper,12/10/1991 (34),€75k,1991,75.0,47,29,42,40
+Italy,Serie C - Girone C,Scafatese Calcio 1922,1,Gabriel Becchi,Goalkeeper,26/03/2004 (22),€50k,2004,50.0,43,25,37,51
+Italy,Serie C - Girone C,Scafatese Calcio 1922,77,Claudio Manzi,Centre-Back,21/06/2000 (26),€200k,2000,200.0,52,38,51,45
+Italy,Serie C - Girone C,Scafatese Calcio 1922,13,Loris Bacchetti,Centre-Back,06/02/1993 (33),€150k,1993,150.0,51,31,40,42
+Italy,Serie C - Girone C,Scafatese Calcio 1922,32,Cristian Terribili,Centre-Back,20/09/2007 (19),€150k,2007,150.0,49,40,35,46
+Italy,Serie C - Girone C,Scafatese Calcio 1922,6,Joaquin Suhs,Centre-Back,06/07/1995 (31),€125k,1995,125.0,50,47,32,49
+Italy,Serie C - Girone C,Scafatese Calcio 1922,55,Vincenzo Guerra,Centre-Back,27/12/2006 (19),€125k,2006,125.0,48,33,38,53
+Italy,Serie C - Girone C,Scafatese Calcio 1922,20,Mattia Scognamiglio,Centre-Back,06/06/2000 (26),€100k,2000,100.0,48,30,38,52
+Italy,Serie C - Girone C,Scafatese Calcio 1922,21,Errico Altobello,Centre-Back,20/11/1990 (35),€10k,1990,10.0,36,24,26,35
+Italy,Serie C - Girone C,Scafatese Calcio 1922,99,Antonio Ferrara,Left-Back,03/03/1999 (27),€150k,1999,150.0,51,48,40,48
+Italy,Serie C - Girone C,Scafatese Calcio 1922,11,Pasqualino Ortisi,Left-Back,24/04/2002 (24),€125k,2002,125.0,49,49,59,38
+Italy,Serie C - Girone C,Scafatese Calcio 1922,35,Mattia Novella,Right-Back,25/01/2001 (25),€225k,2001,225.0,53,53,49,44
+Italy,Serie C - Girone C,Scafatese Calcio 1922,25,Marco Toscano,Defensive Midfield,07/07/1997 (29),€250k,1997,250.0,54,51,52,53
+Italy,Serie C - Girone C,Scafatese Calcio 1922,23,Juan Brunet,Defensive Midfield,24/01/1998 (28),€200k,1998,200.0,53,44,39,49
+Italy,Serie C - Girone C,Scafatese Calcio 1922,15,Filippo Tripi,Defensive Midfield,06/01/2002 (24),€75k,2002,75.0,46,35,42,42
+Italy,Serie C - Girone C,Scafatese Calcio 1922,5,Federico Proia,Central Midfield,04/02/1996 (30),€400k,1996,400.0,57,51,56,46
+Italy,Serie C - Girone C,Scafatese Calcio 1922,98,Emmanuele De Chiara,Central Midfield,21/02/2006 (20),€300k,2006,300.0,53,40,54,32
+Italy,Serie C - Girone C,Scafatese Calcio 1922,76,Pietro Santarpia,Central Midfield,27/04/2002 (24),€100k,2002,100.0,48,42,41,38
+Italy,Serie C - Girone C,Scafatese Calcio 1922,8,Alessio Esposito,Central Midfield,18/07/1994 (32),€75k,1994,75.0,47,40,46,46
+Italy,Serie C - Girone C,Scafatese Calcio 1922,-,Cristian Istrice,Central Midfield,27/09/2007 (18),-,2007,116.0,47,40,38,33
+Italy,Serie C - Girone C,Scafatese Calcio 1922,19,Giuseppe Faiello,Right Midfield,21/01/1997 (29),€75k,1997,75.0,47,50,43,44
+Italy,Serie C - Girone C,Scafatese Calcio 1922,50,Pasquale De Michele,Attacking Midfield,10/05/2007 (19),€100k,2007,100.0,46,37,45,35
+Italy,Serie C - Girone C,Scafatese Calcio 1922,16,Roberto Convitto,Left Winger,04/05/1996 (30),€75k,1996,75.0,47,55,50,25
+Italy,Serie C - Girone C,Scafatese Calcio 1922,90,Michele Emmausso,Right Winger,04/08/1997 (29),€400k,1997,400.0,57,58,56,48
+Italy,Serie C - Girone C,Scafatese Calcio 1922,7,Emilio Volpicelli,Right Winger,03/08/1992 (34),€125k,1992,125.0,50,40,44,43
+Italy,Serie C - Girone C,Scafatese Calcio 1922,27,Ciro Palmieri,Second Striker,01/02/2000 (26),€75k,2000,75.0,46,49,42,37
+Italy,Serie C - Girone C,Scafatese Calcio 1922,91,Salvatore Longo,Centre-Forward,19/05/2000 (26),€225k,2000,225.0,53,49,54,57
+Italy,Serie C - Girone C,Scafatese Calcio 1922,28,Salvatore Molinaro,Centre-Forward,10/03/1998 (28),€100k,1998,100.0,48,50,42,52
+Italy,Serie C - Girone C,Scafatese Calcio 1922,10,Lucas Dambros,Centre-Forward,04/10/1996 (29),€75k,1996,75.0,47,48,43,40

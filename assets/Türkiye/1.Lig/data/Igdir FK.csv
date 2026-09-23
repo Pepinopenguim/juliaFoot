@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,1.Lig,Igdir FK,1,Taha Tepe,Goalkeeper,01/01/2001 (25),€400k,2001,400.0,57,31,57,55
+Türkiye,1.Lig,Igdir FK,29,Jakub Szumski,Goalkeeper,06/03/1992 (34),€50k,1992,50.0,45,26,36,32
+Türkiye,1.Lig,Igdir FK,35,Eren Karataş,Goalkeeper,27/07/2001 (25),-,2001,63.0,45,29,37,40
+Türkiye,1.Lig,Igdir FK,-,Cem Bagci,Goalkeeper,20/02/2006 (20),-,2006,87.0,46,34,35,49
+Türkiye,1.Lig,Igdir FK,18,Loïc Kouagba,Centre-Back,09/06/1994 (32),€350k,1994,350.0,57,39,51,60
+Türkiye,1.Lig,Igdir FK,22,Alperen Selvi,Centre-Back,13/04/2001 (25),€350k,2001,350.0,56,45,42,58
+Türkiye,1.Lig,Igdir FK,5,Alim Öztürk,Centre-Back,17/11/1992 (33),€250k,1992,250.0,55,34,41,66
+Türkiye,1.Lig,Igdir FK,95,Yiğit Ali Buz,Centre-Back,22/03/2007 (19),€150k,2007,150.0,49,37,31,53
+Türkiye,1.Lig,Igdir FK,4,Arda Öztürk,Centre-Back,10/03/2007 (19),€100k,2007,100.0,46,29,40,46
+Türkiye,1.Lig,Igdir FK,94,Fahri Pınar,Centre-Back,11/09/2004 (22),€75k,2004,75.0,46,37,31,35
+Türkiye,1.Lig,Igdir FK,28,Soner Gönül,Left-Back,11/06/1997 (29),€500k,1997,500.0,59,61,51,41
+Türkiye,1.Lig,Igdir FK,3,Emrecan Terzi,Left-Back,05/01/2004 (22),€450k,2004,450.0,57,58,62,39
+Türkiye,1.Lig,Igdir FK,2,Baran Moğultay,Left-Back,18/05/2004 (22),€200k,2004,200.0,52,55,49,51
+Türkiye,1.Lig,Igdir FK,6,Devran Şenyurt,Right-Back,22/08/2004 (22),€400k,2004,400.0,56,52,54,47
+Türkiye,1.Lig,Igdir FK,61,Serkan Asan,Right-Back,28/04/1999 (27),€275k,1999,275.0,54,53,44,40
+Türkiye,1.Lig,Igdir FK,39,Hüseyin Karabey,Right-Back,27/07/2003 (23),-,2003,96.0,48,51,51,36
+Türkiye,1.Lig,Igdir FK,77,Ahmet Köse,Right-Back,05/07/2008 (18),-,2008,76.0,44,34,33,43
+Türkiye,1.Lig,Igdir FK,21,Doğan Erdoğan,Defensive Midfield,22/08/1996 (30),€300k,1996,300.0,55,48,50,57
+Türkiye,1.Lig,Igdir FK,24,Giovanni Crociata,Central Midfield,11/08/1997 (29),€750k,1997,750.0,61,55,64,53
+Türkiye,1.Lig,Igdir FK,58,Gökcan Kaya,Central Midfield,07/08/1995 (31),€400k,1995,400.0,57,44,55,50
+Türkiye,1.Lig,Igdir FK,10,Leandro Bacuna,Central Midfield,21/08/1991 (35),€250k,1991,250.0,55,41,47,57
+Türkiye,1.Lig,Igdir FK,44,Leon Çalışkan,Central Midfield,15/09/2006 (20),€175k,2006,175.0,50,38,48,40
+Türkiye,1.Lig,Igdir FK,8,Efe Kaan Şıhlaroğlu,Central Midfield,08/07/2005 (21),€150k,2005,150.0,49,41,51,38
+Türkiye,1.Lig,Igdir FK,33,Felix Afena-Gyan,Left Winger,19/01/2003 (23),€1.30m,2003,1300.0,64,62,68,50
+Türkiye,1.Lig,Igdir FK,7,Moustapha Camara,Right Winger,05/06/2003 (23),€1.00m,2003,1000.0,62,61,62,54
+Türkiye,1.Lig,Igdir FK,23,Dino Hotic,Right Winger,26/07/1995 (31),€450k,1995,450.0,58,62,50,41
+Türkiye,1.Lig,Igdir FK,17,Serdar Gürler,Right Winger,14/09/1991 (35),€100k,1991,100.0,49,44,56,43
+Türkiye,1.Lig,Igdir FK,11,Malik Yılmaz,Right Winger,27/05/2006 (20),€25k,2006,25.0,39,38,45,33
+Türkiye,1.Lig,Igdir FK,99,Douglas Tanque,Centre-Forward,27/10/1993 (32),€500k,1993,500.0,59,60,54,59
+Türkiye,1.Lig,Igdir FK,19,Özder Özcan,Centre-Forward,19/04/2007 (19),€250k,2007,250.0,52,37,44,62
+Türkiye,1.Lig,Igdir FK,9,Arda Çolak,Centre-Forward,08/12/2004 (21),€125k,2004,125.0,49,37,40,48

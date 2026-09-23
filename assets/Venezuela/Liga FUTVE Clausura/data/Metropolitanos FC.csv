@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,1,Yhonathann Yustiz,Goalkeeper,27/01/1992 (34),€125k,1992,125.0,50,39,34,47
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,22,Jesús Lara,Goalkeeper,20/07/2006 (20),€50k,2006,50.0,42,32,30,34
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,25,Alan Vázquez,Goalkeeper,10/05/2008 (18),-,2008,94.0,45,27,39,47
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,6,Yolfran Caricote,Centre-Back,01/03/1999 (27),€400k,1999,400.0,57,38,53,52
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,4,Andrés Ferro,Centre-Back,02/08/2001 (25),€325k,2001,325.0,55,48,42,57
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,2,Francisco Manenti,Centre-Back,31/10/1996 (29),€300k,1996,300.0,55,42,34,60
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,14,Leonardo Pérez,Centre-Back,29/06/2003 (23),€75k,2003,75.0,46,33,33,48
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,32,Christian Camarillo,Centre-Back,24/10/2002 (23),€50k,2002,50.0,44,31,42,40
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,19,Isaac Ramírez,Left-Back,18/07/2001 (25),€400k,2001,400.0,57,64,48,44
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,17,Ely Valderrey,Left-Back,29/04/1986 (40),€25k,1986,25.0,41,35,41,28
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,24,Angel Jaimes,Right-Back,03/12/2005 (20),€225k,2005,225.0,52,60,45,37
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,-,Daniel Rivillo,Right-Back,21/12/1996 (29),€200k,1996,200.0,53,44,47,50
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,8,George Ayine,Central Midfield,03/12/1998 (27),€600k,1998,600.0,60,47,57,61
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,5,Rafael Sangiovani,Central Midfield,31/03/1998 (28),€325k,1998,325.0,56,46,55,43
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,15,David Zalzman,Central Midfield,04/03/1996 (30),€250k,1996,250.0,54,47,54,44
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,21,Robert Garcés,Central Midfield,05/04/1993 (33),€75k,1993,75.0,47,42,51,33
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,20,Rafael Acosta,Central Midfield,13/02/1989 (37),€25k,1989,25.0,41,34,37,32
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,30,Jailerth Navarro,Attacking Midfield,05/05/2005 (21),€300k,2005,300.0,54,46,56,40
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,13,Jaiver Gímenez,Attacking Midfield,17/08/2005 (21),€200k,2005,200.0,51,46,41,43
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,88,Richard Figueroa,Left Winger,04/08/1996 (30),€600k,1996,600.0,60,65,56,39
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,9,Kavier Ortiz,Left Winger,05/04/2002 (24),€400k,2002,400.0,57,63,59,53
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,11,Saimon Ramírez,Left Winger,13/01/2002 (24),€400k,2002,400.0,57,70,61,47
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,10,Jeizon Ramírez,Left Winger,24/03/2001 (25),€350k,2001,350.0,56,60,50,41
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,23,Marlon Díaz,Left Winger,12/01/2004 (22),€175k,2004,175.0,51,54,51,36
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,-,Jesús Vargas,Left Winger,26/08/1999 (27),€150k,1999,150.0,51,53,54,34
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,70,Alexis Rodríguez,Left Winger,27/02/2007 (19),€100k,2007,100.0,46,41,46,32
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,40,Alexander Nieves,Right Winger,05/06/2006 (20),€75k,2006,75.0,45,56,50,37
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,-,José Riasco,Centre-Forward,02/02/2004 (22),€250k,2004,250.0,53,35,41,53
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,99,Agustín Bianciotti,Centre-Forward,01/01/2004 (22),€200k,2004,200.0,52,49,52,46
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,-,Brayan Alcocer,Centre-Forward,17/08/2003 (23),€50k,2003,50.0,44,35,42,40
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,7,Miku,Centre-Forward,19/08/1985 (41),€50k,1985,50.0,45,34,39,36
+Venezuela,Liga FUTVE Clausura,Metropolitanos FC,45,Ángelo Rivas,Striker,25/03/2008 (18),-,2008,75.0,44,37,36,41

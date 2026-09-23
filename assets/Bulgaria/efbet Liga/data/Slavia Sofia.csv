@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bulgaria,efbet Liga,Slavia Sofia,63,Levi Ntumba,Goalkeeper,12/01/2001 (25),€400k,2001,400.0,57,36,49,43
+Bulgaria,efbet Liga,Slavia Sofia,99,Ivan Andonov,Goalkeeper,27/12/2003 (22),€400k,2003,400.0,56,42,51,50
+Bulgaria,efbet Liga,Slavia Sofia,1,Georgi Petkov,Goalkeeper,14/03/1976 (50),-,1976,54.0,46,38,37,45
+Bulgaria,efbet Liga,Slavia Sofia,4,Nikola Savic,Centre-Back,12/02/2001 (25),€400k,2001,400.0,57,35,45,69
+Bulgaria,efbet Liga,Slavia Sofia,24,Lazar Marin,Centre-Back,09/02/1994 (32),€350k,1994,350.0,57,47,42,58
+Bulgaria,efbet Liga,Slavia Sofia,5,David Malembana,Centre-Back,11/10/1995 (30),€300k,1995,300.0,55,50,40,58
+Bulgaria,efbet Liga,Slavia Sofia,3,Martin Georgiev,Centre-Back,23/04/2007 (19),€150k,2007,150.0,49,48,36,46
+Bulgaria,efbet Liga,Slavia Sofia,20,Jordan Semedo,Left-Back,15/01/2003 (23),€800k,2003,800.0,61,59,57,47
+Bulgaria,efbet Liga,Slavia Sofia,26,Dimitar Burov,Left-Back,31/08/1997 (29),€200k,1997,200.0,53,49,47,51
+Bulgaria,efbet Liga,Slavia Sofia,16,Maksimilian Lazarov,Left-Back,15/01/2009 (17),€25k,2009,25.0,38,34,36,34
+Bulgaria,efbet Liga,Slavia Sofia,87,Diego Ferraresso,Right-Back,21/05/1992 (34),€100k,1992,100.0,49,51,42,49
+Bulgaria,efbet Liga,Slavia Sofia,95,Vladimir Miletic,Defensive Midfield,05/03/2003 (23),€500k,2003,500.0,58,59,56,54
+Bulgaria,efbet Liga,Slavia Sofia,11,Mouhamed Dosso,Defensive Midfield,06/02/2002 (24),€400k,2002,400.0,57,47,49,48
+Bulgaria,efbet Liga,Slavia Sofia,6,Boris Todorov,Defensive Midfield,31/05/2007 (19),€50k,2007,50.0,42,24,40,50
+Bulgaria,efbet Liga,Slavia Sofia,71,Kristiyan Stoyanov,Central Midfield,29/03/2003 (23),€1.00m,2003,1000.0,62,54,54,51
+Bulgaria,efbet Liga,Slavia Sofia,8,Georgi Shopov,Attacking Midfield,10/03/2004 (22),€50k,2004,50.0,43,36,45,39
+Bulgaria,efbet Liga,Slavia Sofia,73,Ivan Minchev,Attacking Midfield,28/05/1991 (35),€50k,1991,50.0,45,45,42,39
+Bulgaria,efbet Liga,Slavia Sofia,7,Roberto Raychev,Left Winger,07/12/2005 (20),€400k,2005,400.0,56,57,48,39
+Bulgaria,efbet Liga,Slavia Sofia,27,Umaro Baldé,Left Winger,23/06/1999 (27),€100k,1999,100.0,48,41,47,40
+Bulgaria,efbet Liga,Slavia Sofia,77,Emil Stoev,Right Winger,17/01/1996 (30),€500k,1996,500.0,59,65,60,47
+Bulgaria,efbet Liga,Slavia Sofia,23,Ilian Antonov,Right Winger,22/05/2005 (21),€200k,2005,200.0,51,61,56,46
+Bulgaria,efbet Liga,Slavia Sofia,17,Vasil Kazaldzhiev,Right Winger,15/06/2006 (20),€100k,2006,100.0,47,55,47,36
+Bulgaria,efbet Liga,Slavia Sofia,10,Vladimir Nikolov,Centre-Forward,07/02/2001 (25),€300k,2001,300.0,55,42,44,59
+Bulgaria,efbet Liga,Slavia Sofia,9,Yoan Bornosuzov,Centre-Forward,09/01/2004 (22),€200k,2004,200.0,52,52,42,56

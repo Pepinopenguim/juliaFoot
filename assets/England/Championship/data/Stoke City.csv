@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Championship,Stoke City,1,Viktor Johansson,Goalkeeper,14/09/1998 (28),€12.00m,1998,12000.0,80,50,65,81
+England,Championship,Stoke City,24,Josh Griffiths,Goalkeeper,05/09/2001 (25),€2.00m,2001,2000.0,67,58,61,66
+England,Championship,Stoke City,34,Frank Fielding,Goalkeeper,04/04/1988 (38),€50k,1988,50.0,45,33,31,52
+England,Championship,Stoke City,16,Ben Wilmot,Centre-Back,04/11/1999 (26),€5.50m,1999,5500.0,74,66,62,74
+England,Championship,Stoke City,18,Bosun Lawal,Centre-Back,30/05/2003 (23),€3.00m,2003,3000.0,70,53,62,78
+England,Championship,Stoke City,5,Luke Graham,Centre-Back,11/02/2004 (22),€2.00m,2004,2000.0,67,55,53,69
+England,Championship,Stoke City,40,Maksym Taloverov,Centre-Back,28/06/2000 (26),€2.00m,2000,2000.0,67,44,51,70
+England,Championship,Stoke City,23,Ben Gibson,Centre-Back,15/01/1993 (33),€500k,1993,500.0,59,50,46,61
+England,Championship,Stoke City,21,Luca Bombino,Left-Back,10/07/2006 (20),€2.50m,2006,2500.0,67,61,53,62
+England,Championship,Stoke City,17,Eric-Junior Bocat,Left-Back,16/07/1999 (27),€2.20m,1999,2200.0,68,70,61,55
+England,Championship,Stoke City,3,Aaron Cresswell,Left-Back,15/12/1989 (36),€300k,1989,300.0,56,61,46,53
+England,Championship,Stoke City,2,Ben Johnson,Right-Back,24/01/2000 (26),€6.00m,2000,6000.0,75,68,60,65
+England,Championship,Stoke City,22,Junior Tchamadeu,Right-Back,22/12/2003 (22),€2.50m,2003,2500.0,68,65,68,58
+England,Championship,Stoke City,27,Djibril Soumaré,Defensive Midfield,07/01/2003 (23),€2.00m,2003,2000.0,67,51,69,66
+England,Championship,Stoke City,4,Ben Pearson,Defensive Midfield,04/01/1995 (31),€700k,1995,700.0,61,54,61,63
+England,Championship,Stoke City,7,Jack McGlynn,Central Midfield,07/07/2003 (23),€5.00m,2003,5000.0,73,64,74,70
+England,Championship,Stoke City,19,Tomas Rigo,Central Midfield,03/07/2002 (24),€4.00m,2002,4000.0,72,59,65,63
+England,Championship,Stoke City,8,Ethan Galbraith,Central Midfield,11/05/2001 (25),€2.50m,2001,2500.0,69,52,66,58
+England,Championship,Stoke City,6,Svante Ingelsson,Central Midfield,14/06/1998 (28),€1.00m,1998,1000.0,63,55,64,52
+England,Championship,Stoke City,13,Justin Devenny,Attacking Midfield,11/10/2003 (22),€12.00m,2003,12000.0,79,59,81,57
+England,Championship,Stoke City,10,Jun-ho Bae,Attacking Midfield,21/08/2003 (23),€4.00m,2003,4000.0,72,68,60,53
+England,Championship,Stoke City,42,Million Manhoef,Right Winger,03/01/2002 (24),€7.00m,2002,7000.0,76,81,81,62
+England,Championship,Stoke City,11,Lamine Cissé,Right Winger,15/02/2003 (23),€3.00m,2003,3000.0,70,64,72,61
+England,Championship,Stoke City,14,Ato Ampah,Right Winger,22/04/2006 (20),€2.00m,2006,2000.0,66,71,72,51
+England,Championship,Stoke City,15,George Hirst,Centre-Forward,15/02/1999 (27),€10.00m,1999,10000.0,78,64,74,83
+England,Championship,Stoke City,9,Róbert Boženík,Centre-Forward,18/11/1999 (26),€2.50m,1999,2500.0,69,57,56,64
+England,Championship,Stoke City,20,Sam Gallagher,Centre-Forward,15/09/1995 (31),€900k,1995,900.0,63,42,54,67

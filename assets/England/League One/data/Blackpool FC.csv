@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Blackpool FC,1,Bailey Peacock-Farrell,Goalkeeper,29/10/1996 (29),€900k,1996,900.0,62,42,47,63
+England,League One,Blackpool FC,23,Luke Southwood,Goalkeeper,06/12/1997 (28),€200k,1997,200.0,53,34,41,47
+England,League One,Blackpool FC,4,Oliver Casey,Centre-Back,19/12/2000 (25),€750k,2000,750.0,61,52,53,60
+England,League One,Blackpool FC,32,Josh Earl,Centre-Back,24/10/1998 (27),€650k,1998,650.0,60,41,42,63
+England,League One,Blackpool FC,5,Fraser Horsfall,Centre-Back,12/11/1996 (29),€275k,1996,275.0,55,44,52,51
+England,League One,Blackpool FC,20,Michael Ihiekwe,Centre-Back,20/11/1992 (33),€200k,1992,200.0,53,47,43,57
+England,League One,Blackpool FC,30,Oluchukwu Nwankwo,Centre-Back,18/07/2008 (18),-,2008,49.0,41,36,29,41
+England,League One,Blackpool FC,15,Hayden Coulson,Left-Back,17/06/1998 (28),€400k,1998,400.0,57,50,54,50
+England,League One,Blackpool FC,3,Zac Ashworth,Left-Back,06/09/2002 (24),€300k,2002,300.0,55,47,55,37
+England,League One,Blackpool FC,26,Finley Munroe,Left-Back,08/02/2005 (21),€250k,2005,250.0,53,49,53,45
+England,League One,Blackpool FC,28,Jordan Williams,Right-Back,22/10/1999 (26),€800k,1999,800.0,61,58,57,54
+England,League One,Blackpool FC,2,Andy Lyons,Right-Back,02/08/2000 (26),€375k,2000,375.0,56,56,53,52
+England,League One,Blackpool FC,6,Jordan Brown,Defensive Midfield,21/06/2001 (25),€650k,2001,650.0,60,44,55,47
+England,League One,Blackpool FC,7,Leighton Clarkson,Central Midfield,19/10/2001 (24),€700k,2001,700.0,60,51,63,53
+England,League One,Blackpool FC,17,Karoy Anderson,Central Midfield,01/10/2004 (21),€375k,2004,375.0,56,58,59,54
+England,League One,Blackpool FC,8,Albie Morgan,Central Midfield,02/02/2000 (26),€350k,2000,350.0,56,56,60,53
+England,League One,Blackpool FC,21,Ilmari Niskanen,Right Midfield,27/10/1997 (28),€500k,1997,500.0,59,49,49,53
+England,League One,Blackpool FC,10,George Honeyman,Attacking Midfield,08/09/1994 (32),€500k,1994,500.0,59,49,59,36
+England,League One,Blackpool FC,22,CJ Hamilton,Left Winger,23/03/1995 (31),€300k,1995,300.0,55,48,55,53
+England,League One,Blackpool FC,11,Josh Bowler,Right Winger,05/03/1999 (27),€600k,1999,600.0,59,57,59,49
+England,League One,Blackpool FC,12,Jerry Yates,Centre-Forward,10/11/1996 (29),€1.30m,1996,1300.0,65,48,53,67
+England,League One,Blackpool FC,9,Niall Ennis,Centre-Forward,20/05/1999 (27),€600k,1999,600.0,59,47,51,60
+England,League One,Blackpool FC,14,Tom Bloxham,Centre-Forward,02/11/2003 (22),€600k,2003,600.0,59,39,58,50
+England,League One,Blackpool FC,18,Dale Taylor,Centre-Forward,12/12/2003 (22),€600k,2003,600.0,59,43,53,52
+England,League One,Blackpool FC,19,Dion Charles,Centre-Forward,07/10/1995 (30),€500k,1995,500.0,59,46,51,58

@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,Salford City,1,Will Norris,Goalkeeper,12/08/1993 (33),€300k,1993,300.0,56,31,51,57
+England,League Two,Salford City,12,Sam Long,Goalkeeper,12/11/2002 (23),€75k,2002,75.0,46,22,38,44
+England,League Two,Salford City,26,Lee Burge,Goalkeeper,09/01/1993 (33),€75k,1993,75.0,47,30,53,43
+England,League Two,Salford City,13,Tom Myles,Goalkeeper,17/11/2005 (20),-,2005,121.0,48,24,46,47
+England,League Two,Salford City,44,Brendan Wiredu,Centre-Back,07/11/1999 (26),€400k,1999,400.0,57,39,39,55
+England,League Two,Salford City,15,Brandon Cooper,Centre-Back,14/01/2000 (26),€350k,2000,350.0,56,42,53,48
+England,League Two,Salford City,17,Dan Scarr,Centre-Back,24/12/1994 (31),€350k,1994,350.0,57,48,40,51
+England,League Two,Salford City,24,Taylor Allen,Centre-Back,16/06/2000 (26),€350k,2000,350.0,56,41,42,58
+England,League Two,Salford City,5,Michael Rose,Centre-Back,11/10/1995 (30),€300k,1995,300.0,55,37,46,57
+England,League Two,Salford City,22,Adebola Oluwo,Centre-Back,19/11/1999 (26),€300k,1999,300.0,55,41,47,59
+England,League Two,Salford City,4,Will Aimson,Centre-Back,03/06/1994 (32),€200k,1994,200.0,53,37,37,53
+England,League Two,Salford City,3,Zach Awe,Centre-Back,09/01/2004 (22),€100k,2004,100.0,47,35,37,43
+England,League Two,Salford City,14,Abraham Odoh,Left-Back,07/08/2000 (26),€200k,2000,200.0,52,48,47,58
+England,League Two,Salford City,29,Luke Garbutt,Left-Back,21/05/1993 (33),€125k,1993,125.0,50,49,38,42
+England,League Two,Salford City,2,Nathan Asiimwe,Right-Back,29/12/2004 (21),€275k,2004,275.0,54,50,57,48
+England,League Two,Salford City,20,Ollie Turton,Right-Back,06/12/1992 (33),€150k,1992,150.0,51,48,50,46
+England,League Two,Salford City,18,Matt Butcher,Defensive Midfield,14/05/1997 (29),€300k,1997,300.0,55,44,56,52
+England,League Two,Salford City,21,Kallum Cesay,Defensive Midfield,04/09/2002 (24),€250k,2002,250.0,54,46,44,48
+England,League Two,Salford City,6,Joe Powell,Central Midfield,30/10/1998 (27),€800k,1998,800.0,61,48,59,56
+England,League Two,Salford City,16,Elliot Bonds,Central Midfield,23/03/2000 (26),€350k,2000,350.0,56,42,57,57
+England,League Two,Salford City,8,Jorge Grant,Central Midfield,19/12/1994 (31),€225k,1994,225.0,54,59,49,39
+England,League Two,Salford City,10,Kelly N'Mai,Left Midfield,01/05/2004 (22),€300k,2004,300.0,54,46,45,50
+England,League Two,Salford City,7,Ben Woodburn,Attacking Midfield,15/10/1999 (26),€250k,1999,250.0,54,43,62,41
+England,League Two,Salford City,43,Luke Molyneux,Right Winger,29/03/1998 (28),€600k,1998,600.0,60,67,55,38
+England,League Two,Salford City,30,Kyrell Malcolm,Right Winger,12/06/2007 (19),€50k,2007,50.0,42,42,44,42
+England,League Two,Salford City,9,Macaulay Langstaff,Centre-Forward,03/02/1997 (29),€700k,1997,700.0,61,43,54,60
+England,League Two,Salford City,23,Daniel Udoh,Centre-Forward,30/08/1996 (30),€350k,1996,350.0,56,43,43,60
+England,League Two,Salford City,19,Ryan Graydon,Centre-Forward,11/04/1999 (27),€300k,1999,300.0,55,58,53,54

@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,91,David Lazar,Goalkeeper,08/08/1991 (35),€175k,1991,175.0,52,44,49,55
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,33,Szilárd Gyenge,Goalkeeper,11/02/2001 (25),€100k,2001,100.0,48,39,39,44
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,-,Roland Niczuly,Goalkeeper,21/09/1995 (31),€50k,1995,50.0,44,32,41,43
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,95,Béla Fejér,Goalkeeper,11/05/1995 (31),€50k,1995,50.0,44,34,30,33
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,4,Setigui Karamoko,Centre-Back,10/10/1999 (26),€400k,1999,400.0,57,43,44,58
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,82,Daniel Vîrtej,Centre-Back,28/10/1997 (28),€250k,1997,250.0,54,42,37,55
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,-,Joonas Tamm,Centre-Back,02/02/1992 (34),€150k,1992,150.0,51,38,40,54
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,21,Alin Dobrosavlevici,Centre-Back,24/10/1994 (31),€125k,1994,125.0,50,44,37,49
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,31,Lindsay Rose,Centre-Back,08/02/1992 (34),€125k,1992,125.0,50,37,36,54
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,5,Bogdan Vătăjelu,Left-Back,24/04/1993 (33),€250k,1993,250.0,54,49,51,51
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,3,Fábio Vianna,Left-Back,08/10/1998 (27),€150k,1998,150.0,51,44,46,45
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,2,Gustavo Cascardo,Right-Back,24/03/1997 (29),€700k,1997,700.0,61,65,61,50
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,25,Bogdan Oteliță,Right-Back,12/08/2002 (24),€250k,2002,250.0,54,44,51,40
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,28,Victor Daguin,Defensive Midfield,08/03/2000 (26),€400k,2000,400.0,57,39,50,58
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,6,Nicolae Păun,Defensive Midfield,19/01/1999 (27),€350k,1999,350.0,56,43,50,52
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,-,Aboubakar Keita,Defensive Midfield,05/11/1997 (28),€250k,1997,250.0,54,47,58,46
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,67,Joeri de Kamps,Defensive Midfield,10/02/1992 (34),€50k,1992,50.0,45,39,37,44
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,34,Dani Iglesias,Central Midfield,17/07/1995 (31),€175k,1995,175.0,52,48,56,45
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,77,Adnan Aganovic,Central Midfield,03/10/1987 (38),€50k,1987,50.0,45,33,45,30
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,30,Ákos Nistor,Central Midfield,20/11/2004 (21),€25k,2004,25.0,39,31,36,37
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,23,Hunor Batzula,Attacking Midfield,22/01/2008 (18),€350k,2008,350.0,53,50,49,37
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,17,Doru Andrei,Attacking Midfield,03/02/2003 (23),€250k,2003,250.0,53,51,57,46
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,7,Robert Silaghi,Attacking Midfield,02/04/2002 (24),€200k,2002,200.0,52,51,54,32
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,10,Cosmin Matei,Attacking Midfield,30/09/1991 (34),€125k,1991,125.0,50,36,61,43
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,19,Giovani Ghimfus,Attacking Midfield,12/07/2005 (21),€100k,2005,100.0,47,50,46,36
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,70,Funsho Bamgboye,Right Winger,09/01/1999 (27),€250k,1999,250.0,54,42,56,42
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,27,Raul Cîmpean,Right Winger,09/10/2005 (20),€100k,2005,100.0,47,47,45,42
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,20,Nacho Heras,Centre-Forward,23/03/1997 (29),€375k,1997,375.0,57,47,53,59
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,11,Dimitri Oberlin,Centre-Forward,27/09/1997 (28),€300k,1997,300.0,55,56,47,62
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,14,Moses Mawa,Centre-Forward,04/08/1996 (30),€300k,1996,300.0,55,50,49,55
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,88,Carl Davordzie,Centre-Forward,27/05/2000 (26),€250k,2000,250.0,54,42,46,63
+Romania,SuperLiga,Sepsi OSK Sf. Gheorghe,9,Boris Cmiljanic,Centre-Forward,17/03/1996 (30),€50k,1996,50.0,44,37,37,44

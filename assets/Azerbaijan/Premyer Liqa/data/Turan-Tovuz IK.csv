@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,1,Oleg Baklov,Goalkeeper,20/10/1994 (31),€500k,1994,500.0,59,43,46,50
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,35,Aleksey Kenyaykin,Goalkeeper,23/08/1998 (28),€300k,1998,300.0,55,45,44,56
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,13,Mehman Haciyev,Goalkeeper,28/01/1995 (31),-,1995,130.0,50,29,32,57
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,15,Emmanuel Hackman,Centre-Back,14/05/1995 (31),€700k,1995,700.0,61,44,50,64
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,32,Haiderson Hurtado,Centre-Back,25/11/1995 (30),€600k,1995,600.0,60,40,52,67
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,33,Filip Damjanovic,Centre-Back,02/07/1998 (28),€450k,1998,450.0,58,58,47,54
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,4,Rahil Mammadov,Centre-Back,24/11/1995 (30),€225k,1995,225.0,54,43,49,64
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,5,Roderick Miller,Centre-Back,03/04/1992 (34),€175k,1992,175.0,52,37,29,51
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,20,Ibrahim Ramazanov,Centre-Back,10/10/2004 (21),€25k,2004,25.0,39,30,30,46
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,3,Henrique Silva,Left-Back,25/04/1994 (32),€450k,1994,450.0,58,48,45,60
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,25,Denis Marandici,Left-Back,18/09/1996 (30),€300k,1996,300.0,55,59,43,49
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,88,Faiq Haciyev,Right-Back,22/05/1999 (27),€800k,1999,800.0,61,62,44,57
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,7,Jorge Silva,Right-Back,22/03/1996 (30),€650k,1996,650.0,60,59,54,61
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,23,Álex Serrano,Central Midfield,06/02/1995 (31),€800k,1995,800.0,62,51,61,51
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,19,Roberto Olabe,Central Midfield,05/05/1996 (30),€600k,1996,600.0,60,45,61,57
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,21,Steeve Beusnard,Central Midfield,27/06/1992 (34),€250k,1992,250.0,55,58,45,50
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,-,Veysal Rzayev,Central Midfield,24/10/2002 (23),€125k,2002,125.0,49,53,50,45
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,17,Rahim Sadykhov,Attacking Midfield,18/07/1996 (30),€1.20m,1996,1200.0,64,63,57,46
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,10,Khayal Nacafov,Attacking Midfield,19/12/1997 (28),€350k,1997,350.0,56,44,54,46
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,8,David Tavares,Attacking Midfield,19/03/1999 (27),€175k,1999,175.0,52,41,52,42
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,28,Aleksa Janković,Right Winger,12/04/2000 (26),€700k,2000,700.0,60,65,54,55
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,11,Diogo Balau,Right Winger,13/01/2000 (26),€600k,2000,600.0,59,68,62,33
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,99,Ibrahima Wadji,Centre-Forward,05/05/1995 (31),€550k,1995,550.0,59,48,53,51
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,90,Jô,Centre-Forward,01/05/1995 (31),€350k,1995,350.0,56,55,54,54
+Azerbaijan,Premyer Liqa,Turan-Tovuz IK,99,Sadiq Shafiyev,Centre-Forward,13/10/2005 (20),€125k,2005,125.0,48,48,42,44

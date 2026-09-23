@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Armenian First League,MIKA Ashtarak,1,Sevak Aslanyan,Goalkeeper,17/05/1998 (28),€25k,1998,25.0,40,25,32,38
+Armenia,Armenian First League,MIKA Ashtarak,25,Sargis Derdzakyan,Goalkeeper,26/06/2007 (19),€10k,2007,10.0,33,19,23,34
+Armenia,Armenian First League,MIKA Ashtarak,16,Karen Avagyan,Defender,20/05/2006 (20),-,2006,63.0,44,36,36,43
+Armenia,Armenian First League,MIKA Ashtarak,19,Hovhannes Hakobyan,Defender,23/01/2008 (18),-,2008,54.0,42,29,28,44
+Armenia,Armenian First League,MIKA Ashtarak,2,Kwame Olarenwaju Ipaye,Centre-Back,20/06/2003 (23),€25k,2003,25.0,40,40,32,41
+Armenia,Armenian First League,MIKA Ashtarak,5,Aleksejs Valpeters,Centre-Back,08/07/2006 (20),€25k,2006,25.0,39,35,25,41
+Armenia,Armenian First League,MIKA Ashtarak,16,Hovhannes Gevorgyan,Centre-Back,17/06/2003 (23),€25k,2003,25.0,40,37,39,43
+Armenia,Armenian First League,MIKA Ashtarak,3,Vahe Sahakyan,Centre-Back,26/12/2006 (19),€10k,2006,10.0,34,25,33,31
+Armenia,Armenian First League,MIKA Ashtarak,4,Robert Navoyan,Centre-Back,02/06/2004 (22),€10k,2004,10.0,34,22,26,27
+Armenia,Armenian First League,MIKA Ashtarak,13,Andranik Sargsyan,Centre-Back,17/10/2006 (19),-,2006,62.0,44,39,42,50
+Armenia,Armenian First League,MIKA Ashtarak,11,Yura Manukyan,Right-Back,05/08/2004 (22),€10k,2004,10.0,34,17,25,29
+Armenia,Armenian First League,MIKA Ashtarak,14,Hovhannes Hovsepyan,Right-Back,05/04/2005 (21),€10k,2005,10.0,34,29,27,33
+Armenia,Armenian First League,MIKA Ashtarak,23,Oladipo Benjamin Coker,Right-Back,(-),-,False,51.0,45,44,36,36
+Armenia,Armenian First League,MIKA Ashtarak,18,Emmanuel Nnamani,Defensive Midfield,28/12/2005 (20),€25k,2005,25.0,39,24,30,36
+Armenia,Armenian First League,MIKA Ashtarak,10,Ashot Hambaryan,Defensive Midfield,13/04/2001 (25),€10k,2001,10.0,35,28,24,23
+Armenia,Armenian First League,MIKA Ashtarak,19,Nutsuga Stephen Kordzo,Midfielder,(-),€10k,False,10.0,36,30,29,38
+Armenia,Armenian First League,MIKA Ashtarak,28,Nyong Bongda Alpha Dilan,Midfielder,(-),€10k,False,10.0,36,29,42,28
+Armenia,Armenian First League,MIKA Ashtarak,77,Manuel Aghbalyan,Midfielder,12/11/2006 (19),€10k,2006,10.0,34,26,35,29
+Armenia,Armenian First League,MIKA Ashtarak,6,Pavel Asilyan,Midfielder,(-),-,False,81.0,48,43,38,43
+Armenia,Armenian First League,MIKA Ashtarak,18,Masis Mikaelyan,Midfielder,(-),-,False,53.0,46,40,48,51
+Armenia,Armenian First League,MIKA Ashtarak,27,Lionel Birba,Midfielder,(-),-,False,73.0,47,37,51,36
+Armenia,Armenian First League,MIKA Ashtarak,7,Edgar Manukyan,Central Midfield,19/07/2006 (20),€25k,2006,25.0,39,36,43,36
+Armenia,Armenian First League,MIKA Ashtarak,18,Edgar Karapetyan,Central Midfield,08/08/2002 (24),€10k,2002,10.0,35,34,38,40
+Armenia,Armenian First League,MIKA Ashtarak,7,Henrik Matevosyan,Right Midfield,08/02/2004 (22),€10k,2004,10.0,34,25,36,31
+Armenia,Armenian First League,MIKA Ashtarak,8,Haykaram Muradyan,Right Midfield,21/04/2001 (25),€10k,2001,10.0,35,35,34,24
+Armenia,Armenian First League,MIKA Ashtarak,21,Andranik Grigoryan,Right Midfield,15/03/2005 (21),€10k,2005,10.0,34,29,31,18
+Armenia,Armenian First League,MIKA Ashtarak,15,Nairi Harutyunyan,Left Midfield,09/06/2006 (20),€10k,2006,10.0,34,32,23,24
+Armenia,Armenian First League,MIKA Ashtarak,22,Mayowa Abayomi,Left Midfield,24/08/2002 (24),€10k,2002,10.0,35,27,36,28
+Armenia,Armenian First League,MIKA Ashtarak,17,Hayk Rechelyan,Attacking Midfield,09/03/2003 (23),€10k,2003,10.0,35,30,36,27
+Armenia,Armenian First League,MIKA Ashtarak,10,Karen Khatuev,Left Winger,04/08/1998 (28),€10k,1998,10.0,35,40,33,22
+Armenia,Armenian First League,MIKA Ashtarak,26,Abderahmane Mekkaoui,Left Winger,03/07/1997 (29),€10k,1997,10.0,35,38,35,23
+Armenia,Armenian First League,MIKA Ashtarak,77,Aboubakar Soumah,Right Winger,12/02/2007 (19),€10k,2007,10.0,33,25,28,29
+Armenia,Armenian First League,MIKA Ashtarak,9,Akhmed Jindoyan,Centre-Forward,02/10/1997 (28),€10k,1997,10.0,35,26,31,37

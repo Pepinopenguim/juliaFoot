@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Ykkösliiga,FC Haka,12,Anton Lepola,Goalkeeper,24/07/1996 (30),€50k,1996,50.0,44,33,34,38
+Finland,Ykkösliiga,FC Haka,1,Jimi Ziprus,Goalkeeper,29/03/2002 (24),€10k,2002,10.0,35,39,29,35
+Finland,Ykkösliiga,FC Haka,32,Filip Slawuta,Goalkeeper,11/01/2009 (17),-,2009,71.0,44,35,40,42
+Finland,Ykkösliiga,FC Haka,3,Niklas Friberg,Centre-Back,14/03/1996 (30),€125k,1996,125.0,50,46,29,44
+Finland,Ykkösliiga,FC Haka,4,Eero-Matti Auvinen,Centre-Back,05/03/1996 (30),€50k,1996,50.0,44,31,36,44
+Finland,Ykkösliiga,FC Haka,25,Daniel Enqvist,Left-Back,17/09/2001 (25),€125k,2001,125.0,49,60,47,52
+Finland,Ykkösliiga,FC Haka,10,Aapo Mäenpää,Right-Back,14/01/1998 (28),€225k,1998,225.0,53,54,53,48
+Finland,Ykkösliiga,FC Haka,30,Valentin Purosalo,Right-Back,10/09/2005 (21),€125k,2005,125.0,48,50,38,50
+Finland,Ykkösliiga,FC Haka,2,Aaro Tiihonen,Right-Back,17/06/2005 (21),€25k,2005,25.0,39,37,34,29
+Finland,Ykkösliiga,FC Haka,6,Chianyindi Spencer Silas,Central Midfield,12/08/2003 (23),€50k,2003,50.0,44,44,54,37
+Finland,Ykkösliiga,FC Haka,8,Jesper Karlsson,Central Midfield,07/02/2000 (26),€50k,2000,50.0,44,36,53,44
+Finland,Ykkösliiga,FC Haka,13,Miika Mahlamäki,Central Midfield,31/07/2007 (19),€25k,2007,25.0,38,43,41,37
+Finland,Ykkösliiga,FC Haka,15,Matias Syrjäläinen,Central Midfield,12/01/2005 (21),€25k,2005,25.0,39,44,37,40
+Finland,Ykkösliiga,FC Haka,23,Topi Lehtinen,Central Midfield,04/08/2008 (18),€10k,2008,10.0,33,28,33,26
+Finland,Ykkösliiga,FC Haka,77,Oliver Whyte,Attacking Midfield,20/01/2000 (26),€75k,2000,75.0,46,46,43,23
+Finland,Ykkösliiga,FC Haka,17,Roni Pietsalo,Attacking Midfield,09/03/2002 (24),€25k,2002,25.0,40,35,44,29
+Finland,Ykkösliiga,FC Haka,16,Oiva Laaksonen,Left Winger,19/09/2003 (23),€50k,2003,50.0,44,41,42,36
+Finland,Ykkösliiga,FC Haka,7,Thomas Lahdensuo,Left Winger,08/06/2005 (21),€25k,2005,25.0,39,36,36,27
+Finland,Ykkösliiga,FC Haka,21,Kevin Nurmi,Left Winger,27/11/2002 (23),€25k,2002,25.0,40,45,48,34
+Finland,Ykkösliiga,FC Haka,18,Elias Mattila,Right Winger,18/10/2006 (19),-,2006,72.0,45,50,46,38
+Finland,Ykkösliiga,FC Haka,9,Torfiq Ali-Abubakar,Centre-Forward,08/02/2001 (25),€25k,2001,25.0,40,36,40,37
+Finland,Ykkösliiga,FC Haka,24,Nika Sichinava,Centre-Forward,17/07/1994 (32),€10k,1994,10.0,35,36,23,36
+Finland,Ykkösliiga,FC Haka,-,Mamoudou Cissé,Centre-Forward,04/06/2007 (19),-,2007,75.0,44,42,40,39
+Finland,Ykkösliiga,FC Haka,19,Niilo Martikainen,Centre-Forward,04/12/2007 (18),-,2007,86.0,45,37,36,50
+Finland,Ykkösliiga,FC Haka,26,Oskari Paavola,Centre-Forward,16/01/2005 (21),-,2005,115.0,48,41,47,54

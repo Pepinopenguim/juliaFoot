@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 2,Stade Lavallois,30,Mamadou Samassa,Goalkeeper,16/02/1990 (36),€150k,1990,150.0,52,34,37,44
+France,Ligue 2,Stade Lavallois,1,Maxime Hautbois,Goalkeeper,03/01/1991 (35),€75k,1991,75.0,47,30,37,55
+France,Ligue 2,Stade Lavallois,24,Sidi Bane,Centre-Back,14/01/2004 (22),€800k,2004,800.0,61,36,41,65
+France,Ligue 2,Stade Lavallois,3,William Bianda,Centre-Back,30/04/2000 (26),€700k,2000,700.0,60,51,47,60
+France,Ligue 2,Stade Lavallois,18,Aboubacar Lô,Centre-Back,02/01/2000 (26),€700k,2000,700.0,60,39,43,59
+France,Ligue 2,Stade Lavallois,12,Mattéo Commaret,Centre-Back,02/01/2002 (24),€500k,2002,500.0,58,44,34,61
+France,Ligue 2,Stade Lavallois,29,Mamadou Sidibé,Centre-Back,18/02/2005 (21),€200k,2005,200.0,51,41,40,49
+France,Ligue 2,Stade Lavallois,22,Jules Gaudin,Left-Back,09/05/2000 (26),€600k,2000,600.0,59,59,51,43
+France,Ligue 2,Stade Lavallois,35,Layousse Samb,Left-Back,25/10/2000 (25),€300k,2000,300.0,55,53,53,38
+France,Ligue 2,Stade Lavallois,23,Esteban Mouton,Right-Back,10/09/2003 (23),€600k,2003,600.0,59,57,58,46
+France,Ligue 2,Stade Lavallois,6,Sam Sanna,Defensive Midfield,08/03/1999 (27),€800k,1999,800.0,61,49,58,60
+France,Ligue 2,Stade Lavallois,8,Teddy Bouriaud,Defensive Midfield,03/01/1997 (29),€500k,1997,500.0,59,40,49,56
+France,Ligue 2,Stade Lavallois,13,Francis Coquelin,Defensive Midfield,13/05/1991 (35),€500k,1991,500.0,59,51,53,69
+France,Ligue 2,Stade Lavallois,21,Alessio Beaudouin,Defensive Midfield,30/04/2005 (21),€250k,2005,250.0,53,41,50,46
+France,Ligue 2,Stade Lavallois,26,Hermann Esmel,Defensive Midfield,31/08/1999 (27),€250k,1999,250.0,54,46,46,56
+France,Ligue 2,Stade Lavallois,14,Cyril Mandouki,Defensive Midfield,21/08/1991 (35),€150k,1991,150.0,51,36,44,46
+France,Ligue 2,Stade Lavallois,5,Julien Maggiotti,Central Midfield,09/09/1995 (31),€300k,1995,300.0,55,46,52,55
+France,Ligue 2,Stade Lavallois,7,Chafik Gourichy,Attacking Midfield,05/10/2000 (25),€200k,2000,200.0,52,40,51,29
+France,Ligue 2,Stade Lavallois,27,Alpha Diallo,Attacking Midfield,25/02/2006 (20),€100k,2006,100.0,47,48,38,37
+France,Ligue 2,Stade Lavallois,32,Yanis Court,Attacking Midfield,16/12/2008 (17),€100k,2008,100.0,46,42,46,34
+France,Ligue 2,Stade Lavallois,20,Ethan Clavreul,Left Winger,29/06/2006 (20),€600k,2006,600.0,58,58,64,45
+France,Ligue 2,Stade Lavallois,31,Mathys Houdayer,Centre-Forward,30/04/2005 (21),€600k,2005,600.0,58,46,62,57
+France,Ligue 2,Stade Lavallois,11,Trévis Dago,Centre-Forward,21/01/2005 (21),€350k,2005,350.0,55,42,45,53
+France,Ligue 2,Stade Lavallois,17,Corentin Fatou,Centre-Forward,17/01/1999 (27),€350k,1999,350.0,56,46,42,57
+France,Ligue 2,Stade Lavallois,28,Abou Kanté,Centre-Forward,11/08/1994 (32),€250k,1994,250.0,54,41,53,52

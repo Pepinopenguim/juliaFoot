@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 1,Olympique Lyon,1,Dominik Greif,Goalkeeper,06/04/1997 (29),€9.00m,1997,9000.0,78,54,64,81
+France,Ligue 1,Olympique Lyon,40,Rémy Descamps,Goalkeeper,25/06/1996 (30),€1.50m,1996,1500.0,66,54,53,76
+France,Ligue 1,Olympique Lyon,25,Justin Bengui,Goalkeeper,09/07/2005 (21),€250k,2005,250.0,53,40,48,48
+France,Ligue 1,Olympique Lyon,50,Lassine Diarra,Goalkeeper,11/11/2002 (23),-,2002,109.0,48,16,41,43
+France,Ligue 1,Olympique Lyon,19,Moussa Niakhaté,Centre-Back,08/03/1996 (30),€15.00m,1996,15000.0,82,69,60,89
+France,Ligue 1,Olympique Lyon,21,Ruben Kluivert,Centre-Back,21/05/2001 (25),€8.00m,2001,8000.0,77,61,59,84
+France,Ligue 1,Olympique Lyon,20,Felix Bacher,Centre-Back,25/10/2000 (25),€6.00m,2000,6000.0,75,69,48,74
+France,Ligue 1,Olympique Lyon,85,Noham Kamara,Centre-Back,22/01/2007 (19),€3.00m,2007,3000.0,68,49,47,81
+France,Ligue 1,Olympique Lyon,22,Clinton Mata,Centre-Back,07/11/1992 (33),€2.50m,1992,2500.0,70,56,56,68
+France,Ligue 1,Olympique Lyon,16,Abner,Left-Back,27/05/2000 (26),€10.00m,2000,10000.0,78,77,76,66
+France,Ligue 1,Olympique Lyon,3,Nicolás Tagliafico,Left-Back,31/08/1992 (34),€4.00m,1992,4000.0,73,75,53,61
+France,Ligue 1,Olympique Lyon,76,Mohamed Ouédraogo,Left-Back,02/01/2003 (23),€1.20m,2003,1200.0,64,52,64,54
+France,Ligue 1,Olympique Lyon,13,Zachary Athekame,Right-Back,13/12/2004 (21),€15.00m,2004,15000.0,80,70,62,69
+France,Ligue 1,Olympique Lyon,37,Steeve Kango,Right-Back,09/12/2006 (19),€1.00m,2006,1000.0,61,63,58,50
+France,Ligue 1,Olympique Lyon,23,Tyler Morton,Defensive Midfield,31/10/2002 (23),€30.00m,2002,30000.0,86,71,81,84
+France,Ligue 1,Olympique Lyon,6,Tanner Tessmann,Defensive Midfield,24/09/2001 (24),€10.00m,2001,10000.0,78,58,73,70
+France,Ligue 1,Olympique Lyon,-,Paul Akouokou,Defensive Midfield,20/12/1997 (28),€400k,1997,400.0,57,37,45,50
+France,Ligue 1,Olympique Lyon,18,Khalis Merah,Central Midfield,24/02/2007 (19),€15.00m,2007,15000.0,79,65,65,57
+France,Ligue 1,Olympique Lyon,2,Mads Bidstrup,Central Midfield,25/02/2001 (25),€13.00m,2001,13000.0,80,64,84,66
+France,Ligue 1,Olympique Lyon,8,Corentin Tolisso,Central Midfield,03/08/1994 (32),€10.00m,1994,10000.0,79,73,86,73
+France,Ligue 1,Olympique Lyon,10,Pavel Sulc,Attacking Midfield,29/12/2000 (25),€20.00m,2000,20000.0,83,72,83,59
+France,Ligue 1,Olympique Lyon,99,Noah Nartey,Attacking Midfield,05/10/2005 (20),€15.00m,2005,15000.0,80,78,75,76
+France,Ligue 1,Olympique Lyon,11,Keito Nakamura,Left Winger,28/07/2000 (26),€12.00m,2000,12000.0,80,81,84,61
+France,Ligue 1,Olympique Lyon,45,Rémi Himbert,Left Winger,29/02/2008 (18),€10.00m,2008,10000.0,76,90,74,56
+France,Ligue 1,Olympique Lyon,24,Julien Duranville,Left Winger,05/05/2006 (20),€6.00m,2006,6000.0,73,78,60,55
+France,Ligue 1,Olympique Lyon,7,Ernest Nuamah,Right Winger,01/11/2003 (22),€10.00m,2003,10000.0,78,78,71,50
+France,Ligue 1,Olympique Lyon,26,Kaïl Boudache,Right Winger,15/06/2006 (20),€5.00m,2006,5000.0,72,81,78,48
+France,Ligue 1,Olympique Lyon,17,Loïs Openda,Centre-Forward,16/02/2000 (26),€25.00m,2000,25000.0,85,71,79,82
+France,Ligue 1,Olympique Lyon,32,Alejandro Gomes Rodríguez,Centre-Forward,11/03/2008 (18),€800k,2008,800.0,59,55,65,68

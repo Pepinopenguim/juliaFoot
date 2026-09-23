@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Bundesliga,Bayer 04 Leverkusen,1,Mark Flekken,Goalkeeper,13/06/1993 (33),€6.00m,1993,6000.0,76,53,57,69
+Germany,Bundesliga,Bayer 04 Leverkusen,28,Janis Blaswich,Goalkeeper,02/05/1991 (35),€700k,1991,700.0,61,34,47,54
+Germany,Bundesliga,Bayer 04 Leverkusen,36,Niklas Lomb,Goalkeeper,28/07/1993 (33),€250k,1993,250.0,54,43,45,50
+Germany,Bundesliga,Bayer 04 Leverkusen,4,Jarell Quansah,Centre-Back,29/01/2003 (23),€45.00m,2003,45000.0,89,60,73,93
+Germany,Bundesliga,Bayer 04 Leverkusen,12,Edmond Tapsoba,Centre-Back,02/02/1999 (27),€35.00m,1999,35000.0,87,62,69,88
+Germany,Bundesliga,Bayer 04 Leverkusen,5,Loïc Badé,Centre-Back,11/04/2000 (26),€20.00m,2000,20000.0,83,68,59,89
+Germany,Bundesliga,Bayer 04 Leverkusen,2,Facundo Medina,Centre-Back,28/05/1999 (27),€18.00m,1999,18000.0,83,56,65,89
+Germany,Bundesliga,Bayer 04 Leverkusen,15,Tim Oermann,Centre-Back,06/10/2003 (22),€4.00m,2003,4000.0,72,50,63,73
+Germany,Bundesliga,Bayer 04 Leverkusen,3,Miguel Gutiérrez,Left-Back,27/07/2001 (25),€22.00m,2001,22000.0,84,92,72,66
+Germany,Bundesliga,Bayer 04 Leverkusen,20,Guéla Doué,Right-Back,17/10/2002 (23),€20.00m,2002,20000.0,83,82,85,74
+Germany,Bundesliga,Bayer 04 Leverkusen,17,Lucas Vázquez,Right-Back,01/07/1991 (35),€1.50m,1991,1500.0,66,62,62,58
+Germany,Bundesliga,Bayer 04 Leverkusen,6,Equi Fernández,Defensive Midfield,25/07/2002 (24),€20.00m,2002,20000.0,83,65,75,78
+Germany,Bundesliga,Bayer 04 Leverkusen,18,Kennet Eichhorn,Defensive Midfield,27/07/2009 (17),€20.00m,2009,20000.0,80,65,75,74
+Germany,Bundesliga,Bayer 04 Leverkusen,8,Robert Andrich,Defensive Midfield,22/09/1994 (32),€6.00m,1994,6000.0,75,63,77,68
+Germany,Bundesliga,Bayer 04 Leverkusen,24,Aleix García,Central Midfield,28/06/1997 (29),€20.00m,1997,20000.0,84,81,79,71
+Germany,Bundesliga,Bayer 04 Leverkusen,30,Ibrahim Maza,Attacking Midfield,24/11/2005 (20),€45.00m,2005,45000.0,88,80,92,61
+Germany,Bundesliga,Bayer 04 Leverkusen,10,Malik Tillman,Attacking Midfield,28/05/2002 (24),€30.00m,2002,30000.0,86,69,81,55
+Germany,Bundesliga,Bayer 04 Leverkusen,7,Jonas Hofmann,Attacking Midfield,14/07/1992 (34),€1.50m,1992,1500.0,66,48,76,53
+Germany,Bundesliga,Bayer 04 Leverkusen,9,Afonso Moreira,Left Winger,19/03/2005 (21),€20.00m,2005,20000.0,82,81,85,73
+Germany,Bundesliga,Bayer 04 Leverkusen,29,Eliesse Ben Seghir,Left Winger,16/02/2005 (21),€20.00m,2005,20000.0,82,87,82,75
+Germany,Bundesliga,Bayer 04 Leverkusen,11,Martin Terrier,Left Winger,04/03/1997 (29),€8.00m,1997,8000.0,77,73,71,63
+Germany,Bundesliga,Bayer 04 Leverkusen,19,Moussa Diaby,Right Winger,07/07/1999 (27),€25.00m,1999,25000.0,85,82,79,68
+Germany,Bundesliga,Bayer 04 Leverkusen,23,Nathan Tella,Right Winger,05/07/1999 (27),€15.00m,1999,15000.0,81,75,77,71
+Germany,Bundesliga,Bayer 04 Leverkusen,42,Montrell Culbreath,Right Winger,29/08/2007 (19),€15.00m,2007,15000.0,79,85,75,67
+Germany,Bundesliga,Bayer 04 Leverkusen,35,Christian Kofane,Centre-Forward,26/07/2006 (20),€40.00m,2006,40000.0,86,61,71,94
+Germany,Bundesliga,Bayer 04 Leverkusen,14,Patrik Schick,Centre-Forward,24/01/1996 (30),€18.00m,1996,18000.0,83,69,85,87
+Germany,Bundesliga,Bayer 04 Leverkusen,22,Victor Boniface,Centre-Forward,23/12/2000 (25),€5.00m,2000,5000.0,74,56,74,76
+Germany,Bundesliga,Bayer 04 Leverkusen,-,Ndjicoura Bomba,Centre-Forward,12/03/2008 (18),-,2008,69.0,43,35,41,46

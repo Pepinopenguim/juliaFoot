@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,Albacete Balompié,1,Carlos Marín,Goalkeeper,20/02/1997 (29),€600k,1997,600.0,60,39,44,60
+Spain,LaLiga2,Albacete Balompié,13,Diego Mariño,Goalkeeper,09/05/1990 (36),€100k,1990,100.0,49,32,43,46
+Spain,LaLiga2,Albacete Balompié,24,Jesús Vallejo,Centre-Back,05/01/1997 (29),€1.00m,1997,1000.0,63,51,46,60
+Spain,LaLiga2,Albacete Balompié,23,Pepe Sánchez,Centre-Back,02/03/2000 (26),€600k,2000,600.0,59,35,50,63
+Spain,LaLiga2,Albacete Balompié,22,Lluís López,Centre-Back,05/03/1997 (29),€500k,1997,500.0,59,41,48,49
+Spain,LaLiga2,Albacete Balompié,5,Javi Moreno,Centre-Back,16/05/2000 (26),€200k,2000,200.0,52,38,40,49
+Spain,LaLiga2,Albacete Balompié,21,Carlos Neva,Left-Back,12/06/1996 (30),€1.00m,1996,1000.0,63,70,51,52
+Spain,LaLiga2,Albacete Balompié,27,Dani Bernabéu,Left-Back,15/01/2007 (19),€400k,2007,400.0,55,57,35,45
+Spain,LaLiga2,Albacete Balompié,2,Lorenzo Aguado,Right-Back,19/09/2002 (24),€600k,2002,600.0,59,64,53,57
+Spain,LaLiga2,Albacete Balompié,15,Fran Gámez,Right-Back,27/07/1991 (35),€150k,1991,150.0,51,50,46,55
+Spain,LaLiga2,Albacete Balompié,18,Sergio Ortuño,Central Midfield,02/03/1999 (27),€1.00m,1999,1000.0,63,52,60,46
+Spain,LaLiga2,Albacete Balompié,4,Agus Medina,Central Midfield,08/09/1994 (32),€900k,1994,900.0,63,43,66,49
+Spain,LaLiga2,Albacete Balompié,6,Antonio Pacheco,Central Midfield,03/01/2002 (24),€700k,2002,700.0,60,67,52,51
+Spain,LaLiga2,Albacete Balompié,8,Javi Villar,Central Midfield,15/03/2003 (23),€600k,2003,600.0,59,46,57,42
+Spain,LaLiga2,Albacete Balompié,26,Capi,Central Midfield,23/08/2006 (20),€400k,2006,400.0,55,49,53,55
+Spain,LaLiga2,Albacete Balompié,14,Víctor San Bartolomé,Central Midfield,26/10/1999 (26),€200k,1999,200.0,52,33,47,49
+Spain,LaLiga2,Albacete Balompié,32,Agustín Albarracín,Left Winger,29/08/2005 (21),€2.30m,2005,2300.0,67,67,70,56
+Spain,LaLiga2,Albacete Balompié,16,Munir El Haddadi,Right Winger,01/09/1995 (31),€1.50m,1995,1500.0,66,61,72,49
+Spain,LaLiga2,Albacete Balompié,10,Rober González,Right Winger,08/01/2001 (25),€700k,2001,700.0,60,56,69,38
+Spain,LaLiga2,Albacete Balompié,11,Victor Valverde,Right Winger,26/12/2001 (24),€600k,2001,600.0,59,59,60,46
+Spain,LaLiga2,Albacete Balompié,7,Antonio Puertas,Right Winger,21/02/1992 (34),€500k,1992,500.0,59,70,55,57
+Spain,LaLiga2,Albacete Balompié,17,José Corpas,Right Winger,07/07/1991 (35),€400k,1991,400.0,58,49,56,42
+Spain,LaLiga2,Albacete Balompié,19,Álex Rubio,Centre-Forward,25/07/2002 (24),€1.00m,2002,1000.0,62,56,56,69
+Spain,LaLiga2,Albacete Balompié,9,Mario Soberón,Centre-Forward,18/05/1997 (29),€800k,1997,800.0,62,62,50,65
+Spain,LaLiga2,Albacete Balompié,20,Samuel Obeng,Centre-Forward,15/05/1997 (29),€500k,1997,500.0,59,52,55,63
+Spain,LaLiga2,Albacete Balompié,12,Higinio Marín,Centre-Forward,19/10/1993 (32),€200k,1993,200.0,53,51,50,54

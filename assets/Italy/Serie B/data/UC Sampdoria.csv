@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,UC Sampdoria,1,Peter Vindahl,Goalkeeper,16/02/1998 (28),€2.00m,1998,2000.0,68,41,50,60
+Italy,Serie B,UC Sampdoria,12,Andrey Krastev,Goalkeeper,04/08/2008 (18),€200k,2008,200.0,50,25,42,52
+Italy,Serie B,UC Sampdoria,96,Samuele Massolo,Goalkeeper,04/05/1996 (30),€150k,1996,150.0,51,38,53,52
+Italy,Serie B,UC Sampdoria,2,Mattia Viti,Centre-Back,24/01/2002 (24),€4.00m,2002,4000.0,72,66,64,74
+Italy,Serie B,UC Sampdoria,13,Luca Ravanelli,Centre-Back,06/01/1997 (29),€1.80m,1997,1800.0,67,50,53,67
+Italy,Serie B,UC Sampdoria,3,Stefan Gartenmann,Centre-Back,02/02/1997 (29),€1.50m,1997,1500.0,66,57,49,62
+Italy,Serie B,UC Sampdoria,15,Filippo Delli Carri,Centre-Back,03/05/1999 (27),€1.50m,1999,1500.0,66,55,54,56
+Italy,Serie B,UC Sampdoria,38,Karim Diop,Centre-Back,21/07/2009 (17),€400k,2009,400.0,54,42,39,53
+Italy,Serie B,UC Sampdoria,25,Alex Ferrari,Centre-Back,01/07/1994 (32),€250k,1994,250.0,54,34,32,62
+Italy,Serie B,UC Sampdoria,5,Bjorn Meijer,Left-Back,18/03/2003 (23),€3.00m,2003,3000.0,70,69,52,51
+Italy,Serie B,UC Sampdoria,7,Manuel Cicconi,Left-Back,27/06/1997 (29),€750k,1997,750.0,61,55,54,40
+Italy,Serie B,UC Sampdoria,43,Kevin Mbabu,Right-Back,19/04/1995 (31),€2.20m,1995,2200.0,69,66,47,47
+Italy,Serie B,UC Sampdoria,29,Alessandro Di Pardo,Right-Back,18/07/1999 (27),€1.00m,1999,1000.0,63,60,46,63
+Italy,Serie B,UC Sampdoria,23,Fabio Depaoli,Right-Back,24/04/1997 (29),€750k,1997,750.0,61,54,45,42
+Italy,Serie B,UC Sampdoria,45,Antoine Makoumbou,Defensive Midfield,18/07/1998 (28),€4.00m,1998,4000.0,72,62,65,71
+Italy,Serie B,UC Sampdoria,94,Salvatore Esposito,Defensive Midfield,07/10/2000 (25),€3.00m,2000,3000.0,70,51,62,67
+Italy,Serie B,UC Sampdoria,28,Oliver Abildgaard,Defensive Midfield,10/06/1996 (30),€500k,1996,500.0,59,55,51,59
+Italy,Serie B,UC Sampdoria,33,Francesco Conti,Central Midfield,23/10/2004 (21),€2.00m,2004,2000.0,67,64,70,54
+Italy,Serie B,UC Sampdoria,6,Liam Henderson,Central Midfield,25/04/1996 (30),€1.00m,1996,1000.0,63,57,65,50
+Italy,Serie B,UC Sampdoria,16,Yari Verschaeren,Attacking Midfield,12/07/2001 (25),€3.00m,2001,3000.0,70,65,77,56
+Italy,Serie B,UC Sampdoria,20,Danel Sinani,Attacking Midfield,05/04/1997 (29),€3.00m,1997,3000.0,70,66,74,55
+Italy,Serie B,UC Sampdoria,18,Nikola Sekulov,Attacking Midfield,18/02/2002 (24),€400k,2002,400.0,57,45,55,53
+Italy,Serie B,UC Sampdoria,11,Tjas Begic,Left Winger,30/06/2003 (23),€1.50m,2003,1500.0,65,56,70,63
+Italy,Serie B,UC Sampdoria,10,Lorenzo Insigne,Left Winger,04/06/1991 (35),€1.40m,1991,1400.0,66,70,60,66
+Italy,Serie B,UC Sampdoria,14,Yann Karamoh,Left Winger,08/07/1998 (28),€1.00m,1998,1000.0,63,62,56,55
+Italy,Serie B,UC Sampdoria,9,Tobias Lauritsen,Centre-Forward,30/08/1997 (29),€3.50m,1997,3500.0,71,60,56,70
+Italy,Serie B,UC Sampdoria,99,Gennaro Tutino,Centre-Forward,20/08/1996 (30),€750k,1996,750.0,61,49,54,67

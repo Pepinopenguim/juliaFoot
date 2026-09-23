@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,SuperLiga,FC Universitatea Cluj,1,Ștefan Lefter,Goalkeeper,18/11/2004 (21),€500k,2004,500.0,57,46,46,45
+Romania,SuperLiga,FC Universitatea Cluj,46,Neofytos Michail,Goalkeeper,16/12/1993 (32),€325k,1993,325.0,56,32,42,53
+Romania,SuperLiga,FC Universitatea Cluj,99,Tudor Coșa,Goalkeeper,22/03/2009 (17),€100k,2009,100.0,46,40,37,38
+Romania,SuperLiga,FC Universitatea Cluj,21,Denis Moldovan,Goalkeeper,27/10/2004 (21),€75k,2004,75.0,46,35,49,37
+Romania,SuperLiga,FC Universitatea Cluj,34,Vlad Rafailă,Goalkeeper,17/02/2005 (21),€50k,2005,50.0,43,30,39,45
+Romania,SuperLiga,FC Universitatea Cluj,6,Iulian Cristea,Centre-Back,17/07/1994 (32),€1.00m,1994,1000.0,63,45,44,61
+Romania,SuperLiga,FC Universitatea Cluj,20,Noah Loosli,Centre-Back,23/01/1997 (29),€850k,1997,850.0,62,48,46,67
+Romania,SuperLiga,FC Universitatea Cluj,22,Florent Poulolo,Centre-Back,02/01/1997 (29),€800k,1997,800.0,62,46,44,60
+Romania,SuperLiga,FC Universitatea Cluj,26,Jonathan Cissé,Centre-Back,18/05/1997 (29),€450k,1997,450.0,58,44,45,60
+Romania,SuperLiga,FC Universitatea Cluj,23,Elio Capradossi,Centre-Back,11/03/1996 (30),€300k,1996,300.0,55,41,42,62
+Romania,SuperLiga,FC Universitatea Cluj,59,Alin Techereș,Left-Back,05/01/2007 (19),€400k,2007,400.0,55,44,47,45
+Romania,SuperLiga,FC Universitatea Cluj,27,Alexandru Chipciu,Left-Back,18/05/1989 (37),€275k,1989,275.0,55,58,54,41
+Romania,SuperLiga,FC Universitatea Cluj,12,Friday Adams,Right-Back,23/11/2002 (23),€450k,2002,450.0,57,56,53,51
+Romania,SuperLiga,FC Universitatea Cluj,24,Dino Mikanovic,Right-Back,07/05/1994 (32),€300k,1994,300.0,56,46,60,54
+Romania,SuperLiga,FC Universitatea Cluj,2,Alin Chinteș,Right-Back,07/02/2006 (20),€250k,2006,250.0,52,49,53,45
+Romania,SuperLiga,FC Universitatea Cluj,8,Dorin Codrea,Defensive Midfield,13/06/1997 (29),€900k,1997,900.0,62,47,49,68
+Romania,SuperLiga,FC Universitatea Cluj,18,Pedro Pinho,Defensive Midfield,06/04/2000 (26),€850k,2000,850.0,62,50,56,65
+Romania,SuperLiga,FC Universitatea Cluj,7,Mouhamadou Drammeh,Defensive Midfield,15/05/1999 (27),€600k,1999,600.0,59,56,60,60
+Romania,SuperLiga,FC Universitatea Cluj,94,Ovidiu Bic,Central Midfield,23/02/1994 (32),€800k,1994,800.0,62,58,61,50
+Romania,SuperLiga,FC Universitatea Cluj,5,Luca Szimionaș,Central Midfield,03/09/2006 (20),€250k,2006,250.0,52,52,54,46
+Romania,SuperLiga,FC Universitatea Cluj,10,Dan Nistor,Attacking Midfield,06/05/1988 (38),€275k,1988,275.0,56,47,60,44
+Romania,SuperLiga,FC Universitatea Cluj,29,Oucasse Mendy,Left Winger,01/06/2001 (25),€1.00m,2001,1000.0,63,67,57,52
+Romania,SuperLiga,FC Universitatea Cluj,77,Andrei Gheorghiță,Left Winger,16/07/2002 (24),€400k,2002,400.0,57,71,55,33
+Romania,SuperLiga,FC Universitatea Cluj,19,Issouf Macalou,Right Winger,27/12/1998 (27),€1.20m,1998,1200.0,64,69,65,51
+Romania,SuperLiga,FC Universitatea Cluj,33,Jug Stanojev,Right Winger,29/07/1999 (27),€850k,1999,850.0,62,71,50,60
+Romania,SuperLiga,FC Universitatea Cluj,14,Marius Ștefănescu,Right Winger,14/08/1998 (28),€500k,1998,500.0,58,65,57,41
+Romania,SuperLiga,FC Universitatea Cluj,17,Jovo Lukić,Centre-Forward,28/11/1998 (27),€2.20m,1998,2200.0,68,58,59,71
+Romania,SuperLiga,FC Universitatea Cluj,25,Alibek Aliev,Centre-Forward,16/08/1996 (30),€650k,1996,650.0,60,55,60,46
+Romania,SuperLiga,FC Universitatea Cluj,96,Lukas Pall,Centre-Forward,07/02/2010 (16),-,2010,82.0,44,42,40,39

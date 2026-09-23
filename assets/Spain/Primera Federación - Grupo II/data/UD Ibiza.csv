@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Primera Federación - Grupo II,UD Ibiza,1,Andrés Prieto,Goalkeeper,17/10/1993 (32),€150k,1993,150.0,51,40,50,47
+Spain,Primera Federación - Grupo II,UD Ibiza,13,Dimitrios Stamatakis,Goalkeeper,23/04/2003 (23),€150k,2003,150.0,50,41,38,51
+Spain,Primera Federación - Grupo II,UD Ibiza,31,Rareș Vlad,Goalkeeper,06/01/2006 (20),-,2006,58.0,43,30,40,54
+Spain,Primera Federación - Grupo II,UD Ibiza,4,Jérémy Blasco,Centre-Back,12/02/1999 (27),€350k,1999,350.0,56,43,50,66
+Spain,Primera Federación - Grupo II,UD Ibiza,15,Eric Curbelo,Centre-Back,14/01/1994 (32),€350k,1994,350.0,57,34,49,67
+Spain,Primera Federación - Grupo II,UD Ibiza,5,Ismael Fadel,Centre-Back,10/03/2004 (22),€200k,2004,200.0,52,46,35,53
+Spain,Primera Federación - Grupo II,UD Ibiza,24,Erik Ruiz,Centre-Back,08/03/1995 (31),€150k,1995,150.0,51,37,37,49
+Spain,Primera Federación - Grupo II,UD Ibiza,22,Hugo San Modesto,Left-Back,24/10/2005 (20),€300k,2005,300.0,54,45,34,42
+Spain,Primera Federación - Grupo II,UD Ibiza,3,Víctor García,Left-Back,31/05/1994 (32),€250k,1994,250.0,54,57,51,46
+Spain,Primera Federación - Grupo II,UD Ibiza,18,David Astals,Right-Back,13/12/2001 (24),€350k,2001,350.0,56,52,52,47
+Spain,Primera Federación - Grupo II,UD Ibiza,23,Gonzalo Almenara,Right-Back,15/05/1997 (29),€300k,1997,300.0,55,49,44,49
+Spain,Primera Federación - Grupo II,UD Ibiza,2,Pablo Busto,Right-Back,25/09/2005 (20),€200k,2005,200.0,51,55,55,52
+Spain,Primera Federación - Grupo II,UD Ibiza,20,Pedro Ortiz,Central Midfield,19/08/2000 (26),€600k,2000,600.0,59,45,66,62
+Spain,Primera Federación - Grupo II,UD Ibiza,16,Genaro Rodríguez,Central Midfield,23/03/1998 (28),€400k,1998,400.0,57,45,56,59
+Spain,Primera Federación - Grupo II,UD Ibiza,6,Josep Calavera,Central Midfield,02/10/1999 (26),€200k,1999,200.0,52,41,54,49
+Spain,Primera Federación - Grupo II,UD Ibiza,17,Théo Valls,Central Midfield,18/12/1995 (30),€200k,1995,200.0,53,51,54,34
+Spain,Primera Federación - Grupo II,UD Ibiza,8,Iván del Olmo,Central Midfield,17/02/2004 (22),€100k,2004,100.0,47,45,44,36
+Spain,Primera Federación - Grupo II,UD Ibiza,21,José Carlos Lazo,Left Winger,16/02/1996 (30),€500k,1996,500.0,59,53,52,48
+Spain,Primera Federación - Grupo II,UD Ibiza,-,Liberto Beltrán,Left Winger,26/12/1996 (29),€300k,1996,300.0,55,53,55,53
+Spain,Primera Federación - Grupo II,UD Ibiza,10,Ander Yoldi,Left Winger,09/09/2000 (26),€300k,2000,300.0,55,51,57,49
+Spain,Primera Federación - Grupo II,UD Ibiza,19,Iker Varela,Left Winger,01/03/2003 (23),€300k,2003,300.0,55,58,54,44
+Spain,Primera Federación - Grupo II,UD Ibiza,11,Georges Nsukula,Right Winger,15/02/2003 (23),€250k,2003,250.0,53,73,43,34
+Spain,Primera Federación - Grupo II,UD Ibiza,9,Manu Justo,Centre-Forward,09/02/1996 (30),€500k,1996,500.0,59,45,58,57
+Spain,Primera Federación - Grupo II,UD Ibiza,7,Javi Eslava,Centre-Forward,14/06/1996 (30),€250k,1996,250.0,54,28,53,49

@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovenia,Prva Liga,NK Aluminij Kidricevo,1,Anej Mrezar,Goalkeeper,25/05/2000 (26),€50k,2000,50.0,44,22,38,55
+Slovenia,Prva Liga,NK Aluminij Kidricevo,31,Florijan Raduha,Goalkeeper,01/04/1997 (29),€50k,1997,50.0,44,39,41,44
+Slovenia,Prva Liga,NK Aluminij Kidricevo,66,Lukas Tomazic,Goalkeeper,15/03/2005 (21),€50k,2005,50.0,43,24,28,37
+Slovenia,Prva Liga,NK Aluminij Kidricevo,4,Rok Schaubach,Centre-Back,04/10/2004 (21),€400k,2004,400.0,56,35,45,56
+Slovenia,Prva Liga,NK Aluminij Kidricevo,6,Dino Simunic,Centre-Back,11/09/2003 (23),€300k,2003,300.0,55,38,42,55
+Slovenia,Prva Liga,NK Aluminij Kidricevo,32,Vito Tezak,Centre-Back,31/03/2005 (21),€300k,2005,300.0,54,48,36,60
+Slovenia,Prva Liga,NK Aluminij Kidricevo,5,Matija Boben,Centre-Back,26/02/1994 (32),€200k,1994,200.0,53,42,50,45
+Slovenia,Prva Liga,NK Aluminij Kidricevo,3,Domen Zajsek,Centre-Back,06/04/2003 (23),€100k,2003,100.0,48,34,38,48
+Slovenia,Prva Liga,NK Aluminij Kidricevo,21,Lan Drevensek,Centre-Back,15/04/2007 (19),-,2007,116.0,47,31,35,48
+Slovenia,Prva Liga,NK Aluminij Kidricevo,12,Ante Bekavac,Left-Back,29/01/2002 (24),€500k,2002,500.0,58,67,45,55
+Slovenia,Prva Liga,NK Aluminij Kidricevo,80,Hanus Sørensen,Right-Back,19/02/2001 (25),€200k,2001,200.0,52,63,45,39
+Slovenia,Prva Liga,NK Aluminij Kidricevo,34,Miha Schaubach,Right-Back,29/11/2007 (18),-,2007,98.0,46,48,49,31
+Slovenia,Prva Liga,NK Aluminij Kidricevo,14,Tomislav Jagic,Defensive Midfield,29/05/1997 (29),€150k,1997,150.0,51,40,54,49
+Slovenia,Prva Liga,NK Aluminij Kidricevo,23,Enej Kramberger,Defensive Midfield,31/03/2007 (19),€25k,2007,25.0,38,24,25,39
+Slovenia,Prva Liga,NK Aluminij Kidricevo,13,Matic Vrbanec,Central Midfield,28/10/1996 (29),€150k,1996,150.0,51,45,46,42
+Slovenia,Prva Liga,NK Aluminij Kidricevo,27,Maj Blazic,Central Midfield,25/01/2007 (19),€75k,2007,75.0,44,28,39,31
+Slovenia,Prva Liga,NK Aluminij Kidricevo,7,Marko Mladenovic,Attacking Midfield,30/01/2005 (21),€400k,2005,400.0,56,52,58,41
+Slovenia,Prva Liga,NK Aluminij Kidricevo,18,Simon Rogina,Attacking Midfield,26/03/2001 (25),€50k,2001,50.0,44,34,47,25
+Slovenia,Prva Liga,NK Aluminij Kidricevo,44,Petar Petrisko,Left Winger,11/05/2002 (24),€300k,2002,300.0,55,48,59,42
+Slovenia,Prva Liga,NK Aluminij Kidricevo,-,Filip Pongracic,Left Winger,23/05/2007 (19),-,2007,64.0,43,43,33,31
+Slovenia,Prva Liga,NK Aluminij Kidricevo,20,Ivijan Svrznjak,Right Winger,02/08/2001 (25),€150k,2001,150.0,50,48,51,39
+Slovenia,Prva Liga,NK Aluminij Kidricevo,9,Adriano Bloudek,Centre-Forward,24/10/2003 (22),€300k,2003,300.0,55,47,45,57
+Slovenia,Prva Liga,NK Aluminij Kidricevo,45,Bamba Susso,Centre-Forward,09/10/2002 (23),€300k,2002,300.0,55,57,50,56
+Slovenia,Prva Liga,NK Aluminij Kidricevo,10,Robert Ramsak,Centre-Forward,28/10/2006 (19),€250k,2006,250.0,52,40,48,52
+Slovenia,Prva Liga,NK Aluminij Kidricevo,11,Bede Osuji,Centre-Forward,21/01/1996 (30),€200k,1996,200.0,53,47,50,52
+Slovenia,Prva Liga,NK Aluminij Kidricevo,25,Murat Bajraj,Centre-Forward,08/07/2000 (26),€200k,2000,200.0,52,37,42,61
+Slovenia,Prva Liga,NK Aluminij Kidricevo,-,Jaka Domjan,Centre-Forward,05/05/2004 (22),€100k,2004,100.0,47,39,43,51

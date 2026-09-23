@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Vysheyshaya Liga,FK Gomel,44,Stanislav Kleshchuk,Goalkeeper,11/04/2000 (26),€250k,2000,250.0,54,33,43,52
+Belarus,Vysheyshaya Liga,FK Gomel,49,Artem Karatai,Goalkeeper,24/03/2004 (22),€75k,2004,75.0,46,29,36,50
+Belarus,Vysheyshaya Liga,FK Gomel,88,Aleksandr Ryzhchenko,Goalkeeper,10/01/2005 (21),€25k,2005,25.0,39,26,33,36
+Belarus,Vysheyshaya Liga,FK Gomel,16,Igor Zayats,Centre-Back,08/01/1999 (27),€300k,1999,300.0,55,27,42,56
+Belarus,Vysheyshaya Liga,FK Gomel,90,Georgiy Kukushkin,Centre-Back,16/12/2005 (20),€200k,2005,200.0,51,34,42,52
+Belarus,Vysheyshaya Liga,FK Gomel,4,Aleksey Gavrilovich,Centre-Back,05/01/1990 (36),€50k,1990,50.0,45,37,25,44
+Belarus,Vysheyshaya Liga,FK Gomel,30,Egor Troyakov,Centre-Back,24/02/1995 (31),€50k,1995,50.0,44,31,43,39
+Belarus,Vysheyshaya Liga,FK Gomel,14,Pavel Pashevich,Right-Back,04/06/2001 (25),€200k,2001,200.0,52,54,50,43
+Belarus,Vysheyshaya Liga,FK Gomel,43,Damir Shaykhtdinov,Right-Back,20/11/2003 (22),€150k,2003,150.0,50,41,50,35
+Belarus,Vysheyshaya Liga,FK Gomel,3,Sergey Matveychik,Right-Back,05/06/1988 (38),€25k,1988,25.0,41,45,34,49
+Belarus,Vysheyshaya Liga,FK Gomel,19,Daniil Silinskiy,Defensive Midfield,06/01/2000 (26),€300k,2000,300.0,55,44,37,51
+Belarus,Vysheyshaya Liga,FK Gomel,33,Viktor Sotnikov,Defensive Midfield,27/07/2001 (25),€300k,2001,300.0,55,36,45,65
+Belarus,Vysheyshaya Liga,FK Gomel,21,Denis Kovalevich,Central Midfield,16/11/2001 (24),€100k,2001,100.0,48,38,43,50
+Belarus,Vysheyshaya Liga,FK Gomel,5,Gleb Protasenya,Central Midfield,01/05/2005 (21),€50k,2005,50.0,43,40,38,40
+Belarus,Vysheyshaya Liga,FK Gomel,17,Vadim Martinkevich,Left Midfield,10/04/2004 (22),€200k,2004,200.0,52,57,52,45
+Belarus,Vysheyshaya Liga,FK Gomel,77,Vladislav Lazarev,Attacking Midfield,13/11/2001 (24),€150k,2001,150.0,50,36,50,50
+Belarus,Vysheyshaya Liga,FK Gomel,7,Raymond Adeola,Left Winger,12/05/2001 (25),€300k,2001,300.0,55,66,50,36
+Belarus,Vysheyshaya Liga,FK Gomel,23,Kirill Danilin,Right Winger,13/11/2002 (23),€750k,2002,750.0,61,61,48,58
+Belarus,Vysheyshaya Liga,FK Gomel,9,Kirill Leonovich,Right Winger,21/04/1998 (28),€250k,1998,250.0,54,49,49,36
+Belarus,Vysheyshaya Liga,FK Gomel,8,Evgeniy Barsukov,Right Winger,05/07/1990 (36),€50k,1990,50.0,45,43,42,27
+Belarus,Vysheyshaya Liga,FK Gomel,11,Timofey Simanenka,Centre-Forward,27/11/2006 (19),€800k,2006,800.0,60,41,54,55
+Belarus,Vysheyshaya Liga,FK Gomel,22,Dmitriy Emeljanov,Centre-Forward,02/06/2004 (22),€125k,2004,125.0,49,43,38,55
+Belarus,Vysheyshaya Liga,FK Gomel,13,Maksim Mardas,Centre-Forward,31/01/2006 (20),€100k,2006,100.0,47,28,42,43
+Belarus,Vysheyshaya Liga,FK Gomel,10,Denis Laptev,Centre-Forward,01/08/1991 (35),€75k,1991,75.0,47,45,42,59

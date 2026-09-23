@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Pershaya Liga,Niva Dolbizno,12,Nikita Dovnar,Goalkeeper,14/01/2006 (20),€125k,2006,125.0,48,29,42,40
+Belarus,Pershaya Liga,Niva Dolbizno,35,Danila Kashtelyan,Goalkeeper,06/02/2006 (20),€25k,2006,25.0,39,30,35,47
+Belarus,Pershaya Liga,Niva Dolbizno,1,Ruslan Belov,Goalkeeper,11/04/2005 (21),-,2005,85.0,46,27,30,45
+Belarus,Pershaya Liga,Niva Dolbizno,99,Aleksandr Karpuk,Defender,24/06/2008 (18),-,2008,112.0,46,40,42,39
+Belarus,Pershaya Liga,Niva Dolbizno,41,Aleksey Tkhagalegov,Centre-Back,10/01/1995 (31),€125k,1995,125.0,50,27,41,49
+Belarus,Pershaya Liga,Niva Dolbizno,77,Vladislav Shubovich,Centre-Back,03/05/2000 (26),€75k,2000,75.0,46,29,31,38
+Belarus,Pershaya Liga,Niva Dolbizno,3,Maksim Druchik,Centre-Back,25/05/1999 (27),€50k,1999,50.0,44,37,40,40
+Belarus,Pershaya Liga,Niva Dolbizno,4,Vadim Milyutin,Centre-Back,08/04/2002 (24),€50k,2002,50.0,44,31,37,36
+Belarus,Pershaya Liga,Niva Dolbizno,26,Sergey Kontsevoy,Centre-Back,21/06/1986 (40),-,1986,25.0,41,26,33,33
+Belarus,Pershaya Liga,Niva Dolbizno,20,Aleksandr Martysevich,Left-Back,10/01/2007 (19),€25k,2007,25.0,38,33,36,32
+Belarus,Pershaya Liga,Niva Dolbizno,88,Roman Kozel,Right-Back,07/02/1997 (29),€75k,1997,75.0,47,45,40,36
+Belarus,Pershaya Liga,Niva Dolbizno,18,Vladimir Shcherbo,Right-Back,01/04/1986 (40),€25k,1986,25.0,41,39,33,40
+Belarus,Pershaya Liga,Niva Dolbizno,8,Dmitriy Sibilev,Defensive Midfield,23/07/2000 (26),€125k,2000,125.0,49,42,46,39
+Belarus,Pershaya Liga,Niva Dolbizno,9,Artem Kuratnik,Central Midfield,16/02/1999 (27),€75k,1999,75.0,46,47,45,32
+Belarus,Pershaya Liga,Niva Dolbizno,47,Vladimir Skomarovskiy,Central Midfield,02/02/2007 (19),€50k,2007,50.0,42,38,34,36
+Belarus,Pershaya Liga,Niva Dolbizno,69,Evgeniy Mashagin,Central Midfield,26/10/2000 (25),€25k,2000,25.0,40,36,30,34
+Belarus,Pershaya Liga,Niva Dolbizno,21,Nikolay Leshkevich,Right Midfield,25/07/1993 (33),€75k,1993,75.0,47,46,44,42
+Belarus,Pershaya Liga,Niva Dolbizno,10,Vladislav Dybin,Left Midfield,13/10/1996 (29),€100k,1996,100.0,48,46,44,36
+Belarus,Pershaya Liga,Niva Dolbizno,99,Valentin Bondarenko,Left Midfield,12/02/2005 (21),€75k,2005,75.0,45,52,44,34
+Belarus,Pershaya Liga,Niva Dolbizno,23,Dmitriy Fedortsov,Attacking Midfield,26/02/1993 (33),€150k,1993,150.0,51,35,50,34
+Belarus,Pershaya Liga,Niva Dolbizno,62,Mikhail Gordeychuk,Right Winger,23/10/1989 (36),€75k,1989,75.0,47,49,49,34
+Belarus,Pershaya Liga,Niva Dolbizno,29,Pavel Pampukha,Centre-Forward,29/06/1995 (31),€200k,1995,200.0,53,45,52,46
+Belarus,Pershaya Liga,Niva Dolbizno,7,Dmitriy Galuza,Centre-Forward,27/10/2001 (24),€150k,2001,150.0,50,40,45,53
+Belarus,Pershaya Liga,Niva Dolbizno,15,Igor Monich,Centre-Forward,21/01/2000 (26),€125k,2000,125.0,49,45,46,54

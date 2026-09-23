@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Lithuania,I Lyga,FA Siauliai B,1,Vilius Šivickas,Goalkeeper,04/07/2005 (21),€100k,2005,100.0,47,26,38,41
+Lithuania,I Lyga,FA Siauliai B,16,Orestas Apočkinas,Goalkeeper,23/08/2004 (22),-,2004,72.0,45,29,35,38
+Lithuania,I Lyga,FA Siauliai B,98,Benas Mikalevičius,Goalkeeper,(-),-,False,42.0,44,32,36,34
+Lithuania,I Lyga,FA Siauliai B,99,Ignas Aleksandravičius,Goalkeeper,24/06/2008 (18),-,2008,116.0,47,36,40,37
+Lithuania,I Lyga,FA Siauliai B,-,Armandas Čepas,Defender,(-),-,False,46.0,45,33,39,46
+Lithuania,I Lyga,FA Siauliai B,-,Džiugas Varkulevičius,Defender,(-),-,False,23.0,41,30,26,38
+Lithuania,I Lyga,FA Siauliai B,-,Tauras Skrickas,Defender,(-),-,False,82.0,48,40,36,46
+Lithuania,I Lyga,FA Siauliai B,40,Adomas Toleikis,Centre-Back,(-),-,False,29.0,42,41,32,42
+Lithuania,I Lyga,FA Siauliai B,20,Kajus Mikoliūnas,Left-Back,16/05/2008 (18),-,2008,93.0,45,36,42,40
+Lithuania,I Lyga,FA Siauliai B,51,Gustas Geštautas,Defensive Midfield,27/02/2007 (19),€25k,2007,25.0,38,37,33,27
+Lithuania,I Lyga,FA Siauliai B,36,Juozas Radavičius,Midfielder,29/12/2005 (20),-,2005,84.0,46,37,37,45
+Lithuania,I Lyga,FA Siauliai B,-,Dominykas Surantas,Midfielder,(-),-,False,76.0,48,45,42,35
+Lithuania,I Lyga,FA Siauliai B,-,Emilijus Petkus,Midfielder,(-),-,False,99.0,49,42,46,41
+Lithuania,I Lyga,FA Siauliai B,-,Andrius Česnauskas,Midfielder,(-),-,False,96.0,49,43,53,48
+Lithuania,I Lyga,FA Siauliai B,28,Deilas Vaišvilas,Midfielder,(-),-,False,82.0,48,38,49,47
+Lithuania,I Lyga,FA Siauliai B,38,Ivan Lifentsev,Midfielder,01/01/2008 (18),-,2008,105.0,46,34,49,37
+Lithuania,I Lyga,FA Siauliai B,47,Grantas Dūdėnas,Midfielder,06/09/2007 (19),-,2007,50.0,42,34,40,36
+Lithuania,I Lyga,FA Siauliai B,48,Matas Gasiūnas,Midfielder,12/06/2003 (23),-,2003,94.0,47,45,41,48
+Lithuania,I Lyga,FA Siauliai B,53,Rytis Grakauskas,Midfielder,(-),-,False,51.0,45,48,44,45
+Lithuania,I Lyga,FA Siauliai B,56,Deimas Varnas,Midfielder,(-),-,False,52.0,45,37,43,35
+Lithuania,I Lyga,FA Siauliai B,60,Augustinas Bartkevičius,Midfielder,(-),-,False,78.0,48,43,48,42
+Lithuania,I Lyga,FA Siauliai B,6,Grantas Jaseliūnas,Central Midfield,07/01/2003 (23),-,2003,106.0,48,53,42,48
+Lithuania,I Lyga,FA Siauliai B,32,Gabijus Micevičius,Right Midfield,25/04/2003 (23),€200k,2003,200.0,52,56,50,48
+Lithuania,I Lyga,FA Siauliai B,70,Justas Petravičius,Right Midfield,10/01/1996 (30),-,1996,108.0,49,44,49,51
+Lithuania,I Lyga,FA Siauliai B,30,Ugnius Vaitiekaitis,Attacking Midfield,27/08/2006 (20),€25k,2006,25.0,39,40,44,35
+Lithuania,I Lyga,FA Siauliai B,66,Augustas Valuckas,Left Winger,13/05/2009 (17),-,2009,124.0,47,37,51,31
+Lithuania,I Lyga,FA Siauliai B,57,Edvinas Navardauskas,Centre-Forward,08/12/2008 (17),-,2008,115.0,46,47,42,44
+Lithuania,I Lyga,FA Siauliai B,58,Tajus Raustys,Striker,(-),-,False,41.0,44,40,34,46
+Lithuania,I Lyga,FA Siauliai B,59,Gustas Gruodis,Striker,(-),-,False,50.0,45,33,46,48

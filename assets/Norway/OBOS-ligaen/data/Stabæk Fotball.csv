@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,OBOS-ligaen,Stabæk Fotball,22,Marius Ulla,Goalkeeper,10/06/2002 (24),€400k,2002,400.0,57,44,42,43
+Norway,OBOS-ligaen,Stabæk Fotball,1,Kimi Løkkevik,Goalkeeper,26/05/2004 (22),€150k,2004,150.0,50,37,39,47
+Norway,OBOS-ligaen,Stabæk Fotball,30,Henri Sørlie,Goalkeeper,04/04/2007 (19),€50k,2007,50.0,42,37,33,36
+Norway,OBOS-ligaen,Stabæk Fotball,15,Olav Lilleøren Veum,Centre-Back,14/02/2004 (22),€400k,2004,400.0,56,42,42,49
+Norway,OBOS-ligaen,Stabæk Fotball,4,Nicolai Næss,Centre-Back,18/01/1993 (33),€200k,1993,200.0,53,42,46,50
+Norway,OBOS-ligaen,Stabæk Fotball,14,Eirik Lereng,Centre-Back,11/01/2001 (25),€150k,2001,150.0,50,48,42,45
+Norway,OBOS-ligaen,Stabæk Fotball,27,Mats Frimann Hansen,Centre-Back,14/02/2008 (18),-,2008,85.0,45,30,39,39
+Norway,OBOS-ligaen,Stabæk Fotball,29,Karsten Ekorness,Left-Back,07/07/2006 (20),€700k,2006,700.0,59,59,58,43
+Norway,OBOS-ligaen,Stabæk Fotball,5,Jørgen Skjelvik,Left-Back,05/07/1991 (35),€75k,1991,75.0,47,48,36,32
+Norway,OBOS-ligaen,Stabæk Fotball,2,Fillip Riise,Right-Back,11/05/2007 (19),€1.00m,2007,1000.0,61,58,54,50
+Norway,OBOS-ligaen,Stabæk Fotball,16,Andreas Hoven,Right-Back,20/02/1998 (28),€150k,1998,150.0,51,54,40,52
+Norway,OBOS-ligaen,Stabæk Fotball,7,Oscar Solnørdal,Defensive Midfield,23/10/2002 (23),€450k,2002,450.0,57,44,37,60
+Norway,OBOS-ligaen,Stabæk Fotball,19,Marius Lundemo,Defensive Midfield,11/04/1994 (32),€150k,1994,150.0,51,48,46,46
+Norway,OBOS-ligaen,Stabæk Fotball,17,Gaute Vetti,Defensive Midfield,02/09/1998 (28),€100k,1998,100.0,48,35,47,54
+Norway,OBOS-ligaen,Stabæk Fotball,23,William Wendt,Central Midfield,23/01/2006 (20),€1.80m,2006,1800.0,65,50,64,55
+Norway,OBOS-ligaen,Stabæk Fotball,6,Aleksa Matic,Central Midfield,20/09/2002 (24),€600k,2002,600.0,59,41,56,40
+Norway,OBOS-ligaen,Stabæk Fotball,21,Fredrik Krogstad,Central Midfield,06/06/1995 (31),€300k,1995,300.0,55,50,55,46
+Norway,OBOS-ligaen,Stabæk Fotball,28,Danilo dos Santos Jonker,Central Midfield,17/06/2004 (22),€200k,2004,200.0,52,44,55,35
+Norway,OBOS-ligaen,Stabæk Fotball,34,Lucas Myklebust,Central Midfield,10/02/2009 (17),€150k,2009,150.0,48,31,44,49
+Norway,OBOS-ligaen,Stabæk Fotball,10,Sebastian Olderheim,Attacking Midfield,08/07/2007 (19),€3.00m,2007,3000.0,68,66,61,52
+Norway,OBOS-ligaen,Stabæk Fotball,33,Axel Aamodt,Left Winger,20/11/2009 (16),€800k,2009,800.0,59,59,62,41
+Norway,OBOS-ligaen,Stabæk Fotball,20,Gottfrid Rapp,Left Winger,18/08/2005 (21),€600k,2005,600.0,58,52,51,54
+Norway,OBOS-ligaen,Stabæk Fotball,24,Jacob Hanstad,Left Winger,02/11/2002 (23),€500k,2002,500.0,58,64,49,43
+Norway,OBOS-ligaen,Stabæk Fotball,9,Alagie Sanyang,Left Winger,11/09/1996 (30),€275k,1996,275.0,55,42,57,50
+Norway,OBOS-ligaen,Stabæk Fotball,18,Oskar Oppedal,Left Winger,05/02/2008 (18),€200k,2008,200.0,50,48,47,38
+Norway,OBOS-ligaen,Stabæk Fotball,11,Frederik Ellegaard,Right Winger,31/12/1999 (26),€175k,1999,175.0,52,54,51,40
+Norway,OBOS-ligaen,Stabæk Fotball,25,Bossman Debrah,Right Winger,02/05/2007 (19),€100k,2007,100.0,46,50,35,37
+Norway,OBOS-ligaen,Stabæk Fotball,8,Magnus Lankhof Dahlby,Centre-Forward,04/08/1999 (27),€900k,1999,900.0,62,53,48,62

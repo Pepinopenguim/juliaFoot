@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),1,Gustavo,Goalkeeper,10/03/1993 (33),€200k,1993,200.0,53,42,44,54
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),27,Cássio,Goalkeeper,08/02/2002 (24),€75k,2002,75.0,46,35,41,42
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),91,Bruno Brígido,Goalkeeper,09/03/1991 (35),€50k,1991,50.0,45,43,33,37
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),19,William,Goalkeeper,21/01/1998 (28),-,1998,109.0,49,35,48,46
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),52,Italo Brito,Goalkeeper,29/05/2006 (20),-,2006,58.0,43,33,38,35
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),3,Luca Sosa,Centre-Back,11/06/1994 (32),€600k,1994,600.0,60,50,55,61
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),45,Ricardo Silva,Centre-Back,13/08/1992 (34),€200k,1992,200.0,53,35,45,51
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),4,Rafa Barcelos,Centre-Back,25/01/2004 (22),€100k,2004,100.0,47,35,36,53
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),26,Manoel,Centre-Back,26/02/1990 (36),€100k,1990,100.0,49,43,37,58
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),2,Emerson,Centre-Back,05/04/1995 (31),€25k,1995,25.0,40,29,27,45
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),44,Thallyson,Centre-Back,11/04/2006 (20),-,2006,76.0,45,46,39,55
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),25,Tobias Ostchega,Left-Back,26/08/1998 (28),€250k,1998,250.0,54,61,40,33
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),15,Alex Silva,Right-Back,15/05/1994 (32),€250k,1994,250.0,54,53,47,48
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),31,Fábio,Right-Back,31/07/2001 (25),-,2001,127.0,49,52,45,48
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),13,Heitor,Right-Back,19/04/2004 (22),-,2004,83.0,46,51,42,36
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),97,Val Soares,Defensive Midfield,12/03/1997 (29),€400k,1997,400.0,57,35,55,69
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),88,Gustavo Barreto,Defensive Midfield,10/12/1995 (30),€300k,1995,300.0,55,35,56,49
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),16,Alê,Defensive Midfield,06/06/1990 (36),€100k,1990,100.0,49,44,48,41
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),93,Jorge Jiménez,Defensive Midfield,27/02/1993 (33),-,1993,72.0,47,27,39,55
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),8,Felipe Amaral,Central Midfield,08/07/2003 (23),€500k,2003,500.0,58,50,58,52
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),21,Eduardo Person,Central Midfield,24/01/1997 (29),€150k,1997,150.0,51,40,42,38
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),6,Gabriel Domingos,Central Midfield,09/02/2001 (25),-,2001,80.0,47,44,49,40
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),55,Otávio Gonçalves,Central Midfield,22/03/2006 (20),-,2006,72.0,45,38,43,42
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),5,Fernando Elizari,Attacking Midfield,05/04/1991 (35),€250k,1991,250.0,55,45,52,41
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),20,Paulo Victor,Left Winger,21/03/2001 (25),€250k,2001,250.0,54,57,49,46
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),77,Matías Segovia,Right Winger,04/01/2003 (23),€700k,2003,700.0,60,53,54,48
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),14,Rodrigo Piñeiro,Right Winger,05/05/1999 (27),€275k,1999,275.0,54,49,59,37
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),7,Guilherme Parede,Right Winger,19/09/1995 (31),-,1995,131.0,50,52,41,43
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),9,Willian Bigode,Second Striker,19/11/1986 (39),€100k,1986,100.0,49,44,49,41
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),17,Gonzalo Mastriani,Centre-Forward,28/04/1993 (33),€1.00m,1993,1000.0,63,52,44,59
+Brazil,Campeonato Brasileiro Série B,América Futebol Clube (MG),99,Marcelo Maçola,Centre-Forward,23/10/2002 (23),-,2002,98.0,48,43,37,44

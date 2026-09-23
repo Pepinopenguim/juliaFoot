@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 2,Stade Reims,1,Tom Ritzy Hülsmann,Goalkeeper,11/04/2004 (22),€2.50m,2004,2500.0,68,41,58,63
+France,Ligue 2,Stade Reims,12,Edin Omeragic,Goalkeeper,20/03/2002 (24),€400k,2002,400.0,57,23,42,56
+France,Ligue 2,Stade Reims,-,Alexis Sauvage,Goalkeeper,30/10/1991 (34),€100k,1991,100.0,49,26,40,41
+France,Ligue 2,Stade Reims,22,Samuel Kotto,Centre-Back,03/09/2003 (23),€5.00m,2003,5000.0,73,61,55,76
+France,Ligue 2,Stade Reims,28,Elie N'Tamon,Centre-Back,22/04/2004 (22),€4.00m,2004,4000.0,71,45,59,74
+France,Ligue 2,Stade Reims,2,Joseph Okumu,Centre-Back,26/05/1997 (29),€2.50m,1997,2500.0,69,61,53,69
+France,Ligue 2,Stade Reims,27,Daouda Guindo,Left-Back,14/10/2002 (23),€4.50m,2002,4500.0,73,63,60,61
+France,Ligue 2,Stade Reims,18,Sergio Akieme,Left-Back,16/12/1997 (28),€4.00m,1997,4000.0,72,72,62,57
+France,Ligue 2,Stade Reims,-,Maël Debondt,Left-Back,11/05/2007 (19),-,2007,56.0,43,45,31,33
+France,Ligue 2,Stade Reims,21,Jean-Tryfose Mambuku,Right-Back,08/07/2008 (18),€1.50m,2008,1500.0,63,58,56,56
+France,Ligue 2,Stade Reims,63,Armel Zohouri,Right-Back,05/04/2001 (25),€500k,2001,500.0,58,58,36,58
+France,Ligue 2,Stade Reims,-,Aleksandr Guboglo,Right-Back,20/03/2007 (19),€350k,2007,350.0,54,51,50,40
+France,Ligue 2,Stade Reims,24,Mory Gbane,Defensive Midfield,25/12/2000 (25),€4.00m,2000,4000.0,72,61,58,78
+France,Ligue 2,Stade Reims,5,John Otomewo,Defensive Midfield,25/04/2007 (19),€2.00m,2007,2000.0,65,43,55,60
+France,Ligue 2,Stade Reims,8,Yaya Fofana,Central Midfield,12/06/2004 (22),€5.00m,2004,5000.0,73,56,75,53
+France,Ligue 2,Stade Reims,6,Théo Leoni,Central Midfield,21/04/2000 (26),€4.00m,2000,4000.0,72,61,74,65
+France,Ligue 2,Stade Reims,30,John Patrick,Central Midfield,24/09/2003 (22),€800k,2003,800.0,61,56,61,46
+France,Ligue 2,Stade Reims,87,Martial Tia,Attacking Midfield,20/11/2006 (19),€10.00m,2006,10000.0,77,72,72,56
+France,Ligue 2,Stade Reims,-,Lenny Sylla,Attacking Midfield,25/11/2006 (19),-,2006,90.0,46,46,47,41
+France,Ligue 2,Stade Reims,9,Mohamed Daramy,Left Winger,07/01/2002 (24),€3.00m,2002,3000.0,70,75,75,56
+France,Ligue 2,Stade Reims,7,Tidiane Diarrassouba,Right Winger,29/08/2008 (18),€500k,2008,500.0,56,58,56,44
+France,Ligue 2,Stade Reims,99,Sambou Soumano,Centre-Forward,03/01/2001 (25),€3.50m,2001,3500.0,71,58,63,65
+France,Ligue 2,Stade Reims,85,Hafiz Umar Ibrahim,Centre-Forward,20/12/2005 (20),€3.00m,2005,3000.0,69,55,70,64
+France,Ligue 2,Stade Reims,10,Youssef El Kachati,Centre-Forward,09/11/1999 (26),€1.00m,1999,1000.0,63,45,54,72
+France,Ligue 2,Stade Reims,-,Amine Salama,Centre-Forward,18/07/2000 (26),€800k,2000,800.0,61,60,54,54
+France,Ligue 2,Stade Reims,48,Arone Gadou,Centre-Forward,19/01/2009 (17),€300k,2009,300.0,52,44,47,45

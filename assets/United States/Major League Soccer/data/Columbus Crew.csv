@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Columbus Crew,28,Patrick Schulte,Goalkeeper,13/03/2001 (25),€3.50m,2001,3500.0,71,43,59,74
+United States,Major League Soccer,Columbus Crew,1,Nicholas Hagen,Goalkeeper,02/08/1996 (30),€200k,1996,200.0,53,37,38,52
+United States,Major League Soccer,Columbus Crew,24,Evan Bush,Goalkeeper,06/03/1986 (40),€50k,1986,50.0,45,26,34,35
+United States,Major League Soccer,Columbus Crew,54,Luke Pruter,Goalkeeper,03/09/2001 (25),€25k,2001,25.0,40,33,39,34
+United States,Major League Soccer,Columbus Crew,41,Stanislav Lapkes,Goalkeeper,03/03/2006 (20),-,2006,67.0,44,30,33,46
+United States,Major League Soccer,Columbus Crew,18,Malte Amundsen,Centre-Back,11/02/1998 (28),€2.50m,1998,2500.0,69,52,48,72
+United States,Major League Soccer,Columbus Crew,25,Sean Zawadzki,Centre-Back,21/04/2000 (26),€2.50m,2000,2500.0,69,49,59,72
+United States,Major League Soccer,Columbus Crew,3,Eric Bailly,Centre-Back,12/04/1994 (32),€1.20m,1994,1200.0,65,41,49,63
+United States,Major League Soccer,Columbus Crew,12,Cesar Ruvalcaba,Centre-Back,13/07/2001 (25),€175k,2001,175.0,51,37,35,45
+United States,Major League Soccer,Columbus Crew,4,Rudy Camacho,Centre-Back,05/03/1991 (35),€150k,1991,150.0,51,42,36,57
+United States,Major League Soccer,Columbus Crew,22,Tristan Brown,Left-Back,17/10/2007 (18),€150k,2007,150.0,49,39,46,41
+United States,Major League Soccer,Columbus Crew,11,Brooks Lennon,Right-Back,22/09/1997 (29),€1.80m,1997,1800.0,67,66,57,55
+United States,Major League Soccer,Columbus Crew,2,Andrés Herrera,Right-Back,03/11/1998 (27),€1.50m,1998,1500.0,66,61,60,59
+United States,Major League Soccer,Columbus Crew,31,Steven Moreira,Right-Back,13/08/1994 (32),€1.50m,1994,1500.0,66,69,66,56
+United States,Major League Soccer,Columbus Crew,50,Tarun Karumanchi,Defensive Midfield,01/04/2003 (23),€500k,2003,500.0,58,50,51,50
+United States,Major League Soccer,Columbus Crew,14,Amar Sejdić,Defensive Midfield,29/11/1996 (29),€300k,1996,300.0,55,48,53,44
+United States,Major League Soccer,Columbus Crew,16,Taha Habroune,Central Midfield,05/02/2006 (20),€5.00m,2006,5000.0,72,53,72,61
+United States,Major League Soccer,Columbus Crew,20,André Gomes,Central Midfield,30/07/1993 (33),€3.00m,1993,3000.0,71,59,75,66
+United States,Major League Soccer,Columbus Crew,7,Dylan Chambost,Central Midfield,19/08/1997 (29),€2.50m,1997,2500.0,69,60,69,54
+United States,Major League Soccer,Columbus Crew,17,Sekou Bangoura,Central Midfield,05/04/2002 (24),€900k,2002,900.0,62,49,71,62
+United States,Major League Soccer,Columbus Crew,29,Cole Mrowka,Central Midfield,06/04/2006 (20),€125k,2006,125.0,48,46,57,37
+United States,Major League Soccer,Columbus Crew,23,Mohamed Farsi,Right Midfield,16/12/1999 (26),€2.50m,1999,2500.0,69,69,64,49
+United States,Major League Soccer,Columbus Crew,10,Brais Méndez,Attacking Midfield,07/01/1997 (29),€6.50m,1997,6500.0,76,64,71,59
+United States,Major League Soccer,Columbus Crew,8,Santiago Rodríguez,Attacking Midfield,08/01/2000 (26),€6.00m,2000,6000.0,75,53,77,62
+United States,Major League Soccer,Columbus Crew,21,Anass Zaroury,Left Winger,07/11/2000 (25),€6.00m,2000,6000.0,75,82,79,51
+United States,Major League Soccer,Columbus Crew,26,Lautaro Giaccone,Right Winger,01/02/2001 (25),€1.00m,2001,1000.0,63,52,58,53
+United States,Major League Soccer,Columbus Crew,9,Wessam Abou Ali,Centre-Forward,04/01/1999 (27),€6.00m,1999,6000.0,75,59,68,72
+United States,Major League Soccer,Columbus Crew,33,Gonzalo Tapia,Centre-Forward,18/02/2002 (24),€3.50m,2002,3500.0,71,47,66,76
+United States,Major League Soccer,Columbus Crew,77,Josef Martínez,Centre-Forward,19/05/1993 (33),€1.50m,1993,1500.0,66,58,64,66
+United States,Major League Soccer,Columbus Crew,19,Jamal Thiaré,Centre-Forward,31/03/1993 (33),€300k,1993,300.0,56,47,44,58
+United States,Major League Soccer,Columbus Crew,46,Chase Adams,Centre-Forward,17/04/2008 (18),€200k,2008,200.0,50,36,45,44

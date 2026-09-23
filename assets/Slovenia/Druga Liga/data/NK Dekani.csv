@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Slovenia,Druga Liga,NK Dekani,1,Jakob Kobal,Goalkeeper,19/02/2006 (20),€100k,2006,100.0,47,36,44,42
+Slovenia,Druga Liga,NK Dekani,30,Alen Jurca,Goalkeeper,15/01/2001 (25),€25k,2001,25.0,40,35,35,28
+Slovenia,Druga Liga,NK Dekani,15,Matija Burin,Centre-Back,25/03/2001 (25),€100k,2001,100.0,48,43,41,50
+Slovenia,Druga Liga,NK Dekani,28,Luka Bradaric,Centre-Back,08/09/2003 (23),€75k,2003,75.0,46,37,38,48
+Slovenia,Druga Liga,NK Dekani,36,Jan Kalsek,Centre-Back,02/02/2005 (21),€50k,2005,50.0,43,24,41,52
+Slovenia,Druga Liga,NK Dekani,5,Denis Cerovec,Centre-Back,24/04/1991 (35),€10k,1991,10.0,36,20,26,32
+Slovenia,Druga Liga,NK Dekani,16,Dino Vadnov,Centre-Back,19/08/2002 (24),€10k,2002,10.0,35,30,24,37
+Slovenia,Druga Liga,NK Dekani,18,Adel Avdic,Centre-Back,01/01/2007 (19),-,2007,124.0,47,46,37,53
+Slovenia,Druga Liga,NK Dekani,2,Ognjen Obradov,Left-Back,13/12/2001 (24),€100k,2001,100.0,48,44,49,54
+Slovenia,Druga Liga,NK Dekani,21,Enej Sosic,Left-Back,25/03/2004 (22),€10k,2004,10.0,34,31,32,29
+Slovenia,Druga Liga,NK Dekani,4,Marko Cvijetic,Left-Back,08/05/2007 (19),-,2007,118.0,47,54,38,44
+Slovenia,Druga Liga,NK Dekani,8,Riad Silajdzic,Right-Back,13/02/2005 (21),€100k,2005,100.0,47,41,36,39
+Slovenia,Druga Liga,NK Dekani,13,Anej Kujovic,Defensive Midfield,09/06/2003 (23),€25k,2003,25.0,40,36,34,36
+Slovenia,Druga Liga,NK Dekani,14,Denis Cukici,Defensive Midfield,10/02/2003 (23),€25k,2003,25.0,40,33,32,40
+Slovenia,Druga Liga,NK Dekani,20,Enej Jurinčič,Defensive Midfield,01/01/2007 (19),-,2007,102.0,46,46,48,34
+Slovenia,Druga Liga,NK Dekani,7,Nik Fortuna,Central Midfield,23/11/2002 (23),€125k,2002,125.0,49,54,52,44
+Slovenia,Druga Liga,NK Dekani,22,Mukadas Abdul Samed,Central Midfield,30/11/2005 (20),€125k,2005,125.0,48,37,47,47
+Slovenia,Druga Liga,NK Dekani,6,Franko Cordas,Central Midfield,26/11/2003 (22),€100k,2003,100.0,48,52,45,49
+Slovenia,Druga Liga,NK Dekani,23,Noel Jakac,Central Midfield,11/02/2006 (20),€25k,2006,25.0,39,41,33,34
+Slovenia,Druga Liga,NK Dekani,17,Jan Strcaj,Central Midfield,26/08/2007 (19),-,2007,78.0,45,38,45,34
+Slovenia,Druga Liga,NK Dekani,80,Phelipe,Left Winger,20/05/2004 (22),€10k,2004,10.0,34,39,25,25
+Slovenia,Druga Liga,NK Dekani,19,Tadej Zonta,Right Winger,05/10/1999 (26),€125k,1999,125.0,50,51,47,45
+Slovenia,Druga Liga,NK Dekani,49,Matija Grmek,Right Winger,12/06/2007 (19),-,2007,82.0,45,37,47,38
+Slovenia,Druga Liga,NK Dekani,11,Andreas Sculac,Centre-Forward,09/12/2005 (20),€100k,2005,100.0,47,34,51,40
+Slovenia,Druga Liga,NK Dekani,9,Adis Emruli,Centre-Forward,16/07/2000 (26),-,2000,67.0,46,40,34,47
+Slovenia,Druga Liga,NK Dekani,90,Felipe Gabriel da Paixão Algaranhar,Centre-Forward,(-),-,False,40.0,44,31,35,44

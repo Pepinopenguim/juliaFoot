@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,D.C. United,1,Sean Johnson,Goalkeeper,31/05/1989 (37),€300k,1989,300.0,56,40,44,59
+United States,Major League Soccer,D.C. United,26,Alex Bono,Goalkeeper,25/04/1994 (32),€200k,1994,200.0,53,38,49,49
+United States,Major League Soccer,D.C. United,20,Grant Leveille,Goalkeeper,03/07/2008 (18),-,2008,59.0,43,30,35,46
+United States,Major League Soccer,D.C. United,3,Lucas Bartlett,Centre-Back,26/07/1997 (29),€1.50m,1997,1500.0,66,46,45,57
+United States,Major League Soccer,D.C. United,15,Kye Rowles,Centre-Back,24/06/1998 (28),€1.50m,1998,1500.0,66,55,52,67
+United States,Major League Soccer,D.C. United,13,Sean Nealis,Centre-Back,13/01/1997 (29),€1.20m,1997,1200.0,64,50,52,64
+United States,Major League Soccer,D.C. United,27,Nikola Marković,Centre-Back,22/07/2004 (22),€300k,2004,300.0,54,39,41,55
+United States,Major League Soccer,D.C. United,6,Keisuke Kurokawa,Left-Back,13/04/1997 (29),€1.20m,1997,1200.0,64,55,46,55
+United States,Major League Soccer,D.C. United,2,Kimito Nono,Right-Back,26/03/2002 (24),€1.20m,2002,1200.0,64,50,60,46
+United States,Major League Soccer,D.C. United,5,Silvan Hefti,Right-Back,25/10/1997 (28),€800k,1997,800.0,62,66,58,51
+United States,Major League Soccer,D.C. United,12,Conner Antley,Right-Back,22/03/1995 (31),€300k,1995,300.0,55,56,51,55
+United States,Major League Soccer,D.C. United,4,Matti Peltola,Defensive Midfield,03/07/2002 (24),€1.50m,2002,1500.0,65,53,59,65
+United States,Major League Soccer,D.C. United,21,Andre Dozzell,Central Midfield,02/05/1999 (27),€2.00m,1999,2000.0,67,53,72,49
+United States,Major League Soccer,D.C. United,23,Brandon Servania,Central Midfield,12/03/1999 (27),€800k,1999,800.0,61,52,60,53
+United States,Major League Soccer,D.C. United,77,Hosei Kijima,Central Midfield,01/07/2002 (24),€400k,2002,400.0,57,43,65,45
+United States,Major League Soccer,D.C. United,40,Kamil Castillo,Central Midfield,03/01/2010 (16),-,2010,85.0,45,39,48,44
+United States,Major League Soccer,D.C. United,25,Jackson Hopkins,Attacking Midfield,01/07/2004 (22),€1.80m,2004,1800.0,66,60,62,50
+United States,Major League Soccer,D.C. United,48,Gavin Turner,Attacking Midfield,05/01/2007 (19),€100k,2007,100.0,46,47,41,36
+United States,Major League Soccer,D.C. United,7,Peglow,Left Winger,07/01/2002 (24),€1.20m,2002,1200.0,64,67,67,47
+United States,Major League Soccer,D.C. United,8,Jared Stroud,Left Winger,10/07/1996 (30),€1.20m,1996,1200.0,64,70,66,48
+United States,Major League Soccer,D.C. United,32,Oscar Avilez,Left Winger,04/03/2010 (16),-,2010,45.0,41,40,34,33
+United States,Major League Soccer,D.C. United,9,Tai Baribo,Centre-Forward,15/01/1998 (28),€6.00m,1998,6000.0,75,64,73,74
+United States,Major League Soccer,D.C. United,11,Louis Munteanu,Centre-Forward,16/06/2002 (24),€5.00m,2002,5000.0,73,59,62,72
+United States,Major League Soccer,D.C. United,22,Nathan Ordaz,Centre-Forward,12/01/2004 (22),€2.00m,2004,2000.0,67,60,59,76
+United States,Major League Soccer,D.C. United,14,Gabriel Segal,Centre-Forward,17/05/2001 (25),€150k,2001,150.0,50,39,55,41

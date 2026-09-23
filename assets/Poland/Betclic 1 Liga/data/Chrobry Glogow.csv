@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Poland,Betclic 1 Liga,Chrobry Glogow,22,Krzysztof Bąkowski,Goalkeeper,04/01/2003 (23),€350k,2003,350.0,56,32,47,56
+Poland,Betclic 1 Liga,Chrobry Glogow,1,Krzysztof Wróblewski,Goalkeeper,23/01/2002 (24),-,2002,130.0,49,33,45,61
+Poland,Betclic 1 Liga,Chrobry Glogow,78,Jakub Korolewicz,Goalkeeper,10/05/2007 (19),-,2007,70.0,44,19,33,40
+Poland,Betclic 1 Liga,Chrobry Glogow,8,Jakub Gric,Centre-Back,05/07/1996 (30),€200k,1996,200.0,53,47,44,49
+Poland,Betclic 1 Liga,Chrobry Glogow,99,Amir Feratovic,Centre-Back,08/06/2002 (24),€200k,2002,200.0,52,35,47,49
+Poland,Betclic 1 Liga,Chrobry Glogow,21,Michał Kozajda,Centre-Back,03/04/1999 (27),€175k,1999,175.0,52,35,41,55
+Poland,Betclic 1 Liga,Chrobry Glogow,6,Beniamin Czajka,Centre-Back,31/03/2000 (26),-,2000,112.0,49,38,43,47
+Poland,Betclic 1 Liga,Chrobry Glogow,-,Franciszek Zabrowarny,Centre-Back,14/02/2005 (21),-,2005,68.0,45,40,31,50
+Poland,Betclic 1 Liga,Chrobry Glogow,14,Wiktor Łaszyński,Centre-Back,14/03/2008 (18),-,2008,53.0,42,19,41,48
+Poland,Betclic 1 Liga,Chrobry Glogow,77,Mateusz Bartolewski,Left-Back,12/01/1998 (28),€75k,1998,75.0,47,51,47,49
+Poland,Betclic 1 Liga,Chrobry Glogow,80,Kacper Tabiś,Right-Back,31/01/2000 (26),€250k,2000,250.0,54,62,49,43
+Poland,Betclic 1 Liga,Chrobry Glogow,24,Kamil Grzelak,Defensive Midfield,25/08/2007 (19),€150k,2007,150.0,49,32,44,53
+Poland,Betclic 1 Liga,Chrobry Glogow,5,Radosław Bąk,Defensive Midfield,26/08/2004 (22),€100k,2004,100.0,47,44,45,42
+Poland,Betclic 1 Liga,Chrobry Glogow,16,Robert Mandrysz,Defensive Midfield,06/01/1991 (35),€75k,1991,75.0,47,34,40,54
+Poland,Betclic 1 Liga,Chrobry Glogow,33,Adrian Bukowski,Defensive Midfield,18/03/2003 (23),€75k,2003,75.0,46,29,35,38
+Poland,Betclic 1 Liga,Chrobry Glogow,31,Krystian Tworzydło,Defensive Midfield,26/06/2007 (19),€10k,2007,10.0,33,18,19,28
+Poland,Betclic 1 Liga,Chrobry Glogow,-,Maksymilian Czajka,Defensive Midfield,07/05/2007 (19),-,2007,68.0,44,36,44,37
+Poland,Betclic 1 Liga,Chrobry Glogow,-,Szymon Manijak,Defensive Midfield,04/03/2008 (18),-,2008,97.0,45,33,45,38
+Poland,Betclic 1 Liga,Chrobry Glogow,18,Tymofiy Simkov,Defensive Midfield,22/02/2007 (19),-,2007,114.0,47,37,48,49
+Poland,Betclic 1 Liga,Chrobry Glogow,15,Wiktor Staszak,Attacking Midfield,29/11/2006 (19),€100k,2006,100.0,47,47,47,35
+Poland,Betclic 1 Liga,Chrobry Glogow,51,Alan Rybak,Attacking Midfield,01/12/2006 (19),€100k,2006,100.0,47,31,44,41
+Poland,Betclic 1 Liga,Chrobry Glogow,91,Ziemowit Witczak,Attacking Midfield,10/06/2006 (20),-,2006,112.0,47,43,42,29
+Poland,Betclic 1 Liga,Chrobry Glogow,9,Mateusz Ozimek,Left Winger,21/06/2000 (26),€175k,2000,175.0,52,39,31,42
+Poland,Betclic 1 Liga,Chrobry Glogow,10,Yegor Sharabura,Left Winger,24/03/2004 (22),€150k,2004,150.0,50,45,52,38
+Poland,Betclic 1 Liga,Chrobry Glogow,47,Antoni Klimek,Left Winger,04/08/2002 (24),€150k,2002,150.0,50,56,43,40
+Poland,Betclic 1 Liga,Chrobry Glogow,-,Filip Lachendro,Left Winger,28/06/2006 (20),€50k,2006,50.0,42,36,35,36
+Poland,Betclic 1 Liga,Chrobry Glogow,7,Kelechukwu Ibe-Torti,Right Winger,26/01/2002 (24),€250k,2002,250.0,54,61,50,42
+Poland,Betclic 1 Liga,Chrobry Glogow,28,Jakub Lis,Right Winger,14/01/2002 (24),€200k,2002,200.0,52,61,41,34
+Poland,Betclic 1 Liga,Chrobry Glogow,17,Agon Sadiku,Centre-Forward,10/03/2003 (23),€225k,2003,225.0,53,53,42,61
+Poland,Betclic 1 Liga,Chrobry Glogow,11,Sebastian Strózik,Centre-Forward,15/05/1999 (27),€125k,1999,125.0,50,32,43,47
+Poland,Betclic 1 Liga,Chrobry Glogow,72,Kuba Szabłowski,Centre-Forward,24/05/2006 (20),€10k,2006,10.0,34,23,27,30

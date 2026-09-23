@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Südwest,SSV Ulm 1846,1,Radomir Novakovic,Goalkeeper,24/01/2000 (26),€125k,2000,125.0,49,41,34,51
+Germany,Regionalliga Südwest,SSV Ulm 1846,12,Kim Bayer,Goalkeeper,15/01/2007 (19),€50k,2007,50.0,42,27,42,38
+Germany,Regionalliga Südwest,SSV Ulm 1846,30,Robin Mantel,Goalkeeper,15/11/2000 (25),€50k,2000,50.0,44,32,40,36
+Germany,Regionalliga Südwest,SSV Ulm 1846,25,Marcel Seegert,Centre-Back,29/04/1994 (32),€175k,1994,175.0,52,37,50,58
+Germany,Regionalliga Südwest,SSV Ulm 1846,5,Johannes Reichert,Centre-Back,02/07/1991 (35),€150k,1991,150.0,51,40,35,42
+Germany,Regionalliga Südwest,SSV Ulm 1846,20,Alexander Kopf,Centre-Back,23/01/2001 (25),€125k,2001,125.0,49,37,36,43
+Germany,Regionalliga Südwest,SSV Ulm 1846,24,Felix Vater,Centre-Back,02/11/2007 (18),€125k,2007,125.0,47,48,41,45
+Germany,Regionalliga Südwest,SSV Ulm 1846,14,Karl Kempf,Centre-Back,14/01/2007 (19),€100k,2007,100.0,46,31,40,51
+Germany,Regionalliga Südwest,SSV Ulm 1846,27,Tim Schmidt,Centre-Back,09/07/2002 (24),€100k,2002,100.0,48,36,46,51
+Germany,Regionalliga Südwest,SSV Ulm 1846,4,Daniel Hülsenbusch,Centre-Back,18/01/2005 (21),€50k,2005,50.0,43,28,38,41
+Germany,Regionalliga Südwest,SSV Ulm 1846,3,Alexandre Azevedo,Left-Back,25/03/2005 (21),€50k,2005,50.0,43,45,32,39
+Germany,Regionalliga Südwest,SSV Ulm 1846,2,Mattis Hoppe,Right-Back,23/07/2003 (23),€150k,2003,150.0,50,46,40,45
+Germany,Regionalliga Südwest,SSV Ulm 1846,21,Marco Gölz,Right-Back,10/07/2001 (25),€125k,2001,125.0,49,58,43,50
+Germany,Regionalliga Südwest,SSV Ulm 1846,8,Per Lockl,Defensive Midfield,07/03/2001 (25),€200k,2001,200.0,52,38,55,41
+Germany,Regionalliga Südwest,SSV Ulm 1846,17,Leon Müller,Defensive Midfield,11/08/2000 (26),€175k,2000,175.0,52,35,50,50
+Germany,Regionalliga Südwest,SSV Ulm 1846,22,Emanuel Taffertshofer,Defensive Midfield,24/02/1995 (31),€175k,1995,175.0,52,31,47,46
+Germany,Regionalliga Südwest,SSV Ulm 1846,6,Benedikt Ehe,Defensive Midfield,12/01/2007 (19),-,2007,81.0,45,21,35,46
+Germany,Regionalliga Südwest,SSV Ulm 1846,28,Mateo Mrden,Central Midfield,01/05/2008 (18),€50k,2008,50.0,42,34,44,35
+Germany,Regionalliga Südwest,SSV Ulm 1846,33,Leander Popp,Attacking Midfield,26/05/2005 (21),€175k,2005,175.0,50,33,49,29
+Germany,Regionalliga Südwest,SSV Ulm 1846,10,Oliver Wähling,Attacking Midfield,06/09/1999 (27),€150k,1999,150.0,51,43,54,29
+Germany,Regionalliga Südwest,SSV Ulm 1846,37,Moritz Heinrich,Left Winger,03/07/1997 (29),€175k,1997,175.0,52,58,49,38
+Germany,Regionalliga Südwest,SSV Ulm 1846,19,Christopher Negele,Left Winger,11/04/2005 (21),€100k,2005,100.0,47,52,42,38
+Germany,Regionalliga Südwest,SSV Ulm 1846,23,Masaaki Takahara,Left Winger,15/08/1995 (31),€100k,1995,100.0,49,56,43,46
+Germany,Regionalliga Südwest,SSV Ulm 1846,7,Benjamin Goller,Right Winger,01/01/1999 (27),€200k,1999,200.0,52,59,47,43
+Germany,Regionalliga Südwest,SSV Ulm 1846,11,Dennis Chessa,Right Winger,19/10/1992 (33),€200k,1992,200.0,53,54,52,45
+Germany,Regionalliga Südwest,SSV Ulm 1846,16,Simun Birkic,Right Winger,23/10/2006 (19),€50k,2006,50.0,42,43,39,34
+Germany,Regionalliga Südwest,SSV Ulm 1846,18,Steffen Meuer,Centre-Forward,06/12/1999 (26),€250k,1999,250.0,54,41,46,44
+Germany,Regionalliga Südwest,SSV Ulm 1846,9,Lucas Röser,Centre-Forward,28/12/1993 (32),€175k,1993,175.0,52,39,47,56
+Germany,Regionalliga Südwest,SSV Ulm 1846,29,Achitpol Keereerom,Centre-Forward,21/10/2001 (24),€100k,2001,100.0,48,36,37,46
+Germany,Regionalliga Südwest,SSV Ulm 1846,34,Halim Eroğlu,Centre-Forward,05/08/2004 (22),€100k,2004,100.0,47,42,40,49

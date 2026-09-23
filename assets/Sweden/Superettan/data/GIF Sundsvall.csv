@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,GIF Sundsvall,1,Jonas Olsson,Goalkeeper,14/09/1994 (32),€250k,1994,250.0,54,38,48,49
+Sweden,Superettan,GIF Sundsvall,35,Jakob Jäger Röding,Goalkeeper,07/04/2006 (20),-,2006,120.0,48,41,32,44
+Sweden,Superettan,GIF Sundsvall,3,Malte Hallin,Centre-Back,31/10/2007 (18),€800k,2007,800.0,59,44,49,56
+Sweden,Superettan,GIF Sundsvall,4,Jakob Hedenquist,Centre-Back,02/04/2001 (25),€150k,2001,150.0,50,38,42,45
+Sweden,Superettan,GIF Sundsvall,5,Alieu Atlee Manneh,Centre-Back,20/08/2006 (20),€75k,2006,75.0,45,33,41,54
+Sweden,Superettan,GIF Sundsvall,17,Nils Eriksson,Centre-Back,16/10/2000 (25),€50k,2000,50.0,44,45,31,43
+Sweden,Superettan,GIF Sundsvall,25,Charles Baah,Centre-Back,25/03/2005 (21),€25k,2005,25.0,39,29,36,39
+Sweden,Superettan,GIF Sundsvall,18,Lucas Forsberg,Right-Back,21/05/2003 (23),€250k,2003,250.0,53,44,38,42
+Sweden,Superettan,GIF Sundsvall,26,Edvard Carrick,Right-Back,20/01/2005 (21),€50k,2005,50.0,43,38,35,32
+Sweden,Superettan,GIF Sundsvall,16,Elvis Hansson,Midfielder,14/08/2005 (21),€25k,2005,25.0,39,32,36,32
+Sweden,Superettan,GIF Sundsvall,-,Isak Lindström Halling,Midfielder,03/06/2007 (19),-,2007,59.0,43,31,43,27
+Sweden,Superettan,GIF Sundsvall,23,Hugo Aviander,Central Midfield,07/03/2005 (21),€600k,2005,600.0,58,57,61,56
+Sweden,Superettan,GIF Sundsvall,14,Alper Demirol,Central Midfield,01/10/2002 (23),€200k,2002,200.0,52,44,53,44
+Sweden,Superettan,GIF Sundsvall,6,Marc Manchón,Central Midfield,19/11/1997 (28),€175k,1997,175.0,52,52,44,49
+Sweden,Superettan,GIF Sundsvall,27,Amaro Bahtijar,Central Midfield,26/08/1998 (28),€125k,1998,125.0,50,40,51,38
+Sweden,Superettan,GIF Sundsvall,21,Ludvig Nåvik,Central Midfield,02/11/2003 (22),€50k,2003,50.0,44,32,45,32
+Sweden,Superettan,GIF Sundsvall,7,Miguel Sandberg,Attacking Midfield,05/08/2002 (24),€225k,2002,225.0,53,53,40,37
+Sweden,Superettan,GIF Sundsvall,20,Jeremiah Björnler,Attacking Midfield,31/07/2005 (21),€75k,2005,75.0,45,47,46,26
+Sweden,Superettan,GIF Sundsvall,9,Taiki Kagayama,Left Winger,14/05/1996 (30),€175k,1996,175.0,52,49,46,47
+Sweden,Superettan,GIF Sundsvall,11,Samuel Tammivuori,Left Winger,19/08/2000 (26),€75k,2000,75.0,46,53,49,22
+Sweden,Superettan,GIF Sundsvall,8,Carl Björk,Centre-Forward,19/01/2000 (26),€275k,2000,275.0,54,41,50,59
+Sweden,Superettan,GIF Sundsvall,15,Shalom Ekong,Centre-Forward,20/11/2003 (22),€125k,2003,125.0,49,51,40,44
+Sweden,Superettan,GIF Sundsvall,19,Eron Gojani,Centre-Forward,02/12/2006 (19),€75k,2006,75.0,45,40,38,48
+Sweden,Superettan,GIF Sundsvall,22,Mille Eriksson,Centre-Forward,26/09/2006 (19),€75k,2006,75.0,45,32,47,41
+Sweden,Superettan,GIF Sundsvall,-,Abdulahi Shino,Striker,31/12/2005 (20),-,2005,79.0,46,41,48,53

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,Atalanta BC,29,Marco Carnesecchi,Goalkeeper,01/07/2000 (26),€30.00m,2000,30000.0,86,65,76,85
+Italy,Serie A,Atalanta BC,57,Marco Sportiello,Goalkeeper,10/05/1992 (34),€800k,1992,800.0,62,36,49,63
+Italy,Serie A,Atalanta BC,22,Thomas Pompei,Goalkeeper,04/07/2006 (20),€250k,2006,250.0,52,33,46,52
+Italy,Serie A,Atalanta BC,42,Giorgio Scalvini,Centre-Back,11/12/2003 (22),€38.00m,2003,38000.0,87,69,69,91
+Italy,Serie A,Atalanta BC,4,Isak Hien,Centre-Back,13/01/1999 (27),€22.00m,1999,22000.0,84,69,68,86
+Italy,Serie A,Atalanta BC,31,Thomas Kristensen,Centre-Back,17/01/2002 (24),€18.00m,2002,18000.0,82,55,71,89
+Italy,Serie A,Atalanta BC,3,Odilon Kossounou,Centre-Back,04/01/2001 (25),€15.00m,2001,15000.0,81,69,70,87
+Italy,Serie A,Atalanta BC,23,Sead Kolasinac,Centre-Back,20/06/1993 (33),€4.00m,1993,4000.0,73,60,51,71
+Italy,Serie A,Atalanta BC,40,Relja Obrić,Centre-Back,11/04/2006 (20),€1.50m,2006,1500.0,64,48,63,69
+Italy,Serie A,Atalanta BC,47,Lorenzo Bernasconi,Left-Back,16/11/2003 (22),€20.00m,2003,20000.0,83,70,63,74
+Italy,Serie A,Atalanta BC,16,Raoul Bellanova,Right-Back,17/05/2000 (26),€15.00m,2000,15000.0,81,80,79,71
+Italy,Serie A,Atalanta BC,77,Davide Zappacosta,Right-Back,11/06/1992 (34),€3.50m,1992,3500.0,72,81,68,56
+Italy,Serie A,Atalanta BC,70,Gianluca Gaetano,Defensive Midfield,05/05/2000 (26),€12.00m,2000,12000.0,80,65,79,76
+Italy,Serie A,Atalanta BC,13,Éderson,Central Midfield,07/07/1999 (27),€40.00m,1999,40000.0,88,77,95,71
+Italy,Serie A,Atalanta BC,19,Franck Kessié,Central Midfield,19/12/1996 (29),€12.00m,1996,12000.0,80,67,86,63
+Italy,Serie A,Atalanta BC,8,Mario Pašalić,Central Midfield,09/02/1995 (31),€6.00m,1995,6000.0,75,71,69,65
+Italy,Serie A,Atalanta BC,59,Nicola Zalewski,Left Midfield,23/01/2002 (24),€20.00m,2002,20000.0,83,82,78,68
+Italy,Serie A,Atalanta BC,17,Charles De Ketelaere,Attacking Midfield,10/03/2001 (25),€35.00m,2001,35000.0,87,82,93,78
+Italy,Serie A,Atalanta BC,10,Lazar Samardžić,Attacking Midfield,24/02/2002 (24),€16.00m,2002,16000.0,81,79,89,55
+Italy,Serie A,Atalanta BC,99,Eljif Elmas,Attacking Midfield,24/09/1999 (26),€13.00m,1999,13000.0,80,72,78,54
+Italy,Serie A,Atalanta BC,11,Jonathan Rowe,Left Winger,30/04/2003 (23),€33.00m,2003,33000.0,86,87,81,60
+Italy,Serie A,Atalanta BC,7,Kamaldeen Sulemana,Left Winger,15/02/2002 (24),€17.00m,2002,17000.0,82,86,69,71
+Italy,Serie A,Atalanta BC,18,Giacomo Raspadori,Second Striker,18/02/2000 (26),€22.00m,2000,22000.0,84,83,88,64
+Italy,Serie A,Atalanta BC,90,Nikola Krstović,Centre-Forward,05/04/2000 (26),€30.00m,2000,30000.0,86,69,72,83
+Italy,Serie A,Atalanta BC,9,Gianluca Scamacca,Centre-Forward,01/01/1999 (27),€25.00m,1999,25000.0,85,69,68,82

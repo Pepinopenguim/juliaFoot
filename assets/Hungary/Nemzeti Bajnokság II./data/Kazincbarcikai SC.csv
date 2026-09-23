@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,1,Dániel Gyollai,Goalkeeper,07/04/1997 (29),€250k,1997,250.0,54,40,54,53
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,89,Botond Kocsis,Goalkeeper,10/07/2007 (19),€175k,2007,175.0,50,37,34,48
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,75,Benedek Lipóczi,Goalkeeper,24/02/2007 (19),€25k,2007,25.0,38,21,31,41
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,71,Nazar Kolyada,Defender,17/11/2007 (18),€10k,2007,10.0,33,20,31,30
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,77,Taras Vepryk,Defender,11/01/2008 (18),€10k,2008,10.0,33,19,28,47
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,99,Román Jazsik,Defender,28/11/2008 (17),€10k,2008,10.0,33,30,27,34
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,4,Zsombor Nagy,Centre-Back,21/03/1998 (28),€150k,1998,150.0,51,41,43,49
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,5,László Rácz,Centre-Back,26/04/1995 (31),€150k,1995,150.0,51,32,34,52
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,47,Tibor Szabó,Centre-Back,03/04/2005 (21),€75k,2005,75.0,45,41,36,46
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,11,János Ferenczi,Left-Back,03/04/1991 (35),€100k,1991,100.0,49,59,45,37
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,37,Myroslav Babyak,Left-Back,12/08/2006 (20),€75k,2006,75.0,45,41,40,39
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,17,Vince Nyíri,Right-Back,27/06/2001 (25),€200k,2001,200.0,52,48,49,51
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,10,Bálint Kártik,Defensive Midfield,18/04/1997 (29),€250k,1997,250.0,54,41,59,50
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,66,Bálint Ferencsik,Defensive Midfield,24/09/2005 (20),€75k,2005,75.0,45,46,37,48
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,30,Zsombor Boros,Defensive Midfield,07/02/2005 (21),€50k,2005,50.0,43,37,31,44
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,16,Zsombor Juhász,Defensive Midfield,18/04/2001 (25),€25k,2001,25.0,40,38,31,40
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,6,Gergő Szőke,Central Midfield,26/12/2003 (22),€150k,2003,150.0,50,37,44,47
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,7,Martin Hudák,Central Midfield,22/02/1994 (32),€50k,1994,50.0,45,43,49,36
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,21,Maksym Burdika,Right Midfield,12/01/2006 (20),€10k,2006,10.0,34,42,27,28
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,18,Ronald Schuszter,Attacking Midfield,18/09/2002 (24),€150k,2002,150.0,50,35,52,42
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,19,Mátyás Gresó,Attacking Midfield,24/10/1996 (29),€100k,1996,100.0,48,45,48,40
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,8,Martin Palincsár,Attacking Midfield,03/01/1999 (27),€75k,1999,75.0,46,33,34,34
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,-,Gábor Makrai,Left Winger,26/06/1996 (30),€50k,1996,50.0,44,34,52,40
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,88,Bence Trencsényi,Right Winger,20/06/2001 (25),€50k,2001,50.0,44,34,45,37
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,20,László Varjas,Right Winger,17/05/2000 (26),€25k,2000,25.0,40,33,39,30
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,28,Noel Kenesei,Right Winger,18/11/2006 (19),€10k,2006,10.0,34,26,33,35
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,24,Gennadiy Szikszai,Striker,18/09/2007 (19),€100k,2007,100.0,46,38,50,49
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,29,Pascal Okoronkwo,Centre-Forward,26/03/2008 (18),€100k,2008,100.0,46,27,44,49
+Hungary,Nemzeti Bajnokság II.,Kazincbarcikai SC,-,István Katona,Centre-Forward,06/09/2006 (20),€75k,2006,75.0,45,42,34,45

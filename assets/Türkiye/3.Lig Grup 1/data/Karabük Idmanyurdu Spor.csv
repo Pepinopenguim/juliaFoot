@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,1,Berat Çelebi,Goalkeeper,09/05/1997 (29),-,1997,55.0,45,30,40,46
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,33,Furkan Yasin Çevik,Goalkeeper,02/03/2002 (24),-,2002,58.0,45,30,32,45
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,İsmail Mustafa Çakır,Goalkeeper,05/06/2008 (18),-,2008,78.0,44,33,36,46
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Ada Dalgıç,Goalkeeper,08/10/2008 (17),-,2008,83.0,45,33,37,38
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,45,Mustafa Kırkıkoğlu,Goalkeeper,21/08/2007 (19),-,2007,123.0,47,31,38,40
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,41,İlker Akar,Centre-Back,07/10/2004 (21),€75k,2004,75.0,46,37,40,46
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,4,Muhammed Eren Erdinç,Centre-Back,15/04/2008 (18),-,2008,88.0,45,39,31,47
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,19,Emirhan Tavukçu,Centre-Back,07/03/2007 (19),-,2007,86.0,45,41,29,48
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,60,Mert Mehmet Çakmak,Centre-Back,27/04/2007 (19),-,2007,87.0,45,31,42,47
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,78,Ahmet Sezer,Left-Back,30/11/2003 (22),-,2003,117.0,49,49,39,43
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Muhammet Salih Kaya,Left-Back,12/10/2004 (21),-,2004,55.0,44,41,36,35
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,2,Berat Can Sebat,Right-Back,10/10/2003 (22),-,2003,94.0,47,44,49,36
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,16,Tolga Aslan,Right-Back,25/10/2000 (25),-,2000,72.0,46,37,43,35
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,23,Semih Kocatürk,Right-Back,14/10/2005 (20),-,2005,95.0,47,44,50,42
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,6,Osman Boz,Defensive Midfield,06/08/1999 (27),-,1999,88.0,47,35,41,52
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Enis Genç,Midfielder,06/04/2009 (17),-,2009,101.0,46,40,40,32
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Eymen Genç,Midfielder,06/04/2009 (17),-,2009,104.0,46,35,39,38
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,5,Mustafa Yorulmaz,Defensive Midfield,10/01/2002 (24),-,2002,70.0,46,35,52,44
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,25,Melik Ahmet İpek,Defensive Midfield,19/07/2002 (24),-,2002,87.0,47,36,49,52
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Emirhan Korkmaz,Central Midfield,21/09/2000 (26),-,2000,79.0,47,38,47,48
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,8,Mevlüt Han Ekelik,Central Midfield,16/12/2004 (21),-,2004,125.0,49,31,43,43
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,10,Taner Yıldız,Central Midfield,23/12/1992 (33),-,1992,115.0,50,40,47,46
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,24,Necdet Burak Okan,Central Midfield,12/05/2005 (21),-,2005,51.0,43,32,45,36
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Arda Akkaş,Attacking Midfield,14/02/2007 (19),-,2007,48.0,42,21,37,27
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Mehmet Ali Kılınç,Attacking Midfield,21/12/2005 (20),-,2005,106.0,47,47,38,41
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,26,Mücahit Emre Sivri,Left Winger,25/06/2003 (23),-,2003,72.0,46,46,50,34
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Furkan Kılık,Right Winger,08/07/2005 (21),-,2005,117.0,48,51,50,26
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,7,Özgür Dağdelen,Right Winger,31/12/2001 (24),-,2001,76.0,46,50,37,37
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,11,Halil İbrahim Kaya,Right Winger,20/05/2001 (25),-,2001,107.0,48,48,37,38
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,97,Hasan Türkyılmaz,Centre-Forward,11/02/1998 (28),-,1998,115.0,49,47,40,51
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,İbrahim Metin,Centre-Forward,18/05/2007 (19),-,2007,80.0,45,33,43,47
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Doğuhan Nigar,Centre-Forward,03/01/2006 (20),-,2006,83.0,45,36,40,50
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,-,Mehmet Umutlu,Striker,10/06/2007 (19),-,2007,84.0,45,39,44,41
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,9,Berkcan Cengiz,Centre-Forward,04/06/2002 (24),-,2002,54.0,44,33,36,41
+Türkiye,3.Lig Grup 1,Karabük Idmanyurdu Spor,99,Kaan Erdoğan,Centre-Forward,30/01/1999 (27),-,1999,68.0,46,40,45,40

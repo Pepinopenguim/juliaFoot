@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 2,Academia Deportiva Cantolao,1,Tomás Clavijo,Goalkeeper,20/10/2003 (22),€150k,2003,150.0,50,28,45,55
+Peru,Liga 2,Academia Deportiva Cantolao,35,Sebastián Rojas,Goalkeeper,29/10/1999 (26),€150k,1999,150.0,51,30,44,38
+Peru,Liga 2,Academia Deportiva Cantolao,12,Carlos Gómez,Goalkeeper,18/09/1997 (29),-,1997,68.0,46,22,37,42
+Peru,Liga 2,Academia Deportiva Cantolao,31,Carlos Reyes,Goalkeeper,03/08/2009 (17),-,2009,103.0,46,33,45,54
+Peru,Liga 2,Academia Deportiva Cantolao,3,Juan Mayo,Centre-Back,15/04/1994 (32),€100k,1994,100.0,49,49,28,54
+Peru,Liga 2,Academia Deportiva Cantolao,15,Alan Olmedo,Centre-Back,24/06/1993 (33),€50k,1993,50.0,45,29,41,42
+Peru,Liga 2,Academia Deportiva Cantolao,16,Jhonatan Anicama,Centre-Back,20/08/1993 (33),€50k,1993,50.0,45,39,34,50
+Peru,Liga 2,Academia Deportiva Cantolao,-,Nicolás Rosell,Centre-Back,28/05/2005 (21),-,2005,110.0,48,42,42,61
+Peru,Liga 2,Academia Deportiva Cantolao,55,Jefferson Oyague,Centre-Back,24/09/2008 (17),-,2008,49.0,41,39,30,40
+Peru,Liga 2,Academia Deportiva Cantolao,20,José Gómez,Left-Back,10/05/1994 (32),€125k,1994,125.0,50,45,48,45
+Peru,Liga 2,Academia Deportiva Cantolao,26,Rodrigo Cangahuala,Left-Back,26/09/2006 (19),€25k,2006,25.0,39,45,36,37
+Peru,Liga 2,Academia Deportiva Cantolao,96,Roberto Villamarín,Right-Back,25/09/1997 (28),€175k,1997,175.0,52,56,42,47
+Peru,Liga 2,Academia Deportiva Cantolao,5,Álvaro Laura,Right-Back,20/08/1998 (28),€150k,1998,150.0,51,48,46,48
+Peru,Liga 2,Academia Deportiva Cantolao,34,Diego Cabello,Right-Back,02/12/2002 (23),€25k,2002,25.0,40,34,25,39
+Peru,Liga 2,Academia Deportiva Cantolao,22,Iker Silva,Right-Back,20/03/2009 (17),-,2009,83.0,45,46,40,41
+Peru,Liga 2,Academia Deportiva Cantolao,24,Valentino Delgado,Defensive Midfield,11/09/2006 (20),€150k,2006,150.0,49,42,34,49
+Peru,Liga 2,Academia Deportiva Cantolao,32,Sidan Taype,Defensive Midfield,29/03/2004 (22),€125k,2004,125.0,49,49,41,51
+Peru,Liga 2,Academia Deportiva Cantolao,6,Carlos Uribe,Defensive Midfield,25/03/1992 (34),€100k,1992,100.0,49,41,46,51
+Peru,Liga 2,Academia Deportiva Cantolao,18,Jeamson Jiménez,Central Midfield,31/03/2005 (21),€25k,2005,25.0,39,25,42,28
+Peru,Liga 2,Academia Deportiva Cantolao,8,Jefferson Villanueva,Central Midfield,02/08/1999 (27),-,1999,76.0,47,34,43,39
+Peru,Liga 2,Academia Deportiva Cantolao,28,Pablo Pizuri,Central Midfield,28/04/2003 (23),-,2003,117.0,49,45,48,30
+Peru,Liga 2,Academia Deportiva Cantolao,40,Gian Sarmiento,Central Midfield,04/01/2008 (18),-,2008,64.0,43,39,35,34
+Peru,Liga 2,Academia Deportiva Cantolao,10,Tomás Alessandria,Attacking Midfield,15/05/1998 (28),€75k,1998,75.0,47,49,48,37
+Peru,Liga 2,Academia Deportiva Cantolao,70,Franchesco Rossi,Attacking Midfield,21/01/2009 (17),-,2009,120.0,47,39,51,34
+Peru,Liga 2,Academia Deportiva Cantolao,27,Guillermo Oliva,Left Winger,11/04/2004 (22),€150k,2004,150.0,50,49,56,37
+Peru,Liga 2,Academia Deportiva Cantolao,25,Jefferson Córdova,Left Winger,19/01/2006 (20),€125k,2006,125.0,48,48,42,46
+Peru,Liga 2,Academia Deportiva Cantolao,14,Ricardo Valdez,Left Winger,07/06/2001 (25),€25k,2001,25.0,40,37,33,36
+Peru,Liga 2,Academia Deportiva Cantolao,13,Eliezer Crisóstomo,Left Winger,04/09/2007 (19),-,2007,90.0,45,43,48,39
+Peru,Liga 2,Academia Deportiva Cantolao,7,Luis Carranza,Right Winger,18/08/1998 (28),€125k,1998,125.0,50,44,51,42
+Peru,Liga 2,Academia Deportiva Cantolao,23,Jonhatan Ramos,Right Winger,16/12/2007 (18),€75k,2007,75.0,44,48,47,39
+Peru,Liga 2,Academia Deportiva Cantolao,17,Ricardo Mendoza,Right Winger,11/07/2008 (18),€25k,2008,25.0,38,34,40,26
+Peru,Liga 2,Academia Deportiva Cantolao,11,Diego Saffadi,Centre-Forward,16/09/1997 (29),€250k,1997,250.0,54,51,46,50
+Peru,Liga 2,Academia Deportiva Cantolao,9,Mateo Gutiérrez,Centre-Forward,26/06/2001 (25),€150k,2001,150.0,50,41,37,53
+Peru,Liga 2,Academia Deportiva Cantolao,77,Jiries Salem,Centre-Forward,21/08/2001 (25),€75k,2001,75.0,46,32,42,40

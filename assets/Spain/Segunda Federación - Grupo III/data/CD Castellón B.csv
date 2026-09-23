@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Segunda Federación - Grupo III,CD Castellón B,25,Carlos Calavia,Goalkeeper,17/04/2003 (23),€100k,2003,100.0,48,37,40,44
+Spain,Segunda Federación - Grupo III,CD Castellón B,1,Iván Biarge,Goalkeeper,04/06/2003 (23),€50k,2003,50.0,44,29,36,45
+Spain,Segunda Federación - Grupo III,CD Castellón B,35,Jorge Calduch,Goalkeeper,13/12/2007 (18),-,2007,115.0,47,29,49,41
+Spain,Segunda Federación - Grupo III,CD Castellón B,5,Guillem Trilla,Centre-Back,04/02/2003 (23),€150k,2003,150.0,50,32,41,53
+Spain,Segunda Federación - Grupo III,CD Castellón B,16,Andrés Caro,Centre-Back,01/02/2004 (22),€100k,2004,100.0,47,34,40,56
+Spain,Segunda Federación - Grupo III,CD Castellón B,4,Iago Parente,Centre-Back,25/02/2006 (20),-,2006,76.0,45,36,31,52
+Spain,Segunda Federación - Grupo III,CD Castellón B,23,Toni Fenollar,Centre-Back,23/01/2006 (20),-,2006,129.0,48,44,45,52
+Spain,Segunda Federación - Grupo III,CD Castellón B,27,José Nadal,Left-Back,11/04/2008 (18),-,2008,56.0,42,47,36,42
+Spain,Segunda Federación - Grupo III,CD Castellón B,12,Michal Willmann,Right-Back,22/07/2004 (22),€50k,2004,50.0,43,37,28,42
+Spain,Segunda Federación - Grupo III,CD Castellón B,3,Guy Konan,Right-Back,01/01/2006 (20),-,2006,123.0,48,47,52,39
+Spain,Segunda Federación - Grupo III,CD Castellón B,28,Óscar Domingo,Right-Back,31/01/2007 (19),-,2007,120.0,47,44,28,44
+Spain,Segunda Federación - Grupo III,CD Castellón B,33,Jae-hyeon Lee,Midfielder,06/03/2007 (19),-,2007,50.0,42,35,31,37
+Spain,Segunda Federación - Grupo III,CD Castellón B,6,Nacho Vizcaíno,Central Midfield,04/08/2005 (21),€100k,2005,100.0,47,38,46,47
+Spain,Segunda Federación - Grupo III,CD Castellón B,20,Gaizka Alboniga-Menor,Central Midfield,14/03/2005 (21),€100k,2005,100.0,47,47,36,39
+Spain,Segunda Federación - Grupo III,CD Castellón B,14,Enric Gisbert,Central Midfield,01/01/2006 (20),€50k,2006,50.0,42,42,40,29
+Spain,Segunda Federación - Grupo III,CD Castellón B,8,Bruno Partal,Central Midfield,21/07/2005 (21),-,2005,95.0,47,39,44,48
+Spain,Segunda Federación - Grupo III,CD Castellón B,18,Manu Portela,Central Midfield,09/02/2007 (19),-,2007,72.0,44,33,37,43
+Spain,Segunda Federación - Grupo III,CD Castellón B,15,Axel Pérez,Attacking Midfield,15/01/2007 (19),-,2007,84.0,45,39,53,44
+Spain,Segunda Federación - Grupo III,CD Castellón B,21,Dennis Almiñana,Left Winger,01/01/2006 (20),€25k,2006,25.0,39,43,38,31
+Spain,Segunda Federación - Grupo III,CD Castellón B,19,Julián Rodríguez,Left Winger,01/01/2007 (19),-,2007,90.0,45,48,42,38
+Spain,Segunda Federación - Grupo III,CD Castellón B,7,Fer Martínez,Right Winger,16/01/2005 (21),€50k,2005,50.0,43,47,39,36
+Spain,Segunda Federación - Grupo III,CD Castellón B,10,Jacobo de Oro,Right Winger,26/06/2004 (22),€50k,2004,50.0,43,49,40,23
+Spain,Segunda Federación - Grupo III,CD Castellón B,11,Derek Cuevas,Right Winger,07/01/2004 (22),-,2004,65.0,45,43,43,40
+Spain,Segunda Federación - Grupo III,CD Castellón B,30,Óscar Albiol,Second Striker,14/06/2009 (17),€25k,2009,25.0,38,28,39,33
+Spain,Segunda Federación - Grupo III,CD Castellón B,9,Miguel Ferrer,Centre-Forward,10/04/2006 (20),€100k,2006,100.0,47,33,41,50
+Spain,Segunda Federación - Grupo III,CD Castellón B,17,Nico Font,Centre-Forward,18/02/2005 (21),€100k,2005,100.0,47,41,44,48
+Spain,Segunda Federación - Grupo III,CD Castellón B,22,Jaime Pérez,Centre-Forward,20/02/2004 (22),€100k,2004,100.0,47,38,49,45

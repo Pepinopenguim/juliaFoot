@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,UD Almería,31,Áron Yaakobishvili,Goalkeeper,06/03/2006 (20),€3.00m,2006,3000.0,68,55,55,60
+Spain,LaLiga2,UD Almería,1,Andrés Fernández,Goalkeeper,16/12/1986 (39),€100k,1986,100.0,49,36,39,47
+Spain,LaLiga2,UD Almería,13,Fernando Martínez,Goalkeeper,10/06/1990 (36),€100k,1990,100.0,49,26,39,56
+Spain,LaLiga2,UD Almería,18,Federico Bonini,Centre-Back,06/08/2001 (25),€3.00m,2001,3000.0,70,59,61,80
+Spain,LaLiga2,UD Almería,21,Chumi,Centre-Back,02/03/1999 (27),€800k,1999,800.0,61,44,48,65
+Spain,LaLiga2,UD Almería,19,Rodrigo Ely,Centre-Back,03/11/1993 (32),€500k,1993,500.0,59,50,48,53
+Spain,LaLiga2,UD Almería,5,Jorge Pulido,Centre-Back,08/04/1991 (35),€400k,1991,400.0,58,47,46,60
+Spain,LaLiga2,UD Almería,15,Leonardo Lelo,Left-Back,30/03/2000 (26),€6.00m,2000,6000.0,75,77,64,53
+Spain,LaLiga2,UD Almería,3,Álex Muñoz,Left-Back,30/07/1994 (32),€800k,1994,800.0,62,55,59,44
+Spain,LaLiga2,UD Almería,22,Daijiro Chirino,Right-Back,24/01/2002 (24),€1.50m,2002,1500.0,65,59,49,54
+Spain,LaLiga2,UD Almería,2,Marcos Luna,Right-Back,05/04/2003 (23),€500k,2003,500.0,58,56,52,44
+Spain,LaLiga2,UD Almería,6,Mikel Vesga,Defensive Midfield,08/04/1993 (33),€1.20m,1993,1200.0,65,59,60,60
+Spain,LaLiga2,UD Almería,29,Stefan Dzodic,Central Midfield,15/03/2005 (21),€2.50m,2005,2500.0,68,63,62,65
+Spain,LaLiga2,UD Almería,14,Javi Muñoz,Central Midfield,28/02/1995 (31),€1.20m,1995,1200.0,64,46,69,58
+Spain,LaLiga2,UD Almería,8,Gui Guedes,Central Midfield,17/04/2002 (24),€600k,2002,600.0,59,55,54,52
+Spain,LaLiga2,UD Almería,33,Quim Junyent,Central Midfield,25/03/2007 (19),€100k,2007,100.0,46,48,46,53
+Spain,LaLiga2,UD Almería,11,Sergio Arribas,Attacking Midfield,30/09/2001 (24),€20.00m,2001,20000.0,83,71,71,63
+Spain,LaLiga2,UD Almería,10,Nico Melamed,Attacking Midfield,11/04/2001 (25),€3.00m,2001,3000.0,70,69,69,56
+Spain,LaLiga2,UD Almería,17,Brian Cipenga,Left Winger,11/03/1998 (28),€3.00m,1998,3000.0,70,78,75,60
+Spain,LaLiga2,UD Almería,7,Jon Morcillo,Left Winger,15/09/1998 (28),€2.00m,1998,2000.0,68,67,61,58
+Spain,LaLiga2,UD Almería,20,Álex Sola,Right Winger,09/06/1999 (27),€1.50m,1999,1500.0,66,71,66,52
+Spain,LaLiga2,UD Almería,12,Léo Baptistão,Right Winger,26/08/1992 (34),€500k,1992,500.0,59,57,60,48
+Spain,LaLiga2,UD Almería,23,Adrián Embarba,Right Winger,07/05/1992 (34),€500k,1992,500.0,59,55,63,48
+Spain,LaLiga2,UD Almería,9,Thalys,Centre-Forward,22/02/2005 (21),€4.00m,2005,4000.0,71,67,72,81
+Spain,LaLiga2,UD Almería,24,Miguel de la Fuente,Centre-Forward,03/09/1999 (27),€2.00m,1999,2000.0,67,64,60,83
+Spain,LaLiga2,UD Almería,-,Ibrahima Koné,Centre-Forward,16/06/1999 (27),€300k,1999,300.0,55,47,46,58

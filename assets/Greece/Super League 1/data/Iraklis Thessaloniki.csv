@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 1,Iraklis Thessaloniki,33,Georgios Athanasiadis,Goalkeeper,07/04/1993 (33),€500k,1993,500.0,59,52,50,61
+Greece,Super League 1,Iraklis Thessaloniki,16,Panagiotis Tsintotas,Goalkeeper,04/07/1993 (33),€200k,1993,200.0,53,33,48,51
+Greece,Super League 1,Iraklis Thessaloniki,1,Georgios Karakasidis,Goalkeeper,31/01/2005 (21),€75k,2005,75.0,45,36,31,45
+Greece,Super League 1,Iraklis Thessaloniki,44,Rasmus Lauritsen,Centre-Back,27/02/1996 (30),€1.00m,1996,1000.0,63,54,48,66
+Greece,Super League 1,Iraklis Thessaloniki,69,Yohan Roche,Centre-Back,07/07/1997 (29),€500k,1997,500.0,59,50,46,58
+Greece,Super League 1,Iraklis Thessaloniki,4,Soufiane Chakla,Centre-Back,02/09/1993 (33),€400k,1993,400.0,57,49,43,65
+Greece,Super League 1,Iraklis Thessaloniki,2,Praxitelis Vouros,Centre-Back,05/05/1995 (31),€375k,1995,375.0,57,42,47,62
+Greece,Super League 1,Iraklis Thessaloniki,21,Piña,Centre-Back,30/10/1994 (31),€300k,1994,300.0,56,42,41,63
+Greece,Super League 1,Iraklis Thessaloniki,94,Georgios Giannoutsos,Centre-Back,16/07/1998 (28),€250k,1998,250.0,54,50,43,58
+Greece,Super League 1,Iraklis Thessaloniki,3,Vitor Meer,Left-Back,21/06/2004 (22),€300k,2004,300.0,54,56,56,46
+Greece,Super League 1,Iraklis Thessaloniki,18,Rob Nizet,Left-Back,14/04/2002 (24),€250k,2002,250.0,54,56,52,45
+Greece,Super League 1,Iraklis Thessaloniki,23,Dani Muñoz,Left-Back,19/07/2006 (20),-,2006,118.0,48,47,49,41
+Greece,Super League 1,Iraklis Thessaloniki,30,Carles Soria,Right-Back,08/10/1996 (29),€450k,1996,450.0,58,65,57,46
+Greece,Super League 1,Iraklis Thessaloniki,31,Nanu,Right-Back,17/05/1994 (32),€300k,1994,300.0,56,55,45,55
+Greece,Super League 1,Iraklis Thessaloniki,22,Kylian Kaïboue,Defensive Midfield,20/08/1998 (28),€800k,1998,800.0,61,61,56,63
+Greece,Super League 1,Iraklis Thessaloniki,14,Jakub Hromada,Defensive Midfield,25/05/1996 (30),€500k,1996,500.0,59,50,65,53
+Greece,Super League 1,Iraklis Thessaloniki,20,Panagiotis Panagiotidis,Defensive Midfield,04/08/1998 (28),€350k,1998,350.0,56,39,41,63
+Greece,Super League 1,Iraklis Thessaloniki,8,Nemanja Radoja,Defensive Midfield,06/02/1993 (33),€300k,1993,300.0,56,37,58,65
+Greece,Super League 1,Iraklis Thessaloniki,17,Nikolaos Anastasiadis,Defensive Midfield,01/07/2003 (23),-,2003,60.0,45,45,39,48
+Greece,Super League 1,Iraklis Thessaloniki,90,Vasilios Sourlis,Central Midfield,16/11/2002 (23),€400k,2002,400.0,57,50,55,49
+Greece,Super League 1,Iraklis Thessaloniki,27,Marco Krainz,Central Midfield,17/05/1997 (29),€375k,1997,375.0,57,49,47,53
+Greece,Super League 1,Iraklis Thessaloniki,19,Georgios Konstantakopoulos,Central Midfield,30/12/2004 (21),€150k,2004,150.0,50,44,43,47
+Greece,Super League 1,Iraklis Thessaloniki,6,Carlos Rodríguez,Central Midfield,18/05/2004 (22),€50k,2004,50.0,43,42,41,33
+Greece,Super League 1,Iraklis Thessaloniki,11,Ivi López,Attacking Midfield,29/06/1994 (32),€600k,1994,600.0,60,47,55,46
+Greece,Super League 1,Iraklis Thessaloniki,5,Orestis Tsintonis,Attacking Midfield,16/03/1999 (27),€250k,1999,250.0,54,33,50,43
+Greece,Super League 1,Iraklis Thessaloniki,-,Xande Silva,Left Winger,16/03/1997 (29),€600k,1997,600.0,60,56,57,52
+Greece,Super League 1,Iraklis Thessaloniki,10,Yoel Bárcenas,Right Winger,23/10/1993 (32),€650k,1993,650.0,61,57,63,46
+Greece,Super League 1,Iraklis Thessaloniki,43,Pedro Marques,Centre-Forward,25/04/1998 (28),€800k,1998,800.0,61,51,48,50
+Greece,Super League 1,Iraklis Thessaloniki,7,Elvir Koljic,Centre-Forward,08/07/1995 (31),€650k,1995,650.0,60,46,54,58
+Greece,Super League 1,Iraklis Thessaloniki,-,Adam Zulevic,Centre-Forward,14/09/2007 (19),€300k,2007,300.0,53,33,45,49
+Greece,Super League 1,Iraklis Thessaloniki,9,Kristjan Kushta,Centre-Forward,16/12/1997 (28),€250k,1997,250.0,54,53,48,51

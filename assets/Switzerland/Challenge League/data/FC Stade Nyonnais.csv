@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Switzerland,Challenge League,FC Stade Nyonnais,40,Marwan Aubert,Goalkeeper,12/02/2006 (20),€200k,2006,200.0,51,37,38,39
+Switzerland,Challenge League,FC Stade Nyonnais,1,Mirco Mazzeo,Goalkeeper,15/12/1999 (26),€75k,1999,75.0,46,23,46,42
+Switzerland,Challenge League,FC Stade Nyonnais,29,Bozidar Vukovic,Goalkeeper,29/06/2002 (24),-,2002,69.0,46,32,37,48
+Switzerland,Challenge League,FC Stade Nyonnais,4,Samuel Fankhauser,Centre-Back,06/02/2004 (22),€300k,2004,300.0,54,52,41,47
+Switzerland,Challenge League,FC Stade Nyonnais,15,Noah Grognuz,Centre-Back,27/10/2005 (20),€300k,2005,300.0,54,44,43,49
+Switzerland,Challenge League,FC Stade Nyonnais,23,Keeto Thermoncy,Centre-Back,29/03/2006 (20),€100k,2006,100.0,47,38,39,48
+Switzerland,Challenge League,FC Stade Nyonnais,26,Georges Gomis,Centre-Back,15/09/2004 (22),-,2004,111.0,48,43,35,48
+Switzerland,Challenge League,FC Stade Nyonnais,66,Romeo Philippin,Left-Back,14/05/2007 (19),€200k,2007,200.0,50,47,45,42
+Switzerland,Challenge League,FC Stade Nyonnais,3,Edian Gashi,Left-Back,16/06/2004 (22),€150k,2004,150.0,50,41,49,40
+Switzerland,Challenge League,FC Stade Nyonnais,2,Rayan Boulac,Right-Back,28/09/2005 (20),€150k,2005,150.0,49,57,40,47
+Switzerland,Challenge League,FC Stade Nyonnais,22,Ethan Brandy,Right-Back,10/11/2004 (21),€150k,2004,150.0,50,54,48,41
+Switzerland,Challenge League,FC Stade Nyonnais,25,Thierno Diallo,Right-Back,14/08/2003 (23),€100k,2003,100.0,48,52,45,36
+Switzerland,Challenge League,FC Stade Nyonnais,42,Edmond Akichi,Defensive Midfield,24/04/1990 (36),€50k,1990,50.0,45,33,32,47
+Switzerland,Challenge League,FC Stade Nyonnais,10,Burak Alili,Central Midfield,11/02/2004 (22),€200k,2004,200.0,52,47,53,38
+Switzerland,Challenge League,FC Stade Nyonnais,5,Joël Mandaka,Central Midfield,12/03/2004 (22),€150k,2004,150.0,50,32,57,42
+Switzerland,Challenge League,FC Stade Nyonnais,6,Fabulus Ahuissou,Central Midfield,23/03/2006 (20),€100k,2006,100.0,47,39,45,38
+Switzerland,Challenge League,FC Stade Nyonnais,8,Lucas Ribeiro,Central Midfield,18/09/2003 (23),€100k,2003,100.0,48,40,44,42
+Switzerland,Challenge League,FC Stade Nyonnais,75,Pierrick Moulin,Attacking Midfield,06/03/2003 (23),€125k,2003,125.0,49,41,44,36
+Switzerland,Challenge League,FC Stade Nyonnais,17,Émilien Ndjoko,Attacking Midfield,05/08/2007 (19),€100k,2007,100.0,46,37,53,30
+Switzerland,Challenge League,FC Stade Nyonnais,9,Mardochée Miguel,Left Winger,22/05/2007 (19),€250k,2007,250.0,52,47,52,37
+Switzerland,Challenge League,FC Stade Nyonnais,7,Francesco Lentini,Left Winger,24/10/2006 (19),€125k,2006,125.0,48,42,46,33
+Switzerland,Challenge League,FC Stade Nyonnais,27,Shahin Edougué,Left Winger,26/05/2005 (21),€125k,2005,125.0,48,52,46,43
+Switzerland,Challenge League,FC Stade Nyonnais,24,Clément Betoubam,Left Winger,06/01/2006 (20),€100k,2006,100.0,47,53,43,34
+Switzerland,Challenge League,FC Stade Nyonnais,70,Ruben Londja,Centre-Forward,10/06/2006 (20),€200k,2006,200.0,51,45,54,56
+Switzerland,Challenge League,FC Stade Nyonnais,19,Mohamed Ishuayed,Centre-Forward,17/09/2006 (20),€150k,2006,150.0,49,43,40,41
+Switzerland,Challenge League,FC Stade Nyonnais,91,Matteo Regillo,Centre-Forward,24/04/2002 (24),€150k,2002,150.0,50,47,38,46
+Switzerland,Challenge League,FC Stade Nyonnais,11,Florian Hysenaj,Centre-Forward,20/07/2001 (25),€125k,2001,125.0,49,46,48,46
+Switzerland,Challenge League,FC Stade Nyonnais,21,Gonçalo Figueiredo,Centre-Forward,21/11/2003 (22),€100k,2003,100.0,48,34,45,42

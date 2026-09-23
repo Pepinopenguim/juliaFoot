@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Armenian First League,FC Ararat-Armenia II,71,Andranik Martirosyan,Goalkeeper,01/01/2003 (23),€50k,2003,50.0,44,26,30,46
+Armenia,Armenian First League,FC Ararat-Armenia II,12,Shirak Badalyan,Goalkeeper,02/04/2006 (20),€10k,2006,10.0,34,28,28,35
+Armenia,Armenian First League,FC Ararat-Armenia II,12,Suren Grigoryan,Goalkeeper,20/11/2008 (17),-,2008,58.0,42,27,32,40
+Armenia,Armenian First League,FC Ararat-Armenia II,2,Tigran Hakobyan,Defender,31/03/2007 (19),€10k,2007,10.0,33,36,27,37
+Armenia,Armenian First League,FC Ararat-Armenia II,21,Edgar Hakobyan,Defender,(-),€10k,False,10.0,36,27,37,37
+Armenia,Armenian First League,FC Ararat-Armenia II,3,Henrik Igityan,Defender,(-),-,False,74.0,48,31,42,58
+Armenia,Armenian First League,FC Ararat-Armenia II,11,Armen Asatryan,Defender,24/08/2009 (17),-,2009,123.0,47,38,38,46
+Armenia,Armenian First League,FC Ararat-Armenia II,14,Boris Avanesyan,Defender,07/04/2009 (17),-,2009,95.0,45,34,42,40
+Armenia,Armenian First League,FC Ararat-Armenia II,18,Garri Hovhannisyan,Defender,(-),-,False,56.0,46,37,40,50
+Armenia,Armenian First League,FC Ararat-Armenia II,4,Davit Petrosyants,Centre-Back,19/10/2007 (18),€10k,2007,10.0,33,19,25,25
+Armenia,Armenian First League,FC Ararat-Armenia II,33,Shant Beybutyan,Centre-Back,11/08/2008 (18),€10k,2008,10.0,33,33,37,31
+Armenia,Armenian First League,FC Ararat-Armenia II,5,Aren Babayan,Centre-Back,10/02/2010 (16),-,2010,118.0,47,37,36,50
+Armenia,Armenian First League,FC Ararat-Armenia II,6,Vahe Petrosyan,Defensive Midfield,31/08/2005 (21),€25k,2005,25.0,39,37,38,46
+Armenia,Armenian First League,FC Ararat-Armenia II,5,Harutyun Natoyan,Midfielder,12/10/2006 (19),€10k,2006,10.0,34,29,30,25
+Armenia,Armenian First League,FC Ararat-Armenia II,14,Zaven Mkrtchyan,Midfielder,(-),€10k,False,10.0,36,35,32,36
+Armenia,Armenian First League,FC Ararat-Armenia II,8,Vahagn Nahapetyan,Midfielder,(-),-,False,58.0,46,44,43,32
+Armenia,Armenian First League,FC Ararat-Armenia II,21,Narek Hovhannisyan,Midfielder,(-),-,False,40.0,44,40,32,36
+Armenia,Armenian First League,FC Ararat-Armenia II,23,Martun Hovhannisyan,Midfielder,01/10/2008 (17),-,2008,114.0,46,48,55,48
+Armenia,Armenian First League,FC Ararat-Armenia II,22,Mikael Khudaverdyan,Central Midfield,07/07/2006 (20),€25k,2006,25.0,39,37,41,36
+Armenia,Armenian First League,FC Ararat-Armenia II,30,Aleks Galstyan,Left Midfield,29/03/2007 (19),€25k,2007,25.0,38,43,32,32
+Armenia,Armenian First League,FC Ararat-Armenia II,10,Harutyun Movsisyan,Attacking Midfield,14/07/2008 (18),€10k,2008,10.0,33,36,25,38
+Armenia,Armenian First League,FC Ararat-Armenia II,7,Sargis Shahverdyan,Striker,21/06/2007 (19),€10k,2007,10.0,33,30,28,33
+Armenia,Armenian First League,FC Ararat-Armenia II,9,Babken Sargsyan,Striker,(-),-,False,50.0,45,36,42,39
+Armenia,Armenian First League,FC Ararat-Armenia II,17,Tigran Armenakyan,Striker,(-),-,False,21.0,40,25,44,41
+Armenia,Armenian First League,FC Ararat-Armenia II,19,Arman Tagvoryan,Centre-Forward,(-),-,False,80.0,48,30,37,54

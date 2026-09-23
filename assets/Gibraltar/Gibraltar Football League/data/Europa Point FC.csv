@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Gibraltar,Gibraltar Football League,Europa Point FC,1,Alex Jerner,Goalkeeper,15/09/2003 (23),-,2003,100.0,48,45,42,44
+Gibraltar,Gibraltar Football League,Europa Point FC,2,Pablo Bustamante,Goalkeeper,29/05/2002 (24),-,2002,121.0,49,34,40,50
+Gibraltar,Gibraltar Football League,Europa Point FC,13,Michael Charvetto,Goalkeeper,26/09/2007 (18),-,2007,64.0,43,32,36,29
+Gibraltar,Gibraltar Football League,Europa Point FC,-,Viktor Krüger,Centre-Back,19/02/2000 (26),€75k,2000,75.0,46,41,35,45
+Gibraltar,Gibraltar Football League,Europa Point FC,4,Will Sanders,Centre-Back,25/11/2001 (24),€50k,2001,50.0,44,24,35,46
+Gibraltar,Gibraltar Football League,Europa Point FC,20,Adam Achhoud,Centre-Back,03/09/2006 (20),€50k,2006,50.0,42,26,31,56
+Gibraltar,Gibraltar Football League,Europa Point FC,21,José López,Centre-Back,07/03/2003 (23),-,2003,66.0,45,40,37,44
+Gibraltar,Gibraltar Football League,Europa Point FC,3,Antony Moulds,Left-Back,04/02/1988 (38),€10k,1988,10.0,36,40,29,32
+Gibraltar,Gibraltar Football League,Europa Point FC,20,Peter Alarms,Left-Back,23/08/2002 (24),€10k,2002,10.0,35,35,36,23
+Gibraltar,Gibraltar Football League,Europa Point FC,12,Yassine Ait Elhaj,Right-Back,01/01/2002 (24),-,2002,69.0,46,51,36,38
+Gibraltar,Gibraltar Football League,Europa Point FC,25,Adam Haouzi,Right-Back,06/12/2008 (17),-,2008,86.0,45,44,39,47
+Gibraltar,Gibraltar Football League,Europa Point FC,18,Dylan Duo,Defensive Midfield,17/01/2006 (20),€10k,2006,10.0,34,20,27,28
+Gibraltar,Gibraltar Football League,Europa Point FC,5,William Sandford,Defensive Midfield,26/06/2002 (24),-,2002,106.0,48,40,45,46
+Gibraltar,Gibraltar Football League,Europa Point FC,14,Johannes Layton,Central Midfield,09/05/2002 (24),€75k,2002,75.0,46,32,50,41
+Gibraltar,Gibraltar Football League,Europa Point FC,19,Javi Méndez,Central Midfield,24/07/2005 (21),€50k,2005,50.0,43,40,43,47
+Gibraltar,Gibraltar Football League,Europa Point FC,28,Mohammad Kawan,Central Midfield,17/11/2007 (18),€10k,2007,10.0,33,32,34,29
+Gibraltar,Gibraltar Football League,Europa Point FC,-,Taylor Kalinins,Central Midfield,(-),-,False,98.0,49,36,48,46
+Gibraltar,Gibraltar Football League,Europa Point FC,24,Oliver Silverholt,Right Midfield,22/06/1994 (32),€50k,1994,50.0,45,51,38,39
+Gibraltar,Gibraltar Football League,Europa Point FC,23,Sykes Garro,Left Midfield,26/02/1993 (33),-,1993,69.0,47,41,49,37
+Gibraltar,Gibraltar Football League,Europa Point FC,8,Leon Clinton,Attacking Midfield,19/07/1998 (28),€25k,1998,25.0,40,35,43,28
+Gibraltar,Gibraltar Football League,Europa Point FC,22,Riku Yamamura,Attacking Midfield,28/10/2007 (18),-,2007,58.0,43,40,30,32
+Gibraltar,Gibraltar Football League,Europa Point FC,7,Nuno Miguel,Left Winger,08/03/2003 (23),€100k,2003,100.0,48,49,53,32
+Gibraltar,Gibraltar Football League,Europa Point FC,9,André Nader,Left Winger,25/05/1998 (28),€50k,1998,50.0,44,37,34,35
+Gibraltar,Gibraltar Football League,Europa Point FC,-,Theo Jeremy,Left Winger,25/03/2006 (20),-,2006,59.0,43,47,44,30
+Gibraltar,Gibraltar Football League,Europa Point FC,16,Max Bautista,Right Winger,07/05/2008 (18),€10k,2008,10.0,33,34,33,29
+Gibraltar,Gibraltar Football League,Europa Point FC,15,Dante Holmqvist Lugo,Centre-Forward,28/01/2005 (21),€50k,2005,50.0,43,35,45,38
+Gibraltar,Gibraltar Football League,Europa Point FC,16,Mark Chichon,Centre-Forward,24/12/1994 (31),€25k,1994,25.0,40,30,44,43
+Gibraltar,Gibraltar Football League,Europa Point FC,24,Javier Martinez,Centre-Forward,13/09/2006 (20),€25k,2006,25.0,39,37,34,44
+Gibraltar,Gibraltar Football League,Europa Point FC,61,Hugo Bartkowiak,Centre-Forward,23/07/2000 (26),€25k,2000,25.0,40,37,42,42
+Gibraltar,Gibraltar Football League,Europa Point FC,11,Alexandar Mutic,Centre-Forward,26/08/1998 (28),-,1998,130.0,50,42,42,42

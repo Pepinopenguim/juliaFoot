@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,23,Jonathan Estrada,Goalkeeper,16/03/1998 (28),€300k,1998,300.0,55,41,45,48
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,33,Gil Alcalá,Goalkeeper,29/07/1992 (34),€275k,1992,275.0,55,32,39,42
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,1,Carlos Moreno,Goalkeeper,10/12/2000 (25),€125k,2000,125.0,49,31,41,46
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,15,Horacio Torres,Centre-Back,15/05/1999 (27),€850k,1999,850.0,62,56,57,66
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,21,Carlos Robles,Centre-Back,11/07/2000 (26),€400k,2000,400.0,57,44,45,64
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,2,Sergio Eduardo Vázquez,Centre-Back,13/10/2000 (25),€50k,2000,50.0,44,39,30,55
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,3,Daniel Alvarado,Centre-Back,18/09/2004 (22),-,2004,69.0,45,32,32,42
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,16,Yahir del Aguila,Left-Back,07/05/2004 (22),€75k,2004,75.0,46,44,42,29
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,28,Ulises Zurita,Right-Back,29/03/1997 (29),€350k,1997,350.0,56,56,53,42
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,22,Juan Daccarett,Right-Back,30/01/2003 (23),€25k,2003,25.0,40,39,34,33
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,5,Eduardo Torres,Defensive Midfield,19/02/2000 (26),€600k,2000,600.0,59,43,50,60
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,13,Édgar Alaffita,Central Midfield,18/10/1996 (29),€350k,1996,350.0,56,58,65,41
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,20,Marco García,Central Midfield,17/01/2000 (26),€250k,2000,250.0,54,44,49,46
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,12,Óscar Millán,Attacking Midfield,15/07/2001 (25),€450k,2001,450.0,57,48,58,50
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,25,Fernando Illescas,Attacking Midfield,01/06/1999 (27),€450k,1999,450.0,58,47,62,47
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,77,Johan Alonzo,Attacking Midfield,01/05/1999 (27),€450k,1999,450.0,58,55,59,49
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,30,Ángel Robles,Attacking Midfield,18/11/2001 (24),€350k,2001,350.0,56,53,50,44
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,8,Antonio Soto,Attacking Midfield,10/05/2001 (25),€100k,2001,100.0,48,40,48,35
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,11,Ricardo Rentería,Attacking Midfield,24/06/2002 (24),€75k,2002,75.0,46,41,50,27
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,6,Daniel Hernández,Attacking Midfield,23/03/2002 (24),€50k,2002,50.0,44,31,37,21
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,17,Luis Chiu,Attacking Midfield,24/02/2005 (21),€25k,2005,25.0,39,25,51,38
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,18,Israel Larios,Attacking Midfield,11/05/2003 (23),-,2003,106.0,48,36,37,36
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,10,Martín Barragán,Centre-Forward,14/07/1991 (35),€400k,1991,400.0,58,40,46,59
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,19,Ulises Jaimes,Centre-Forward,20/04/1996 (30),€350k,1996,350.0,56,53,53,56
+Mexico,Liga de Expansión MX Apertura,Atlético La Paz,9,Jordi Ferrer,Centre-Forward,22/08/1999 (27),€75k,1999,75.0,46,38,42,42

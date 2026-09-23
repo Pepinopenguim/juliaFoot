@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Veikkausliiga,IFK Mariehamn,32,Matias Riikonen,Goalkeeper,24/02/2002 (24),€150k,2002,150.0,50,31,42,41
+Finland,Veikkausliiga,IFK Mariehamn,1,Kevin Lund,Goalkeeper,30/06/2000 (26),€50k,2000,50.0,44,24,39,47
+Finland,Veikkausliiga,IFK Mariehamn,-,Oliver Heino,Goalkeeper,30/05/2005 (21),€25k,2005,25.0,39,34,26,40
+Finland,Veikkausliiga,IFK Mariehamn,2,Noah Nurmi,Centre-Back,06/02/2001 (25),€150k,2001,150.0,50,41,43,45
+Finland,Veikkausliiga,IFK Mariehamn,5,Tuomas Koivisto,Centre-Back,07/01/2004 (22),€50k,2004,50.0,43,42,34,45
+Finland,Veikkausliiga,IFK Mariehamn,53,Foster Gyamfi,Centre-Back,28/01/2004 (22),€50k,2004,50.0,43,23,35,52
+Finland,Veikkausliiga,IFK Mariehamn,4,Karl Ward,Centre-Back,18/05/2004 (22),-,2004,101.0,47,36,35,62
+Finland,Veikkausliiga,IFK Mariehamn,31,Samson Ngulube,Left-Back,01/12/2005 (20),€100k,2005,100.0,47,45,45,33
+Finland,Veikkausliiga,IFK Mariehamn,3,Aaro Soiniemi,Left-Back,08/08/2005 (21),€50k,2005,50.0,43,43,29,30
+Finland,Veikkausliiga,IFK Mariehamn,28,Jiri Nissinen,Right-Back,30/05/1997 (29),€150k,1997,150.0,51,34,53,43
+Finland,Veikkausliiga,IFK Mariehamn,18,Adam Stroud,Right-Back,12/04/2005 (21),€50k,2005,50.0,43,37,34,37
+Finland,Veikkausliiga,IFK Mariehamn,27,Ludvig Richtnér,Right-Back,10/04/2005 (21),€25k,2005,25.0,39,41,34,37
+Finland,Veikkausliiga,IFK Mariehamn,11,Jonathan Svedberg,Defensive Midfield,22/03/1999 (27),€225k,1999,225.0,53,41,47,51
+Finland,Veikkausliiga,IFK Mariehamn,8,Jelle van der Heyden,Defensive Midfield,31/08/1995 (31),€150k,1995,150.0,51,40,44,50
+Finland,Veikkausliiga,IFK Mariehamn,10,Sebastian Dahlström,Central Midfield,05/11/1996 (29),€200k,1996,200.0,53,52,52,41
+Finland,Veikkausliiga,IFK Mariehamn,20,Emmanuel Patut,Central Midfield,19/06/2003 (23),€200k,2003,200.0,52,51,49,47
+Finland,Veikkausliiga,IFK Mariehamn,14,Arvid Bergvik,Central Midfield,28/11/2008 (17),-,2008,101.0,46,38,49,44
+Finland,Veikkausliiga,IFK Mariehamn,17,Rasmus Holmberg,Central Midfield,31/05/2009 (17),-,2009,45.0,41,31,32,25
+Finland,Veikkausliiga,IFK Mariehamn,16,Anttoni Huttunen,Attacking Midfield,17/12/2001 (24),€150k,2001,150.0,50,42,50,58
+Finland,Veikkausliiga,IFK Mariehamn,43,Leo Andersson,Attacking Midfield,11/06/2004 (22),€50k,2004,50.0,43,32,50,31
+Finland,Veikkausliiga,IFK Mariehamn,64,Marlo Hyvönen,Attacking Midfield,02/05/2005 (21),€50k,2005,50.0,43,46,41,33
+Finland,Veikkausliiga,IFK Mariehamn,26,Milton Jansson,Attacking Midfield,31/12/2007 (18),€25k,2007,25.0,38,32,40,35
+Finland,Veikkausliiga,IFK Mariehamn,23,Viktor Widlund,Attacking Midfield,08/12/2001 (24),-,2001,87.0,47,41,62,36
+Finland,Veikkausliiga,IFK Mariehamn,19,Thomas Klemetsen Jakobsen,Left Winger,23/07/1999 (27),€225k,1999,225.0,53,44,55,39
+Finland,Veikkausliiga,IFK Mariehamn,22,Rui Monteiro,Right Winger,01/04/2003 (23),€100k,2003,100.0,48,52,35,36
+Finland,Veikkausliiga,IFK Mariehamn,7,Adam Larsson,Centre-Forward,05/09/1999 (27),€150k,1999,150.0,51,46,48,59
+Finland,Veikkausliiga,IFK Mariehamn,9,Wille Nuñez,Centre-Forward,07/01/2007 (19),€25k,2007,25.0,38,36,43,39
+Finland,Veikkausliiga,IFK Mariehamn,21,Arvid Lundberg,Centre-Forward,24/05/2006 (20),€25k,2006,25.0,39,28,45,37

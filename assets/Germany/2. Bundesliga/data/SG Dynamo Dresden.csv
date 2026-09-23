@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,2. Bundesliga,SG Dynamo Dresden,1,Tim Schreiber,Goalkeeper,24/04/2002 (24),€900k,2002,900.0,62,42,61,59
+Germany,2. Bundesliga,SG Dynamo Dresden,40,Elias Bethke,Goalkeeper,21/03/2003 (23),€600k,2003,600.0,59,38,46,56
+Germany,2. Bundesliga,SG Dynamo Dresden,22,Lennart Grill,Goalkeeper,25/01/1999 (27),€400k,1999,400.0,57,40,58,62
+Germany,2. Bundesliga,SG Dynamo Dresden,37,Daniel Mesenhöler,Goalkeeper,24/07/1995 (31),€125k,1995,125.0,50,38,44,45
+Germany,2. Bundesliga,SG Dynamo Dresden,39,Thomas Keller,Centre-Back,05/08/1999 (27),€1.20m,1999,1200.0,64,51,60,69
+Germany,2. Bundesliga,SG Dynamo Dresden,42,Friedrich Müller,Centre-Back,14/02/2006 (20),€1.00m,2006,1000.0,61,51,40,55
+Germany,2. Bundesliga,SG Dynamo Dresden,4,Kenneth Schmidt,Centre-Back,03/06/2002 (24),€800k,2002,800.0,61,45,48,61
+Germany,2. Bundesliga,SG Dynamo Dresden,17,Ahmet Muhamedbegovic,Centre-Back,30/10/1998 (27),€600k,1998,600.0,60,39,44,60
+Germany,2. Bundesliga,SG Dynamo Dresden,29,Lukas Boeder,Centre-Back,18/04/1997 (29),€400k,1997,400.0,57,45,42,51
+Germany,2. Bundesliga,SG Dynamo Dresden,23,Lars Bünning,Centre-Back,27/02/1998 (28),€350k,1998,350.0,56,49,45,59
+Germany,2. Bundesliga,SG Dynamo Dresden,34,Till Neininger,Centre-Back,03/04/2007 (19),-,2007,56.0,43,37,36,44
+Germany,2. Bundesliga,SG Dynamo Dresden,19,Alexander Rossipal,Left-Back,06/06/1996 (30),€600k,1996,600.0,60,46,54,47
+Germany,2. Bundesliga,SG Dynamo Dresden,14,Brooklyn Ezeh,Left-Back,23/06/2001 (25),€200k,2001,200.0,52,32,52,37
+Germany,2. Bundesliga,SG Dynamo Dresden,32,Jonas Sterner,Right-Back,13/05/2002 (24),€800k,2002,800.0,61,58,52,59
+Germany,2. Bundesliga,SG Dynamo Dresden,44,Simon Straudi,Right-Back,27/01/1999 (27),€350k,1999,350.0,56,57,49,47
+Germany,2. Bundesliga,SG Dynamo Dresden,6,Nicolai Rapp,Defensive Midfield,13/12/1996 (29),€1.00m,1996,1000.0,63,41,61,62
+Germany,2. Bundesliga,SG Dynamo Dresden,18,Robert Wagner,Central Midfield,14/07/2003 (23),€2.50m,2003,2500.0,68,57,67,61
+Germany,2. Bundesliga,SG Dynamo Dresden,21,Tobias Raschl,Central Midfield,21/02/2000 (26),€500k,2000,500.0,58,52,57,49
+Germany,2. Bundesliga,SG Dynamo Dresden,8,Luca Herrmann,Central Midfield,20/02/1999 (27),€400k,1999,400.0,57,45,55,52
+Germany,2. Bundesliga,SG Dynamo Dresden,24,Patrice Covic,Attacking Midfield,25/06/2007 (19),€4.00m,2007,4000.0,70,63,70,52
+Germany,2. Bundesliga,SG Dynamo Dresden,27,Niklas Hauptmann,Attacking Midfield,27/06/1996 (30),€600k,1996,600.0,60,49,53,41
+Germany,2. Bundesliga,SG Dynamo Dresden,-,Quentin Enold,Attacking Midfield,22/02/2008 (18),-,2008,104.0,46,47,53,37
+Germany,2. Bundesliga,SG Dynamo Dresden,20,Ben Bobzien,Left Winger,29/04/2003 (23),€2.00m,2003,2000.0,67,69,63,51
+Germany,2. Bundesliga,SG Dynamo Dresden,16,Nils Fröling,Left Winger,20/04/2000 (26),€500k,2000,500.0,58,66,56,40
+Germany,2. Bundesliga,SG Dynamo Dresden,10,Jakob Lemmer,Right Winger,26/04/2000 (26),€900k,2000,900.0,62,65,61,41
+Germany,2. Bundesliga,SG Dynamo Dresden,7,Kennedy Okpala,Centre-Forward,17/12/2004 (21),€1.50m,2004,1500.0,65,47,61,52
+Germany,2. Bundesliga,SG Dynamo Dresden,33,Christoph Daferner,Centre-Forward,12/01/1998 (28),€700k,1998,700.0,61,58,63,58
+Germany,2. Bundesliga,SG Dynamo Dresden,9,Vincent Vermeij,Centre-Forward,09/08/1994 (32),€500k,1994,500.0,59,59,57,63
+Germany,2. Bundesliga,SG Dynamo Dresden,11,Kaan Inanoglu,Centre-Forward,16/08/2005 (21),€500k,2005,500.0,57,38,62,59

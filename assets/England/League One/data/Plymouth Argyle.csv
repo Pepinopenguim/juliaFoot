@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Plymouth Argyle,1,Murphy Cooper,Goalkeeper,27/12/2001 (24),€400k,2001,400.0,57,38,45,49
+England,League One,Plymouth Argyle,21,James Storer,Goalkeeper,04/10/2004 (21),€75k,2004,75.0,46,26,33,36
+England,League One,Plymouth Argyle,15,Alex Mitchell,Centre-Back,07/10/2001 (24),€800k,2001,800.0,61,39,49,75
+England,League One,Plymouth Argyle,45,Wes Harding,Centre-Back,20/10/1996 (29),€800k,1996,800.0,62,42,43,58
+England,League One,Plymouth Argyle,2,Mathias Ross,Centre-Back,15/01/2001 (25),€750k,2001,750.0,61,42,44,63
+England,League One,Plymouth Argyle,5,Julio Pleguezuelo,Centre-Back,26/01/1997 (29),€700k,1997,700.0,61,46,45,55
+England,League One,Plymouth Argyle,22,Alex Hartridge,Centre-Back,09/03/1999 (27),€450k,1999,450.0,58,49,47,60
+England,League One,Plymouth Argyle,3,Jack MacKenzie,Left-Back,07/04/2000 (26),€700k,2000,700.0,60,57,54,47
+England,League One,Plymouth Argyle,29,Matthew Sorinola,Right-Back,19/02/2001 (25),€700k,2001,700.0,60,58,59,56
+England,League One,Plymouth Argyle,8,Joe Edwards,Right-Back,31/10/1990 (35),€50k,1990,50.0,45,43,34,36
+England,League One,Plymouth Argyle,6,Malachi Boateng,Defensive Midfield,05/07/2002 (24),€700k,2002,700.0,60,50,56,66
+England,League One,Plymouth Argyle,7,Harvey White,Defensive Midfield,19/09/2001 (25),€700k,2001,700.0,60,53,55,60
+England,League One,Plymouth Argyle,23,Bradley Ibrahim,Defensive Midfield,21/10/2004 (21),€550k,2004,550.0,58,44,46,55
+England,League One,Plymouth Argyle,19,Tyreeq Bakinson,Defensive Midfield,10/10/1998 (27),€350k,1998,350.0,56,45,50,59
+England,League One,Plymouth Argyle,38,Sebastian Campbell,Central Midfield,18/12/2008 (17),-,2008,115.0,46,38,55,39
+England,League One,Plymouth Argyle,20,Michael Baidoo,Attacking Midfield,14/05/1999 (27),€2.00m,1999,2000.0,67,56,78,49
+England,League One,Plymouth Argyle,17,Caleb Watts,Attacking Midfield,16/01/2002 (24),€250k,2002,250.0,54,35,56,37
+England,League One,Plymouth Argyle,11,Ronan Curtis,Left Winger,29/03/1996 (30),€200k,1996,200.0,53,52,49,42
+England,League One,Plymouth Argyle,10,Xavier Amaechi,Right Winger,05/01/2001 (25),€550k,2001,550.0,59,60,54,44
+England,League One,Plymouth Argyle,14,Oliver Irow,Right Winger,10/05/2006 (20),€100k,2006,100.0,47,44,43,37
+England,League One,Plymouth Argyle,9,Will Evans,Centre-Forward,01/07/1997 (29),€500k,1997,500.0,59,38,62,49
+England,League One,Plymouth Argyle,27,Aribim Pepple,Centre-Forward,25/12/2002 (23),€375k,2002,375.0,56,47,55,59
+England,League One,Plymouth Argyle,18,Owen Oseni,Centre-Forward,07/05/2003 (23),€250k,2003,250.0,53,54,39,49

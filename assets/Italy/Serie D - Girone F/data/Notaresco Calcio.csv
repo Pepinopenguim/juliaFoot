@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone F,Notaresco Calcio,1,Simone Mercorelli,Goalkeeper,01/06/2001 (25),€50k,2001,50.0,44,32,47,44
+Italy,Serie D - Girone F,Notaresco Calcio,12,Andrea Conicella,Goalkeeper,30/08/2007 (19),-,2007,60.0,43,32,36,46
+Italy,Serie D - Girone F,Notaresco Calcio,-,Alessandro Di Carlo,Defender,25/02/2007 (19),-,2007,114.0,47,40,39,45
+Italy,Serie D - Girone F,Notaresco Calcio,3,Gianmaria Palazzese,Centre-Back,07/08/2006 (20),€50k,2006,50.0,42,37,35,39
+Italy,Serie D - Girone F,Notaresco Calcio,24,Roberto Ferrari,Centre-Back,14/04/2000 (26),€50k,2000,50.0,44,36,43,51
+Italy,Serie D - Girone F,Notaresco Calcio,36,Daniele Di Teodoro,Centre-Back,10/04/2008 (18),-,2008,113.0,46,46,36,43
+Italy,Serie D - Girone F,Notaresco Calcio,72,Gabriele Quacquarelli,Left-Back,05/01/2002 (24),€100k,2002,100.0,48,49,55,38
+Italy,Serie D - Girone F,Notaresco Calcio,2,Roberto Taddei,Right-Back,04/05/2007 (19),€100k,2007,100.0,46,56,42,38
+Italy,Serie D - Girone F,Notaresco Calcio,5,Giovanni Formiconi,Right-Back,14/12/1989 (36),€50k,1989,50.0,45,50,41,38
+Italy,Serie D - Girone F,Notaresco Calcio,21,Lorenzo Pulsoni,Right-Back,18/07/2001 (25),€50k,2001,50.0,44,35,28,37
+Italy,Serie D - Girone F,Notaresco Calcio,14,Federico Adducci,Right-Back,03/02/2009 (17),-,2009,87.0,45,41,39,38
+Italy,Serie D - Girone F,Notaresco Calcio,6,Andrea Arrigoni,Defensive Midfield,10/08/1988 (38),€50k,1988,50.0,45,36,39,46
+Italy,Serie D - Girone F,Notaresco Calcio,18,Luca Trapani,Midfielder,02/07/2008 (18),-,2008,94.0,45,35,48,34
+Italy,Serie D - Girone F,Notaresco Calcio,30,Ettore Di Sabatino,Central Midfield,14/08/2005 (21),€100k,2005,100.0,47,39,54,28
+Italy,Serie D - Girone F,Notaresco Calcio,10,Luca Mercuri,Central Midfield,05/06/2001 (25),€75k,2001,75.0,46,36,48,37
+Italy,Serie D - Girone F,Notaresco Calcio,16,Davide Di Cairano,Central Midfield,03/08/2000 (26),€75k,2000,75.0,46,41,37,29
+Italy,Serie D - Girone F,Notaresco Calcio,8,Flavio Tataranni,Central Midfield,09/03/2006 (20),€50k,2006,50.0,42,21,48,36
+Italy,Serie D - Girone F,Notaresco Calcio,29,Manuel Di Palma,Central Midfield,10/11/2004 (21),€50k,2004,50.0,43,32,40,31
+Italy,Serie D - Girone F,Notaresco Calcio,9,Leonardo Cardilli,Centre-Forward,11/10/2007 (18),€100k,2007,100.0,46,45,38,49
+Italy,Serie D - Girone F,Notaresco Calcio,32,Saveriano Infantino,Centre-Forward,16/09/1986 (40),€50k,1986,50.0,45,42,44,46
+Italy,Serie D - Girone F,Notaresco Calcio,17,Federico Moretti,Centre-Forward,16/09/1994 (32),-,1994,129.0,50,38,44,58
+Italy,Serie D - Girone F,Notaresco Calcio,27,Salvatore Gerolino,Striker,21/07/2008 (18),-,2008,125.0,47,40,49,41

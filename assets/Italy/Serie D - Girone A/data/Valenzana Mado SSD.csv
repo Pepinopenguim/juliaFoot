@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone A,Valenzana Mado SSD,1,Alberto Rossi,Goalkeeper,21/07/2003 (23),€75k,2003,75.0,46,41,39,46
+Italy,Serie D - Girone A,Valenzana Mado SSD,-,Riccardo Sattanino,Goalkeeper,10/03/2004 (22),€50k,2004,50.0,43,23,34,43
+Italy,Serie D - Girone A,Valenzana Mado SSD,12,Riccardo Pallavicini,Goalkeeper,01/11/2003 (22),-,2003,56.0,44,26,36,51
+Italy,Serie D - Girone A,Valenzana Mado SSD,-,Riccardo Gilardenghi,Goalkeeper,05/08/2008 (18),-,2008,53.0,42,29,31,38
+Italy,Serie D - Girone A,Valenzana Mado SSD,22,Alessandro Losa,Goalkeeper,13/05/2003 (23),-,2003,104.0,48,34,40,51
+Italy,Serie D - Girone A,Valenzana Mado SSD,5,Yaniss Saidi,Centre-Back,03/10/2005 (20),€100k,2005,100.0,47,37,42,45
+Italy,Serie D - Girone A,Valenzana Mado SSD,28,Roberto West,Centre-Back,18/08/2006 (20),€75k,2006,75.0,45,37,42,47
+Italy,Serie D - Girone A,Valenzana Mado SSD,4,Alessandro Rossi,Centre-Back,23/12/1994 (31),€50k,1994,50.0,45,38,39,41
+Italy,Serie D - Girone A,Valenzana Mado SSD,5,Simone Benedetti,Centre-Back,03/04/1992 (34),€50k,1992,50.0,45,36,45,63
+Italy,Serie D - Girone A,Valenzana Mado SSD,26,Nicolò Ortolan,Centre-Back,16/08/1997 (29),-,1997,80.0,47,36,40,51
+Italy,Serie D - Girone A,Valenzana Mado SSD,36,Matteo Rabuffi,Centre-Back,01/12/2000 (25),-,2000,73.0,46,37,33,53
+Italy,Serie D - Girone A,Valenzana Mado SSD,-,Lorenzo Giacometti,Centre-Back,23/06/2008 (18),-,2008,63.0,43,34,38,42
+Italy,Serie D - Girone A,Valenzana Mado SSD,27,Niccolò Bianchi,Left-Back,10/12/2003 (22),€100k,2003,100.0,48,49,40,42
+Italy,Serie D - Girone A,Valenzana Mado SSD,20,Jacopo Torre,Left-Back,09/01/2007 (19),-,2007,84.0,45,39,33,38
+Italy,Serie D - Girone A,Valenzana Mado SSD,18,Mannah Chiwisa,Defensive Midfield,12/12/2003 (22),-,2003,102.0,48,44,51,50
+Italy,Serie D - Girone A,Valenzana Mado SSD,-,Manuel Amisano,Defensive Midfield,30/06/2008 (18),-,2008,87.0,45,30,37,43
+Italy,Serie D - Girone A,Valenzana Mado SSD,16,Adelmo Battocchio,Midfielder,26/01/2008 (18),-,2008,116.0,47,42,39,49
+Italy,Serie D - Girone A,Valenzana Mado SSD,25,Cristian Megna,Defensive Midfield,20/03/2007 (19),-,2007,108.0,47,40,37,39
+Italy,Serie D - Girone A,Valenzana Mado SSD,29,Tommaso Necchio,Midfielder,01/01/2008 (18),-,2008,114.0,46,48,48,28
+Italy,Serie D - Girone A,Valenzana Mado SSD,17,Andrea Pio Loco,Central Midfield,20/01/2002 (24),€75k,2002,75.0,46,39,49,45
+Italy,Serie D - Girone A,Valenzana Mado SSD,8,Patrick Mihali,Central Midfield,14/07/2002 (24),€50k,2002,50.0,44,36,51,51
+Italy,Serie D - Girone A,Valenzana Mado SSD,30,Leonel Belecco,Central Midfield,11/09/1997 (29),€50k,1997,50.0,44,42,43,42
+Italy,Serie D - Girone A,Valenzana Mado SSD,11,Rayan Sammouni,Left Midfield,09/01/2007 (19),€50k,2007,50.0,42,33,38,43
+Italy,Serie D - Girone A,Valenzana Mado SSD,-,Ivan Greco,Attacking Midfield,07/07/1999 (27),€100k,1999,100.0,48,37,44,47
+Italy,Serie D - Girone A,Valenzana Mado SSD,-,Jacopo Amato,Attacking Midfield,23/07/2007 (19),€25k,2007,25.0,38,27,41,37
+Italy,Serie D - Girone A,Valenzana Mado SSD,15,Guglielmo Arcadipane,Attacking Midfield,12/01/2007 (19),-,2007,103.0,46,38,37,27
+Italy,Serie D - Girone A,Valenzana Mado SSD,-,Alberto Carnovale,Left Winger,28/07/2005 (21),€25k,2005,25.0,39,41,36,39
+Italy,Serie D - Girone A,Valenzana Mado SSD,14,Luca Squarise,Right Winger,01/04/2008 (18),-,2008,68.0,43,44,36,35
+Italy,Serie D - Girone A,Valenzana Mado SSD,31,Giovanni Pacchioni,Centre-Forward,28/07/1998 (28),€100k,1998,100.0,48,41,50,44
+Italy,Serie D - Girone A,Valenzana Mado SSD,9,Klajdi Lusha,Centre-Forward,13/10/2003 (22),€75k,2003,75.0,46,32,36,47
+Italy,Serie D - Girone A,Valenzana Mado SSD,10,Alessandro Ciliberto,Centre-Forward,18/05/2004 (22),€50k,2004,50.0,43,34,36,31
+Italy,Serie D - Girone A,Valenzana Mado SSD,20,Nicolò Massaro,Striker,13/06/2006 (20),€50k,2006,50.0,42,29,41,39
+Italy,Serie D - Girone A,Valenzana Mado SSD,23,Filippo Taverna,Striker,24/08/2007 (19),€10k,2007,10.0,33,33,33,34
+Italy,Serie D - Girone A,Valenzana Mado SSD,7,Claudio Ricciardi,Striker,01/04/2007 (19),-,2007,93.0,46,42,52,43

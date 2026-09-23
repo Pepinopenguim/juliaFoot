@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie A,Parma Calcio 1913,30,Giovanni Daffara,Goalkeeper,05/12/2004 (21),€3.50m,2004,3500.0,70,55,60,63
+Italy,Serie A,Parma Calcio 1913,40,Edoardo Corvi,Goalkeeper,23/03/2001 (25),€3.00m,2001,3000.0,70,57,62,66
+Italy,Serie A,Parma Calcio 1913,22,Simone Ghidotti,Goalkeeper,19/03/2000 (26),€400k,2000,400.0,57,47,44,54
+Italy,Serie A,Parma Calcio 1913,37,Mariano Troilo,Centre-Back,28/06/2003 (23),€10.00m,2003,10000.0,78,67,56,84
+Italy,Serie A,Parma Calcio 1913,3,Abdoulaye Ndiaye,Centre-Back,10/04/2002 (24),€6.00m,2002,6000.0,75,59,60,73
+Italy,Serie A,Parma Calcio 1913,34,Diego Carlos,Centre-Back,15/03/1993 (33),€3.00m,1993,3000.0,71,56,60,74
+Italy,Serie A,Parma Calcio 1913,5,Lautaro Valenti,Centre-Back,14/01/1999 (27),€2.00m,1999,2000.0,67,47,53,60
+Italy,Serie A,Parma Calcio 1913,72,Dominik Drobnic,Centre-Back,05/04/2007 (19),€1.80m,2007,1800.0,64,47,53,58
+Italy,Serie A,Parma Calcio 1913,14,Emanuele Valeri,Left-Back,07/12/1998 (27),€3.00m,1998,3000.0,70,70,70,64
+Italy,Serie A,Parma Calcio 1913,29,Franco Carboni,Left-Back,04/04/2003 (23),€1.50m,2003,1500.0,65,50,63,56
+Italy,Serie A,Parma Calcio 1913,27,Sascha Britschgi,Right-Back,27/08/2006 (20),€10.00m,2006,10000.0,77,81,73,64
+Italy,Serie A,Parma Calcio 1913,15,Enrico Delprato,Right-Back,10/11/1999 (26),€6.00m,1999,6000.0,75,71,64,53
+Italy,Serie A,Parma Calcio 1913,16,Mandela Keita,Defensive Midfield,10/05/2002 (24),€20.00m,2002,20000.0,83,64,74,79
+Italy,Serie A,Parma Calcio 1913,41,Hans Nicolussi Caviglia,Defensive Midfield,18/06/2000 (26),€6.00m,2000,6000.0,75,58,69,79
+Italy,Serie A,Parma Calcio 1913,10,Adrián Bernabé,Central Midfield,26/05/2001 (25),€15.00m,2001,15000.0,81,68,76,69
+Italy,Serie A,Parma Calcio 1913,32,Christian Ordóñez,Central Midfield,24/07/2004 (22),€6.50m,2004,6500.0,75,61,72,59
+Italy,Serie A,Parma Calcio 1913,8,Benja Cremaschi,Central Midfield,02/03/2005 (21),€4.00m,2005,4000.0,71,63,67,67
+Italy,Serie A,Parma Calcio 1913,4,Vincent Sierro,Central Midfield,08/10/1995 (30),€2.50m,1995,2500.0,69,59,81,69
+Italy,Serie A,Parma Calcio 1913,47,Abdou-Salam Konate,Central Midfield,25/11/2006 (19),€1.50m,2006,1500.0,64,47,74,50
+Italy,Serie A,Parma Calcio 1913,80,Giovanni Fabbian,Attacking Midfield,14/01/2003 (23),€10.00m,2003,10000.0,78,60,80,60
+Italy,Serie A,Parma Calcio 1913,19,El Bilal Touré,Left Winger,03/10/2001 (24),€13.00m,2001,13000.0,80,80,81,57
+Italy,Serie A,Parma Calcio 1913,7,Ousmane Diallo,Left Winger,12/06/2007 (19),€1.50m,2007,1500.0,63,59,60,46
+Italy,Serie A,Parma Calcio 1913,11,Pontus Almqvist,Right Winger,10/07/1999 (27),€1.80m,1999,1800.0,67,69,64,55
+Italy,Serie A,Parma Calcio 1913,76,Simone Lontani,Second Striker,18/01/2008 (18),€6.00m,2008,6000.0,72,68,62,69
+Italy,Serie A,Parma Calcio 1913,9,David Romero,Centre-Forward,25/03/2003 (23),€7.00m,2003,7000.0,76,68,66,78
+Italy,Serie A,Parma Calcio 1913,20,Matija Frigan,Centre-Forward,11/02/2003 (23),€7.00m,2003,7000.0,76,62,63,70
+Italy,Serie A,Parma Calcio 1913,23,Nesta Elphege,Centre-Forward,09/01/2001 (25),€4.00m,2001,4000.0,72,60,57,71
+Italy,Serie A,Parma Calcio 1913,25,Thomás De Martis,Centre-Forward,26/06/2008 (18),€125k,2008,125.0,47,38,37,58

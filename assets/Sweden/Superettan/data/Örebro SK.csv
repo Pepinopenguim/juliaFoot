@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,Örebro SK,75,Jakub Ojrzynski,Goalkeeper,19/02/2003 (23),€400k,2003,400.0,56,42,42,57
+Sweden,Superettan,Örebro SK,30,Buster Runheim,Goalkeeper,08/11/2006 (19),€50k,2006,50.0,42,34,27,46
+Sweden,Superettan,Örebro SK,3,Victor Sandberg,Centre-Back,13/05/2007 (19),€500k,2007,500.0,56,45,38,59
+Sweden,Superettan,Örebro SK,4,Erik McCue,Centre-Back,18/01/2001 (25),€325k,2001,325.0,55,53,48,59
+Sweden,Superettan,Örebro SK,20,Max Watson,Centre-Back,03/02/1996 (30),€250k,1996,250.0,54,56,52,57
+Sweden,Superettan,Örebro SK,16,Hampus Söderström,Centre-Back,07/11/2000 (25),€175k,2000,175.0,52,29,43,56
+Sweden,Superettan,Örebro SK,19,Jetmir Haliti,Centre-Back,14/09/1996 (30),€100k,1996,100.0,48,36,41,58
+Sweden,Superettan,Örebro SK,32,John Stenberg,Centre-Back,12/10/1992 (33),€100k,1992,100.0,49,37,46,46
+Sweden,Superettan,Örebro SK,15,Lowe Astvald,Centre-Back,27/03/2005 (21),€50k,2005,50.0,43,37,30,35
+Sweden,Superettan,Örebro SK,11,Christopher Redenstrand,Left-Back,05/10/1998 (27),€400k,1998,400.0,57,56,48,53
+Sweden,Superettan,Örebro SK,12,Dino Salihovic,Right-Back,02/12/2002 (23),€200k,2002,200.0,52,51,41,43
+Sweden,Superettan,Örebro SK,22,Giuseppe Bovalina,Right-Back,11/11/2004 (21),€200k,2004,200.0,52,56,42,35
+Sweden,Superettan,Örebro SK,2,Alai Ghasem,Right-Back,16/02/2003 (23),€125k,2003,125.0,49,55,45,49
+Sweden,Superettan,Örebro SK,8,Manasse Kusu,Defensive Midfield,22/12/2001 (24),€300k,2001,300.0,55,48,57,47
+Sweden,Superettan,Örebro SK,23,Erdal Rakip,Defensive Midfield,13/02/1996 (30),€250k,1996,250.0,54,37,55,59
+Sweden,Superettan,Örebro SK,6,Edwin Ibrahimbegovic,Defensive Midfield,31/01/2008 (18),€225k,2008,225.0,51,39,48,51
+Sweden,Superettan,Örebro SK,21,Fabian Wahlström,Midfielder,11/01/2008 (18),€75k,2008,75.0,44,32,39,42
+Sweden,Superettan,Örebro SK,5,Jacob Ouro Ortmark,Central Midfield,29/08/1997 (29),€450k,1997,450.0,58,57,52,52
+Sweden,Superettan,Örebro SK,25,Chovanie Amatkarijo,Left Winger,20/05/1999 (27),€250k,1999,250.0,54,52,44,50
+Sweden,Superettan,Örebro SK,7,Samuel Wikman,Right Winger,22/01/2002 (24),€150k,2002,150.0,50,52,45,39
+Sweden,Superettan,Örebro SK,99,Ahmed Yasin,Right Winger,22/04/1991 (35),€150k,1991,150.0,51,47,44,40
+Sweden,Superettan,Örebro SK,10,Rasmus Wiedesheim-Paul,Centre-Forward,08/02/1999 (27),€350k,1999,350.0,56,48,49,60
+Sweden,Superettan,Örebro SK,9,Antonio Yakoub,Centre-Forward,12/06/2002 (24),€250k,2002,250.0,54,39,46,55
+Sweden,Superettan,Örebro SK,17,Karl Holmberg,Centre-Forward,03/03/1993 (33),€250k,1993,250.0,54,43,44,57
+Sweden,Superettan,Örebro SK,14,Hasan Dana,Striker,13/03/2007 (19),€100k,2007,100.0,46,42,36,40

@@ -1,0 +1,40 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Segunda División - Fase Regular,Paysandú FC,26,Nazareno Ferreyra,Goalkeeper,14/02/2000 (26),€150k,2000,150.0,51,43,44,45
+Uruguay,Segunda División - Fase Regular,Paysandú FC,12,Nicolás Césaro,Goalkeeper,11/03/2000 (26),-,2000,130.0,50,36,43,56
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Benjamín Gougeon,Goalkeeper,21/09/2006 (20),-,2006,106.0,47,42,41,46
+Uruguay,Segunda División - Fase Regular,Paysandú FC,28,Matías González,Centre-Back,23/11/1993 (32),€100k,1993,100.0,49,41,35,57
+Uruguay,Segunda División - Fase Regular,Paysandú FC,3,Leonardo Gómez,Centre-Back,06/04/1994 (32),€50k,1994,50.0,45,36,35,51
+Uruguay,Segunda División - Fase Regular,Paysandú FC,4,Nicolás Morales,Centre-Back,28/12/1997 (28),€50k,1997,50.0,44,43,33,56
+Uruguay,Segunda División - Fase Regular,Paysandú FC,6,Agustín Vique,Centre-Back,09/02/2002 (24),€50k,2002,50.0,44,35,38,35
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Nicolás Bicca,Centre-Back,09/02/2007 (19),€25k,2007,25.0,38,32,21,42
+Uruguay,Segunda División - Fase Regular,Paysandú FC,22,Francisco Ibáñez,Centre-Back,17/04/1998 (28),-,1998,83.0,47,38,50,47
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Mathías Gómez,Centre-Back,22/11/2004 (21),-,2004,132.0,49,41,44,40
+Uruguay,Segunda División - Fase Regular,Paysandú FC,24,Andrew Teuten,Left-Back,20/07/1998 (28),€175k,1998,175.0,52,56,54,48
+Uruguay,Segunda División - Fase Regular,Paysandú FC,2,Ulises Márquez,Right-Back,28/02/2004 (22),€100k,2004,100.0,47,44,47,38
+Uruguay,Segunda División - Fase Regular,Paysandú FC,18,Brandon Logiuratto,Right-Back,17/09/2000 (26),€25k,2000,25.0,40,37,29,34
+Uruguay,Segunda División - Fase Regular,Paysandú FC,17,Dilan Cardozo,Right-Back,06/05/2005 (21),€10k,2005,10.0,34,32,28,31
+Uruguay,Segunda División - Fase Regular,Paysandú FC,15,Juan Silvera,Defensive Midfield,15/08/1997 (29),€100k,1997,100.0,48,39,44,47
+Uruguay,Segunda División - Fase Regular,Paysandú FC,14,Michel Acosta,Defensive Midfield,14/02/1988 (38),€10k,1988,10.0,36,23,33,35
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Ignacio Gómez,Midfielder,19/01/2004 (22),-,2004,71.0,45,39,44,40
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Agustín Gómez,Midfielder,19/04/2007 (19),-,2007,58.0,43,36,40,33
+Uruguay,Segunda División - Fase Regular,Paysandú FC,21,Pablo Furtado,Central Midfield,04/02/2004 (22),€250k,2004,250.0,53,44,56,43
+Uruguay,Segunda División - Fase Regular,Paysandú FC,8,Ezequiel Amaro,Central Midfield,22/03/2007 (19),€200k,2007,200.0,50,35,48,41
+Uruguay,Segunda División - Fase Regular,Paysandú FC,16,Cristian Sención,Central Midfield,28/01/1996 (30),€200k,1996,200.0,53,48,47,52
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Jhon Guzmán,Central Midfield,20/03/2005 (21),€150k,2005,150.0,49,40,58,47
+Uruguay,Segunda División - Fase Regular,Paysandú FC,5,Emiliano Arrieta,Central Midfield,27/04/2004 (22),€150k,2004,150.0,50,41,49,48
+Uruguay,Segunda División - Fase Regular,Paysandú FC,25,Lucas Wasilewsky,Central Midfield,21/04/2003 (23),€100k,2003,100.0,48,40,55,49
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Benjamín Torres,Central Midfield,05/10/2007 (18),-,2007,69.0,44,36,47,38
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Bryan Sánchez,Attacking Midfield,26/02/2007 (19),-,2007,110.0,47,36,43,45
+Uruguay,Segunda División - Fase Regular,Paysandú FC,10,Santiago Ramírez,Left Winger,12/03/1998 (28),€250k,1998,250.0,54,63,47,44
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Axel Méndez,Left Winger,30/03/2005 (21),€75k,2005,75.0,45,46,44,38
+Uruguay,Segunda División - Fase Regular,Paysandú FC,27,Camilo Lozano,Left Winger,10/10/2002 (23),€25k,2002,25.0,40,38,43,28
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Luca Guichón,Left Winger,16/11/2003 (22),-,2003,119.0,49,50,50,43
+Uruguay,Segunda División - Fase Regular,Paysandú FC,23,Kevin Palivoda,Left Winger,18/08/2005 (21),-,2005,109.0,48,47,49,30
+Uruguay,Segunda División - Fase Regular,Paysandú FC,13,Alexis Iturria,Right Winger,11/10/2001 (24),€25k,2001,25.0,40,38,36,19
+Uruguay,Segunda División - Fase Regular,Paysandú FC,19,Franco López,Centre-Forward,20/10/1992 (33),€175k,1992,175.0,52,42,39,54
+Uruguay,Segunda División - Fase Regular,Paysandú FC,7,Gabriel López,Centre-Forward,16/10/2007 (18),€100k,2007,100.0,46,44,32,44
+Uruguay,Segunda División - Fase Regular,Paysandú FC,30,Delis Vargas,Centre-Forward,25/10/1994 (31),€75k,1994,75.0,47,36,46,51
+Uruguay,Segunda División - Fase Regular,Paysandú FC,-,Emiliano Bonilla,Striker,15/01/2003 (23),€25k,2003,25.0,40,32,42,29
+Uruguay,Segunda División - Fase Regular,Paysandú FC,9,Luis López,Centre-Forward,23/06/1987 (39),€10k,1987,10.0,36,34,28,32
+Uruguay,Segunda División - Fase Regular,Paysandú FC,20,Carlos Duarte,Centre-Forward,14/03/2004 (22),€10k,2004,10.0,34,28,32,50
+Uruguay,Segunda División - Fase Regular,Paysandú FC,11,Vicente Pesce,Centre-Forward,18/05/2011 (15),-,2011,79.0,44,43,28,39

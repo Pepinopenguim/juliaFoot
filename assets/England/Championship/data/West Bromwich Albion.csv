@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Championship,West Bromwich Albion,1,Max O'Leary,Goalkeeper,10/10/1996 (29),€2.00m,1996,2000.0,68,42,53,57
+England,Championship,West Bromwich Albion,13,Matt Ingram,Goalkeeper,18/12/1993 (32),€300k,1993,300.0,56,39,54,48
+England,Championship,West Bromwich Albion,2,Chris Mepham,Centre-Back,05/11/1997 (28),€3.00m,1997,3000.0,70,59,50,71
+England,Championship,West Bromwich Albion,3,Nat Phillips,Centre-Back,21/03/1997 (29),€2.50m,1997,2500.0,69,57,65,68
+England,Championship,West Bromwich Albion,6,George Campbell,Centre-Back,22/06/2001 (25),€2.00m,2001,2000.0,67,56,57,72
+England,Championship,West Bromwich Albion,4,Callum Styles,Left-Back,27/03/2000 (26),€3.00m,2000,3000.0,70,71,65,66
+England,Championship,West Bromwich Albion,22,Conor Townsend,Left-Back,04/03/1993 (33),€350k,1993,350.0,57,52,54,45
+England,Championship,West Bromwich Albion,25,Nolan Galves,Right-Back,23/07/2003 (23),€1.80m,2003,1800.0,66,56,67,62
+England,Championship,West Bromwich Albion,18,Brayann Pereira,Right-Back,21/05/2003 (23),€1.00m,2003,1000.0,62,60,55,53
+England,Championship,West Bromwich Albion,15,Toby Collyer,Defensive Midfield,03/01/2004 (22),€5.00m,2004,5000.0,73,59,76,64
+England,Championship,West Bromwich Albion,20,Rabby Nzingoula,Defensive Midfield,25/11/2005 (20),€2.00m,2005,2000.0,66,49,62,60
+England,Championship,West Bromwich Albion,17,Ousmane Diakité,Defensive Midfield,25/07/2000 (26),€1.20m,2000,1200.0,64,68,64,57
+England,Championship,West Bromwich Albion,21,Isaac Price,Central Midfield,26/09/2003 (22),€12.00m,2003,12000.0,79,69,74,71
+England,Championship,West Bromwich Albion,7,Felix Horn Myhre,Central Midfield,04/03/1999 (27),€3.50m,1999,3500.0,71,54,66,64
+England,Championship,West Bromwich Albion,8,Jayson Molumby,Central Midfield,06/08/1999 (27),€3.50m,1999,3500.0,71,57,63,62
+England,Championship,West Bromwich Albion,29,Harry Whitwell,Central Midfield,16/11/2005 (20),€100k,2005,100.0,47,32,48,43
+England,Championship,West Bromwich Albion,10,Mikey Johnston,Left Winger,19/04/1999 (27),€4.00m,1999,4000.0,72,74,78,52
+England,Championship,West Bromwich Albion,26,Kareem Tunde,Right Winger,19/08/2005 (21),€2.00m,2005,2000.0,66,67,61,57
+England,Championship,West Bromwich Albion,19,Aune Heggebø,Centre-Forward,29/07/2001 (25),€7.00m,2001,7000.0,76,77,68,78
+England,Championship,West Bromwich Albion,9,Barney Stewart,Centre-Forward,07/04/2004 (22),€1.00m,2004,1000.0,62,46,60,60
+England,Championship,West Bromwich Albion,11,Jimmy-Jay Morgan,Centre-Forward,21/01/2006 (20),€350k,2006,350.0,54,46,47,56
+England,Championship,West Bromwich Albion,23,Tammer Bany,Centre-Forward,19/10/2003 (22),€250k,2003,250.0,53,49,44,50

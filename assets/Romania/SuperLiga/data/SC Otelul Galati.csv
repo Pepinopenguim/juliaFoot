@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,SuperLiga,SC Otelul Galati,1,Cosmin Dur-Bozoancă,Goalkeeper,15/02/1998 (28),€750k,1998,750.0,61,40,60,50
+Romania,SuperLiga,SC Otelul Galati,13,Mario Contra,Goalkeeper,15/09/1999 (27),€150k,1999,150.0,51,34,39,45
+Romania,SuperLiga,SC Otelul Galati,12,Darius Paharnicu,Goalkeeper,10/04/2005 (21),-,2005,86.0,46,25,40,41
+Romania,SuperLiga,SC Otelul Galati,6,Paul Iacob,Centre-Back,21/06/1996 (30),€800k,1996,800.0,62,55,46,64
+Romania,SuperLiga,SC Otelul Galati,4,Né Lopes,Centre-Back,29/05/2000 (26),€350k,2000,350.0,56,39,39,55
+Romania,SuperLiga,SC Otelul Galati,3,Giannis Christopoulos,Centre-Back,22/06/2000 (26),€250k,2000,250.0,54,45,42,71
+Romania,SuperLiga,SC Otelul Galati,44,Dominick Zator,Centre-Back,18/09/1994 (32),€150k,1994,150.0,51,26,38,48
+Romania,SuperLiga,SC Otelul Galati,16,Dan Neicu,Centre-Back,16/09/2002 (24),€100k,2002,100.0,48,33,41,55
+Romania,SuperLiga,SC Otelul Galati,28,Miguel Silva,Left-Back,20/12/1995 (30),€450k,1995,450.0,58,58,54,43
+Romania,SuperLiga,SC Otelul Galati,88,Kazu,Left-Back,18/03/2000 (26),€300k,2000,300.0,55,58,57,46
+Romania,SuperLiga,SC Otelul Galati,20,Robert Olteanu,Left-Back,10/09/2006 (20),€25k,2006,25.0,39,39,27,35
+Romania,SuperLiga,SC Otelul Galati,5,Habib Sylla,Right-Back,12/02/1999 (27),€400k,1999,400.0,57,50,51,47
+Romania,SuperLiga,SC Otelul Galati,2,Milen Zhelev,Right-Back,15/07/1993 (33),€350k,1993,350.0,57,68,49,50
+Romania,SuperLiga,SC Otelul Galati,8,Rafael Brito,Defensive Midfield,19/01/2002 (24),€600k,2002,600.0,59,47,53,63
+Romania,SuperLiga,SC Otelul Galati,39,Teodor Lungu,Defensive Midfield,12/06/1995 (31),€300k,1995,300.0,55,43,42,48
+Romania,SuperLiga,SC Otelul Galati,18,Dragoș Aftene,Defensive Midfield,17/11/2009 (16),-,2009,97.0,45,24,50,45
+Romania,SuperLiga,SC Otelul Galati,17,Andrei Ciobanu,Attacking Midfield,18/01/1998 (28),€450k,1998,450.0,58,48,53,38
+Romania,SuperLiga,SC Otelul Galati,27,Pedro Nuno,Attacking Midfield,13/01/1995 (31),€350k,1995,350.0,56,49,53,44
+Romania,SuperLiga,SC Otelul Galati,14,Robert Cojoc,Attacking Midfield,11/09/2009 (17),-,2009,94.0,45,38,46,37
+Romania,SuperLiga,SC Otelul Galati,10,Andrézinho,Left Winger,01/12/1996 (29),€700k,1996,700.0,61,63,57,52
+Romania,SuperLiga,SC Otelul Galati,7,João Paulino,Left Winger,26/05/1998 (28),€200k,1998,200.0,53,48,56,38
+Romania,SuperLiga,SC Otelul Galati,24,Denis Bordun,Right Winger,24/09/2005 (20),€250k,2005,250.0,53,51,53,40
+Romania,SuperLiga,SC Otelul Galati,15,Cristian Neicu,Right Winger,03/11/2004 (21),€100k,2004,100.0,47,46,47,36
+Romania,SuperLiga,SC Otelul Galati,30,Matei Frunză,Right Winger,12/03/2006 (20),€100k,2006,100.0,47,51,47,34
+Romania,SuperLiga,SC Otelul Galati,77,Viorel Bălănică,Right Winger,21/06/2007 (19),€25k,2007,25.0,38,50,39,23
+Romania,SuperLiga,SC Otelul Galati,19,Radu Postelnicu,Right Winger,19/12/2007 (18),-,2007,79.0,45,46,49,33
+Romania,SuperLiga,SC Otelul Galati,11,Zé Turbo,Centre-Forward,22/10/1996 (29),€275k,1996,275.0,55,39,50,57
+Romania,SuperLiga,SC Otelul Galati,9,Patrick,Centre-Forward,13/12/1993 (32),€150k,1993,150.0,51,44,48,45

@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Pershaya Liga,FK Slutsk,30,Ilya Branovets,Goalkeeper,16/04/1990 (36),€50k,1990,50.0,45,33,40,45
+Belarus,Pershaya Liga,FK Slutsk,35,Nikita Robak,Goalkeeper,13/01/2007 (19),€50k,2007,50.0,42,24,33,42
+Belarus,Pershaya Liga,FK Slutsk,6,Artem Tolkin,Centre-Back,12/07/2000 (26),€125k,2000,125.0,49,29,37,48
+Belarus,Pershaya Liga,FK Slutsk,5,Artur Chuduk,Centre-Back,10/05/1996 (30),€100k,1996,100.0,48,45,44,52
+Belarus,Pershaya Liga,FK Slutsk,19,Nikita Bylinkin,Centre-Back,27/01/1999 (27),€75k,1999,75.0,46,31,42,44
+Belarus,Pershaya Liga,FK Slutsk,21,Ignatiy Sidor,Centre-Back,21/08/1998 (28),€75k,1998,75.0,47,42,38,53
+Belarus,Pershaya Liga,FK Slutsk,16,Aleksey Semenov,Centre-Back,17/12/2002 (23),€25k,2002,25.0,40,40,32,36
+Belarus,Pershaya Liga,FK Slutsk,3,Vadim Tseluyko,Centre-Back,02/03/2005 (21),-,2005,88.0,46,27,33,35
+Belarus,Pershaya Liga,FK Slutsk,44,Andrey Shkondin,Right-Back,12/02/2005 (21),€150k,2005,150.0,49,55,42,40
+Belarus,Pershaya Liga,FK Slutsk,15,Andrey Rum,Defensive Midfield,19/01/2002 (24),€100k,2002,100.0,48,42,46,43
+Belarus,Pershaya Liga,FK Slutsk,27,Vadim Kurlovich,Defensive Midfield,30/10/1992 (33),€75k,1992,75.0,47,45,41,47
+Belarus,Pershaya Liga,FK Slutsk,8,Arseniy Blotskiy,Defensive Midfield,18/06/2004 (22),€50k,2004,50.0,43,32,43,42
+Belarus,Pershaya Liga,FK Slutsk,71,Andrey Kren,Defensive Midfield,11/11/2003 (22),€50k,2003,50.0,44,36,57,51
+Belarus,Pershaya Liga,FK Slutsk,9,Vladislav Sychev,Central Midfield,26/01/2002 (24),€150k,2002,150.0,50,46,65,41
+Belarus,Pershaya Liga,FK Slutsk,72,Bogdan Kutsiy,Central Midfield,14/08/2003 (23),€25k,2003,25.0,40,37,37,41
+Belarus,Pershaya Liga,FK Slutsk,80,Makar Litskevich,Right Midfield,03/03/2002 (24),€25k,2002,25.0,40,26,45,21
+Belarus,Pershaya Liga,FK Slutsk,10,Pavel Tseslyukevich,Left Midfield,11/05/1995 (31),€50k,1995,50.0,44,33,34,34
+Belarus,Pershaya Liga,FK Slutsk,23,Pavel Kotlyarov,Left Midfield,31/10/2004 (21),-,2004,98.0,47,41,46,30
+Belarus,Pershaya Liga,FK Slutsk,77,Arseniy Kontsedailov,Attacking Midfield,15/07/1997 (29),€100k,1997,100.0,48,39,52,37
+Belarus,Pershaya Liga,FK Slutsk,25,Vladislav Kulchitskiy,Attacking Midfield,25/01/2002 (24),€75k,2002,75.0,46,35,48,44
+Belarus,Pershaya Liga,FK Slutsk,17,Dmitriy Nekrashevich,Left Winger,26/08/2001 (25),€150k,2001,150.0,50,50,46,40
+Belarus,Pershaya Liga,FK Slutsk,11,Vladislav Fedosov,Centre-Forward,05/05/1998 (28),€175k,1998,175.0,52,43,43,47
+Belarus,Pershaya Liga,FK Slutsk,97,Vyacheslav Papava,Centre-Forward,06/11/2003 (22),€150k,2003,150.0,50,53,38,44
+Belarus,Pershaya Liga,FK Slutsk,45,Vladislav Chebotar,Centre-Forward,23/04/2001 (25),€50k,2001,50.0,44,29,48,47
+Belarus,Pershaya Liga,FK Slutsk,4,Daniil Kirbay,Centre-Forward,24/10/2008 (17),-,2008,105.0,46,47,45,50

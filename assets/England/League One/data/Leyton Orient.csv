@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League One,Leyton Orient,23,Oliver Dovin,Goalkeeper,11/07/2002 (24),€2.00m,2002,2000.0,67,47,66,62
+England,League One,Leyton Orient,1,Nathan Baxter,Goalkeeper,08/11/1998 (27),€700k,1998,700.0,61,42,57,57
+England,League One,Leyton Orient,33,Killian Cahill,Goalkeeper,03/11/2003 (22),€175k,2003,175.0,51,46,42,60
+England,League One,Leyton Orient,5,Joseph Olowu,Centre-Back,27/11/1999 (26),€375k,1999,375.0,56,42,41,52
+England,League One,Leyton Orient,6,Will Forrester,Centre-Back,29/06/2001 (25),€300k,2001,300.0,55,40,46,55
+England,League One,Leyton Orient,4,Rarmani Edmonds-Green,Centre-Back,14/01/1999 (27),€275k,1999,275.0,54,39,42,55
+England,League One,Leyton Orient,34,Phil Chinedu,Centre-Back,05/10/2006 (19),€150k,2006,150.0,49,37,42,56
+England,League One,Leyton Orient,3,James Morris,Left-Back,23/11/2001 (24),€500k,2001,500.0,58,59,49,46
+England,League One,Leyton Orient,19,Somto Boniface,Left-Back,11/03/2006 (20),-,2006,96.0,46,39,42,35
+England,League One,Leyton Orient,12,Alfie Gilchrist,Right-Back,28/11/2003 (22),€3.50m,2003,3500.0,71,57,66,63
+England,League One,Leyton Orient,2,Fin Stevens,Right-Back,10/04/2003 (23),€500k,2003,500.0,58,56,58,39
+England,League One,Leyton Orient,28,Sean Clare,Right-Back,18/09/1996 (30),€250k,1996,250.0,54,49,42,43
+England,League One,Leyton Orient,14,Isaac Hayden,Defensive Midfield,22/03/1995 (31),€400k,1995,400.0,57,40,50,60
+England,League One,Leyton Orient,32,Zac Hambury,Midfielder,17/09/2007 (19),-,2007,60.0,43,44,39,34
+England,League One,Leyton Orient,37,Zak O'Keefe,Midfielder,(-),-,False,62.0,46,42,44,44
+England,League One,Leyton Orient,8,Idris El Mizouni,Central Midfield,26/09/2000 (25),€650k,2000,650.0,60,45,52,53
+England,League One,Leyton Orient,-,Cristian Pascaluta,Central Midfield,08/09/2005 (21),€200k,2005,200.0,51,43,48,41
+England,League One,Leyton Orient,25,Charlie Wellens,Central Midfield,05/12/2002 (23),€200k,2002,200.0,52,37,47,37
+England,League One,Leyton Orient,44,Theo Archibald,Left Midfield,05/03/1998 (28),€150k,1998,150.0,51,51,53,39
+England,League One,Leyton Orient,20,Alex Gilbert,Attacking Midfield,28/12/2001 (24),€1.00m,2001,1000.0,63,45,72,50
+England,League One,Leyton Orient,36,Dan Carter,Attacking Midfield,05/02/2007 (19),-,2007,114.0,47,33,46,34
+England,League One,Leyton Orient,7,Ollie O'Neill,Left Winger,08/01/2003 (23),€650k,2003,650.0,60,65,66,52
+England,League One,Leyton Orient,17,Armando Dobra,Left Winger,14/04/2001 (25),€350k,2001,350.0,56,43,64,43
+England,League One,Leyton Orient,42,Lemar Gordon,Left Winger,17/11/2005 (20),-,2005,87.0,46,52,41,25
+England,League One,Leyton Orient,27,Tony Springett,Right Winger,22/09/2002 (24),€800k,2002,800.0,61,54,65,42
+England,League One,Leyton Orient,22,Yusuf Akhamrich,Right Winger,05/09/2005 (21),€200k,2005,200.0,51,48,59,39
+England,League One,Leyton Orient,11,Demetri Mitchell,Right Winger,11/01/1997 (29),€175k,1997,175.0,52,54,50,49
+England,League One,Leyton Orient,10,Aaron Connolly,Centre-Forward,28/01/2000 (26),€1.80m,2000,1800.0,67,60,69,63
+England,League One,Leyton Orient,18,Dane Scarlett,Centre-Forward,24/03/2004 (22),€1.50m,2004,1500.0,65,58,57,67
+England,League One,Leyton Orient,9,Jaze Kabia,Centre-Forward,07/08/2000 (26),€200k,2000,200.0,52,45,48,49
+England,League One,Leyton Orient,49,Nicholas Oyekunle,Centre-Forward,09/01/2007 (19),€200k,2007,200.0,50,43,50,51
+England,League One,Leyton Orient,35,Tariq Al-Sadi,Striker,27/06/2006 (20),-,2006,105.0,47,41,39,45

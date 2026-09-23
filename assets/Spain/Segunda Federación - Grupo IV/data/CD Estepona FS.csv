@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,1,Fran Martínez,Goalkeeper,20/08/1999 (27),€100k,1999,100.0,48,32,38,42
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,13,Héctor Oliva,Goalkeeper,15/03/2004 (22),€50k,2004,50.0,43,32,28,45
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,22,José Antonio Caro,Centre-Back,08/03/1993 (33),€100k,1993,100.0,49,39,57,48
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,4,Cristian Fernández,Centre-Back,01/10/1992 (33),€50k,1992,50.0,45,36,37,56
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,29,Mario Camero,Centre-Back,18/02/2004 (22),€50k,2004,50.0,43,32,29,49
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,5,Álvaro Díaz,Centre-Back,05/02/2005 (21),-,2005,58.0,44,19,36,47
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,-,Ties Kramer,Centre-Back,17/12/2005 (20),-,2005,62.0,44,33,35,43
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,3,Alfonso Candelas,Left-Back,26/05/1995 (31),€100k,1995,100.0,49,43,47,45
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,26,Alberto González,Left-Back,18/01/2005 (21),€25k,2005,25.0,39,42,24,36
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,2,Jorge Álvarez,Right-Back,17/03/1999 (27),€200k,1999,200.0,52,50,39,51
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,21,Antonio Marín,Right-Back,17/06/1996 (30),€100k,1996,100.0,48,47,51,42
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,6,Álvaro Yuste,Central Midfield,04/04/2001 (25),€200k,2001,200.0,52,42,56,51
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,14,Álex Claverías,Central Midfield,01/07/2000 (26),€150k,2000,150.0,51,41,48,35
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,18,Sandji Baradji,Central Midfield,31/12/2000 (25),€100k,2000,100.0,48,45,37,31
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,25,Pablo Arriaza,Central Midfield,20/08/2003 (23),€50k,2003,50.0,44,34,40,39
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,20,Maxi Benites,Central Midfield,14/10/2003 (22),€25k,2003,25.0,40,30,38,26
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,8,Julen Jon Guerrero,Attacking Midfield,14/04/2004 (22),€150k,2004,150.0,50,32,45,49
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,10,Ale Contreras,Attacking Midfield,13/03/2006 (20),€50k,2006,50.0,42,34,46,26
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,17,Samu Expósito,Attacking Midfield,07/08/2004 (22),€50k,2004,50.0,43,29,48,36
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,11,David Ballarín,Left Winger,17/01/1998 (28),€150k,1998,150.0,51,48,50,40
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,16,Roi Tato,Left Winger,08/09/2004 (22),€50k,2004,50.0,43,49,36,27
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,7,Héber Pena,Left Winger,16/01/1990 (36),€25k,1990,25.0,41,37,39,27
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,24,Baka Sow,Right Winger,01/01/2006 (20),€50k,2006,50.0,42,45,40,38
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,9,Ariel Herrero,Centre-Forward,03/06/1999 (27),€150k,1999,150.0,51,35,48,41
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,19,Nacho Ramón,Centre-Forward,30/03/1999 (27),€50k,1999,50.0,44,35,46,43
+Spain,Segunda Federación - Grupo IV,CD Estepona FS,30,Pablo Aguilar,Centre-Forward,10/12/2006 (19),-,2006,111.0,47,43,42,35

@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,CA Güemes,-,Laureano Martínez,Goalkeeper,03/04/2002 (24),€200k,2002,200.0,52,40,45,49
+Argentina,Primera Nacional,CA Güemes,-,Leandro Finochietto,Goalkeeper,25/04/1997 (29),€125k,1997,125.0,50,30,39,46
+Argentina,Primera Nacional,CA Güemes,-,Alan González,Goalkeeper,22/07/1996 (30),-,1996,53.0,45,30,37,39
+Argentina,Primera Nacional,CA Güemes,-,Tomás Palleres,Goalkeeper,04/11/1999 (26),-,1999,73.0,46,30,33,55
+Argentina,Primera Nacional,CA Güemes,-,Axel Tévez,Goalkeeper,02/02/1993 (33),-,1993,86.0,48,36,44,52
+Argentina,Primera Nacional,CA Güemes,-,Óscar Vanegas,Centre-Back,07/05/1996 (30),€150k,1996,150.0,51,40,35,48
+Argentina,Primera Nacional,CA Güemes,-,Walter Juárez,Centre-Back,16/12/1998 (27),€125k,1998,125.0,50,36,34,48
+Argentina,Primera Nacional,CA Güemes,-,Facundo Melillán,Centre-Back,23/04/1997 (29),€50k,1997,50.0,44,30,30,45
+Argentina,Primera Nacional,CA Güemes,-,Tomás Oneto,Centre-Back,19/02/1998 (28),€25k,1998,25.0,40,26,34,37
+Argentina,Primera Nacional,CA Güemes,-,Matías Martínez,Centre-Back,29/10/2000 (25),€25k,2000,25.0,40,27,34,44
+Argentina,Primera Nacional,CA Güemes,-,Alan González,Centre-Back,25/02/2004 (22),-,2004,86.0,46,41,34,38
+Argentina,Primera Nacional,CA Güemes,-,Marcelo Benítez,Left-Back,13/01/1991 (35),€25k,1991,25.0,41,33,38,34
+Argentina,Primera Nacional,CA Güemes,-,Facundo Rizzi,Left-Back,28/08/1997 (29),€25k,1997,25.0,40,31,41,28
+Argentina,Primera Nacional,CA Güemes,-,Axel Bordón,Right-Back,28/03/1996 (30),€25k,1996,25.0,40,25,24,33
+Argentina,Primera Nacional,CA Güemes,-,Rodrigo Arnay,Right-Back,04/07/2005 (21),-,2005,97.0,47,57,48,38
+Argentina,Primera Nacional,CA Güemes,-,Lucas Guiñazú,Defensive Midfield,25/08/2006 (20),€300k,2006,300.0,53,38,40,46
+Argentina,Primera Nacional,CA Güemes,-,Gianfranco Baier,Defensive Midfield,18/02/1999 (27),€100k,1999,100.0,48,42,37,51
+Argentina,Primera Nacional,CA Güemes,-,Franco Bergés,Defensive Midfield,30/06/2001 (25),€100k,2001,100.0,48,30,46,55
+Argentina,Primera Nacional,CA Güemes,-,Fernando Godoy,Defensive Midfield,01/05/1990 (36),€25k,1990,25.0,41,29,41,35
+Argentina,Primera Nacional,CA Güemes,-,Santiago Farrera,Central Midfield,03/11/2005 (20),-,2005,56.0,44,33,37,29
+Argentina,Primera Nacional,CA Güemes,-,Maico Quiroz,Attacking Midfield,20/11/2001 (24),€100k,2001,100.0,48,40,48,30
+Argentina,Primera Nacional,CA Güemes,-,David Véliz,Left Winger,30/06/2000 (26),€150k,2000,150.0,51,53,51,43
+Argentina,Primera Nacional,CA Güemes,-,Iván Ortigoza,Left Winger,11/03/1995 (31),€100k,1995,100.0,49,53,39,36
+Argentina,Primera Nacional,CA Güemes,-,Gian Luca Pugliese,Left Winger,07/03/1997 (29),€25k,1997,25.0,40,42,38,35
+Argentina,Primera Nacional,CA Güemes,-,Milton Gerez,Right Winger,26/12/1997 (28),€150k,1997,150.0,51,63,49,49
+Argentina,Primera Nacional,CA Güemes,-,Axel Pinto,Right Winger,18/09/2000 (26),€10k,2000,10.0,35,42,35,19
+Argentina,Primera Nacional,CA Güemes,-,Santiago Sala,Centre-Forward,29/11/2001 (24),€150k,2001,150.0,50,37,41,49
+Argentina,Primera Nacional,CA Güemes,-,Juan Sánchez Sotelo,Centre-Forward,02/10/1987 (38),€50k,1987,50.0,45,45,52,51
+Argentina,Primera Nacional,CA Güemes,-,Ciro Leineker,Centre-Forward,31/05/2002 (24),€25k,2002,25.0,40,36,34,37
+Argentina,Primera Nacional,CA Güemes,-,Bautista Gerez,Centre-Forward,13/01/2007 (19),€25k,2007,25.0,38,37,46,38

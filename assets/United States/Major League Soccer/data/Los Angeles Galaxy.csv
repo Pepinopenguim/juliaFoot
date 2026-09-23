@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Los Angeles Galaxy,1,Novak Mićović,Goalkeeper,25/10/2001 (24),€500k,2001,500.0,58,38,53,52
+United States,Major League Soccer,Los Angeles Galaxy,12,JT Marcinkowski,Goalkeeper,09/05/1997 (29),€400k,1997,400.0,57,42,55,62
+United States,Major League Soccer,Los Angeles Galaxy,30,Brady Scott,Goalkeeper,30/06/1999 (27),€125k,1999,125.0,50,32,45,36
+United States,Major League Soccer,Los Angeles Galaxy,15,Justin Haak,Centre-Back,12/09/2001 (25),€2.50m,2001,2500.0,69,53,54,72
+United States,Major League Soccer,Los Angeles Galaxy,5,Jakob Glesnes,Centre-Back,25/03/1994 (32),€2.00m,1994,2000.0,68,57,51,70
+United States,Major League Soccer,Los Angeles Galaxy,25,Carlos Garcés,Centre-Back,11/10/2001 (24),€800k,2001,800.0,61,54,50,65
+United States,Major League Soccer,Los Angeles Galaxy,20,Chris Rindov,Centre-Back,08/10/2001 (24),€150k,2001,150.0,50,40,40,54
+United States,Major League Soccer,Los Angeles Galaxy,4,Maya Yoshida,Centre-Back,24/08/1988 (38),€100k,1988,100.0,49,44,35,47
+United States,Major League Soccer,Los Angeles Galaxy,3,Julián Aude,Left-Back,24/03/2003 (23),€2.00m,2003,2000.0,67,65,69,57
+United States,Major League Soccer,Los Angeles Galaxy,14,John Nelson,Left-Back,11/07/1998 (28),€800k,1998,800.0,61,51,50,56
+United States,Major League Soccer,Los Angeles Galaxy,50,Riley Dalgado,Left-Back,13/08/2006 (20),-,2006,51.0,43,44,39,37
+United States,Major League Soccer,Los Angeles Galaxy,2,Calegari,Right-Back,27/02/2002 (24),€2.50m,2002,2500.0,69,69,62,55
+United States,Major League Soccer,Los Angeles Galaxy,26,Harbor Miller,Right-Back,21/06/2007 (19),€800k,2007,800.0,59,65,52,51
+United States,Major League Soccer,Los Angeles Galaxy,8,Lucas Sanabria,Defensive Midfield,26/12/2003 (22),€3.50m,2003,3500.0,71,41,68,68
+United States,Major League Soccer,Los Angeles Galaxy,10,Riqui Puig,Central Midfield,13/08/1999 (27),€10.00m,1999,10000.0,78,66,86,72
+United States,Major League Soccer,Los Angeles Galaxy,6,Sergi Roberto,Central Midfield,07/02/1992 (34),€1.20m,1992,1200.0,65,52,69,58
+United States,Major League Soccer,Los Angeles Galaxy,22,Elijah Wynder,Central Midfield,10/03/2003 (23),€1.20m,2003,1200.0,64,56,61,66
+United States,Major League Soccer,Los Angeles Galaxy,17,Pablo Ruiz,Central Midfield,20/12/1998 (27),€1.00m,1998,1000.0,63,55,59,49
+United States,Major League Soccer,Los Angeles Galaxy,16,Isaiah Parente,Central Midfield,16/03/2000 (26),€350k,2000,350.0,56,41,56,48
+United States,Major League Soccer,Los Angeles Galaxy,18,Marco Reus,Attacking Midfield,31/05/1989 (37),€1.50m,1989,1500.0,67,58,66,62
+United States,Major League Soccer,Los Angeles Galaxy,27,Erik Thommy,Attacking Midfield,20/08/1994 (32),€1.20m,1994,1200.0,65,58,72,55
+United States,Major League Soccer,Los Angeles Galaxy,28,Joseph Paintsil,Left Winger,01/02/1998 (28),€6.00m,1998,6000.0,75,69,72,45
+United States,Major League Soccer,Los Angeles Galaxy,11,Hirving Lozano,Left Winger,30/07/1995 (31),€3.00m,1995,3000.0,71,70,67,51
+United States,Major League Soccer,Los Angeles Galaxy,21,Robert Taylor,Left Winger,21/10/1994 (31),€1.00m,1994,1000.0,63,59,56,60
+United States,Major League Soccer,Los Angeles Galaxy,76,Troy Elgersma,Left Winger,17/05/2004 (22),€300k,2004,300.0,54,47,55,35
+United States,Major League Soccer,Los Angeles Galaxy,99,João Klauss,Centre-Forward,01/03/1997 (29),€2.50m,1997,2500.0,69,51,53,66
+United States,Major League Soccer,Los Angeles Galaxy,7,Kyogo Furuhashi,Centre-Forward,20/01/1995 (31),€1.50m,1995,1500.0,66,51,64,65

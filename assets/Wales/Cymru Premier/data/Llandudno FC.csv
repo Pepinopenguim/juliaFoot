@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Wales,Cymru Premier,Llandudno FC,1,Joel Torrance,Goalkeeper,24/04/2002 (24),€75k,2002,75.0,46,18,33,40
+Wales,Cymru Premier,Llandudno FC,13,Shaun Pearson,Goalkeeper,16/08/1990 (36),-,1990,60.0,46,27,29,62
+Wales,Cymru Premier,Llandudno FC,51,Jack Fisher,Goalkeeper,(-),-,False,60.0,46,31,31,39
+Wales,Cymru Premier,Llandudno FC,15,Nicholas Grogan,Centre-Back,13/11/2003 (22),€75k,2003,75.0,46,32,35,55
+Wales,Cymru Premier,Llandudno FC,3,Anthony Stephens,Centre-Back,21/01/1994 (32),€50k,1994,50.0,45,36,25,51
+Wales,Cymru Premier,Llandudno FC,6,Ross Weaver,Centre-Back,31/07/1996 (30),€50k,1996,50.0,44,40,33,41
+Wales,Cymru Premier,Llandudno FC,21,Kai Edwards,Centre-Back,29/01/1991 (35),€50k,1991,50.0,45,36,32,54
+Wales,Cymru Premier,Llandudno FC,23,Cai Roberts,Centre-Back,12/10/2007 (18),-,2007,95.0,46,35,30,47
+Wales,Cymru Premier,Llandudno FC,24,Josh Humphreys,Centre-Back,09/09/2004 (22),-,2004,132.0,49,37,43,48
+Wales,Cymru Premier,Llandudno FC,26,Jayden Lloyd,Centre-Back,01/07/2008 (18),-,2008,55.0,42,29,35,45
+Wales,Cymru Premier,Llandudno FC,7,Kieran Lloyd,Right-Back,13/10/2002 (23),€50k,2002,50.0,44,50,52,40
+Wales,Cymru Premier,Llandudno FC,5,Tom Stephens,Right-Back,20/11/1997 (28),-,1997,113.0,49,45,44,41
+Wales,Cymru Premier,Llandudno FC,4,Iwan Cartwright,Defensive Midfield,09/08/1996 (30),€50k,1996,50.0,44,36,38,48
+Wales,Cymru Premier,Llandudno FC,16,Ben Maher,Central Midfield,28/09/1995 (30),€50k,1995,50.0,44,47,39,44
+Wales,Cymru Premier,Llandudno FC,18,Kieran Smith,Central Midfield,03/06/1992 (34),€50k,1992,50.0,45,54,48,45
+Wales,Cymru Premier,Llandudno FC,20,Jordan Pownall,Central Midfield,29/10/2003 (22),€50k,2003,50.0,44,37,48,37
+Wales,Cymru Premier,Llandudno FC,28,Leon Hughes,Central Midfield,01/07/2008 (18),€50k,2008,50.0,42,28,41,35
+Wales,Cymru Premier,Llandudno FC,25,John Cooper,Central Midfield,16/12/2004 (21),-,2004,72.0,45,34,49,40
+Wales,Cymru Premier,Llandudno FC,2,Callum Stephens,Right Midfield,01/09/1999 (27),€50k,1999,50.0,44,49,46,24
+Wales,Cymru Premier,Llandudno FC,17,Joe Faux,Left Midfield,06/08/1996 (30),€50k,1996,50.0,44,36,40,43
+Wales,Cymru Premier,Llandudno FC,22,Marc Williams,Attacking Midfield,27/07/1988 (38),€25k,1988,25.0,41,47,38,35
+Wales,Cymru Premier,Llandudno FC,11,Aidan Higgins,Attacking Midfield,20/01/2007 (19),-,2007,87.0,45,39,42,46
+Wales,Cymru Premier,Llandudno FC,29,Liam Higgins,Right Winger,15/01/2003 (23),€50k,2003,50.0,44,44,47,28
+Wales,Cymru Premier,Llandudno FC,9,Adam Stephens,Centre-Forward,23/07/1997 (29),€50k,1997,50.0,44,35,41,40
+Wales,Cymru Premier,Llandudno FC,10,Harvey Bennett,Centre-Forward,02/02/2006 (20),€50k,2006,50.0,42,33,47,45
+Wales,Cymru Premier,Llandudno FC,8,Mark Cadwallader,Centre-Forward,08/07/1988 (38),€25k,1988,25.0,41,34,46,50
+Wales,Cymru Premier,Llandudno FC,12,Cammron Morris,Centre-Forward,08/09/2005 (21),€25k,2005,25.0,39,33,42,38
+Wales,Cymru Premier,Llandudno FC,27,Cody Ruberto,Centre-Forward,29/10/1990 (35),-,1990,97.0,49,44,42,48
+Wales,Cymru Premier,Llandudno FC,52,Niall Flint,Centre-Forward,15/08/1997 (29),-,1997,106.0,49,43,45,51

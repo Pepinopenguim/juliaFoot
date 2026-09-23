@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Nord,Hannover 96 II,1,Jonas Schwanke,Goalkeeper,24/09/2006 (19),€150k,2006,150.0,49,41,52,60
+Germany,Regionalliga Nord,Hannover 96 II,22,Tom Lange,Goalkeeper,12/08/2007 (19),-,2007,62.0,43,35,30,47
+Germany,Regionalliga Nord,Hannover 96 II,30,Abdoulaye Gueye,Goalkeeper,11/08/2003 (23),-,2003,125.0,49,32,41,54
+Germany,Regionalliga Nord,Hannover 96 II,21,Joschua Siewert,Centre-Back,24/05/2009 (17),€250k,2009,250.0,51,43,39,51
+Germany,Regionalliga Nord,Hannover 96 II,4,Ilias Ebnoutalib,Centre-Back,06/09/2005 (21),€100k,2005,100.0,47,40,37,51
+Germany,Regionalliga Nord,Hannover 96 II,31,Giordinelo Meulens,Centre-Back,18/08/2006 (20),€75k,2006,75.0,45,30,39,45
+Germany,Regionalliga Nord,Hannover 96 II,5,Pepe Lorenz,Centre-Back,24/02/2007 (19),-,2007,63.0,43,25,38,51
+Germany,Regionalliga Nord,Hannover 96 II,2,Manuel Braun,Left-Back,10/03/2005 (21),€100k,2005,100.0,47,62,47,40
+Germany,Regionalliga Nord,Hannover 96 II,23,Niko Gießelmann,Left-Back,26/09/1991 (34),€100k,1991,100.0,49,46,49,46
+Germany,Regionalliga Nord,Hannover 96 II,3,Alexander Babitsch,Left-Back,03/10/2004 (21),€50k,2004,50.0,43,42,41,23
+Germany,Regionalliga Nord,Hannover 96 II,20,Yassin Jemai,Left-Back,04/12/2005 (20),€50k,2005,50.0,43,40,54,44
+Germany,Regionalliga Nord,Hannover 96 II,32,Fin-Luca Rüdiger,Right-Back,27/04/2008 (18),€100k,2008,100.0,46,41,43,41
+Germany,Regionalliga Nord,Hannover 96 II,6,Noah Engelbreth,Defensive Midfield,12/06/2005 (21),€175k,2005,175.0,50,33,55,52
+Germany,Regionalliga Nord,Hannover 96 II,15,Asuma Ikari,Defensive Midfield,27/07/2005 (21),€100k,2005,100.0,47,44,44,42
+Germany,Regionalliga Nord,Hannover 96 II,18,Jasper Reinhold,Central Midfield,16/06/2008 (18),€200k,2008,200.0,50,48,54,57
+Germany,Regionalliga Nord,Hannover 96 II,24,Tim van den Heuvel,Central Midfield,11/02/2005 (21),€150k,2005,150.0,49,44,51,41
+Germany,Regionalliga Nord,Hannover 96 II,13,Ole Wegner,Central Midfield,06/05/2007 (19),€100k,2007,100.0,46,36,49,45
+Germany,Regionalliga Nord,Hannover 96 II,14,Julius Meusel,Central Midfield,20/01/2007 (19),€100k,2007,100.0,46,31,51,41
+Germany,Regionalliga Nord,Hannover 96 II,8,Alexander Vogel,Attacking Midfield,13/01/2006 (20),€175k,2006,175.0,50,50,47,34
+Germany,Regionalliga Nord,Hannover 96 II,33,Levent Aycicek,Attacking Midfield,14/02/1994 (32),€100k,1994,100.0,49,34,47,36
+Germany,Regionalliga Nord,Hannover 96 II,16,Yunus Ünal,Left Winger,12/05/2008 (18),€200k,2008,200.0,50,43,41,40
+Germany,Regionalliga Nord,Hannover 96 II,29,Taycan Kurt,Left Winger,18/05/2008 (18),€125k,2008,125.0,47,33,49,43
+Germany,Regionalliga Nord,Hannover 96 II,11,Suheib-Elias Ali,Left Winger,12/12/2007 (18),-,2007,126.0,48,48,54,44
+Germany,Regionalliga Nord,Hannover 96 II,7,Florent Aliqki,Right Winger,18/06/2006 (20),€75k,2006,75.0,45,48,34,37
+Germany,Regionalliga Nord,Hannover 96 II,25,Rafael Martins Marques,Right Winger,25/10/2006 (19),€75k,2006,75.0,45,43,42,39
+Germany,Regionalliga Nord,Hannover 96 II,17,Oskar Schwarz,Right Winger,23/02/2007 (19),-,2007,116.0,47,46,46,39
+Germany,Regionalliga Nord,Hannover 96 II,27,Tom Hobrecht,Centre-Forward,27/11/2006 (19),€250k,2006,250.0,52,47,42,56
+Germany,Regionalliga Nord,Hannover 96 II,19,Denis Husser,Centre-Forward,19/09/2007 (19),€200k,2007,200.0,50,34,46,47
+Germany,Regionalliga Nord,Hannover 96 II,9,Merlin Sinanovic,Centre-Forward,21/11/2005 (20),€75k,2005,75.0,45,40,38,40

@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,CF Montréal,31,Thomas Gillier,Goalkeeper,28/05/2004 (22),€1.80m,2004,1800.0,66,65,56,55
+United States,Major League Soccer,CF Montréal,1,Sébastian Breza,Goalkeeper,15/03/1998 (28),€250k,1998,250.0,54,39,48,49
+United States,Major League Soccer,CF Montréal,33,Emil Gazdov,Goalkeeper,11/09/2003 (23),€175k,2003,175.0,51,39,48,54
+United States,Major League Soccer,CF Montréal,41,Samsy Keita,Goalkeeper,27/07/2009 (17),-,2009,124.0,47,35,41,43
+United States,Major League Soccer,CF Montréal,3,Brayan Ceballos,Centre-Back,24/05/2001 (25),€1.80m,2001,1800.0,67,56,50,74
+United States,Major League Soccer,CF Montréal,4,Brayan Vera,Centre-Back,15/01/1999 (27),€1.50m,1999,1500.0,66,54,50,75
+United States,Major League Soccer,CF Montréal,2,Jalen Neal,Centre-Back,24/08/2003 (23),€800k,2003,800.0,61,47,49,68
+United States,Major League Soccer,CF Montréal,24,Efraín Morales,Centre-Back,04/03/2004 (22),€600k,2004,600.0,59,45,47,62
+United States,Major League Soccer,CF Montréal,5,Brandan Craig,Centre-Back,07/04/2004 (22),€400k,2004,400.0,56,42,48,49
+United States,Major League Soccer,CF Montréal,-,Viktor Radojević,Left-Back,14/07/2004 (22),€1.50m,2004,1500.0,65,62,63,50
+United States,Major League Soccer,CF Montréal,13,Luca Petrasso,Left-Back,16/06/2000 (26),€800k,2000,800.0,61,55,43,60
+United States,Major League Soccer,CF Montréal,19,Bode Hidalgo,Right-Back,22/02/2002 (24),€1.50m,2002,1500.0,65,62,65,58
+United States,Major League Soccer,CF Montréal,27,Dawid Bugaj,Right-Back,09/07/2004 (22),€600k,2004,600.0,59,65,45,46
+United States,Major League Soccer,CF Montréal,6,Samuel Piette,Defensive Midfield,12/11/1994 (31),€600k,1994,600.0,60,51,61,54
+United States,Major League Soccer,CF Montréal,36,Josh Nteziryayo,Defensive Midfield,15/11/2008 (17),-,2008,75.0,44,39,51,47
+United States,Major League Soccer,CF Montréal,7,Daniel Pereira,Central Midfield,14/07/2000 (26),€2.50m,2000,2500.0,69,64,66,49
+United States,Major League Soccer,CF Montréal,8,Matty Longstaff,Central Midfield,21/03/2000 (26),€1.50m,2000,1500.0,65,59,69,67
+United States,Major League Soccer,CF Montréal,25,Frankie Amaya,Central Midfield,26/09/2000 (25),€1.50m,2000,1500.0,65,63,64,53
+United States,Major League Soccer,CF Montréal,22,Victor Loturi,Central Midfield,21/05/2001 (25),€1.20m,2001,1200.0,64,47,65,61
+United States,Major League Soccer,CF Montréal,21,Fabian Herbers,Central Midfield,17/08/1993 (33),€400k,1993,400.0,57,52,60,48
+United States,Major League Soccer,CF Montréal,26,Ivan Losenko,Central Midfield,24/07/2004 (22),€200k,2004,200.0,52,57,53,47
+United States,Major League Soccer,CF Montréal,16,Wikelman Carmona,Attacking Midfield,24/02/2003 (23),€3.00m,2003,3000.0,70,58,62,51
+United States,Major League Soccer,CF Montréal,29,Olger Escobar,Attacking Midfield,11/09/2006 (20),€500k,2006,500.0,57,46,56,35
+United States,Major League Soccer,CF Montréal,18,Gennadiy Synchuk,Right Winger,10/07/2006 (20),€3.00m,2006,3000.0,68,67,60,46
+United States,Major League Soccer,CF Montréal,17,Dante Sealy,Right Winger,17/04/2003 (23),€1.50m,2003,1500.0,65,71,64,48
+United States,Major League Soccer,CF Montréal,23,Noah Streit,Right Winger,11/10/2005 (20),€600k,2005,600.0,58,56,62,57
+United States,Major League Soccer,CF Montréal,10,Alexis Sánchez,Second Striker,19/12/1988 (37),€1.00m,1988,1000.0,64,62,63,55
+United States,Major League Soccer,CF Montréal,9,Prince Owusu,Centre-Forward,07/01/1997 (29),€4.50m,1997,4500.0,73,51,55,74
+United States,Major League Soccer,CF Montréal,14,Daniel Ríos,Centre-Forward,22/02/1995 (31),€500k,1995,500.0,59,50,54,54

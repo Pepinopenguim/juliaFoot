@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,Unión La Calera,1,Nicolás Avellaneda,Goalkeeper,24/02/1993 (33),€225k,1993,225.0,54,47,51,59
+Chile,Liga de Primera,Unión La Calera,12,Nelson Espinoza,Goalkeeper,22/09/1995 (31),€150k,1995,150.0,51,38,44,48
+Chile,Liga de Primera,Unión La Calera,27,Daniel Gutiérrez,Centre-Back,16/02/2003 (23),€500k,2003,500.0,58,49,46,50
+Chile,Liga de Primera,Unión La Calera,6,Rodrigo Cáseres,Centre-Back,29/08/1997 (29),€450k,1997,450.0,58,37,48,54
+Chile,Liga de Primera,Unión La Calera,15,Juan Salomoni,Centre-Back,07/10/1997 (28),€450k,1997,450.0,58,47,51,50
+Chile,Liga de Primera,Unión La Calera,3,Nicolás Palma,Centre-Back,08/10/2001 (24),€325k,2001,325.0,55,45,41,69
+Chile,Liga de Primera,Unión La Calera,6,Vicente Lavín,Centre-Back,14/02/2003 (23),€250k,2003,250.0,53,40,34,58
+Chile,Liga de Primera,Unión La Calera,13,Alexander Pastene,Centre-Back,23/07/2000 (26),€50k,2000,50.0,44,35,25,42
+Chile,Liga de Primera,Unión La Calera,4,Cristián Gutiérrez,Left-Back,18/02/1997 (29),€250k,1997,250.0,54,42,48,57
+Chile,Liga de Primera,Unión La Calera,26,Michael Maturana,Left-Back,20/06/2004 (22),€50k,2004,50.0,43,36,40,40
+Chile,Liga de Primera,Unión La Calera,-,Valentino Torrente,Left-Back,25/08/2005 (21),-,2005,87.0,46,40,31,40
+Chile,Liga de Primera,Unión La Calera,25,Christopher Díaz,Right-Back,25/07/1995 (31),€400k,1995,400.0,57,55,50,44
+Chile,Liga de Primera,Unión La Calera,2,Javier Saldías,Right-Back,21/08/2001 (25),€200k,2001,200.0,52,48,49,46
+Chile,Liga de Primera,Unión La Calera,5,Camilo Moya,Defensive Midfield,19/03/1998 (28),€400k,1998,400.0,57,40,55,61
+Chile,Liga de Primera,Unión La Calera,8,Yerko Leiva,Central Midfield,14/06/1998 (28),€375k,1998,375.0,57,47,53,47
+Chile,Liga de Primera,Unión La Calera,23,Rodrigo Pérez,Central Midfield,23/07/1996 (30),€350k,1996,350.0,56,43,56,42
+Chile,Liga de Primera,Unión La Calera,29,Joaquín Soto,Central Midfield,03/04/2007 (19),€350k,2007,350.0,54,45,63,49
+Chile,Liga de Primera,Unión La Calera,2,Yonathan Andía,Central Midfield,06/08/1992 (34),€75k,1992,75.0,47,43,38,31
+Chile,Liga de Primera,Unión La Calera,21,Benjamín Argandoña,Central Midfield,05/05/2005 (21),-,2005,122.0,48,50,49,35
+Chile,Liga de Primera,Unión La Calera,14,Carlo Villanueva,Attacking Midfield,01/07/1999 (27),€400k,1999,400.0,57,56,67,45
+Chile,Liga de Primera,Unión La Calera,20,Joan Cruz,Attacking Midfield,04/04/2003 (23),€300k,2003,300.0,55,43,55,45
+Chile,Liga de Primera,Unión La Calera,18,Axel Encinas,Attacking Midfield,24/05/2004 (22),€250k,2004,250.0,53,38,50,38
+Chile,Liga de Primera,Unión La Calera,17,Martín Hiriart,Left Winger,19/01/2005 (21),€75k,2005,75.0,45,40,38,29
+Chile,Liga de Primera,Unión La Calera,10,Kevin Méndez,Right Winger,10/01/1996 (30),€500k,1996,500.0,59,60,66,59
+Chile,Liga de Primera,Unión La Calera,7,Bayron Oyarzo,Right Winger,14/07/1995 (31),€400k,1995,400.0,57,55,49,35
+Chile,Liga de Primera,Unión La Calera,32,Nicolás Ferreyra,Centre-Forward,11/11/1996 (29),€350k,1996,350.0,56,35,47,61
+Chile,Liga de Primera,Unión La Calera,9,Francisco Pozzo,Centre-Forward,15/07/2003 (23),€300k,2003,300.0,55,53,53,54
+Chile,Liga de Primera,Unión La Calera,19,Matías Campos López,Centre-Forward,18/08/1991 (35),€125k,1991,125.0,50,48,43,47
+Chile,Liga de Primera,Unión La Calera,11,Sebastián Sáez,Centre-Forward,24/01/1985 (41),€10k,1985,10.0,36,32,35,30

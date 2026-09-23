@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Allsvenskan,Hammarby IF,1,Warner Hahn,Goalkeeper,15/06/1992 (34),€400k,1992,400.0,58,47,56,48
+Sweden,Allsvenskan,Hammarby IF,27,Felix Jakobsson,Goalkeeper,16/09/1999 (27),€300k,1999,300.0,55,40,44,60
+Sweden,Allsvenskan,Hammarby IF,4,Victor Eriksson,Centre-Back,17/09/2000 (26),€3.00m,2000,3000.0,70,55,57,74
+Sweden,Allsvenskan,Hammarby IF,6,Ibrahima Fofana,Centre-Back,15/08/2002 (24),€1.40m,2002,1400.0,65,50,44,62
+Sweden,Allsvenskan,Hammarby IF,3,Frederik Winther,Centre-Back,04/01/2001 (25),€1.00m,2001,1000.0,63,53,43,62
+Sweden,Allsvenskan,Hammarby IF,24,Waylon Renecke,Centre-Back,12/05/2006 (20),€300k,2006,300.0,53,41,38,53
+Sweden,Allsvenskan,Hammarby IF,33,Björn Hedlöf,Centre-Back,14/07/2008 (18),-,2008,66.0,43,39,23,48
+Sweden,Allsvenskan,Hammarby IF,16,Noah Persson,Left-Back,16/07/2003 (23),€1.30m,2003,1300.0,64,59,62,55
+Sweden,Allsvenskan,Hammarby IF,31,Oscar Steinke Brånby,Left-Back,07/02/2006 (20),€225k,2006,225.0,52,48,54,54
+Sweden,Allsvenskan,Hammarby IF,32,Essayas Lwampindy-Bofua,Left-Back,10/08/2005 (21),-,2005,127.0,48,44,36,40
+Sweden,Allsvenskan,Hammarby IF,2,Hampus Skoglund,Right-Back,01/03/2004 (22),€3.00m,2004,3000.0,69,69,54,52
+Sweden,Allsvenskan,Hammarby IF,21,Sourou Koné,Midfielder,01/01/2008 (18),-,2008,106.0,46,44,34,45
+Sweden,Allsvenskan,Hammarby IF,8,Markus Karlsson,Central Midfield,20/01/2004 (22),€7.00m,2004,7000.0,75,54,73,67
+Sweden,Allsvenskan,Hammarby IF,28,Frank Junior Adjei,Central Midfield,20/03/2004 (22),€2.50m,2004,2500.0,68,71,59,59
+Sweden,Allsvenskan,Hammarby IF,5,Tesfaldet Tekie,Central Midfield,04/06/1997 (29),€2.00m,1997,2000.0,68,55,68,57
+Sweden,Allsvenskan,Hammarby IF,11,Oscar Johansson Schellhas,Right Midfield,06/05/1995 (31),€700k,1995,700.0,61,55,61,46
+Sweden,Allsvenskan,Hammarby IF,17,Amin Boudri,Attacking Midfield,29/09/2004 (21),€3.20m,2004,3200.0,70,70,68,62
+Sweden,Allsvenskan,Hammarby IF,20,Nahir Besara,Attacking Midfield,25/02/1991 (35),€500k,1991,500.0,59,61,65,39
+Sweden,Allsvenskan,Hammarby IF,9,Victor Lind,Left Winger,12/06/2003 (23),€6.00m,2003,6000.0,74,71,73,62
+Sweden,Allsvenskan,Hammarby IF,26,Montader Madjed,Right Winger,24/04/2005 (21),€4.00m,2005,4000.0,71,76,65,50
+Sweden,Allsvenskan,Hammarby IF,15,Oliver Jordan Hagen,Right Winger,09/06/2006 (20),€500k,2006,500.0,57,55,50,41
+Sweden,Allsvenskan,Hammarby IF,7,Paulos Abraham,Centre-Forward,16/07/2002 (24),€1.80m,2002,1800.0,66,49,55,67
+Sweden,Allsvenskan,Hammarby IF,30,Suwaibou Kebbeh,Centre-Forward,17/02/2007 (19),€150k,2007,150.0,49,41,46,44

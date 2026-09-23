@@ -1,0 +1,38 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 2,Panserraikos,77,Francisco Tinaglini,Goalkeeper,09/11/1998 (27),€400k,1998,400.0,57,39,48,59
+Greece,Super League 2,Panserraikos,1,Stefanos Souloukos,Goalkeeper,04/01/2001 (25),€250k,2001,250.0,54,41,42,51
+Greece,Super League 2,Panserraikos,13,Viktoras Sakalidis,Goalkeeper,09/04/2003 (23),€50k,2003,50.0,44,28,31,47
+Greece,Super League 2,Panserraikos,40,Thomas-Paisios Arabatzis,Goalkeeper,19/09/2009 (17),-,2009,86.0,45,28,27,48
+Greece,Super League 2,Panserraikos,55,Michalis Pourliotopoulos,Goalkeeper,25/02/2007 (19),-,2007,103.0,46,38,35,53
+Greece,Super League 2,Panserraikos,46,Stefanos Ouliaris,Defender,06/02/2009 (17),-,2009,110.0,46,39,34,39
+Greece,Super League 2,Panserraikos,62,Efstathios Stefanidis,Defender,13/04/2011 (15),-,2011,117.0,47,44,47,49
+Greece,Super League 2,Panserraikos,22,Epaminondas Pantelakis,Centre-Back,10/02/1995 (31),€400k,1995,400.0,57,48,43,57
+Greece,Super League 2,Panserraikos,5,Theocharis Iliadis,Centre-Back,05/09/1996 (30),€350k,1996,350.0,56,35,49,69
+Greece,Super League 2,Panserraikos,33,Manolis Aliatidis,Centre-Back,05/02/1995 (31),€125k,1995,125.0,50,36,48,46
+Greece,Super League 2,Panserraikos,4,Aristotelis Karasalidis,Centre-Back,03/05/1991 (35),€50k,1991,50.0,45,29,35,53
+Greece,Super League 2,Panserraikos,44,Stavros Momtsios,Centre-Back,12/11/2009 (16),-,2009,109.0,46,37,46,43
+Greece,Super League 2,Panserraikos,14,Marios Tsaousis,Left-Back,11/05/2000 (26),€500k,2000,500.0,58,57,50,48
+Greece,Super League 2,Panserraikos,69,Maximiliano Moreira,Left-Back,11/06/1994 (32),€200k,1994,200.0,53,57,50,37
+Greece,Super League 2,Panserraikos,31,Yoël Armougom,Left-Back,05/06/1998 (28),€175k,1998,175.0,52,50,53,37
+Greece,Super League 2,Panserraikos,34,Stavros Vasilakos,Left-Back,19/09/2008 (18),-,2008,116.0,47,50,50,37
+Greece,Super League 2,Panserraikos,2,Stathis Tachatos,Right-Back,12/08/2001 (25),€275k,2001,275.0,54,49,46,48
+Greece,Super League 2,Panserraikos,-,Stelios Kitsiou,Right-Back,28/09/1993 (32),€250k,1993,250.0,54,48,44,40
+Greece,Super League 2,Panserraikos,23,Charalabos Georgiadis,Right-Back,26/03/2005 (21),€125k,2005,125.0,48,43,43,55
+Greece,Super League 2,Panserraikos,72,Manolis Sbokos,Right-Back,19/02/2003 (23),€100k,2003,100.0,48,40,52,44
+Greece,Super League 2,Panserraikos,26,Paschalis Staikos,Defensive Midfield,08/02/1996 (30),€350k,1996,350.0,56,39,48,62
+Greece,Super League 2,Panserraikos,21,Christopher Bitzios,Midfielder,08/02/2006 (20),-,2006,58.0,43,39,35,30
+Greece,Super League 2,Panserraikos,45,Stergios Koutrovelis,Midfielder,28/07/2011 (15),-,2011,58.0,42,39,35,43
+Greece,Super League 2,Panserraikos,63,Viktor Rumyantsev,Central Midfield,10/07/2004 (22),€300k,2004,300.0,54,45,58,50
+Greece,Super League 2,Panserraikos,8,Angelos Ikonomou,Central Midfield,23/08/1995 (31),€250k,1995,250.0,54,40,59,47
+Greece,Super League 2,Panserraikos,73,Vasilios Varsamis,Central Midfield,26/10/2007 (18),-,2007,76.0,44,30,47,31
+Greece,Super League 2,Panserraikos,38,Ilias Tselios,Attacking Midfield,06/10/1997 (28),€400k,1997,400.0,57,51,64,35
+Greece,Super League 2,Panserraikos,17,Jorginho,Attacking Midfield,21/09/1995 (31),€275k,1995,275.0,55,44,51,34
+Greece,Super League 2,Panserraikos,10,Alex Teixeira,Attacking Midfield,06/01/1990 (36),€125k,1990,125.0,50,44,54,40
+Greece,Super League 2,Panserraikos,7,Alexandros Maskanakis,Left Winger,08/08/2004 (22),€200k,2004,200.0,52,50,49,40
+Greece,Super League 2,Panserraikos,19,Giannis Pasas,Left Winger,07/10/1990 (35),€125k,1990,125.0,50,43,48,38
+Greece,Super League 2,Panserraikos,47,Ilias Moysidis,Left Winger,15/06/2005 (21),€50k,2005,50.0,43,53,40,31
+Greece,Super League 2,Panserraikos,27,Theodoros Vernardos,Right Winger,07/11/1997 (28),€250k,1997,250.0,54,54,57,45
+Greece,Super League 2,Panserraikos,79,Alexandros Adam,Right Winger,23/03/2005 (21),€200k,2005,200.0,51,47,50,40
+Greece,Super League 2,Panserraikos,93,Grigorios Politakis,Right Winger,29/05/2006 (20),€50k,2006,50.0,42,46,32,37
+Greece,Super League 2,Panserraikos,97,Konstantinos Kotsopoulos,Centre-Forward,17/02/1997 (29),€250k,1997,250.0,54,40,52,59
+Greece,Super League 2,Panserraikos,78,Giannis Tsilingiris,Striker,11/05/2009 (17),-,2009,78.0,44,41,43,43

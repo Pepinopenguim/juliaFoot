@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,2. Liga,Schwarz-Weiß Bregenz,1,João Paulo,Goalkeeper,08/03/2001 (25),€150k,2001,150.0,50,43,48,55
+Austria,2. Liga,Schwarz-Weiß Bregenz,31,Peter Kwame Aizawa,Goalkeeper,20/01/2001 (25),€150k,2001,150.0,50,30,42,52
+Austria,2. Liga,Schwarz-Weiß Bregenz,27,Dominik Samardzija,Goalkeeper,20/05/2007 (19),-,2007,87.0,45,39,33,38
+Austria,2. Liga,Schwarz-Weiß Bregenz,30,Saidu Musa Bangura,Centre-Back,11/11/2005 (20),€175k,2005,175.0,50,42,41,51
+Austria,2. Liga,Schwarz-Weiß Bregenz,43,João Cesco,Centre-Back,24/01/2001 (25),€175k,2001,175.0,51,34,52,57
+Austria,2. Liga,Schwarz-Weiß Bregenz,13,Henrique Torelli,Centre-Back,13/05/2004 (22),€150k,2004,150.0,50,42,26,42
+Austria,2. Liga,Schwarz-Weiß Bregenz,3,William Rodrigues,Centre-Back,09/09/1993 (33),€125k,1993,125.0,50,36,42,53
+Austria,2. Liga,Schwarz-Weiß Bregenz,4,Dredon Kelly,Centre-Back,17/07/1997 (29),-,1997,112.0,49,32,35,52
+Austria,2. Liga,Schwarz-Weiß Bregenz,16,Rodrigo Souza,Left-Back,31/05/2002 (24),€175k,2002,175.0,51,41,45,39
+Austria,2. Liga,Schwarz-Weiß Bregenz,6,Yusei Shima,Left-Back,31/05/2007 (19),€150k,2007,150.0,49,39,38,40
+Austria,2. Liga,Schwarz-Weiß Bregenz,32,Mika Mettler,Right-Back,07/02/2001 (25),-,2001,76.0,46,40,46,48
+Austria,2. Liga,Schwarz-Weiß Bregenz,5,Dragan Marceta,Defensive Midfield,03/03/2000 (26),€225k,2000,225.0,53,28,56,47
+Austria,2. Liga,Schwarz-Weiß Bregenz,80,Mateus Cecchini Muller,Defensive Midfield,25/02/2003 (23),€150k,2003,150.0,50,32,49,48
+Austria,2. Liga,Schwarz-Weiß Bregenz,47,Lucas Dantas,Defensive Midfield,25/10/2001 (24),€125k,2001,125.0,49,38,47,38
+Austria,2. Liga,Schwarz-Weiß Bregenz,8,Lars Nussbaumer,Central Midfield,31/01/2001 (25),€175k,2001,175.0,51,37,60,54
+Austria,2. Liga,Schwarz-Weiß Bregenz,25,George Davies,Left Midfield,16/11/1996 (29),€125k,1996,125.0,50,45,51,44
+Austria,2. Liga,Schwarz-Weiß Bregenz,18,Daigo Araki,Left Midfield,17/02/1994 (32),€100k,1994,100.0,49,46,42,38
+Austria,2. Liga,Schwarz-Weiß Bregenz,14,Genta Omotehara,Attacking Midfield,28/02/1996 (30),€125k,1996,125.0,50,51,54,46
+Austria,2. Liga,Schwarz-Weiß Bregenz,20,Gabryel,Attacking Midfield,09/04/1999 (27),€100k,1999,100.0,48,43,56,32
+Austria,2. Liga,Schwarz-Weiß Bregenz,35,Thalissinho,Left Winger,04/12/2005 (20),€125k,2005,125.0,48,45,57,32
+Austria,2. Liga,Schwarz-Weiß Bregenz,22,Daniel Au Yeong,Left Winger,10/02/2003 (23),€100k,2003,100.0,48,61,60,32
+Austria,2. Liga,Schwarz-Weiß Bregenz,10,Anteo Fetahu,Centre-Forward,10/07/2002 (24),€200k,2002,200.0,52,44,59,57
+Austria,2. Liga,Schwarz-Weiß Bregenz,7,Nicolas Rossi,Centre-Forward,30/03/2004 (22),€150k,2004,150.0,50,49,51,52
+Austria,2. Liga,Schwarz-Weiß Bregenz,21,Damian Maksimovic,Centre-Forward,18/11/2004 (21),€150k,2004,150.0,50,41,38,55
+Austria,2. Liga,Schwarz-Weiß Bregenz,23,La'Sean Sealey,Centre-Forward,14/09/2006 (20),€150k,2006,150.0,49,36,44,45
+Austria,2. Liga,Schwarz-Weiß Bregenz,24,Atsushi Zaizen,Centre-Forward,26/06/1999 (27),€150k,1999,150.0,51,50,55,49
+Austria,2. Liga,Schwarz-Weiß Bregenz,29,Keita Saito,Centre-Forward,31/03/1993 (33),€125k,1993,125.0,50,46,44,54
+Austria,2. Liga,Schwarz-Weiß Bregenz,12,Micha Fröde,Centre-Forward,10/01/2007 (19),-,2007,96.0,46,39,47,43

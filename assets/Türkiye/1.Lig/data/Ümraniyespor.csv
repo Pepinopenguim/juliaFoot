@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,1.Lig,Ümraniyespor,35,Cihan Topaloğlu,Goalkeeper,30/03/1992 (34),€50k,1992,50.0,45,32,36,43
+Türkiye,1.Lig,Ümraniyespor,13,Özgün Ali Köklü,Goalkeeper,15/07/1998 (28),-,1998,87.0,47,36,39,46
+Türkiye,1.Lig,Ümraniyespor,23,Kerem Ersunar,Goalkeeper,09/06/2003 (23),-,2003,58.0,45,27,42,41
+Türkiye,1.Lig,Ümraniyespor,53,Burak Öksüz,Centre-Back,25/01/1996 (30),€325k,1996,325.0,56,44,41,47
+Türkiye,1.Lig,Ümraniyespor,4,Mustafa Eser,Centre-Back,29/08/2001 (25),€300k,2001,300.0,55,46,33,58
+Türkiye,1.Lig,Ümraniyespor,26,Batuhan Çakır,Centre-Back,26/01/2001 (25),€250k,2001,250.0,54,32,41,58
+Türkiye,1.Lig,Ümraniyespor,58,Mustafa Arda Kartal,Centre-Back,02/12/2004 (21),€125k,2004,125.0,49,35,43,57
+Türkiye,1.Lig,Ümraniyespor,44,Tomislav Glumac,Centre-Back,14/05/1991 (35),€50k,1991,50.0,45,38,31,35
+Türkiye,1.Lig,Ümraniyespor,51,Yiğit Yasin Yüksel,Centre-Back,12/06/2007 (19),-,2007,109.0,47,22,33,47
+Türkiye,1.Lig,Ümraniyespor,88,Emre Gedik,Left-Back,29/06/1999 (27),€275k,1999,275.0,54,57,51,44
+Türkiye,1.Lig,Ümraniyespor,66,Ali Yaşar,Left-Back,08/03/1995 (31),€100k,1995,100.0,49,46,48,43
+Türkiye,1.Lig,Ümraniyespor,59,Yunus Emre Yılmaz,Left-Back,23/06/2006 (20),€50k,2006,50.0,42,52,35,38
+Türkiye,1.Lig,Ümraniyespor,-,Yağız Can,Left-Back,30/08/2010 (16),-,2010,46.0,41,33,33,41
+Türkiye,1.Lig,Ümraniyespor,70,Oğuz Yıldırım,Right-Back,01/01/1995 (31),€250k,1995,250.0,54,52,55,40
+Türkiye,1.Lig,Ümraniyespor,-,Murat Alas,Right-Back,20/01/2007 (19),-,2007,94.0,46,49,39,36
+Türkiye,1.Lig,Ümraniyespor,10,Andrej Djokanovic,Defensive Midfield,01/03/2001 (25),€650k,2001,650.0,60,51,53,52
+Türkiye,1.Lig,Ümraniyespor,6,David Chisom Otugo,Defensive Midfield,04/06/2007 (19),€125k,2007,125.0,47,35,40,45
+Türkiye,1.Lig,Ümraniyespor,20,Atalay Babacan,Central Midfield,28/06/2000 (26),€400k,2000,400.0,57,50,58,49
+Türkiye,1.Lig,Ümraniyespor,30,Yusuf Deniz Şaş,Central Midfield,26/09/2005 (20),€350k,2005,350.0,55,41,52,41
+Türkiye,1.Lig,Ümraniyespor,16,Kerem Şen,Central Midfield,14/06/2002 (24),€325k,2002,325.0,55,41,59,48
+Türkiye,1.Lig,Ümraniyespor,8,Serkan Göksu,Central Midfield,19/05/1993 (33),€175k,1993,175.0,52,47,44,45
+Türkiye,1.Lig,Ümraniyespor,61,Abdulkadir Parmak,Central Midfield,28/12/1994 (31),€175k,1994,175.0,52,46,62,53
+Türkiye,1.Lig,Ümraniyespor,17,Berat Yılmaz,Central Midfield,24/03/2006 (20),€150k,2006,150.0,49,40,51,44
+Türkiye,1.Lig,Ümraniyespor,28,Oğuzhan Aydoğan,Attacking Midfield,04/02/1997 (29),€225k,1997,225.0,53,42,63,36
+Türkiye,1.Lig,Ümraniyespor,7,Santeri Hostikka,Left Winger,30/09/1997 (28),€400k,1997,400.0,57,57,49,43
+Türkiye,1.Lig,Ümraniyespor,11,Álex Blanco,Left Winger,16/12/1998 (27),€300k,1998,300.0,55,59,49,46
+Türkiye,1.Lig,Ümraniyespor,77,Tunahan Taşçı,Right Winger,29/04/2002 (24),€600k,2002,600.0,59,50,60,48
+Türkiye,1.Lig,Ümraniyespor,18,Talha Bartu Özdemir,Right Winger,06/01/2007 (19),€500k,2007,500.0,56,70,52,39
+Türkiye,1.Lig,Ümraniyespor,27,Cebio Soukou,Right Winger,02/10/1992 (33),€125k,1992,125.0,50,59,44,36
+Türkiye,1.Lig,Ümraniyespor,9,Melih Bostan,Centre-Forward,08/04/2004 (22),€800k,2004,800.0,61,48,61,59
+Türkiye,1.Lig,Ümraniyespor,12,Toheeb Adeola Kosoko,Centre-Forward,03/03/2005 (21),€400k,2005,400.0,56,48,49,46
+Türkiye,1.Lig,Ümraniyespor,31,Deniz Aksoy,Centre-Forward,12/03/2007 (19),€150k,2007,150.0,49,38,43,56
+Türkiye,1.Lig,Ümraniyespor,55,Fodé Koita,Centre-Forward,21/10/1990 (35),€50k,1990,50.0,45,36,38,42

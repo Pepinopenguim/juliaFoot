@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,CD Macará,1,Rodrigo Rodríguez,Goalkeeper,25/11/1995 (30),€400k,1995,400.0,57,37,32,59
+Ecuador,LigaPro Serie A,CD Macará,12,Darwin Cuero,Goalkeeper,15/10/1994 (31),€100k,1994,100.0,49,39,39,48
+Ecuador,LigaPro Serie A,CD Macará,33,Julio Cárdenas,Goalkeeper,11/09/2000 (26),€100k,2000,100.0,48,33,43,46
+Ecuador,LigaPro Serie A,CD Macará,14,José Luis Marrufo,Centre-Back,12/05/1996 (30),€800k,1996,800.0,62,47,54,67
+Ecuador,LigaPro Serie A,CD Macará,21,Santiago Etchebarne,Centre-Back,01/09/1994 (32),€275k,1994,275.0,55,44,46,47
+Ecuador,LigaPro Serie A,CD Macará,4,Jairo Jiménez,Centre-Back,03/04/1995 (31),€100k,1995,100.0,49,39,37,46
+Ecuador,LigaPro Serie A,CD Macará,13,Luis Ayala,Left-Back,24/09/1993 (32),€200k,1993,200.0,53,52,44,39
+Ecuador,LigaPro Serie A,CD Macará,26,Marlon Medranda,Left-Back,19/05/1999 (27),€200k,1999,200.0,52,50,52,42
+Ecuador,LigaPro Serie A,CD Macará,25,Denilson Bolaños,Right-Back,18/08/2000 (26),€500k,2000,500.0,58,63,54,47
+Ecuador,LigaPro Serie A,CD Macará,11,Toño Espinoza,Right-Back,15/02/1996 (30),€250k,1996,250.0,54,40,46,39
+Ecuador,LigaPro Serie A,CD Macará,3,Juan Espinoza,Right-Back,17/06/2003 (23),€50k,2003,50.0,44,43,44,39
+Ecuador,LigaPro Serie A,CD Macará,15,Martín Tello,Defensive Midfield,16/09/2004 (22),€1.00m,2004,1000.0,62,45,57,63
+Ecuador,LigaPro Serie A,CD Macará,5,Jean Estacio,Defensive Midfield,11/10/1997 (28),€350k,1997,350.0,56,44,49,61
+Ecuador,LigaPro Serie A,CD Macará,16,José Cazares,Defensive Midfield,14/05/1991 (35),€150k,1991,150.0,51,41,54,48
+Ecuador,LigaPro Serie A,CD Macará,50,Carlos Caicedo,Midfielder,17/04/2007 (19),€50k,2007,50.0,42,26,37,34
+Ecuador,LigaPro Serie A,CD Macará,8,Gastón Blanc,Central Midfield,24/07/1996 (30),€300k,1996,300.0,55,44,55,52
+Ecuador,LigaPro Serie A,CD Macará,10,Matías Miranda,Central Midfield,05/05/2000 (26),€250k,2000,250.0,54,52,50,41
+Ecuador,LigaPro Serie A,CD Macará,27,Jordán Mohor,Left Midfield,12/12/2000 (25),€150k,2000,150.0,51,44,46,52
+Ecuador,LigaPro Serie A,CD Macará,30,Tommy Chamba,Attacking Midfield,23/10/2004 (21),€150k,2004,150.0,50,43,55,35
+Ecuador,LigaPro Serie A,CD Macará,87,José Klinger,Left Winger,10/03/2005 (21),€500k,2005,500.0,57,54,51,41
+Ecuador,LigaPro Serie A,CD Macará,17,Jordano Zambrano,Left Winger,13/04/2003 (23),€150k,2003,150.0,50,55,42,31
+Ecuador,LigaPro Serie A,CD Macará,20,Mateo Viera,Right Winger,04/11/2004 (21),€1.20m,2004,1200.0,63,67,62,42
+Ecuador,LigaPro Serie A,CD Macará,28,Agustín Campana,Right Winger,02/05/1998 (28),€750k,1998,750.0,61,67,55,54
+Ecuador,LigaPro Serie A,CD Macará,77,Jeison Chalá,Right Winger,08/12/1994 (31),€150k,1994,150.0,51,45,54,44
+Ecuador,LigaPro Serie A,CD Macará,9,Franco Posse,Centre-Forward,21/09/2000 (26),€1.20m,2000,1200.0,64,57,46,65
+Ecuador,LigaPro Serie A,CD Macará,7,Federico Paz,Centre-Forward,10/11/1994 (31),€500k,1994,500.0,59,43,46,67
+Ecuador,LigaPro Serie A,CD Macará,23,Nestor Caicedo,Centre-Forward,05/10/2003 (22),€500k,2003,500.0,58,43,54,53
+Ecuador,LigaPro Serie A,CD Macará,22,Luca Ferro,Centre-Forward,06/08/2001 (25),€125k,2001,125.0,49,38,42,43
+Ecuador,LigaPro Serie A,CD Macará,19,Patricio Ramos,Centre-Forward,11/02/2004 (22),€50k,2004,50.0,43,36,40,35
+Ecuador,LigaPro Serie A,CD Macará,18,Matías Cabeza,Centre-Forward,25/03/2006 (20),€25k,2006,25.0,39,28,42,30

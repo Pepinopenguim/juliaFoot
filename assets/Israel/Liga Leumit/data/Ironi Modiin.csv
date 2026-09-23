@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Israel,Liga Leumit,Ironi Modiin,22,Itamar Israeli,Goalkeeper,22/03/1992 (34),€50k,1992,50.0,45,24,39,48
+Israel,Liga Leumit,Ironi Modiin,18,Roy Beigel,Goalkeeper,05/07/1999 (27),-,1999,58.0,45,35,51,44
+Israel,Liga Leumit,Ironi Modiin,1,Michael Teitel,Goalkeeper,01/03/2006 (20),-,2006,71.0,45,28,31,43
+Israel,Liga Leumit,Ironi Modiin,93,Adir Córdoba,Centre-Back,31/01/2004 (22),€200k,2004,200.0,52,36,53,56
+Israel,Liga Leumit,Ironi Modiin,24,Arian Mrsulja,Centre-Back,11/02/1998 (28),€100k,1998,100.0,48,42,38,52
+Israel,Liga Leumit,Ironi Modiin,-,Gilad Ben Tzur,Centre-Back,01/02/2002 (24),-,2002,116.0,49,28,43,48
+Israel,Liga Leumit,Ironi Modiin,21,Gyorgei Kopraba,Centre-Back,01/02/2006 (20),-,2006,127.0,48,40,30,48
+Israel,Liga Leumit,Ironi Modiin,-,Tomer Machluf,Left-Back,09/08/2000 (26),€10k,2000,10.0,35,44,41,27
+Israel,Liga Leumit,Ironi Modiin,3,Ofek Geller,Left-Back,21/06/2004 (22),€10k,2004,10.0,34,38,30,26
+Israel,Liga Leumit,Ironi Modiin,19,Amit Hilo,Left-Back,08/10/2007 (18),-,2007,62.0,43,38,42,43
+Israel,Liga Leumit,Ironi Modiin,4,Michael Pistiner,Right-Back,01/03/2007 (19),€50k,2007,50.0,42,36,42,43
+Israel,Liga Leumit,Ironi Modiin,2,Shalev Samorlo,Right-Back,08/08/2000 (26),€25k,2000,25.0,40,39,35,33
+Israel,Liga Leumit,Ironi Modiin,26,Adir Maya,Right-Back,18/08/2003 (23),€25k,2003,25.0,40,34,28,48
+Israel,Liga Leumit,Ironi Modiin,88,Idan Avitov,Right-Back,01/11/2002 (23),-,2002,58.0,45,44,39,33
+Israel,Liga Leumit,Ironi Modiin,10,Tomer Benbenishti,Defensive Midfield,07/01/2000 (26),€75k,2000,75.0,46,41,53,38
+Israel,Liga Leumit,Ironi Modiin,15,Nir Lax,Defensive Midfield,10/08/1994 (32),€75k,1994,75.0,47,42,45,48
+Israel,Liga Leumit,Ironi Modiin,49,Asaf Arania,Defensive Midfield,19/10/2005 (20),€25k,2005,25.0,39,28,36,41
+Israel,Liga Leumit,Ironi Modiin,20,Amir Sabag,Midfielder,01/02/2006 (20),€10k,2006,10.0,34,37,28,30
+Israel,Liga Leumit,Ironi Modiin,30,Mohamad Adam Mahamid,Midfielder,01/10/2004 (21),-,2004,92.0,47,35,38,42
+Israel,Liga Leumit,Ironi Modiin,11,Maor Biton,Central Midfield,15/08/2004 (22),€100k,2004,100.0,47,41,56,44
+Israel,Liga Leumit,Ironi Modiin,-,Samuel Broun,Central Midfield,03/03/1998 (28),€75k,1998,75.0,47,40,39,47
+Israel,Liga Leumit,Ironi Modiin,6,Eli Magar,Central Midfield,30/11/2004 (21),€10k,2004,10.0,34,32,47,28
+Israel,Liga Leumit,Ironi Modiin,19,Avihai Wodaje,Attacking Midfield,14/09/1997 (29),€100k,1997,100.0,48,37,52,35
+Israel,Liga Leumit,Ironi Modiin,26,Ori Hassan,Attacking Midfield,01/05/2006 (20),€10k,2006,10.0,34,34,35,19
+Israel,Liga Leumit,Ironi Modiin,8,Shon Buskila,Attacking Midfield,01/03/1999 (27),-,1999,67.0,46,39,64,32
+Israel,Liga Leumit,Ironi Modiin,77,Omer Senior,Right Winger,23/02/2003 (23),€75k,2003,75.0,46,47,53,34
+Israel,Liga Leumit,Ironi Modiin,9,Luka Stor,Centre-Forward,05/07/1998 (28),€100k,1998,100.0,48,33,48,53
+Israel,Liga Leumit,Ironi Modiin,14,Shahar Hirsh,Centre-Forward,13/02/1993 (33),€50k,1993,50.0,45,38,32,37
+Israel,Liga Leumit,Ironi Modiin,23,Yarin Machluf,Centre-Forward,12/01/2000 (26),€50k,2000,50.0,44,33,34,48
+Israel,Liga Leumit,Ironi Modiin,-,Ben Azubel,Centre-Forward,19/09/1993 (33),€10k,1993,10.0,35,31,29,29
+Israel,Liga Leumit,Ironi Modiin,7,Guy Amsalem,Striker,25/08/2000 (26),€10k,2000,10.0,35,45,28,33
+Israel,Liga Leumit,Ironi Modiin,-,Oz Ziegler,Striker,01/03/2006 (20),-,2006,87.0,46,37,39,35
+Israel,Liga Leumit,Ironi Modiin,17,Aleksandr Suchkov,Centre-Forward,01/06/2006 (20),-,2006,67.0,44,29,38,57
+Israel,Liga Leumit,Ironi Modiin,99,Michael Ben Ami,Striker,01/01/2003 (23),-,2003,83.0,47,30,48,41

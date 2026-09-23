@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Austria,Bundesliga,Grazer AK 1902,23,Cican Stankovic,Goalkeeper,04/11/1992 (33),€250k,1992,250.0,55,47,49,50
+Austria,Bundesliga,Grazer AK 1902,1,Jakob Meierhofer,Goalkeeper,06/11/1997 (28),€200k,1997,200.0,53,37,38,48
+Austria,Bundesliga,Grazer AK 1902,26,Christoph Nicht,Goalkeeper,05/01/1994 (32),€100k,1994,100.0,49,33,38,52
+Austria,Bundesliga,Grazer AK 1902,82,Beres Owusu,Centre-Back,19/09/2003 (23),€800k,2003,800.0,61,44,40,64
+Austria,Bundesliga,Grazer AK 1902,2,Donovan Pines,Centre-Back,07/03/1998 (28),€500k,1998,500.0,58,36,47,60
+Austria,Bundesliga,Grazer AK 1902,3,Ludwig Vraa,Centre-Back,23/06/2005 (21),€400k,2005,400.0,56,41,48,56
+Austria,Bundesliga,Grazer AK 1902,27,Yannick Oberleitner,Centre-Back,27/05/2002 (24),€175k,2002,175.0,51,36,37,51
+Austria,Bundesliga,Grazer AK 1902,21,Michael Sollbauer,Centre-Back,15/05/1990 (36),€100k,1990,100.0,49,35,41,59
+Austria,Bundesliga,Grazer AK 1902,72,Petar Markovic,Centre-Back,05/02/2006 (20),€75k,2006,75.0,45,37,37,41
+Austria,Bundesliga,Grazer AK 1902,32,Leon Klassen,Left-Back,29/05/2000 (26),€600k,2000,600.0,59,59,51,57
+Austria,Bundesliga,Grazer AK 1902,48,Matthias Gragger,Left-Back,03/11/2001 (24),€250k,2001,250.0,54,52,57,30
+Austria,Bundesliga,Grazer AK 1902,37,Tim Trummer,Right-Back,10/11/2005 (20),€1.50m,2005,1500.0,64,61,52,60
+Austria,Bundesliga,Grazer AK 1902,14,Jacob Italiano,Right-Back,30/07/2001 (25),€600k,2001,600.0,59,53,54,41
+Austria,Bundesliga,Grazer AK 1902,28,Anderson,Right-Back,03/01/1998 (28),€500k,1998,500.0,58,51,58,55
+Austria,Bundesliga,Grazer AK 1902,8,Tobias Koch,Defensive Midfield,06/04/2001 (25),€400k,2001,400.0,57,40,46,59
+Austria,Bundesliga,Grazer AK 1902,6,Liam Hermesh,Defensive Midfield,12/03/2004 (22),€200k,2004,200.0,52,45,46,54
+Austria,Bundesliga,Grazer AK 1902,34,Peter Michorl,Central Midfield,09/05/1995 (31),€500k,1995,500.0,59,55,64,51
+Austria,Bundesliga,Grazer AK 1902,24,Christopher Cvetko,Central Midfield,02/04/1997 (29),€300k,1997,300.0,55,50,46,43
+Austria,Bundesliga,Grazer AK 1902,11,Mark Grosse,Attacking Midfield,01/02/1999 (27),€400k,1999,400.0,57,53,49,43
+Austria,Bundesliga,Grazer AK 1902,10,Christian Lichtenberger,Attacking Midfield,12/12/1995 (30),€300k,1995,300.0,55,52,46,44
+Austria,Bundesliga,Grazer AK 1902,29,Ismaël Guerti,Attacking Midfield,30/07/2004 (22),€250k,2004,250.0,53,53,55,36
+Austria,Bundesliga,Grazer AK 1902,17,Souleyman Mandey,Attacking Midfield,06/02/2006 (20),€200k,2006,200.0,51,45,48,53
+Austria,Bundesliga,Grazer AK 1902,25,Alexander Hofleitner,Centre-Forward,03/05/2000 (26),€350k,2000,350.0,56,42,60,63
+Austria,Bundesliga,Grazer AK 1902,9,Daniel Maderner,Centre-Forward,12/10/1995 (30),€300k,1995,300.0,55,47,49,55
+Austria,Bundesliga,Grazer AK 1902,7,Anthony Smits,Centre-Forward,21/05/2005 (21),€225k,2005,225.0,52,47,51,49

@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,1,Enis Kamga,Goalkeeper,08/07/2007 (19),€400k,2007,400.0,55,28,50,53
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,28,Fabian Heck,Goalkeeper,21/04/2005 (21),€50k,2005,50.0,43,27,38,48
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,12,Luca Tauer,Goalkeeper,06/02/2006 (20),-,2006,90.0,46,33,31,35
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,25,Ivan Knezevic,Centre-Back,09/03/2007 (19),€100k,2007,100.0,46,29,35,48
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,4,Ivan Smiljanic,Centre-Back,25/04/2004 (22),€75k,2004,75.0,46,34,55,40
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,27,Raphael Adiele,Centre-Back,30/03/2005 (21),€50k,2005,50.0,43,30,28,52
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,30,Leonardo Kraft,Centre-Back,21/08/2008 (18),-,2008,120.0,47,42,39,46
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,3,Melvin Wiesnet,Left-Back,31/08/2005 (21),€25k,2005,25.0,39,31,43,41
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,33,Nassim El Ouarti,Left-Back,12/01/2005 (21),€25k,2005,25.0,39,42,33,36
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,14,Finn Ammann,Left-Back,05/04/2007 (19),-,2007,110.0,47,39,42,38
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,8,Jean Zimmer,Right-Back,06/12/1993 (32),€200k,1993,200.0,53,62,55,45
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,22,Neal Gibs,Right-Back,01/01/2002 (24),€75k,2002,75.0,46,51,50,37
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,2,Linus Tautenhahn,Right-Back,07/12/2007 (18),€50k,2007,50.0,42,43,41,34
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,31,David Schramm,Defensive Midfield,28/06/2006 (20),€500k,2006,500.0,57,45,57,53
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,6,Denis Linsmayer,Defensive Midfield,19/09/1991 (35),€50k,1991,50.0,45,36,40,44
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,15,Dion Hofmeister,Central Midfield,11/07/2009 (17),€1.00m,2009,1000.0,60,58,59,49
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,23,Kian Scheer,Central Midfield,30/06/2007 (19),€100k,2007,100.0,46,40,47,40
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,5,Luke Dunne,Central Midfield,24/02/2005 (21),€25k,2005,25.0,39,26,32,36
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,16,Owen Gibs,Attacking Midfield,21/11/2006 (19),€200k,2006,200.0,51,44,59,43
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,10,Ben Reinheimer,Attacking Midfield,08/01/2004 (22),€50k,2004,50.0,43,40,41,37
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,34,Chernoh Bah,Attacking Midfield,14/05/2007 (19),€50k,2007,50.0,42,33,42,35
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,13,Sami Bousfia,Attacking Midfield,24/09/2007 (18),-,2007,87.0,45,34,50,42
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,7,Nicklas Shipnoski,Left Winger,01/01/1998 (28),€100k,1998,100.0,48,43,56,36
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,11,Lucas Leibrock,Left Winger,27/04/2005 (21),-,2005,86.0,46,49,54,37
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,21,Mohamed Benslaiman,Left Winger,10/03/2007 (19),-,2007,97.0,46,47,42,36
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,17,Ben Jungfleisch,Right Winger,14/06/2008 (18),€250k,2008,250.0,51,54,60,26
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,18,Erik Müller,Right Winger,11/06/2006 (20),€200k,2006,200.0,51,47,52,32
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,20,Newton Tamakloe,Right Winger,31/07/2006 (20),€50k,2006,50.0,42,48,33,27
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,26,Sean Wallace,Right Winger,28/07/2007 (19),€25k,2007,25.0,38,37,38,32
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,24,Oleg Skakun,Centre-Forward,28/10/2004 (21),€100k,2004,100.0,47,38,39,53
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,9,Chinedu Chukwukelu,Centre-Forward,21/07/2006 (20),€50k,2006,50.0,42,37,39,37
+Germany,Regionalliga Südwest,1.FC Kaiserslautern II,19,Marvin Yüsün,Centre-Forward,05/04/2007 (19),€50k,2007,50.0,42,37,45,37

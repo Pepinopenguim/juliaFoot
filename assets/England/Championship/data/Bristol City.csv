@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Championship,Bristol City,1,Sam Tickle,Goalkeeper,31/03/2002 (24),€1.20m,2002,1200.0,64,57,62,65
+England,Championship,Bristol City,40,Brad Collins,Goalkeeper,18/02/1997 (29),€900k,1997,900.0,62,49,43,70
+England,Championship,Bristol City,32,Lewis Thomas,Goalkeeper,20/09/1997 (29),€150k,1997,150.0,51,40,42,56
+England,Championship,Bristol City,38,Noah Eile,Centre-Back,19/07/2002 (24),€4.00m,2002,4000.0,72,47,61,69
+England,Championship,Bristol City,5,Rob Atkinson,Centre-Back,13/07/1998 (28),€2.50m,1998,2500.0,69,54,53,75
+England,Championship,Bristol City,15,Luke McNally,Centre-Back,20/09/1999 (27),€2.00m,1999,2000.0,67,40,51,75
+England,Championship,Bristol City,16,Rob Dickie,Centre-Back,03/03/1996 (30),€1.50m,1996,1500.0,66,62,56,69
+England,Championship,Bristol City,2,Lisav Eissat,Centre-Back,13/01/2005 (21),€1.40m,2005,1400.0,64,50,44,63
+England,Championship,Bristol City,3,Cameron Pring,Left-Back,22/01/1998 (28),€2.00m,1998,2000.0,68,60,66,62
+England,Championship,Bristol City,21,Rio Cardines,Left-Back,01/07/2006 (20),€300k,2006,300.0,53,44,43,47
+England,Championship,Bristol City,31,Elijah Morrison,Left-Back,18/03/2006 (20),€100k,2006,100.0,47,44,42,40
+England,Championship,Bristol City,24,Seb Naylor,Left-Back,10/09/2005 (21),-,2005,123.0,48,40,42,37
+England,Championship,Bristol City,19,George Tanner,Right-Back,16/11/1999 (26),€2.50m,1999,2500.0,69,62,67,63
+England,Championship,Bristol City,4,Adam Randell,Defensive Midfield,01/10/2000 (25),€3.00m,2000,3000.0,70,45,49,69
+England,Championship,Bristol City,6,Brian De Keersmaecker,Defensive Midfield,06/05/2000 (26),€2.50m,2000,2500.0,69,58,57,57
+England,Championship,Bristol City,27,Gibson Yah,Defensive Midfield,27/09/2003 (22),€1.30m,2003,1300.0,64,48,52,55
+England,Championship,Bristol City,12,Jason Knight,Central Midfield,13/02/2001 (25),€7.00m,2001,7000.0,76,65,68,75
+England,Championship,Bristol City,8,Joe Williams,Central Midfield,08/12/1996 (29),€800k,1996,800.0,62,47,68,56
+England,Championship,Bristol City,14,Tomi Horvat,Right Midfield,24/03/1999 (27),€4.00m,1999,4000.0,72,72,57,64
+England,Championship,Bristol City,10,Scott Twine,Attacking Midfield,14/07/1999 (27),€14.00m,1999,14000.0,81,61,88,79
+England,Championship,Bristol City,20,Sam Greenwood,Attacking Midfield,26/01/2002 (24),€2.00m,2002,2000.0,67,48,64,48
+England,Championship,Bristol City,11,Sam Bell,Left Winger,23/05/2002 (24),€1.00m,2002,1000.0,62,65,62,42
+England,Championship,Bristol City,17,Jed Wallace,Right Winger,26/03/1994 (32),€1.20m,1994,1200.0,65,65,60,50
+England,Championship,Bristol City,7,Yu Hirakawa,Right Winger,03/01/2001 (25),€1.00m,2001,1000.0,63,61,56,57
+England,Championship,Bristol City,23,Dom Ballard,Centre-Forward,01/04/2005 (21),€2.00m,2005,2000.0,66,57,63,71
+England,Championship,Bristol City,45,Elijah Adebayo,Centre-Forward,07/01/1998 (28),€2.00m,1998,2000.0,68,62,55,59
+England,Championship,Bristol City,9,Lorent Tolaj,Centre-Forward,23/10/2001 (24),€1.50m,2001,1500.0,65,51,59,69

@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,2. Bundesliga,1.FC Magdeburg,1,Dominik Reimann,Goalkeeper,18/06/1997 (29),€900k,1997,900.0,62,33,42,66
+Germany,2. Bundesliga,1.FC Magdeburg,30,Noah Kruth,Goalkeeper,24/06/2003 (23),€250k,2003,250.0,53,30,49,60
+Germany,2. Bundesliga,1.FC Magdeburg,40,Robert Kampa,Goalkeeper,13/02/2005 (21),€125k,2005,125.0,48,33,42,40
+Germany,2. Bundesliga,1.FC Magdeburg,42,Tjark Möbius,Goalkeeper,29/07/2008 (18),-,2008,123.0,47,30,40,51
+Germany,2. Bundesliga,1.FC Magdeburg,3,Anselmo García MacNulty,Centre-Back,19/02/2003 (23),€1.50m,2003,1500.0,65,47,57,68
+Germany,2. Bundesliga,1.FC Magdeburg,6,Paul Jaeckel,Centre-Back,22/07/1998 (28),€900k,1998,900.0,62,46,40,62
+Germany,2. Bundesliga,1.FC Magdeburg,5,Tobias Müller,Centre-Back,08/07/1994 (32),€550k,1994,550.0,59,48,51,63
+Germany,2. Bundesliga,1.FC Magdeburg,15,Daniel Heber,Centre-Back,04/07/1994 (32),€400k,1994,400.0,57,48,41,56
+Germany,2. Bundesliga,1.FC Magdeburg,34,Tarek Chahed,Centre-Back,23/06/1996 (30),€75k,1996,75.0,47,37,28,53
+Germany,2. Bundesliga,1.FC Magdeburg,17,Alexander Nollenberger,Left-Back,04/06/1997 (29),€800k,1997,800.0,62,57,65,48
+Germany,2. Bundesliga,1.FC Magdeburg,19,Lubambo Musonda,Left-Back,01/03/1995 (31),€600k,1995,600.0,60,57,54,62
+Germany,2. Bundesliga,1.FC Magdeburg,7,Herbert Bockhorn,Right-Back,31/01/1995 (31),€450k,1995,450.0,58,59,58,41
+Germany,2. Bundesliga,1.FC Magdeburg,28,Pierre Nadjombe,Right-Back,10/05/2003 (23),€400k,2003,400.0,56,48,46,55
+Germany,2. Bundesliga,1.FC Magdeburg,4,Eldin Dzogovic,Right-Back,08/06/2003 (23),€300k,2003,300.0,55,62,46,41
+Germany,2. Bundesliga,1.FC Magdeburg,38,Luka Hyryläinen,Defensive Midfield,25/08/2004 (22),€1.70m,2004,1700.0,65,53,62,60
+Germany,2. Bundesliga,1.FC Magdeburg,21,Falko Michel,Defensive Midfield,14/01/2001 (25),€1.20m,2001,1200.0,64,46,51,58
+Germany,2. Bundesliga,1.FC Magdeburg,14,Tony Reitz,Defensive Midfield,05/07/2004 (22),€400k,2004,400.0,56,56,47,53
+Germany,2. Bundesliga,1.FC Magdeburg,11,Felipe Chávez,Central Midfield,10/04/2007 (19),€4.00m,2007,4000.0,70,54,64,56
+Germany,2. Bundesliga,1.FC Magdeburg,26,Torben Müsel,Central Midfield,25/07/1999 (27),€450k,1999,450.0,58,56,59,56
+Germany,2. Bundesliga,1.FC Magdeburg,33,Leon Mergner,Central Midfield,21/07/2006 (20),€100k,2006,100.0,47,33,36,38
+Germany,2. Bundesliga,1.FC Magdeburg,10,Moritz-Broni Kwarteng,Attacking Midfield,28/04/1998 (28),€750k,1998,750.0,61,52,57,49
+Germany,2. Bundesliga,1.FC Magdeburg,23,Baris Atik,Left Winger,09/01/1995 (31),€800k,1995,800.0,62,57,75,44
+Germany,2. Bundesliga,1.FC Magdeburg,18,Chung-hyun Lee,Left Winger,12/09/2007 (19),-,2007,56.0,43,37,47,32
+Germany,2. Bundesliga,1.FC Magdeburg,8,Emmanuel Iyoha,Right Winger,11/10/1997 (28),€800k,1997,800.0,62,60,60,45
+Germany,2. Bundesliga,1.FC Magdeburg,27,Do-young Yoon,Right Winger,28/10/2006 (19),€700k,2006,700.0,59,60,59,39
+Germany,2. Bundesliga,1.FC Magdeburg,35,Magnus Baars,Right Winger,12/10/2006 (19),€400k,2006,400.0,55,58,58,37
+Germany,2. Bundesliga,1.FC Magdeburg,22,Mateusz Zukowski,Centre-Forward,23/11/2001 (24),€6.00m,2001,6000.0,75,69,57,75
+Germany,2. Bundesliga,1.FC Magdeburg,9,Roko Simic,Centre-Forward,10/09/2003 (23),€1.50m,2003,1500.0,65,63,62,63
+Germany,2. Bundesliga,1.FC Magdeburg,29,Richmond Tachie,Centre-Forward,21/04/1999 (27),€500k,1999,500.0,58,51,52,57
+Germany,2. Bundesliga,1.FC Magdeburg,20,Kevin Manthey,Centre-Forward,29/05/2007 (19),€150k,2007,150.0,49,43,47,54

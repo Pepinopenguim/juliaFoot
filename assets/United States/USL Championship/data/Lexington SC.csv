@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,USL Championship,Lexington SC,17,Oliver Semmle,Goalkeeper,28/03/1998 (28),€200k,1998,200.0,53,43,33,49
+United States,USL Championship,Lexington SC,99,Johan Peñaranda,Goalkeeper,03/01/2000 (26),€150k,2000,150.0,51,41,45,44
+United States,USL Championship,Lexington SC,31,Brooks Thompson,Goalkeeper,28/05/2002 (24),€125k,2002,125.0,49,31,37,55
+United States,USL Championship,Lexington SC,1,Logan Ketterer,Goalkeeper,09/11/1993 (32),€100k,1993,100.0,49,41,43,44
+United States,USL Championship,Lexington SC,40,Garrett Addams,Goalkeeper,25/03/2008 (18),-,2008,82.0,44,28,28,44
+United States,USL Championship,Lexington SC,24,Brady Stockton,Defender,(-),-,False,69.0,47,39,40,48
+United States,USL Championship,Lexington SC,5,Kendall Burks,Centre-Back,08/10/1999 (26),€175k,1999,175.0,52,44,36,60
+United States,USL Championship,Lexington SC,12,Xavier Zengue,Centre-Back,21/03/2001 (25),€75k,2001,75.0,46,40,36,47
+United States,USL Championship,Lexington SC,21,Marqes Muir,Centre-Back,21/09/2002 (24),-,2002,56.0,44,37,36,50
+United States,USL Championship,Lexington SC,2,Jacob Greene,Left-Back,23/03/2003 (23),€150k,2003,150.0,50,51,45,44
+United States,USL Championship,Lexington SC,98,Patrick Seagrist,Left-Back,21/02/1998 (28),-,1998,106.0,49,48,42,54
+United States,USL Championship,Lexington SC,14,Andrew Caborn,Left-Back,21/05/2008 (18),-,2008,105.0,46,42,38,39
+United States,USL Championship,Lexington SC,23,Javain Brown,Right-Back,09/03/1999 (27),€500k,1999,500.0,58,58,45,44
+United States,USL Championship,Lexington SC,6,Aaron Molloy,Defensive Midfield,11/01/1997 (29),€350k,1997,350.0,56,48,57,55
+United States,USL Championship,Lexington SC,96,Luís Felipe,Defensive Midfield,29/01/1996 (30),€200k,1996,200.0,53,43,44,49
+United States,USL Championship,Lexington SC,13,Cielo Tschantret,Defensive Midfield,22/02/2006 (20),€50k,2006,50.0,42,52,40,50
+United States,USL Championship,Lexington SC,28,Mason Kutch,Midfielder,21/08/2007 (19),-,2007,106.0,46,43,47,46
+United States,USL Championship,Lexington SC,8,Nick Firmino,Central Midfield,30/01/2001 (25),€200k,2001,200.0,52,40,46,44
+United States,USL Championship,Lexington SC,15,Noble Okello,Central Midfield,20/07/2000 (26),€200k,2000,200.0,52,41,53,45
+United States,USL Championship,Lexington SC,16,Blaine Ferri,Central Midfield,29/09/2000 (25),€175k,2000,175.0,52,40,55,51
+United States,USL Championship,Lexington SC,27,Braudílio Rodrigues,Attacking Midfield,15/11/1999 (26),€150k,1999,150.0,51,49,47,35
+United States,USL Championship,Lexington SC,77,Jonathan Lewis,Left Winger,04/06/1997 (29),€300k,1997,300.0,55,53,58,43
+United States,USL Championship,Lexington SC,19,Tarik Scott,Left Winger,23/04/2005 (21),€150k,2005,150.0,49,56,44,33
+United States,USL Championship,Lexington SC,7,Marcus Epps,Right Winger,06/01/1995 (31),€175k,1995,175.0,52,56,53,38
+United States,USL Championship,Lexington SC,20,Milo Yosef,Right Winger,11/09/1998 (28),€100k,1998,100.0,48,46,37,30
+United States,USL Championship,Lexington SC,34,Malcolm Fry,Right Winger,15/05/2005 (21),€75k,2005,75.0,45,36,47,32
+United States,USL Championship,Lexington SC,9,Phillip Goodrum,Centre-Forward,20/06/1997 (29),€275k,1997,275.0,55,41,54,56

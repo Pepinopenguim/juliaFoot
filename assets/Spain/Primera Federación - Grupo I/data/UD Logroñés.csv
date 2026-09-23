@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Primera Federación - Grupo I,UD Logroñés,1,Taliby Konate,Goalkeeper,17/12/1997 (28),€200k,1997,200.0,53,32,50,62
+Spain,Primera Federación - Grupo I,UD Logroñés,13,Fermín Sobrón,Goalkeeper,15/11/1995 (30),€200k,1995,200.0,53,43,47,54
+Spain,Primera Federación - Grupo I,UD Logroñés,5,Bolo,Centre-Back,05/10/2001 (24),€200k,2001,200.0,52,33,37,55
+Spain,Primera Federación - Grupo I,UD Logroñés,15,Manu Pedreño,Centre-Back,09/10/2000 (25),€200k,2000,200.0,52,45,38,51
+Spain,Primera Federación - Grupo I,UD Logroñés,22,Carlos García-Die,Centre-Back,07/07/2000 (26),€200k,2000,200.0,52,42,51,65
+Spain,Primera Federación - Grupo I,UD Logroñés,4,Eduardo Cabetas,Centre-Back,19/08/1995 (31),€150k,1995,150.0,51,35,43,48
+Spain,Primera Federación - Grupo I,UD Logroñés,3,Sergio Camacho,Left-Back,08/05/2002 (24),€200k,2002,200.0,52,54,36,48
+Spain,Primera Federación - Grupo I,UD Logroñés,12,Miguel Barandalla,Left-Back,24/03/2004 (22),€200k,2004,200.0,52,50,47,41
+Spain,Primera Federación - Grupo I,UD Logroñés,23,Jaime Vallejo,Left-Back,18/05/2002 (24),€150k,2002,150.0,50,38,49,43
+Spain,Primera Federación - Grupo I,UD Logroñés,2,José Val,Right-Back,13/09/1999 (27),€200k,1999,200.0,52,53,40,45
+Spain,Primera Federación - Grupo I,UD Logroñés,6,Mario Maroto,Central Midfield,28/11/2003 (22),€200k,2003,200.0,52,47,48,44
+Spain,Primera Federación - Grupo I,UD Logroñés,8,Miguel Marí,Central Midfield,30/06/1997 (29),€200k,1997,200.0,53,45,53,45
+Spain,Primera Federación - Grupo I,UD Logroñés,14,David Navarro,Central Midfield,07/02/2003 (23),€200k,2003,200.0,52,45,61,48
+Spain,Primera Federación - Grupo I,UD Logroñés,16,Mikel Zabala,Central Midfield,02/07/2001 (25),€200k,2001,200.0,52,38,54,55
+Spain,Primera Federación - Grupo I,UD Logroñés,10,Quique Rivero,Central Midfield,16/04/1992 (34),€100k,1992,100.0,49,44,62,45
+Spain,Primera Federación - Grupo I,UD Logroñés,28,Latif Issman,Central Midfield,01/11/2006 (19),€25k,2006,25.0,39,27,23,43
+Spain,Primera Federación - Grupo I,UD Logroñés,20,Anai Morales,Attacking Midfield,13/06/2006 (20),€400k,2006,400.0,55,39,50,35
+Spain,Primera Federación - Grupo I,UD Logroñés,19,Ibai Asenjo,Left Winger,13/11/2003 (22),€100k,2003,100.0,48,46,39,37
+Spain,Primera Federación - Grupo I,UD Logroñés,21,Ismael Santana,Right Winger,18/01/2004 (22),€300k,2004,300.0,54,56,49,48
+Spain,Primera Federación - Grupo I,UD Logroñés,18,Papa Ba,Right Winger,19/04/2004 (22),€200k,2004,200.0,52,59,51,43
+Spain,Primera Federación - Grupo I,UD Logroñés,23,Miguelete,Second Striker,09/05/2001 (25),€250k,2001,250.0,54,53,54,44
+Spain,Primera Federación - Grupo I,UD Logroñés,9,Berto Rosas,Centre-Forward,19/08/2002 (24),€300k,2002,300.0,55,39,63,57
+Spain,Primera Federación - Grupo I,UD Logroñés,11,Marcos Baselga,Centre-Forward,15/02/1999 (27),€300k,1999,300.0,55,49,43,55
+Spain,Primera Federación - Grupo I,UD Logroñés,7,David Amigo,Centre-Forward,22/10/2002 (23),€200k,2002,200.0,52,47,43,44

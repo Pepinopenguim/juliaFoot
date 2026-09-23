@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,CD Eldense,13,Juan Palomares,Goalkeeper,25/07/2000 (26),€500k,2000,500.0,58,43,42,58
+Spain,LaLiga2,CD Eldense,1,Ramón Vila,Goalkeeper,18/02/2002 (24),€200k,2002,200.0,52,33,50,41
+Spain,LaLiga2,CD Eldense,2,Iker Recio,Centre-Back,17/06/2001 (25),€800k,2001,800.0,61,57,41,67
+Spain,LaLiga2,CD Eldense,4,Floris Smand,Centre-Back,20/01/2003 (23),€400k,2003,400.0,56,47,28,60
+Spain,LaLiga2,CD Eldense,5,Álex Serradell,Centre-Back,14/08/2002 (24),€300k,2002,300.0,55,40,44,52
+Spain,LaLiga2,CD Eldense,34,Javier Olaizola,Centre-Back,15/03/2007 (19),-,2007,111.0,47,35,37,46
+Spain,LaLiga2,CD Eldense,3,Juan Larios,Left-Back,12/01/2004 (22),€1.20m,2004,1200.0,63,57,58,59
+Spain,LaLiga2,CD Eldense,23,Jordi Martín,Left-Back,05/01/2001 (25),€400k,2001,400.0,57,47,56,52
+Spain,LaLiga2,CD Eldense,21,David Ruiz,Left-Back,17/04/2003 (23),€300k,2003,300.0,55,52,53,62
+Spain,LaLiga2,CD Eldense,22,Julien Yanda,Left-Back,22/08/2007 (19),€300k,2007,300.0,53,64,40,45
+Spain,LaLiga2,CD Eldense,17,Jesús Clemente,Right-Back,08/09/2000 (26),€400k,2000,400.0,57,51,53,44
+Spain,LaLiga2,CD Eldense,19,Alejandro Ibarrondo,Right-Back,16/05/2001 (25),€200k,2001,200.0,52,55,47,48
+Spain,LaLiga2,CD Eldense,15,Carlos Guirao,Defensive Midfield,27/04/2003 (23),€300k,2003,300.0,55,36,49,48
+Spain,LaLiga2,CD Eldense,14,Justin Smith,Central Midfield,04/02/2003 (23),€800k,2003,800.0,61,48,62,52
+Spain,LaLiga2,CD Eldense,18,Guillermo Macho,Central Midfield,03/01/2003 (23),€250k,2003,250.0,53,41,45,44
+Spain,LaLiga2,CD Eldense,6,Borja Calvo,Central Midfield,29/01/2002 (24),€200k,2002,200.0,52,53,53,48
+Spain,LaLiga2,CD Eldense,12,Roberto López,Attacking Midfield,24/04/2000 (26),€800k,2000,800.0,61,49,53,48
+Spain,LaLiga2,CD Eldense,24,Javi Martínez,Attacking Midfield,22/12/1999 (26),€800k,1999,800.0,61,57,70,49
+Spain,LaLiga2,CD Eldense,8,Marcos Bustillo,Attacking Midfield,12/01/2001 (25),€300k,2001,300.0,55,58,58,36
+Spain,LaLiga2,CD Eldense,20,Waldo Rubio,Left Winger,17/08/1995 (31),€450k,1995,450.0,58,64,57,40
+Spain,LaLiga2,CD Eldense,7,Jorge Rastrojo,Left Winger,01/04/2000 (26),€200k,2000,200.0,52,45,51,40
+Spain,LaLiga2,CD Eldense,10,Fidel,Left Winger,27/10/1989 (36),€100k,1989,100.0,49,41,51,38
+Spain,LaLiga2,CD Eldense,33,Aingeru Olabarrieta,Right Winger,14/11/2005 (20),€800k,2005,800.0,60,62,53,44
+Spain,LaLiga2,CD Eldense,16,Pau Cabanes,Centre-Forward,17/02/2005 (21),€800k,2005,800.0,60,51,47,59
+Spain,LaLiga2,CD Eldense,11,Manu Nieto,Centre-Forward,29/03/1998 (28),€500k,1998,500.0,58,49,61,60
+Spain,LaLiga2,CD Eldense,9,Mariano Carmona,Centre-Forward,20/06/2001 (25),€200k,2001,200.0,52,42,55,61
+Spain,LaLiga2,CD Eldense,29,Dinis Rodrigues,Centre-Forward,14/07/2005 (21),€175k,2005,175.0,50,45,43,49

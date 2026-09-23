@@ -1,0 +1,21 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Iceland,Besta deild,Breidablik Kópavogur,1,Anton Ari Einarsson,Goalkeeper,25/08/1994 (32),€200k,1994,200.0,53,31,46,54
+Iceland,Besta deild,Breidablik Kópavogur,12,Gylfi Berg Snaehólm,Goalkeeper,21/09/2008 (18),-,2008,53.0,42,28,36,43
+Iceland,Besta deild,Breidablik Kópavogur,-,Hlynur Freyr Karlsson,Centre-Back,06/04/2004 (22),€350k,2004,350.0,55,33,40,45
+Iceland,Besta deild,Breidablik Kópavogur,21,Viktor Örn Margeirsson,Centre-Back,22/07/1994 (32),€200k,1994,200.0,53,38,46,60
+Iceland,Besta deild,Breidablik Kópavogur,5,Ívar Örn Árnason,Centre-Back,12/04/1996 (30),€175k,1996,175.0,52,30,43,46
+Iceland,Besta deild,Breidablik Kópavogur,4,Ásgeir Helgi Orrason,Centre-Back,19/05/2005 (21),€100k,2005,100.0,47,37,28,52
+Iceland,Besta deild,Breidablik Kópavogur,18,Davíd Ingvarsson,Left-Back,25/04/1999 (27),€125k,1999,125.0,50,52,32,30
+Iceland,Besta deild,Breidablik Kópavogur,19,Kristinn Jónsson,Left-Back,04/08/1990 (36),€10k,1990,10.0,36,33,32,25
+Iceland,Besta deild,Breidablik Kópavogur,17,Valgeir Valgeirsson,Right-Back,22/09/2002 (24),€300k,2002,300.0,55,52,52,57
+Iceland,Besta deild,Breidablik Kópavogur,29,Gabríel Snaer Hallsson,Right-Back,03/01/2007 (19),€25k,2007,25.0,38,41,38,27
+Iceland,Besta deild,Breidablik Kópavogur,13,Anton Logi Lúdvíksson,Defensive Midfield,13/03/2003 (23),€300k,2003,300.0,55,48,39,66
+Iceland,Besta deild,Breidablik Kópavogur,7,Höskuldur Gunnlaugsson,Central Midfield,26/09/1994 (31),€300k,1994,300.0,56,42,60,44
+Iceland,Besta deild,Breidablik Kópavogur,8,Viktor Karl Einarsson,Central Midfield,30/01/1997 (29),€300k,1997,300.0,55,45,48,52
+Iceland,Besta deild,Breidablik Kópavogur,30,Andri Rafn Yeoman,Central Midfield,18/04/1992 (34),€50k,1992,50.0,45,32,40,41
+Iceland,Besta deild,Breidablik Kópavogur,10,Kristinn Steindórsson,Attacking Midfield,29/04/1990 (36),€50k,1990,50.0,45,43,54,27
+Iceland,Besta deild,Breidablik Kópavogur,11,Aron Bjarnason,Left Winger,14/10/1995 (30),€250k,1995,250.0,54,57,52,49
+Iceland,Besta deild,Breidablik Kópavogur,9,Óli Valur Ómarsson,Right Winger,09/01/2003 (23),€250k,2003,250.0,53,57,57,33
+Iceland,Besta deild,Breidablik Kópavogur,22,Jónatan Gudni Arnarsson,Right Winger,09/02/2007 (19),€25k,2007,25.0,38,23,33,30
+Iceland,Besta deild,Breidablik Kópavogur,-,Thor Úlfarsson,Centre-Forward,27/12/2000 (25),€300k,2000,300.0,55,50,46,59
+Iceland,Besta deild,Breidablik Kópavogur,23,Kristófer Kristinsson,Centre-Forward,07/04/1999 (27),€200k,1999,200.0,52,43,48,46

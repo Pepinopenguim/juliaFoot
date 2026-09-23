@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Austin FC,1,Brad Stuver,Goalkeeper,16/04/1991 (35),€300k,1991,300.0,56,32,48,52
+United States,Major League Soccer,Austin FC,12,Damian Las,Goalkeeper,11/04/2002 (24),€300k,2002,300.0,55,40,47,51
+United States,Major League Soccer,Austin FC,5,Oleksandr Svatok,Centre-Back,27/09/1994 (31),€1.20m,1994,1200.0,65,45,46,68
+United States,Major League Soccer,Austin FC,4,Brendan Hines-Ike,Centre-Back,30/11/1994 (31),€1.00m,1994,1000.0,63,50,48,68
+United States,Major League Soccer,Austin FC,35,Mateja Djordjević,Centre-Back,17/01/2003 (23),€1.00m,2003,1000.0,62,39,49,61
+United States,Major League Soccer,Austin FC,15,Jon Bell,Centre-Back,26/08/1997 (29),€300k,1997,300.0,55,36,39,64
+United States,Major League Soccer,Austin FC,22,Christopher Applewhite,Centre-Back,23/08/2007 (19),€150k,2007,150.0,49,35,39,45
+United States,Major League Soccer,Austin FC,30,Joseph Rosales,Left-Back,06/11/2000 (25),€2.50m,2000,2500.0,69,70,64,59
+United States,Major League Soccer,Austin FC,29,Guilherme Biro,Left-Back,01/05/2000 (26),€2.00m,2000,2000.0,67,62,54,60
+United States,Major League Soccer,Austin FC,23,Žan Kolmanič,Left-Back,03/03/2000 (26),€800k,2000,800.0,61,50,52,58
+United States,Major League Soccer,Austin FC,17,Jon Gallagher,Right-Back,23/02/1996 (30),€1.80m,1996,1800.0,67,69,60,61
+United States,Major League Soccer,Austin FC,3,Mikkel Desler,Right-Back,19/02/1995 (31),€1.20m,1995,1200.0,64,56,50,53
+United States,Major League Soccer,Austin FC,2,Riley Thomas,Right-Back,15/03/2002 (24),-,2002,132.0,50,47,43,39
+United States,Major League Soccer,Austin FC,6,Ilie Sánchez,Defensive Midfield,21/11/1990 (35),€200k,1990,200.0,53,47,48,53
+United States,Major League Soccer,Austin FC,14,Besard Šabović,Central Midfield,05/01/1998 (28),€1.50m,1998,1500.0,66,57,86,52
+United States,Major League Soccer,Austin FC,38,Ervin Torres,Central Midfield,14/11/2007 (18),€800k,2007,800.0,59,54,59,60
+United States,Major League Soccer,Austin FC,24,Jorge Alastuey,Central Midfield,14/05/2003 (23),€100k,2003,100.0,48,37,42,42
+United States,Major League Soccer,Austin FC,32,Micah Burton,Attacking Midfield,26/03/2006 (20),€100k,2006,100.0,47,43,48,33
+United States,Major League Soccer,Austin FC,10,Myrto Uzuni,Left Winger,31/05/1995 (31),€4.00m,1995,4000.0,73,76,71,62
+United States,Major League Soccer,Austin FC,77,Przemysław Płacheta,Left Winger,23/03/1998 (28),€1.00m,1998,1000.0,63,67,65,52
+United States,Major League Soccer,Austin FC,11,Facundo Torres,Right Winger,13/04/2000 (26),€10.00m,2000,10000.0,78,81,79,74
+United States,Major League Soccer,Austin FC,9,Brandon Vazquez,Centre-Forward,14/10/1998 (27),€5.00m,1998,5000.0,74,56,53,72
+United States,Major League Soccer,Austin FC,21,Christian Ramirez,Centre-Forward,04/04/1991 (35),€200k,1991,200.0,53,41,47,44

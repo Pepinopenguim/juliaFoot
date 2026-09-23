@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,Süper Lig,Genclerbirligi Ankara,70,İrfan Can Eğribayat,Goalkeeper,30/06/1998 (28),€1.20m,1998,1200.0,64,43,53,57
+Türkiye,Süper Lig,Genclerbirligi Ankara,23,Gökhan Akkan,Goalkeeper,01/01/1995 (31),€350k,1995,350.0,56,36,47,65
+Türkiye,Süper Lig,Genclerbirligi Ankara,61,Berk Deniz Çukurcu,Goalkeeper,02/01/2008 (18),-,2008,116.0,47,35,39,45
+Türkiye,Süper Lig,Genclerbirligi Ankara,90,Metehan Baltacı,Centre-Back,03/11/2002 (23),€1.50m,2002,1500.0,65,50,42,70
+Türkiye,Süper Lig,Genclerbirligi Ankara,6,Dimitrios Goutas,Centre-Back,04/04/1994 (32),€800k,1994,800.0,62,44,49,66
+Türkiye,Süper Lig,Genclerbirligi Ankara,2,Thalisson,Centre-Back,07/05/1998 (28),€700k,1998,700.0,61,52,48,57
+Türkiye,Süper Lig,Genclerbirligi Ankara,53,Ensar Çavuşoğlu,Centre-Back,01/01/2002 (24),€400k,2002,400.0,57,47,39,62
+Türkiye,Süper Lig,Genclerbirligi Ankara,15,Arda Çağan Çelik,Centre-Back,29/03/2005 (21),-,2005,103.0,47,44,30,58
+Türkiye,Süper Lig,Genclerbirligi Ankara,11,Kévin Rodrigues,Left-Back,05/03/1994 (32),€800k,1994,800.0,62,58,55,56
+Türkiye,Süper Lig,Genclerbirligi Ankara,77,Abdurrahim Dursun,Left-Back,01/12/1998 (27),€250k,1998,250.0,54,47,53,52
+Türkiye,Süper Lig,Genclerbirligi Ankara,3,Hamza Aydar,Left-Back,20/09/2008 (18),-,2008,121.0,47,52,41,48
+Türkiye,Süper Lig,Genclerbirligi Ankara,13,Pedro Pereira,Right-Back,22/01/1998 (28),€1.20m,1998,1200.0,64,67,62,45
+Türkiye,Süper Lig,Genclerbirligi Ankara,88,Fıratcan Üzüm,Right-Back,04/06/1999 (27),€200k,1999,200.0,52,44,46,44
+Türkiye,Süper Lig,Genclerbirligi Ankara,83,Rafael Luís,Defensive Midfield,18/02/2005 (21),€5.00m,2005,5000.0,72,51,59,73
+Türkiye,Süper Lig,Genclerbirligi Ankara,19,Cheikh Niasse,Defensive Midfield,19/01/2000 (26),€2.00m,2000,2000.0,67,48,65,69
+Türkiye,Süper Lig,Genclerbirligi Ankara,42,Ousmane Diabate,Defensive Midfield,24/09/2007 (18),€1.00m,2007,1000.0,61,41,54,54
+Türkiye,Süper Lig,Genclerbirligi Ankara,5,Peter Etebo,Defensive Midfield,09/11/1995 (30),€200k,1995,200.0,53,44,41,51
+Türkiye,Süper Lig,Genclerbirligi Ankara,10,Franco Tongya,Central Midfield,13/03/2002 (24),€2.00m,2002,2000.0,67,60,71,53
+Türkiye,Süper Lig,Genclerbirligi Ankara,35,Oğulcan Ülgün,Central Midfield,11/05/1998 (28),€1.20m,1998,1200.0,64,52,72,67
+Türkiye,Süper Lig,Genclerbirligi Ankara,48,Salih Uçan,Central Midfield,06/01/1994 (32),€800k,1994,800.0,62,53,57,57
+Türkiye,Süper Lig,Genclerbirligi Ankara,52,Göktuğ Erdem,Central Midfield,30/08/2003 (23),-,2003,126.0,49,40,56,38
+Türkiye,Süper Lig,Genclerbirligi Ankara,45,Prince Martor Jr.,Left Winger,09/07/2007 (19),€100k,2007,100.0,46,46,54,27
+Türkiye,Süper Lig,Genclerbirligi Ankara,17,Erk Aslan,Left Winger,07/11/2008 (17),-,2008,80.0,44,52,41,35
+Türkiye,Süper Lig,Genclerbirligi Ankara,7,Tiago Gouveia,Right Winger,18/06/2001 (25),€3.50m,2001,3500.0,71,66,86,50
+Türkiye,Süper Lig,Genclerbirligi Ankara,14,Adama Traoré,Right Winger,05/06/1995 (31),€1.50m,1995,1500.0,66,73,64,50
+Türkiye,Süper Lig,Genclerbirligi Ankara,20,Sékou Koïta,Centre-Forward,28/11/1999 (26),€2.50m,1999,2500.0,69,56,62,67
+Türkiye,Süper Lig,Genclerbirligi Ankara,9,Pedro Mendes,Centre-Forward,01/08/1999 (27),€1.20m,1999,1200.0,64,45,53,71
+Türkiye,Süper Lig,Genclerbirligi Ankara,12,Victor Orakpo,Centre-Forward,14/01/2006 (20),€400k,2006,400.0,55,51,44,60
+Türkiye,Süper Lig,Genclerbirligi Ankara,99,Ayaz Özcan,Centre-Forward,01/10/2009 (16),€50k,2009,50.0,42,30,34,47
+Türkiye,Süper Lig,Genclerbirligi Ankara,-,Arda Akgül,Centre-Forward,25/03/2005 (21),-,2005,62.0,44,47,37,43

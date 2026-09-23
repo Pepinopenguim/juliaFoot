@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Northern Ireland,Premiership,Bangor FC,1,Gareth Deane,Goalkeeper,14/06/1994 (32),€100k,1994,100.0,49,32,36,45
+Northern Ireland,Premiership,Bangor FC,13,Patrick Solis Grogan,Goalkeeper,10/02/2004 (22),€75k,2004,75.0,46,26,35,47
+Northern Ireland,Premiership,Bangor FC,27,Lawton McMahon,Goalkeeper,15/10/2008 (17),€10k,2008,10.0,33,32,40,40
+Northern Ireland,Premiership,Bangor FC,5,Harry Lynch,Centre-Back,16/05/2006 (20),€225k,2006,225.0,52,46,41,48
+Northern Ireland,Premiership,Bangor FC,28,Stephen McGuinness,Centre-Back,17/07/2003 (23),€150k,2003,150.0,50,35,47,52
+Northern Ireland,Premiership,Bangor FC,4,Lewis Francis,Centre-Back,15/04/2004 (22),€100k,2004,100.0,47,41,34,58
+Northern Ireland,Premiership,Bangor FC,16,Alfie Mitchell,Centre-Back,03/05/2008 (18),€50k,2008,50.0,42,39,41,33
+Northern Ireland,Premiership,Bangor FC,3,Reece Neale,Left-Back,14/05/1998 (28),€150k,1998,150.0,51,45,41,49
+Northern Ireland,Premiership,Bangor FC,12,Steven McCullough,Left-Back,30/08/1994 (32),€150k,1994,150.0,51,62,42,45
+Northern Ireland,Premiership,Bangor FC,29,Iestyn Hughes,Right-Back,31/10/2002 (23),€150k,2002,150.0,50,55,49,44
+Northern Ireland,Premiership,Bangor FC,2,Caomhan McGuinness,Right-Back,14/01/2000 (26),€10k,2000,10.0,35,30,27,26
+Northern Ireland,Premiership,Bangor FC,8,Tiernan Mulvenna,Defensive Midfield,05/12/1997 (28),€150k,1997,150.0,51,39,52,48
+Northern Ireland,Premiership,Bangor FC,18,Oisin Devlin,Defensive Midfield,09/10/2006 (19),€50k,2006,50.0,42,32,43,36
+Northern Ireland,Premiership,Bangor FC,24,Jeremi Rodríguez,Defensive Midfield,04/09/2003 (23),-,2003,83.0,47,42,52,55
+Northern Ireland,Premiership,Bangor FC,23,MacKenzie Strachan,Defensive Midfield,23/02/2004 (22),-,2004,81.0,46,27,38,49
+Northern Ireland,Premiership,Bangor FC,7,Liam Hassin,Central Midfield,15/03/2001 (25),€175k,2001,175.0,51,40,52,48
+Northern Ireland,Premiership,Bangor FC,15,Jack O'Mahony,Central Midfield,26/01/2000 (26),€100k,2000,100.0,48,36,48,36
+Northern Ireland,Premiership,Bangor FC,6,Lewis Harrison,Central Midfield,13/05/1999 (27),€75k,1999,75.0,46,41,46,34
+Northern Ireland,Premiership,Bangor FC,9,Ben Arthurs,Centre-Forward,05/05/1998 (28),€175k,1998,175.0,52,47,57,56
+Northern Ireland,Premiership,Bangor FC,10,Ben Cushnie,Centre-Forward,07/08/2001 (25),€100k,2001,100.0,48,41,43,50
+Northern Ireland,Premiership,Bangor FC,21,Jay Boyd,Centre-Forward,09/01/2003 (23),€50k,2003,50.0,44,44,42,46
+Northern Ireland,Premiership,Bangor FC,20,Lucas McRoberts,Centre-Forward,20/01/2007 (19),-,2007,101.0,46,38,50,51

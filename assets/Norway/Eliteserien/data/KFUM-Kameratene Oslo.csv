@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Eliteserien,KFUM-Kameratene Oslo,1,Emil Ødegaard,Goalkeeper,29/04/1999 (27),€450k,1999,450.0,58,36,46,52
+Norway,Eliteserien,KFUM-Kameratene Oslo,25,Håvar Jenssen,Goalkeeper,10/04/1996 (30),€250k,1996,250.0,54,45,46,53
+Norway,Eliteserien,KFUM-Kameratene Oslo,2,Daniel Schneider,Centre-Back,01/03/2002 (24),€700k,2002,700.0,60,48,51,55
+Norway,Eliteserien,KFUM-Kameratene Oslo,24,Håkon Røsten,Centre-Back,21/02/2005 (21),€500k,2005,500.0,57,42,51,61
+Norway,Eliteserien,KFUM-Kameratene Oslo,13,Brage Skaret,Centre-Back,28/04/2002 (24),€450k,2002,450.0,57,45,56,69
+Norway,Eliteserien,KFUM-Kameratene Oslo,5,Fredrik Berglie,Centre-Back,28/12/1996 (29),€400k,1996,400.0,57,42,41,54
+Norway,Eliteserien,KFUM-Kameratene Oslo,3,Ayoub Aleesami,Centre-Back,09/02/1996 (30),€200k,1996,200.0,53,35,51,56
+Norway,Eliteserien,KFUM-Kameratene Oslo,19,Eirik Saunes,Left-Back,22/09/1998 (28),€450k,1998,450.0,58,56,54,46
+Norway,Eliteserien,KFUM-Kameratene Oslo,16,Jonas Lange Hjorth,Left-Back,30/01/2001 (25),€400k,2001,400.0,57,59,49,43
+Norway,Eliteserien,KFUM-Kameratene Oslo,33,Amin Nouri,Right-Back,10/01/1990 (36),€50k,1990,50.0,45,43,38,36
+Norway,Eliteserien,KFUM-Kameratene Oslo,7,Robin Rasch,Defensive Midfield,10/01/1994 (32),€350k,1994,350.0,57,50,59,51
+Norway,Eliteserien,KFUM-Kameratene Oslo,30,Marko Vuckovic,Midfielder,06/04/2010 (16),-,2010,63.0,43,26,36,44
+Norway,Eliteserien,KFUM-Kameratene Oslo,8,Brage Tobiassen,Central Midfield,26/09/2006 (19),€500k,2006,500.0,57,41,57,50
+Norway,Eliteserien,KFUM-Kameratene Oslo,27,Tore André Sørås,Central Midfield,18/06/1998 (28),€350k,1998,350.0,56,47,67,58
+Norway,Eliteserien,KFUM-Kameratene Oslo,6,Jacob Blixt Flaten,Central Midfield,12/04/2002 (24),€250k,2002,250.0,54,42,44,43
+Norway,Eliteserien,KFUM-Kameratene Oslo,14,Håkon Helland Hoseth,Right Midfield,19/03/1999 (27),€400k,1999,400.0,57,51,47,35
+Norway,Eliteserien,KFUM-Kameratene Oslo,21,Sander Sjøkvist,Right Midfield,09/03/1999 (27),€300k,1999,300.0,55,53,54,61
+Norway,Eliteserien,KFUM-Kameratene Oslo,-,Ola Visted,Attacking Midfield,30/03/2005 (21),€600k,2005,600.0,58,45,54,57
+Norway,Eliteserien,KFUM-Kameratene Oslo,9,Martin Tangen Vinjor,Attacking Midfield,29/09/1999 (26),€350k,1999,350.0,56,55,48,36
+Norway,Eliteserien,KFUM-Kameratene Oslo,10,Bilal Njie,Left Winger,13/06/1998 (28),€250k,1998,250.0,54,60,57,39
+Norway,Eliteserien,KFUM-Kameratene Oslo,-,Promise Meliga Jr.,Right Winger,21/08/2007 (19),€600k,2007,600.0,57,56,49,50
+Norway,Eliteserien,KFUM-Kameratene Oslo,18,Rasmus Eggen Vinge,Right Winger,28/01/2001 (25),€500k,2001,500.0,58,67,66,47
+Norway,Eliteserien,KFUM-Kameratene Oslo,42,David Hickson,Right Winger,09/07/1997 (29),€250k,1997,250.0,54,55,45,43
+Norway,Eliteserien,KFUM-Kameratene Oslo,20,Mostafa Najafzadeh,Right Winger,26/01/2008 (18),€100k,2008,100.0,46,44,48,33
+Norway,Eliteserien,KFUM-Kameratene Oslo,23,Magnus Wolff Eikrem,Second Striker,08/08/1990 (36),€200k,1990,200.0,53,49,55,46
+Norway,Eliteserien,KFUM-Kameratene Oslo,17,Julian Gonstad,Centre-Forward,29/06/2006 (20),€700k,2006,700.0,59,42,50,65
+Norway,Eliteserien,KFUM-Kameratene Oslo,28,Magnus Grødem,Centre-Forward,14/08/1998 (28),€400k,1998,400.0,57,52,48,66
+Norway,Eliteserien,KFUM-Kameratene Oslo,22,Bjørn Martin Kristensen,Centre-Forward,04/05/2002 (24),€300k,2002,300.0,55,42,53,59
+Norway,Eliteserien,KFUM-Kameratene Oslo,29,Isaiah Skovsgaard,Centre-Forward,23/01/2011 (15),-,2011,102.0,46,38,40,45

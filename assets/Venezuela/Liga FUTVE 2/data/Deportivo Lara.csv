@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Venezuela,Liga FUTVE 2,Deportivo Lara,-,Jorge Graterol,Goalkeeper,15/02/2000 (26),€200k,2000,200.0,52,37,45,50
+Venezuela,Liga FUTVE 2,Deportivo Lara,1,Franco Carretero,Goalkeeper,16/01/1999 (27),€125k,1999,125.0,50,40,42,49
+Venezuela,Liga FUTVE 2,Deportivo Lara,25,Luis Curiel,Goalkeeper,28/06/1990 (36),€50k,1990,50.0,45,37,32,38
+Venezuela,Liga FUTVE 2,Deportivo Lara,23,Williams Pedrozo,Centre-Back,28/12/2001 (24),€150k,2001,150.0,50,37,29,49
+Venezuela,Liga FUTVE 2,Deportivo Lara,34,Sebastian Gonzalez,Centre-Back,18/08/2008 (18),€125k,2008,125.0,47,38,48,53
+Venezuela,Liga FUTVE 2,Deportivo Lara,-,Marcos Gomez,Centre-Back,05/06/2007 (19),€100k,2007,100.0,46,37,37,47
+Venezuela,Liga FUTVE 2,Deportivo Lara,13,Henri Pernía,Centre-Back,09/11/1990 (35),€50k,1990,50.0,45,32,35,46
+Venezuela,Liga FUTVE 2,Deportivo Lara,4,Khaya Roudette-Gregory,Centre-Back,22/03/2002 (24),-,2002,122.0,49,39,42,47
+Venezuela,Liga FUTVE 2,Deportivo Lara,21,Néstor Cova,Left-Back,02/05/1995 (31),€150k,1995,150.0,51,47,44,39
+Venezuela,Liga FUTVE 2,Deportivo Lara,-,Gabriel Benítez,Left-Back,30/09/1993 (32),€50k,1993,50.0,45,50,41,39
+Venezuela,Liga FUTVE 2,Deportivo Lara,20,Rodney Chirinos,Right-Back,03/05/1996 (30),€150k,1996,150.0,51,48,49,34
+Venezuela,Liga FUTVE 2,Deportivo Lara,15,Joel Cáceres,Right-Back,15/02/1993 (33),€50k,1993,50.0,45,50,34,29
+Venezuela,Liga FUTVE 2,Deportivo Lara,77,Moisés González,Right-Back,21/04/2000 (26),-,2000,128.0,50,53,40,42
+Venezuela,Liga FUTVE 2,Deportivo Lara,-,Yaicar Perdomo,Right-Back,12/10/2006 (19),-,2006,75.0,45,43,48,36
+Venezuela,Liga FUTVE 2,Deportivo Lara,6,Carlos Garcilazo,Defensive Midfield,14/08/2008 (18),€75k,2008,75.0,44,29,46,39
+Venezuela,Liga FUTVE 2,Deportivo Lara,8,Francisco Flores,Defensive Midfield,30/04/1990 (36),€25k,1990,25.0,41,32,40,43
+Venezuela,Liga FUTVE 2,Deportivo Lara,16,Willimger Castillo,Central Midfield,06/11/1997 (28),€150k,1997,150.0,51,54,54,40
+Venezuela,Liga FUTVE 2,Deportivo Lara,28,Germain Torcate,Central Midfield,16/10/2004 (21),€150k,2004,150.0,50,37,55,47
+Venezuela,Liga FUTVE 2,Deportivo Lara,11,Ronaldo Lucena,Central Midfield,27/02/1997 (29),€75k,1997,75.0,47,38,49,37
+Venezuela,Liga FUTVE 2,Deportivo Lara,31,Enmanuel Verde,Central Midfield,22/04/2004 (22),€75k,2004,75.0,46,36,42,44
+Venezuela,Liga FUTVE 2,Deportivo Lara,33,Adriangel Torrealba,Central Midfield,10/11/2005 (20),-,2005,127.0,48,49,45,40
+Venezuela,Liga FUTVE 2,Deportivo Lara,10,Jacobo Kouffati,Attacking Midfield,30/06/1993 (33),€75k,1993,75.0,47,40,45,39
+Venezuela,Liga FUTVE 2,Deportivo Lara,32,Alejandro Torres,Attacking Midfield,13/01/2007 (19),€50k,2007,50.0,42,41,48,25
+Venezuela,Liga FUTVE 2,Deportivo Lara,70,José Ardila,Attacking Midfield,09/07/2005 (21),€50k,2005,50.0,43,32,48,29
+Venezuela,Liga FUTVE 2,Deportivo Lara,24,Orlando Quintero,Attacking Midfield,(-),-,False,56.0,46,35,46,43
+Venezuela,Liga FUTVE 2,Deportivo Lara,27,Keny Gonzalez,Left Winger,21/06/2007 (19),€100k,2007,100.0,46,48,55,43
+Venezuela,Liga FUTVE 2,Deportivo Lara,-,Raudy Guerrero,Right Winger,19/12/1993 (32),€150k,1993,150.0,51,54,45,40
+Venezuela,Liga FUTVE 2,Deportivo Lara,18,Jesus Gonzalez,Right Winger,(-),€75k,False,75.0,48,42,52,36
+Venezuela,Liga FUTVE 2,Deportivo Lara,14,Nestor Verenzuela,Second Striker,28/06/2007 (19),€100k,2007,100.0,46,43,51,38
+Venezuela,Liga FUTVE 2,Deportivo Lara,41,Charlis Ortiz Jr,Second Striker,04/07/2007 (19),€75k,2007,75.0,44,40,39,33
+Venezuela,Liga FUTVE 2,Deportivo Lara,7,Ronaldo Peña,Centre-Forward,10/03/1997 (29),€125k,1997,125.0,50,45,35,44
+Venezuela,Liga FUTVE 2,Deportivo Lara,9,Luis Annese,Centre-Forward,11/12/1992 (33),€50k,1992,50.0,45,39,41,46
+Venezuela,Liga FUTVE 2,Deportivo Lara,29,Mario Álvarez,Centre-Forward,03/06/1994 (32),€50k,1994,50.0,45,41,42,37
+Venezuela,Liga FUTVE 2,Deportivo Lara,17,Johan Arrieche,Centre-Forward,22/06/1991 (35),€25k,1991,25.0,41,31,38,26

@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 2,Bentín Tacna Heroica,12,Diego Montalvo,Goalkeeper,09/07/1996 (30),€50k,1996,50.0,44,26,37,44
+Peru,Liga 2,Bentín Tacna Heroica,1,Michael Sotillo,Goalkeeper,23/09/1984 (42),€10k,1984,10.0,36,38,34,30
+Peru,Liga 2,Bentín Tacna Heroica,-,Alvaro Reynoso,Goalkeeper,06/05/2003 (23),-,2003,106.0,48,33,42,45
+Peru,Liga 2,Bentín Tacna Heroica,15,Fabrizzio Aragón,Centre-Back,07/09/2000 (26),€200k,2000,200.0,52,47,42,52
+Peru,Liga 2,Bentín Tacna Heroica,-,Juan Vacca,Centre-Back,12/09/1997 (29),€100k,1997,100.0,48,43,28,54
+Peru,Liga 2,Bentín Tacna Heroica,4,Edilson Peña,Centre-Back,11/06/2005 (21),€50k,2005,50.0,43,31,39,38
+Peru,Liga 2,Bentín Tacna Heroica,3,David Alvarado,Centre-Back,13/09/2003 (23),€25k,2003,25.0,40,28,20,39
+Peru,Liga 2,Bentín Tacna Heroica,30,John Fajardo,Centre-Back,24/02/1989 (37),€25k,1989,25.0,41,30,37,34
+Peru,Liga 2,Bentín Tacna Heroica,2,Ramiro Benavente,Centre-Back,16/04/1996 (30),-,1996,129.0,50,38,36,46
+Peru,Liga 2,Bentín Tacna Heroica,-,José Duque,Left-Back,23/12/2001 (24),€150k,2001,150.0,50,50,38,48
+Peru,Liga 2,Bentín Tacna Heroica,18,Carlos Ventura,Left-Back,03/05/2004 (22),€125k,2004,125.0,49,44,41,33
+Peru,Liga 2,Bentín Tacna Heroica,17,Kevin Flores,Right-Back,15/09/2005 (21),€125k,2005,125.0,48,51,40,39
+Peru,Liga 2,Bentín Tacna Heroica,-,Joel Vásquez,Right-Back,14/07/2005 (21),€25k,2005,25.0,39,36,35,41
+Peru,Liga 2,Bentín Tacna Heroica,16,José Inga,Defensive Midfield,07/09/1999 (27),€200k,1999,200.0,52,37,44,53
+Peru,Liga 2,Bentín Tacna Heroica,6,Piero Leon,Defensive Midfield,07/01/1998 (28),€50k,1998,50.0,44,34,31,44
+Peru,Liga 2,Bentín Tacna Heroica,24,Ángel Pérez,Defensive Midfield,07/10/1989 (36),€50k,1989,50.0,45,41,33,42
+Peru,Liga 2,Bentín Tacna Heroica,29,Inti Garrafa,Defensive Midfield,10/09/1995 (31),€50k,1995,50.0,44,28,36,38
+Peru,Liga 2,Bentín Tacna Heroica,5,Diego Ricra,Defensive Midfield,04/04/2000 (26),€25k,2000,25.0,40,31,37,47
+Peru,Liga 2,Bentín Tacna Heroica,-,Andrés Jiménez,Midfielder,26/10/2006 (19),-,2006,62.0,44,39,45,37
+Peru,Liga 2,Bentín Tacna Heroica,10,Julio García,Central Midfield,20/04/1994 (32),€75k,1994,75.0,47,42,37,45
+Peru,Liga 2,Bentín Tacna Heroica,-,Milton Medina,Central Midfield,06/01/2005 (21),-,2005,101.0,47,34,47,42
+Peru,Liga 2,Bentín Tacna Heroica,8,José López,Left Winger,16/02/2003 (23),€150k,2003,150.0,50,63,40,43
+Peru,Liga 2,Bentín Tacna Heroica,14,Gustavo Loayza,Left Winger,09/01/2002 (24),€150k,2002,150.0,50,47,52,36
+Peru,Liga 2,Bentín Tacna Heroica,7,Kleiber Palomino,Left Winger,12/07/1999 (27),€125k,1999,125.0,50,66,41,36
+Peru,Liga 2,Bentín Tacna Heroica,11,Adriano Espinoza,Left Winger,26/05/2005 (21),€125k,2005,125.0,48,57,46,47
+Peru,Liga 2,Bentín Tacna Heroica,23,Enzo Fernández,Right Winger,22/09/1996 (30),€225k,1996,225.0,54,59,43,51
+Peru,Liga 2,Bentín Tacna Heroica,28,Jefferson Mendoza,Right Winger,14/11/2005 (20),€125k,2005,125.0,48,53,40,35
+Peru,Liga 2,Bentín Tacna Heroica,20,Alexander García,Right Winger,10/06/2003 (23),€75k,2003,75.0,46,48,52,44
+Peru,Liga 2,Bentín Tacna Heroica,27,Julber Linares,Right Winger,10/12/2005 (20),€10k,2005,10.0,34,42,34,25
+Peru,Liga 2,Bentín Tacna Heroica,21,Mathías López,Centre-Forward,02/08/1994 (32),€150k,1994,150.0,51,50,42,53
+Peru,Liga 2,Bentín Tacna Heroica,19,Fraivan López,Centre-Forward,09/05/2001 (25),€25k,2001,25.0,40,28,50,37
+Peru,Liga 2,Bentín Tacna Heroica,26,Kevin Rodríguez,Centre-Forward,02/03/2006 (20),-,2006,57.0,43,38,35,48

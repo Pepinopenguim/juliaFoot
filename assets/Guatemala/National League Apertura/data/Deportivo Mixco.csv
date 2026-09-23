@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Guatemala,National League Apertura,Deportivo Mixco,30,Kevin Moscoso,Goalkeeper,13/06/1993 (33),€150k,1993,150.0,51,40,43,47
+Guatemala,National League Apertura,Deportivo Mixco,1,Mario Mendoza,Goalkeeper,22/07/1998 (28),€10k,1998,10.0,35,27,25,26
+Guatemala,National League Apertura,Deportivo Mixco,23,Mynor Padilla,Goalkeeper,09/07/1993 (33),€10k,1993,10.0,35,30,28,34
+Guatemala,National League Apertura,Deportivo Mixco,5,Diego Méndez,Centre-Back,14/04/2001 (25),€150k,2001,150.0,50,43,45,49
+Guatemala,National League Apertura,Deportivo Mixco,3,Manuel Moreno,Centre-Back,18/06/1992 (34),€75k,1992,75.0,47,29,45,58
+Guatemala,National League Apertura,Deportivo Mixco,36,Aldo Luna,Centre-Back,06/02/2007 (19),€50k,2007,50.0,42,25,30,50
+Guatemala,National League Apertura,Deportivo Mixco,33,Jorge Sotomayor,Centre-Back,29/03/1988 (38),€10k,1988,10.0,36,25,40,31
+Guatemala,National League Apertura,Deportivo Mixco,2,Nixsón Flores,Left-Back,13/05/1993 (33),€100k,1993,100.0,49,48,46,45
+Guatemala,National League Apertura,Deportivo Mixco,15,Rodrigo Marroquín,Left-Back,14/01/1997 (29),€50k,1997,50.0,44,38,41,39
+Guatemala,National League Apertura,Deportivo Mixco,16,Jeshua Urizar,Right-Back,19/10/2004 (21),€250k,2004,250.0,53,60,48,45
+Guatemala,National League Apertura,Deportivo Mixco,37,Allen Yanes,Right-Back,04/07/1997 (29),€200k,1997,200.0,53,53,51,43
+Guatemala,National League Apertura,Deportivo Mixco,6,Cristian Jiménez,Right-Back,26/04/1995 (31),€125k,1995,125.0,50,53,47,36
+Guatemala,National League Apertura,Deportivo Mixco,20,Jefrey Segura,Right-Back,12/12/2006 (19),€100k,2006,100.0,47,39,42,40
+Guatemala,National League Apertura,Deportivo Mixco,-,Diego Marroquín,Right-Back,01/01/2007 (19),€10k,2007,10.0,33,36,30,30
+Guatemala,National League Apertura,Deportivo Mixco,24,Óscar González,Defensive Midfield,12/11/2002 (23),€150k,2002,150.0,50,48,42,48
+Guatemala,National League Apertura,Deportivo Mixco,32,Edilson Reyes,Defensive Midfield,01/01/2006 (20),€125k,2006,125.0,48,38,39,42
+Guatemala,National League Apertura,Deportivo Mixco,61,Kener Lemus,Defensive Midfield,09/02/1994 (32),€125k,1994,125.0,50,32,53,53
+Guatemala,National League Apertura,Deportivo Mixco,26,Christian Ojeda,Central Midfield,18/03/1996 (30),€200k,1996,200.0,53,41,50,50
+Guatemala,National League Apertura,Deportivo Mixco,17,Fabian Cuero,Central Midfield,05/01/2001 (25),€100k,2001,100.0,48,36,45,52
+Guatemala,National League Apertura,Deportivo Mixco,12,Jean Márquez,Central Midfield,06/03/1985 (41),€10k,1985,10.0,36,36,43,27
+Guatemala,National League Apertura,Deportivo Mixco,9,Lynner García,Attacking Midfield,07/05/2000 (26),€200k,2000,200.0,52,50,46,49
+Guatemala,National League Apertura,Deportivo Mixco,10,Gabriel Arce,Attacking Midfield,01/05/1995 (31),€150k,1995,150.0,51,52,46,40
+Guatemala,National League Apertura,Deportivo Mixco,22,Kennedy Rocha,Left Winger,30/10/1996 (29),€275k,1996,275.0,55,56,54,36
+Guatemala,National League Apertura,Deportivo Mixco,7,Esteban García,Left Winger,06/03/1998 (28),€175k,1998,175.0,52,57,46,32
+Guatemala,National League Apertura,Deportivo Mixco,18,José Bolaños,Right Winger,11/10/2004 (21),€225k,2004,225.0,52,59,56,37
+Guatemala,National League Apertura,Deportivo Mixco,11,Yonatan Pozuelos,Right Winger,28/07/1997 (29),€200k,1997,200.0,53,56,56,28
+Guatemala,National League Apertura,Deportivo Mixco,19,Esnaydi Zúñiga,Right Winger,12/10/1999 (26),€175k,1999,175.0,52,60,42,43
+Guatemala,National League Apertura,Deportivo Mixco,-,José Eduardo Can,Right Winger,07/01/2006 (20),€25k,2006,25.0,39,50,44,28
+Guatemala,National League Apertura,Deportivo Mixco,99,Nicolás Martínez,Centre-Forward,19/03/1991 (35),€125k,1991,125.0,50,40,43,57
+Guatemala,National League Apertura,Deportivo Mixco,-,Sebastián Mancilla,Centre-Forward,27/03/2002 (24),€10k,2002,10.0,35,32,31,26

@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,1,José Contreras,Goalkeeper,20/10/1994 (31),€1.00m,1994,1000.0,63,48,51,61
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,13,José Angulo,Goalkeeper,09/12/1997 (28),€350k,1997,350.0,56,33,58,51
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,22,José Gabriel Cevallos,Goalkeeper,19/03/1998 (28),€350k,1998,350.0,56,36,48,60
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,77,Kleber Pinargote,Goalkeeper,27/04/2003 (23),€150k,2003,150.0,50,34,39,43
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,14,Álex Rangel,Centre-Back,18/03/2002 (24),€1.50m,2002,1500.0,65,50,55,65
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,4,Gustavo Vallecilla,Centre-Back,28/05/1999 (27),€1.00m,1999,1000.0,63,58,48,70
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,33,Javier Báez,Centre-Back,09/04/1990 (36),€250k,1990,250.0,55,40,43,58
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,44,Jhonnier Chalá,Centre-Back,04/05/2000 (26),€250k,2000,250.0,54,33,37,50
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,15,Jonathan Perlaza,Left-Back,13/09/1997 (29),€700k,1997,700.0,61,67,54,60
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,-,Aníbal Chalá,Left-Back,09/05/1996 (30),€400k,1996,400.0,57,57,42,42
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,18,Bryan Carabalí,Right-Back,18/12/1997 (28),€800k,1997,800.0,62,67,70,46
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,26,Byron Castillo,Right-Back,09/11/1998 (27),€600k,1998,600.0,60,54,52,45
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,27,Willian Vargas,Right-Back,12/06/1997 (29),€300k,1997,300.0,55,53,44,49
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,35,Jefferson Intriago,Defensive Midfield,04/06/1996 (30),€1.00m,1996,1000.0,63,60,55,64
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,32,Matías Lugo,Defensive Midfield,10/05/2001 (25),€900k,2001,900.0,62,48,52,64
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,28,Jhonny Quiñónez,Defensive Midfield,11/06/1998 (28),€800k,1998,800.0,61,44,59,58
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,29,Jordan Medina,Defensive Midfield,09/03/2000 (26),€100k,2000,100.0,48,40,40,51
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,77,Yordi Vernaza,Midfielder,18/09/2001 (25),-,2001,95.0,48,52,44,46
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,-,Jandry Gómez,Right Midfield,26/07/2006 (20),€250k,2006,250.0,52,58,55,54
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,23,Tomás Martínez,Attacking Midfield,07/03/1995 (31),€500k,1995,500.0,59,56,62,47
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,50,Johan García,Attacking Midfield,30/05/2008 (18),€150k,2008,150.0,48,38,44,28
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,10,Damián Díaz,Attacking Midfield,01/05/1986 (40),€75k,1986,75.0,48,38,51,32
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,16,Luis Cano,Left Winger,05/09/1999 (27),€800k,1999,800.0,61,60,50,50
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,51,Jefferson Wila,Left Winger,27/07/2006 (20),€700k,2006,700.0,59,55,58,36
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,7,Erick Mendoza,Left Winger,03/01/2002 (24),€500k,2002,500.0,58,67,55,52
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,10,Joao Rojas,Left Winger,16/08/1997 (29),€300k,1997,300.0,55,54,51,44
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,25,Ronald Perlaza,Left Winger,11/05/2005 (21),€25k,2005,25.0,39,39,42,35
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,21,Héctor Villalba,Right Winger,26/07/1994 (32),€650k,1994,650.0,61,64,51,42
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,70,Marcos Mejía,Right Winger,26/06/1998 (28),€350k,1998,350.0,56,68,51,42
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,8,Sergio Díaz,Second Striker,05/03/1998 (28),€200k,1998,200.0,53,50,58,34
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,11,Tomás Rodríguez,Centre-Forward,09/03/1999 (27),€1.00m,1999,1000.0,63,51,45,61
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,9,Darío Benedetto,Centre-Forward,17/05/1990 (36),€100k,1990,100.0,49,51,52,44
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,-,Eduardo Esterilla,Centre-Forward,07/07/2004 (22),€50k,2004,50.0,43,37,38,48
+Ecuador,LigaPro Serie A,Barcelona SC Guayaquil,63,Klever Caicedo,Striker,20/10/2004 (21),€50k,2004,50.0,43,21,34,36

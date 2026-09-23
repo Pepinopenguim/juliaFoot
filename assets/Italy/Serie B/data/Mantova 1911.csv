@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,Mantova 1911,1,Luca Gemello,Goalkeeper,03/07/2000 (26),€300k,2000,300.0,55,38,56,57
+Italy,Serie B,Mantova 1911,22,Francesco Bardi,Goalkeeper,18/01/1992 (34),€300k,1992,300.0,56,39,52,41
+Italy,Serie B,Mantova 1911,12,Manuel Gasparini,Goalkeeper,19/05/2002 (24),€200k,2002,200.0,52,39,43,50
+Italy,Serie B,Mantova 1911,27,Alessio Castellini,Centre-Back,01/04/2003 (23),€2.00m,2003,2000.0,67,47,48,77
+Italy,Serie B,Mantova 1911,75,Eman Košpo,Centre-Back,17/05/2007 (19),€1.50m,2007,1500.0,63,48,51,58
+Italy,Serie B,Mantova 1911,29,Stefano Cella,Centre-Back,19/04/2001 (25),€1.00m,2001,1000.0,63,45,48,66
+Italy,Serie B,Mantova 1911,13,Andrea Meroni,Centre-Back,09/01/1997 (29),€500k,1997,500.0,59,41,42,56
+Italy,Serie B,Mantova 1911,58,Tommaso Del Lungo,Centre-Back,21/11/2003 (22),€500k,2003,500.0,58,45,52,63
+Italy,Serie B,Mantova 1911,5,Bodin Tomasevic,Centre-Back,12/05/2006 (20),€400k,2006,400.0,55,48,47,54
+Italy,Serie B,Mantova 1911,33,Cristian Marai,Centre-Back,16/09/2008 (18),€250k,2008,250.0,51,44,40,45
+Italy,Serie B,Mantova 1911,50,Fahem Benaïssa,Left-Back,29/04/2002 (24),€700k,2002,700.0,60,60,44,46
+Italy,Serie B,Mantova 1911,17,Nicolò Radaelli,Right-Back,24/01/2003 (23),€1.00m,2003,1000.0,62,67,49,51
+Italy,Serie B,Mantova 1911,6,Jean-Pierre Longonda,Defensive Midfield,09/02/2002 (24),€350k,2002,350.0,56,45,43,56
+Italy,Serie B,Mantova 1911,44,Yassin Banna,Midfielder,10/01/2007 (19),€100k,2007,100.0,46,44,42,35
+Italy,Serie B,Mantova 1911,80,Rachid Kouda,Central Midfield,25/07/2002 (24),€2.20m,2002,2200.0,68,58,63,59
+Italy,Serie B,Mantova 1911,21,Simone Trimboli,Central Midfield,19/04/2002 (24),€2.00m,2002,2000.0,67,58,74,49
+Italy,Serie B,Mantova 1911,25,Lorenzo Ignacchiti,Central Midfield,25/04/2004 (22),€1.60m,2004,1600.0,65,59,69,54
+Italy,Serie B,Mantova 1911,20,Flavio Paoletti,Central Midfield,16/01/2003 (23),€650k,2003,650.0,60,49,61,62
+Italy,Serie B,Mantova 1911,10,David Wieser,Central Midfield,13/02/2002 (24),€400k,2002,400.0,57,51,43,44
+Italy,Serie B,Mantova 1911,18,Sambaly Keïta,Central Midfield,27/08/2001 (25),€400k,2001,400.0,57,54,57,43
+Italy,Serie B,Mantova 1911,77,Filippo Vesentini,Central Midfield,30/09/2002 (23),€200k,2002,200.0,52,33,55,39
+Italy,Serie B,Mantova 1911,19,Francesco Ruocco,Attacking Midfield,23/03/2001 (25),€1.30m,2001,1300.0,64,58,68,49
+Italy,Serie B,Mantova 1911,8,Rareș Ilie,Attacking Midfield,19/04/2003 (23),€1.20m,2003,1200.0,64,58,68,70
+Italy,Serie B,Mantova 1911,41,Jonathan Silva,Attacking Midfield,24/04/2004 (22),€450k,2004,450.0,57,45,61,40
+Italy,Serie B,Mantova 1911,30,Davide Bragantini,Right Winger,17/08/2003 (23),€2.00m,2003,2000.0,67,83,69,45
+Italy,Serie B,Mantova 1911,11,Ismael Cajazzo,Right Winger,31/01/2004 (22),€300k,2004,300.0,54,52,54,49
+Italy,Serie B,Mantova 1911,71,Federico Chinetti,Right Winger,04/11/2005 (20),€300k,2005,300.0,54,51,50,40
+Italy,Serie B,Mantova 1911,99,Vanja Vlahović,Centre-Forward,23/03/2004 (22),€3.80m,2004,3800.0,71,55,67,71
+Italy,Serie B,Mantova 1911,7,Matteo Spinaccè,Centre-Forward,13/07/2006 (20),€1.00m,2006,1000.0,61,46,51,52
+Italy,Serie B,Mantova 1911,9,Ettore Gliozzi,Centre-Forward,23/09/1995 (30),€750k,1995,750.0,61,52,63,64

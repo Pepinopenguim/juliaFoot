@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Mexico,Liga MX Apertura,Deportivo Toluca,1,Hugo González,Goalkeeper,01/08/1990 (36),€350k,1990,350.0,57,38,45,46
+Mexico,Liga MX Apertura,Deportivo Toluca,22,Luis García,Goalkeeper,31/12/1992 (33),€300k,1992,300.0,56,42,43,54
+Mexico,Liga MX Apertura,Deportivo Toluca,12,Ronaldo Beltrán,Goalkeeper,28/03/2002 (24),€50k,2002,50.0,44,31,35,41
+Mexico,Liga MX Apertura,Deportivo Toluca,18,David Shrem,Goalkeeper,18/08/2005 (21),-,2005,91.0,46,37,45,41
+Mexico,Liga MX Apertura,Deportivo Toluca,6,Federico Pereira,Centre-Back,24/02/2000 (26),€7.00m,2000,7000.0,76,54,61,71
+Mexico,Liga MX Apertura,Deportivo Toluca,4,Bruno Méndez,Centre-Back,10/09/1999 (27),€4.50m,1999,4500.0,73,58,58,75
+Mexico,Liga MX Apertura,Deportivo Toluca,25,Everardo López,Centre-Back,23/03/2005 (21),€3.00m,2005,3000.0,69,52,57,71
+Mexico,Liga MX Apertura,Deportivo Toluca,13,Luan,Centre-Back,10/05/1993 (33),€1.20m,1993,1200.0,65,50,54,60
+Mexico,Liga MX Apertura,Deportivo Toluca,3,Antonio Briseño,Centre-Back,05/02/1994 (32),€800k,1994,800.0,62,54,45,70
+Mexico,Liga MX Apertura,Deportivo Toluca,20,Jesús Gallardo,Left-Back,15/08/1994 (32),€2.80m,1994,2800.0,70,76,67,57
+Mexico,Liga MX Apertura,Deportivo Toluca,17,Brian García,Left-Back,31/10/1997 (28),€2.50m,1997,2500.0,69,68,61,57
+Mexico,Liga MX Apertura,Deportivo Toluca,19,Santiago Simón,Right-Back,13/06/2002 (24),€4.00m,2002,4000.0,72,76,58,67
+Mexico,Liga MX Apertura,Deportivo Toluca,2,Diego Barbosa,Right-Back,25/09/1996 (29),€2.00m,1996,2000.0,68,70,63,53
+Mexico,Liga MX Apertura,Deportivo Toluca,184,Sebastián Aceves,Right-Back,20/12/2005 (20),€500k,2005,500.0,57,53,52,51
+Mexico,Liga MX Apertura,Deportivo Toluca,5,Franco Romero,Defensive Midfield,23/04/2000 (26),€6.50m,2000,6500.0,75,61,69,70
+Mexico,Liga MX Apertura,Deportivo Toluca,24,Fernando Arce,Defensive Midfield,27/11/1996 (29),€1.20m,1996,1200.0,64,52,56,65
+Mexico,Liga MX Apertura,Deportivo Toluca,14,Marcel Ruiz,Central Midfield,26/10/2000 (25),€10.00m,2000,10000.0,78,64,86,75
+Mexico,Liga MX Apertura,Deportivo Toluca,35,Érick Gutiérrez,Central Midfield,15/06/1995 (31),€1.50m,1995,1500.0,66,50,68,63
+Mexico,Liga MX Apertura,Deportivo Toluca,8,Nicolás Castro,Attacking Midfield,01/11/2000 (25),€6.00m,2000,6000.0,75,62,80,71
+Mexico,Liga MX Apertura,Deportivo Toluca,7,Víctor Guzmán,Attacking Midfield,03/02/1995 (31),€2.00m,1995,2000.0,68,57,68,53
+Mexico,Liga MX Apertura,Deportivo Toluca,9,Alexis Vega,Left Winger,25/11/1997 (28),€8.00m,1997,8000.0,77,82,72,61
+Mexico,Liga MX Apertura,Deportivo Toluca,15,Pável Pérez,Left Winger,26/06/1998 (28),€2.80m,1998,2800.0,70,69,70,61
+Mexico,Liga MX Apertura,Deportivo Toluca,11,Helinho,Right Winger,25/04/2000 (26),€6.50m,2000,6500.0,75,70,75,51
+Mexico,Liga MX Apertura,Deportivo Toluca,10,Jesús Angulo,Right Winger,20/02/1997 (29),€5.00m,1997,5000.0,74,76,73,62
+Mexico,Liga MX Apertura,Deportivo Toluca,26,Paulinho,Centre-Forward,09/11/1992 (33),€5.50m,1992,5500.0,75,66,63,73
+Mexico,Liga MX Apertura,Deportivo Toluca,16,Federico Viñas,Centre-Forward,30/06/1998 (28),€4.00m,1998,4000.0,72,56,67,75
+Mexico,Liga MX Apertura,Deportivo Toluca,21,Iván López,Centre-Forward,21/04/1999 (27),€2.00m,1999,2000.0,67,53,53,70
+Mexico,Liga MX Apertura,Deportivo Toluca,29,Jorge Díaz Price,Centre-Forward,27/07/1998 (28),€1.50m,1998,1500.0,66,48,52,62
+Mexico,Liga MX Apertura,Deportivo Toluca,23,Oswaldo Virgen,Centre-Forward,07/04/2005 (21),€1.00m,2005,1000.0,62,67,47,63

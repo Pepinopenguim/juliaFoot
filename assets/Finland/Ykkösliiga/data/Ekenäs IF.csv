@@ -1,0 +1,20 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Finland,Ykkösliiga,Ekenäs IF,12,Antto Mikkonen,Goalkeeper,31/08/2002 (24),€25k,2002,25.0,40,25,26,44
+Finland,Ykkösliiga,Ekenäs IF,5,Roope Pakkanen,Centre-Back,15/06/2002 (24),€50k,2002,50.0,44,40,27,52
+Finland,Ykkösliiga,Ekenäs IF,3,Dylan Maes,Centre-Back,07/03/2001 (25),€25k,2001,25.0,40,27,28,37
+Finland,Ykkösliiga,Ekenäs IF,29,Fahad Mohamed,Left-Back,21/03/2000 (26),€25k,2000,25.0,40,28,27,37
+Finland,Ykkösliiga,Ekenäs IF,21,Axel Sandbacka,Right-Back,23/03/2007 (19),€10k,2007,10.0,33,37,31,32
+Finland,Ykkösliiga,Ekenäs IF,8,Asla Peltola,Central Midfield,04/06/2004 (22),€50k,2004,50.0,43,29,43,37
+Finland,Ykkösliiga,Ekenäs IF,19,David Agbo,Central Midfield,01/04/2000 (26),€50k,2000,50.0,44,43,35,39
+Finland,Ykkösliiga,Ekenäs IF,15,August Björklund,Central Midfield,25/11/2002 (23),€25k,2002,25.0,40,30,33,39
+Finland,Ykkösliiga,Ekenäs IF,18,Arttu Sivonen,Central Midfield,19/04/2005 (21),€10k,2005,10.0,34,31,35,27
+Finland,Ykkösliiga,Ekenäs IF,24,Nico Pelkonen,Central Midfield,03/10/2006 (19),-,2006,52.0,43,41,41,35
+Finland,Ykkösliiga,Ekenäs IF,13,Oskari Sallinen,Attacking Midfield,22/06/2001 (25),€50k,2001,50.0,44,35,52,44
+Finland,Ykkösliiga,Ekenäs IF,30,Oliver Günes,Attacking Midfield,24/12/2002 (23),€50k,2002,50.0,44,36,39,39
+Finland,Ykkösliiga,Ekenäs IF,34,Ralph Kerrebijn,Attacking Midfield,16/05/1999 (27),€25k,1999,25.0,40,34,34,31
+Finland,Ykkösliiga,Ekenäs IF,27,Deniz Kocol,Attacking Midfield,28/03/2006 (20),€10k,2006,10.0,34,27,39,19
+Finland,Ykkösliiga,Ekenäs IF,17,Francis Etu,Left Winger,10/04/2004 (22),€25k,2004,25.0,39,38,33,21
+Finland,Ykkösliiga,Ekenäs IF,11,Nasiru Mohammed,Right Winger,06/06/1994 (32),€50k,1994,50.0,45,46,44,35
+Finland,Ykkösliiga,Ekenäs IF,10,Lucas Kaufmann,Right Winger,26/03/1991 (35),€25k,1991,25.0,41,48,38,43
+Finland,Ykkösliiga,Ekenäs IF,20,Lucas Helander,Right Winger,14/08/2009 (17),€25k,2009,25.0,38,32,37,32
+Finland,Ykkösliiga,Ekenäs IF,23,Saïdou Bah,Right Winger,10/08/2003 (23),€25k,2003,25.0,40,44,35,24

@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Villarreal CF,1,Luiz Júnior,Goalkeeper,14/01/2001 (25),€12.00m,2001,12000.0,80,49,66,81
+Spain,LaLiga,Villarreal CF,25,Péter Gulácsi,Goalkeeper,06/05/1990 (36),€1.00m,1990,1000.0,64,45,45,64
+Spain,LaLiga,Villarreal CF,13,Rubén Gómez,Goalkeeper,24/01/2002 (24),€400k,2002,400.0,57,34,46,53
+Spain,LaLiga,Villarreal CF,12,Renato Veiga,Centre-Back,29/07/2003 (23),€30.00m,2003,30000.0,86,68,69,89
+Spain,LaLiga,Villarreal CF,2,Logan Costa,Centre-Back,01/04/2001 (25),€15.00m,2001,15000.0,81,76,67,76
+Spain,LaLiga,Villarreal CF,6,Pau Navarro,Centre-Back,25/04/2005 (21),€15.00m,2005,15000.0,80,64,68,80
+Spain,LaLiga,Villarreal CF,8,Juan Foyth,Centre-Back,12/01/1998 (28),€8.00m,1998,8000.0,77,61,70,90
+Spain,LaLiga,Villarreal CF,20,Carlos Romero,Left-Back,29/10/2001 (24),€25.00m,2001,25000.0,85,86,90,70
+Spain,LaLiga,Villarreal CF,23,Sergi Cardona,Left-Back,08/07/1999 (27),€9.00m,1999,9000.0,78,76,64,69
+Spain,LaLiga,Villarreal CF,15,Santiago Mouriño,Right-Back,13/02/2002 (24),€20.00m,2002,20000.0,83,86,83,71
+Spain,LaLiga,Villarreal CF,3,Alex Freeman,Right-Back,09/08/2004 (22),€10.00m,2004,10000.0,78,75,68,67
+Spain,LaLiga,Villarreal CF,18,Pape Gueye,Central Midfield,24/01/1999 (27),€40.00m,1999,40000.0,88,70,90,71
+Spain,LaLiga,Villarreal CF,24,Nathan Saliba,Central Midfield,07/02/2004 (22),€10.00m,2004,10000.0,78,75,79,64
+Spain,LaLiga,Villarreal CF,14,Santi Comesaña,Central Midfield,05/10/1996 (29),€8.00m,1996,8000.0,77,66,75,68
+Spain,LaLiga,Villarreal CF,16,Carlos Macià,Central Midfield,01/09/2008 (18),€3.00m,2008,3000.0,67,52,68,63
+Spain,LaLiga,Villarreal CF,5,Alassane Diatta,Central Midfield,14/05/2005 (21),€700k,2005,700.0,59,60,62,58
+Spain,LaLiga,Villarreal CF,10,Alberto Moleiro,Left Winger,30/09/2003 (22),€50.00m,2003,50000.0,89,93,79,74
+Spain,LaLiga,Villarreal CF,11,Ilias Akhomach,Right Winger,16/04/2004 (22),€12.00m,2004,12000.0,79,79,73,56
+Spain,LaLiga,Villarreal CF,17,Tajon Buchanan,Right Winger,08/02/1999 (27),€12.00m,1999,12000.0,80,81,86,57
+Spain,LaLiga,Villarreal CF,19,Nicolas Pépé,Right Winger,29/05/1995 (31),€6.00m,1995,6000.0,75,68,73,60
+Spain,LaLiga,Villarreal CF,9,Georges Mikautadze,Centre-Forward,31/10/2000 (25),€30.00m,2000,30000.0,86,68,71,86
+Spain,LaLiga,Villarreal CF,21,Tani Oluwaseyi,Centre-Forward,15/05/2000 (26),€7.00m,2000,7000.0,76,64,66,83
+Spain,LaLiga,Villarreal CF,22,Ayoze Pérez,Centre-Forward,29/07/1993 (33),€5.00m,1993,5000.0,74,61,67,67
+Spain,LaLiga,Villarreal CF,7,Gerard Moreno,Centre-Forward,07/04/1992 (34),€2.50m,1992,2500.0,70,59,63,63

@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Costa Rica,Primera División Apertura,Inter de San Carlos,30,Antonny Monreal,Goalkeeper,14/10/1994 (31),€250k,1994,250.0,54,37,52,48
+Costa Rica,Primera División Apertura,Inter de San Carlos,1,Aaron Cruz,Goalkeeper,25/05/1991 (35),€100k,1991,100.0,49,36,42,34
+Costa Rica,Primera División Apertura,Inter de San Carlos,99,Guido Jiménez,Goalkeeper,11/06/1997 (29),-,1997,82.0,47,24,42,42
+Costa Rica,Primera División Apertura,Inter de San Carlos,22,Berny Rojas,Goalkeeper,13/08/2006 (20),-,2006,112.0,47,47,30,48
+Costa Rica,Primera División Apertura,Inter de San Carlos,2,Jonathan Chacón,Centre-Back,27/02/1997 (29),€10k,1997,10.0,35,37,26,29
+Costa Rica,Primera División Apertura,Inter de San Carlos,19,Juan Luis Pérez,Centre-Back,29/06/1999 (27),-,1999,86.0,47,37,38,42
+Costa Rica,Primera División Apertura,Inter de San Carlos,42,Wilson González,Centre-Back,27/03/2001 (25),-,2001,129.0,50,39,29,60
+Costa Rica,Primera División Apertura,Inter de San Carlos,4,Joel Ramos,Centre-Back,16/09/2002 (24),-,2002,62.0,45,38,22,48
+Costa Rica,Primera División Apertura,Inter de San Carlos,6,Glen Casanova,Centre-Back,29/09/2003 (22),-,2003,67.0,45,42,42,43
+Costa Rica,Primera División Apertura,Inter de San Carlos,27,José Arias,Left-Back,13/01/2006 (20),-,2006,122.0,48,59,44,34
+Costa Rica,Primera División Apertura,Inter de San Carlos,67,Carlos Martínez,Right-Back,30/03/1999 (27),€150k,1999,150.0,51,48,46,49
+Costa Rica,Primera División Apertura,Inter de San Carlos,29,Daniel Vargas,Right-Back,29/06/1999 (27),-,1999,81.0,47,41,40,33
+Costa Rica,Primera División Apertura,Inter de San Carlos,-,Maikol Vega,Defensive Midfield,12/09/2006 (20),€50k,2006,50.0,42,26,40,45
+Costa Rica,Primera División Apertura,Inter de San Carlos,7,Sebastián Castro,Defensive Midfield,16/08/2000 (26),-,2000,80.0,47,27,44,41
+Costa Rica,Primera División Apertura,Inter de San Carlos,8,Yamir Villan,Defensive Midfield,19/07/2004 (22),-,2004,115.0,48,33,53,45
+Costa Rica,Primera División Apertura,Inter de San Carlos,13,Armando Rodríguez,Midfielder,11/02/1998 (28),-,1998,96.0,48,43,41,46
+Costa Rica,Primera División Apertura,Inter de San Carlos,-,Aikel Pennant,Midfielder,21/05/2008 (18),-,2008,90.0,45,37,47,53
+Costa Rica,Primera División Apertura,Inter de San Carlos,-,Ryan Salazar,Midfielder,13/08/2005 (21),-,2005,101.0,47,45,40,37
+Costa Rica,Primera División Apertura,Inter de San Carlos,-,Deyver Arauz,Midfielder,(-),-,False,46.0,45,32,36,40
+Costa Rica,Primera División Apertura,Inter de San Carlos,-,Diego Picado,Midfielder,(-),-,False,50.0,45,40,41,43
+Costa Rica,Primera División Apertura,Inter de San Carlos,5,Nendali Mendoza,Defensive Midfield,20/05/1999 (27),-,1999,130.0,50,39,49,47
+Costa Rica,Primera División Apertura,Inter de San Carlos,16,Adriel Ramos,Midfielder,16/09/2002 (24),-,2002,78.0,46,44,49,33
+Costa Rica,Primera División Apertura,Inter de San Carlos,20,Wilmer Azofeifa,Central Midfield,04/06/1994 (32),-,1994,93.0,48,37,55,35
+Costa Rica,Primera División Apertura,Inter de San Carlos,70,Samuel Román,Central Midfield,07/03/1998 (28),-,1998,77.0,47,35,45,37
+Costa Rica,Primera División Apertura,Inter de San Carlos,12,Óscar Leal,Central Midfield,03/05/2007 (19),-,2007,75.0,44,39,47,33
+Costa Rica,Primera División Apertura,Inter de San Carlos,14,Kendall Porras,Attacking Midfield,29/05/2001 (25),€275k,2001,275.0,54,46,49,43
+Costa Rica,Primera División Apertura,Inter de San Carlos,11,Rachid Chirino,Left Winger,21/10/2000 (25),€250k,2000,250.0,54,48,50,37
+Costa Rica,Primera División Apertura,Inter de San Carlos,43,Jefferson Sánchez,Left Winger,24/12/2001 (24),€150k,2001,150.0,50,56,48,47
+Costa Rica,Primera División Apertura,Inter de San Carlos,50,Randy Vega,Left Winger,31/12/2001 (24),€150k,2001,150.0,50,51,47,39
+Costa Rica,Primera División Apertura,Inter de San Carlos,17,Carlos Villegas,Left Winger,03/03/1999 (27),-,1999,130.0,50,54,57,47
+Costa Rica,Primera División Apertura,Inter de San Carlos,40,Yamil Leal,Left Winger,03/05/2007 (19),-,2007,81.0,45,53,40,34
+Costa Rica,Primera División Apertura,Inter de San Carlos,79,Joseph Bolaños,Left Winger,16/07/1998 (28),-,1998,95.0,48,57,40,36
+Costa Rica,Primera División Apertura,Inter de San Carlos,10,Joel Campbell,Second Striker,26/06/1992 (34),€325k,1992,325.0,56,47,55,41
+Costa Rica,Primera División Apertura,Inter de San Carlos,9,Érick Torres,Centre-Forward,19/01/1993 (33),€200k,1993,200.0,53,45,50,48
+Costa Rica,Primera División Apertura,Inter de San Carlos,31,Fabricio Alemán,Centre-Forward,26/07/2003 (23),€50k,2003,50.0,44,42,25,55
+Costa Rica,Primera División Apertura,Inter de San Carlos,33,Andrés Gómez,Centre-Forward,07/05/2000 (26),-,2000,114.0,49,36,48,61

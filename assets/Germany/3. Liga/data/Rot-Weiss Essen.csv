@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,3. Liga,Rot-Weiss Essen,1,Jakob Golz,Goalkeeper,16/08/1998 (28),€350k,1998,350.0,56,39,35,64
+Germany,3. Liga,Rot-Weiss Essen,35,Felix Wienand,Goalkeeper,27/06/2002 (24),€150k,2002,150.0,50,45,38,47
+Germany,3. Liga,Rot-Weiss Essen,33,Eric Verstappen,Goalkeeper,19/05/1994 (32),€25k,1994,25.0,40,31,24,39
+Germany,3. Liga,Rot-Weiss Essen,45,Romero Gerres,Goalkeeper,24/10/2007 (18),-,2007,123.0,47,30,45,48
+Germany,3. Liga,Rot-Weiss Essen,6,Max Geschwill,Centre-Back,07/07/2001 (25),€700k,2001,700.0,60,48,46,64
+Germany,3. Liga,Rot-Weiss Essen,23,José Enrique Ríos Alonso,Centre-Back,13/08/2000 (26),€350k,2000,350.0,56,41,33,58
+Germany,3. Liga,Rot-Weiss Essen,15,Ben Hüning,Centre-Back,11/11/2004 (21),€300k,2004,300.0,54,38,46,53
+Germany,3. Liga,Rot-Weiss Essen,32,Luca Bazzoli,Centre-Back,01/11/2000 (25),€275k,2000,275.0,54,42,41,45
+Germany,3. Liga,Rot-Weiss Essen,36,James Gnagnon,Centre-Back,02/05/2008 (18),-,2008,90.0,45,29,36,48
+Germany,3. Liga,Rot-Weiss Essen,19,Franci Bouebari,Left-Back,12/09/2003 (23),€350k,2003,350.0,56,56,51,51
+Germany,3. Liga,Rot-Weiss Essen,26,Ekin Celebi,Left-Back,06/06/2000 (26),€150k,2000,150.0,51,39,47,47
+Germany,3. Liga,Rot-Weiss Essen,37,Jannik Hofmann,Right-Back,28/02/2002 (24),€400k,2002,400.0,57,52,51,62
+Germany,3. Liga,Rot-Weiss Essen,2,Michael Kostka,Right-Back,13/12/2003 (22),€325k,2003,325.0,55,50,52,52
+Germany,3. Liga,Rot-Weiss Essen,22,Janne Sietan,Defensive Midfield,08/06/2002 (24),€350k,2002,350.0,56,38,51,57
+Germany,3. Liga,Rot-Weiss Essen,16,Ruben Reisig,Defensive Midfield,16/03/1996 (30),€275k,1996,275.0,55,47,54,54
+Germany,3. Liga,Rot-Weiss Essen,8,Tony Menzel,Central Midfield,06/03/2005 (21),€600k,2005,600.0,58,49,55,58
+Germany,3. Liga,Rot-Weiss Essen,11,Noah Pesch,Attacking Midfield,18/05/2005 (21),€600k,2005,600.0,58,50,63,48
+Germany,3. Liga,Rot-Weiss Essen,25,Nick Bätzner,Attacking Midfield,15/03/2000 (26),€500k,2000,500.0,58,47,55,42
+Germany,3. Liga,Rot-Weiss Essen,7,Aiman Dardari,Left Winger,21/03/2005 (21),€800k,2005,800.0,60,57,59,45
+Germany,3. Liga,Rot-Weiss Essen,14,Lucas Brumme,Left Winger,25/09/1999 (26),€350k,1999,350.0,56,48,53,42
+Germany,3. Liga,Rot-Weiss Essen,18,Dickson Abiama,Right Winger,03/11/1998 (27),€400k,1998,400.0,57,51,55,35
+Germany,3. Liga,Rot-Weiss Essen,10,Marvin Obuz,Right Winger,25/01/2002 (24),€350k,2002,350.0,56,60,51,56
+Germany,3. Liga,Rot-Weiss Essen,17,Semir Telalovic,Centre-Forward,23/12/1999 (26),€600k,1999,600.0,59,55,56,70
+Germany,3. Liga,Rot-Weiss Essen,20,Marek Janssen,Centre-Forward,15/04/1997 (29),€325k,1997,325.0,56,45,55,51
+Germany,3. Liga,Rot-Weiss Essen,9,Jaka Cuber Potocnik,Centre-Forward,17/06/2005 (21),€300k,2005,300.0,54,52,55,46

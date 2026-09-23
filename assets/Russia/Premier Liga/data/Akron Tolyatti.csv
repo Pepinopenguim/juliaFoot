@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,Premier Liga,Akron Tolyatti,88,Vitaliy Gudiev,Goalkeeper,22/04/1995 (31),€800k,1995,800.0,62,37,57,66
+Russia,Premier Liga,Akron Tolyatti,32,Ignat Terekhovskiy,Goalkeeper,27/03/2006 (20),€400k,2006,400.0,55,46,45,47
+Russia,Premier Liga,Akron Tolyatti,24,Ionuț Nedelcearu,Centre-Back,25/04/1996 (30),€1.50m,1996,1500.0,66,50,51,63
+Russia,Premier Liga,Akron Tolyatti,19,Marat Bokoev,Centre-Back,17/07/2001 (25),€1.00m,2001,1000.0,63,49,52,66
+Russia,Premier Liga,Akron Tolyatti,26,Rodrigo Escoval,Centre-Back,08/05/1997 (29),€800k,1997,800.0,62,44,52,51
+Russia,Premier Liga,Akron Tolyatti,21,Roberto Fernández,Left-Back,12/07/1999 (27),€1.50m,1999,1500.0,66,64,61,58
+Russia,Premier Liga,Akron Tolyatti,13,Vyacheslav Bardybakhin,Left-Back,25/05/2002 (24),€750k,2002,750.0,61,57,62,51
+Russia,Premier Liga,Akron Tolyatti,89,Denis Popenkov,Left-Back,03/10/2006 (19),€200k,2006,200.0,51,50,48,34
+Russia,Premier Liga,Akron Tolyatti,2,Yomar Rocha,Right-Back,21/06/2003 (23),€900k,2003,900.0,62,59,68,51
+Russia,Premier Liga,Akron Tolyatti,5,Aleksa Djurasovic,Defensive Midfield,23/12/2002 (23),€1.50m,2002,1500.0,65,51,64,60
+Russia,Premier Liga,Akron Tolyatti,80,Khetag Khosonov,Defensive Midfield,18/06/1998 (28),€1.00m,1998,1000.0,63,51,63,60
+Russia,Premier Liga,Akron Tolyatti,22,Konstantin Maradishvili,Defensive Midfield,07/02/2000 (26),€600k,2000,600.0,59,38,53,66
+Russia,Premier Liga,Akron Tolyatti,67,Nikita Platon,Defensive Midfield,14/12/2006 (19),€50k,2006,50.0,42,37,30,30
+Russia,Premier Liga,Akron Tolyatti,8,Kristijan Bistrovic,Central Midfield,09/04/1998 (28),€1.50m,1998,1500.0,66,62,63,63
+Russia,Premier Liga,Akron Tolyatti,15,Stefan Loncar,Central Midfield,19/02/1996 (30),€1.20m,1996,1200.0,64,60,52,55
+Russia,Premier Liga,Akron Tolyatti,6,Karlen Hovhannisyan,Central Midfield,26/04/2005 (21),€250k,2005,250.0,53,49,53,46
+Russia,Premier Liga,Akron Tolyatti,17,Artem Sidorenko,Central Midfield,03/01/2007 (19),€250k,2007,250.0,52,48,45,44
+Russia,Premier Liga,Akron Tolyatti,-,Milutin Vidosavljevic,Attacking Midfield,21/02/2001 (25),€1.80m,2001,1800.0,67,50,57,52
+Russia,Premier Liga,Akron Tolyatti,81,Nikita Bazilevskiy,Attacking Midfield,05/06/2006 (20),€300k,2006,300.0,53,57,66,47
+Russia,Premier Liga,Akron Tolyatti,91,Maksim Boldyrev,Left Winger,31/03/2004 (22),€1.20m,2004,1200.0,63,67,57,50
+Russia,Premier Liga,Akron Tolyatti,10,Kévin Arévalo,Left Winger,06/06/2006 (20),€500k,2006,500.0,57,62,55,36
+Russia,Premier Liga,Akron Tolyatti,14,Yuriy Zheleznov,Left Winger,15/11/2002 (23),€350k,2002,350.0,56,60,53,46
+Russia,Premier Liga,Akron Tolyatti,71,Dmitriy Pestryakov,Right Winger,08/12/2006 (19),€3.00m,2006,3000.0,68,68,69,56
+Russia,Premier Liga,Akron Tolyatti,11,Dudu,Right Winger,17/07/2002 (24),€1.20m,2002,1200.0,64,64,66,54
+Russia,Premier Liga,Akron Tolyatti,69,Arseniy Dmitriev,Right Winger,18/07/2007 (19),€500k,2007,500.0,56,59,45,48
+Russia,Premier Liga,Akron Tolyatti,9,Slobodan Tedic,Centre-Forward,13/04/2000 (26),€2.50m,2000,2500.0,69,64,61,56
+Russia,Premier Liga,Akron Tolyatti,7,Gilson Benchimol,Centre-Forward,29/12/2001 (24),€1.20m,2001,1200.0,64,43,64,67
+Russia,Premier Liga,Akron Tolyatti,99,Artem Shumanskiy,Centre-Forward,25/11/2004 (21),€700k,2004,700.0,60,48,46,62

@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Liga AUF Apertura,CA Juventud,12,Fabrizio Correa,Goalkeeper,18/01/2001 (25),€200k,2001,200.0,52,29,43,48
+Uruguay,Liga AUF Apertura,CA Juventud,33,Nicolás Ruotola,Goalkeeper,28/10/2004 (21),€50k,2004,50.0,43,35,26,44
+Uruguay,Liga AUF Apertura,CA Juventud,1,Sebastián Sosa,Goalkeeper,19/08/1986 (40),€25k,1986,25.0,41,26,37,33
+Uruguay,Liga AUF Apertura,CA Juventud,5,David Morosini,Centre-Back,18/02/2004 (22),€600k,2004,600.0,59,44,39,49
+Uruguay,Liga AUF Apertura,CA Juventud,2,Patricio Pernicone,Centre-Back,04/07/2001 (25),€450k,2001,450.0,57,47,48,55
+Uruguay,Liga AUF Apertura,CA Juventud,28,Franco Risso,Centre-Back,15/05/2003 (23),€300k,2003,300.0,55,40,42,49
+Uruguay,Liga AUF Apertura,CA Juventud,4,Martín Cáceres,Centre-Back,07/04/1987 (39),€50k,1987,50.0,45,32,28,38
+Uruguay,Liga AUF Apertura,CA Juventud,16,Renzo Rabino,Left-Back,19/12/1997 (28),€350k,1997,350.0,56,58,50,58
+Uruguay,Liga AUF Apertura,CA Juventud,8,Kevin Rolón,Left-Back,02/03/2001 (25),€300k,2001,300.0,55,52,50,46
+Uruguay,Liga AUF Apertura,CA Juventud,23,Emmanuel Más,Left-Back,15/01/1989 (37),€75k,1989,75.0,47,48,38,40
+Uruguay,Liga AUF Apertura,CA Juventud,6,Agustín Pérez,Left-Back,23/04/2004 (22),€50k,2004,50.0,43,43,41,40
+Uruguay,Liga AUF Apertura,CA Juventud,24,Federico Barrandeguy,Right-Back,08/05/1996 (30),€400k,1996,400.0,57,50,54,52
+Uruguay,Liga AUF Apertura,CA Juventud,25,Ignacio Mujica,Right-Back,07/06/2006 (20),€150k,2006,150.0,49,51,42,48
+Uruguay,Liga AUF Apertura,CA Juventud,18,Mauricio Rodríguez,Right-Back,06/06/2005 (21),€75k,2005,75.0,45,47,35,36
+Uruguay,Liga AUF Apertura,CA Juventud,22,Rodrigo Chagas,Defensive Midfield,20/08/2003 (23),€500k,2003,500.0,58,47,57,59
+Uruguay,Liga AUF Apertura,CA Juventud,14,Leonel Roldán,Defensive Midfield,10/10/2004 (21),€450k,2004,450.0,57,45,57,53
+Uruguay,Liga AUF Apertura,CA Juventud,19,Emanuel Cecchini,Defensive Midfield,24/12/1996 (29),€300k,1996,300.0,55,46,56,57
+Uruguay,Liga AUF Apertura,CA Juventud,37,Ramiro Peralta,Central Midfield,22/04/2003 (23),€750k,2003,750.0,60,53,58,51
+Uruguay,Liga AUF Apertura,CA Juventud,21,Facundo Pérez,Central Midfield,23/03/2000 (26),€350k,2000,350.0,56,52,58,42
+Uruguay,Liga AUF Apertura,CA Juventud,30,Gonzalo Gómez,Attacking Midfield,13/12/2004 (21),€300k,2004,300.0,54,47,62,44
+Uruguay,Liga AUF Apertura,CA Juventud,26,Gastón Pereiro,Attacking Midfield,11/06/1995 (31),€250k,1995,250.0,54,44,63,37
+Uruguay,Liga AUF Apertura,CA Juventud,31,Mirko Díaz,Attacking Midfield,11/07/2006 (20),-,2006,91.0,46,45,40,42
+Uruguay,Liga AUF Apertura,CA Juventud,15,Alejo Cruz,Left Winger,01/09/2000 (26),€600k,2000,600.0,59,60,65,45
+Uruguay,Liga AUF Apertura,CA Juventud,20,Bruno Arady,Left Winger,01/07/2007 (19),€200k,2007,200.0,50,52,40,44
+Uruguay,Liga AUF Apertura,CA Juventud,27,Martín Boselli,Left Winger,28/10/1994 (31),€100k,1994,100.0,49,47,45,33
+Uruguay,Liga AUF Apertura,CA Juventud,7,Agustín Alaniz,Right Winger,16/05/2002 (24),€300k,2002,300.0,55,59,60,45
+Uruguay,Liga AUF Apertura,CA Juventud,11,Pablo Lago,Right Winger,16/11/2006 (19),€300k,2006,300.0,53,60,57,37
+Uruguay,Liga AUF Apertura,CA Juventud,9,Agustín Rodríguez,Centre-Forward,10/02/1998 (28),€900k,1998,900.0,62,48,58,65
+Uruguay,Liga AUF Apertura,CA Juventud,80,Fernando Mimbacas,Centre-Forward,26/03/2002 (24),€900k,2002,900.0,62,53,66,48
+Uruguay,Liga AUF Apertura,CA Juventud,10,Bruno Larregui,Centre-Forward,07/03/2001 (25),€500k,2001,500.0,58,52,45,55

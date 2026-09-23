@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,San Jose Earthquakes,1,Angus Gunn,Goalkeeper,22/01/1996 (30),€1.00m,1996,1000.0,63,42,52,66
+United States,Major League Soccer,San Jose Earthquakes,36,Earl Edwards Jr.,Goalkeeper,24/01/1992 (34),€100k,1992,100.0,49,37,46,43
+United States,Major League Soccer,San Jose Earthquakes,22,Nate Crockford,Goalkeeper,06/09/2002 (24),-,2002,61.0,45,30,42,39
+United States,Major League Soccer,San Jose Earthquakes,31,Francesco Montali,Goalkeeper,06/09/2000 (26),-,2000,132.0,50,38,37,55
+United States,Major League Soccer,San Jose Earthquakes,5,Daniel Munie,Centre-Back,10/02/2000 (26),€2.50m,2000,2500.0,69,50,58,69
+United States,Major League Soccer,San Jose Earthquakes,18,Reid Roberts,Centre-Back,09/12/2003 (22),€1.00m,2003,1000.0,62,44,46,74
+United States,Major League Soccer,San Jose Earthquakes,4,Dave Romney,Centre-Back,12/06/1993 (33),€500k,1993,500.0,59,43,41,63
+United States,Major League Soccer,San Jose Earthquakes,25,Max Floriani,Centre-Back,06/02/2003 (23),€400k,2003,400.0,56,46,54,53
+United States,Major League Soccer,San Jose Earthquakes,24,DeJuan Jones,Left-Back,24/06/1997 (29),€2.50m,1997,2500.0,69,72,55,57
+United States,Major League Soccer,San Jose Earthquakes,2,Jamar Ricketts,Left-Back,24/10/2001 (24),€800k,2001,800.0,61,60,47,46
+United States,Major League Soccer,San Jose Earthquakes,87,Vítor Costa,Left-Back,01/07/1994 (32),€400k,1994,400.0,57,48,57,49
+United States,Major League Soccer,San Jose Earthquakes,28,Benji Kikanović,Right-Back,06/01/2000 (26),€800k,2000,800.0,61,47,54,55
+United States,Major League Soccer,San Jose Earthquakes,3,Paul Marie,Right-Back,24/03/1995 (31),€400k,1995,400.0,57,65,61,41
+United States,Major League Soccer,San Jose Earthquakes,17,Jack Jasinski,Right-Back,04/12/2003 (22),€400k,2003,400.0,56,57,50,48
+United States,Major League Soccer,San Jose Earthquakes,40,Jonathan González,Defensive Midfield,13/04/1999 (27),€600k,1999,600.0,59,46,56,49
+United States,Major League Soccer,San Jose Earthquakes,20,Nick Fernández,Defensive Midfield,22/12/2001 (24),€300k,2001,300.0,55,44,42,56
+United States,Major League Soccer,San Jose Earthquakes,35,Rohan Rajagopal,Defensive Midfield,12/06/2007 (19),-,2007,96.0,46,49,46,42
+United States,Major League Soccer,San Jose Earthquakes,38,Edwyn Mendoza,Defensive Midfield,03/05/2006 (20),-,2006,119.0,48,41,34,52
+United States,Major League Soccer,San Jose Earthquakes,10,Niko Tsakiris,Central Midfield,19/06/2005 (21),€5.00m,2005,5000.0,72,59,72,62
+United States,Major League Soccer,San Jose Earthquakes,23,Eduard Löwen,Central Midfield,28/01/1997 (29),€3.00m,1997,3000.0,70,60,75,51
+United States,Major League Soccer,San Jose Earthquakes,34,Beau Leroux,Central Midfield,31/08/2003 (23),€3.00m,2003,3000.0,70,67,64,63
+United States,Major League Soccer,San Jose Earthquakes,21,Noel Buck,Central Midfield,05/04/2005 (21),€1.00m,2005,1000.0,62,66,63,54
+United States,Major League Soccer,San Jose Earthquakes,6,Ian Harkes,Central Midfield,30/03/1995 (31),€800k,1995,800.0,62,49,60,53
+United States,Major League Soccer,San Jose Earthquakes,14,Ronaldo Vieira,Central Midfield,19/07/1998 (28),€800k,1998,800.0,61,40,57,50
+United States,Major League Soccer,San Jose Earthquakes,16,Jack Skahan,Central Midfield,07/02/1998 (28),€500k,1998,500.0,58,48,66,50
+United States,Major League Soccer,San Jose Earthquakes,29,Kaedren Spivey,Central Midfield,28/05/2009 (17),-,2009,86.0,45,34,42,41
+United States,Major League Soccer,San Jose Earthquakes,79,Darius Johnson,Left Winger,15/03/2000 (26),€175k,2000,175.0,52,53,48,40
+United States,Major League Soccer,San Jose Earthquakes,7,Ousseni Bouda,Right Winger,28/04/2000 (26),€1.80m,2000,1800.0,67,80,74,42
+United States,Major League Soccer,San Jose Earthquakes,11,Timo Werner,Centre-Forward,06/03/1996 (30),€3.50m,1996,3500.0,72,52,61,64
+United States,Major League Soccer,San Jose Earthquakes,19,Preston Judd,Centre-Forward,28/05/1999 (27),€3.00m,1999,3000.0,70,66,70,68
+United States,Major League Soccer,San Jose Earthquakes,9,Luka Jovanović,Centre-Forward,20/05/2005 (21),€1.20m,2005,1200.0,63,60,56,64
+United States,Major League Soccer,San Jose Earthquakes,32,Nonso Adimabua,Centre-Forward,07/09/2000 (26),€150k,2000,150.0,51,39,46,55

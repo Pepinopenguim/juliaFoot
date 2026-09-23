@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,CD Leganés,13,Luca Zidane,Goalkeeper,13/05/1998 (28),€1.00m,1998,1000.0,63,44,42,63
+Spain,LaLiga2,CD Leganés,1,Raúl Fernández,Goalkeeper,13/03/1988 (38),€100k,1988,100.0,49,32,45,61
+Spain,LaLiga2,CD Leganés,3,Javi Montero,Centre-Back,14/01/1999 (27),€1.00m,1999,1000.0,63,56,48,67
+Spain,LaLiga2,CD Leganés,6,Lalo Aguilar,Centre-Back,11/06/2002 (24),€900k,2002,900.0,62,39,53,51
+Spain,LaLiga2,CD Leganés,2,Marvel,Centre-Back,07/01/2003 (23),€800k,2003,800.0,61,52,48,63
+Spain,LaLiga2,CD Leganés,4,Rubén Pulido,Centre-Back,02/09/2000 (26),€400k,2000,400.0,57,39,57,57
+Spain,LaLiga2,CD Leganés,5,Ignasi Miquel,Centre-Back,28/09/1992 (33),€400k,1992,400.0,58,41,53,66
+Spain,LaLiga2,CD Leganés,15,Enric Franquesa,Left-Back,26/02/1997 (29),€600k,1997,600.0,60,53,54,41
+Spain,LaLiga2,CD Leganés,23,Álvaro Tejero,Right-Back,20/07/1996 (30),€1.80m,1996,1800.0,67,67,60,54
+Spain,LaLiga2,CD Leganés,7,Rubén Peña,Right-Back,18/07/1991 (35),€400k,1991,400.0,58,53,51,50
+Spain,LaLiga2,CD Leganés,24,Amadou Diawara,Defensive Midfield,17/07/1997 (29),€700k,1997,700.0,61,41,52,57
+Spain,LaLiga2,CD Leganés,8,Yassine Kechta,Central Midfield,25/02/2002 (24),€4.00m,2002,4000.0,72,56,74,63
+Spain,LaLiga2,CD Leganés,10,Zico Buurmeester,Central Midfield,07/06/2002 (24),€1.30m,2002,1300.0,64,52,72,47
+Spain,LaLiga2,CD Leganés,20,Miguel Atienza,Central Midfield,27/05/1999 (27),€1.00m,1999,1000.0,63,66,60,57
+Spain,LaLiga2,CD Leganés,18,Andrés Campos,Central Midfield,14/05/2002 (24),€100k,2002,100.0,48,40,46,40
+Spain,LaLiga2,CD Leganés,14,Dani Rodríguez,Attacking Midfield,06/06/1988 (38),€100k,1988,100.0,49,38,53,34
+Spain,LaLiga2,CD Leganés,17,Ismaël Gharbi,Left Winger,10/04/2004 (22),€5.00m,2004,5000.0,73,73,68,47
+Spain,LaLiga2,CD Leganés,22,Álex Sancris,Right Winger,18/01/1997 (29),€1.50m,1997,1500.0,66,65,66,42
+Spain,LaLiga2,CD Leganés,19,Patrick Soko,Right Winger,31/10/1997 (28),€1.20m,1997,1200.0,64,64,69,46
+Spain,LaLiga2,CD Leganés,11,Naim García,Right Winger,11/06/2002 (24),€800k,2002,800.0,61,59,64,41
+Spain,LaLiga2,CD Leganés,21,Álvaro Morata,Centre-Forward,23/10/1992 (33),€6.00m,1992,6000.0,76,49,71,72
+Spain,LaLiga2,CD Leganés,16,Unax del Cura,Centre-Forward,08/02/2005 (21),€2.00m,2005,2000.0,66,52,54,80
+Spain,LaLiga2,CD Leganés,9,Álex Millán,Centre-Forward,07/11/1999 (26),€800k,1999,800.0,61,49,52,54

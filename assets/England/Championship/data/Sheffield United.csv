@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Championship,Sheffield United,1,Michael Cooper,Goalkeeper,08/10/1999 (26),€10.00m,1999,10000.0,78,56,58,70
+England,Championship,Sheffield United,17,Adam Davies,Goalkeeper,17/07/1992 (34),€200k,1992,200.0,53,41,47,55
+England,Championship,Sheffield United,15,Liam Kitching,Centre-Back,25/09/1999 (26),€14.00m,1999,14000.0,81,72,66,75
+England,Championship,Sheffield United,25,Mark McGuinness,Centre-Back,05/01/2001 (25),€7.00m,2001,7000.0,76,63,59,81
+England,Championship,Sheffield United,5,Japhet Tanganga,Centre-Back,31/03/1999 (27),€6.00m,1999,6000.0,75,50,64,80
+England,Championship,Sheffield United,33,Jamal Baptiste,Centre-Back,11/11/2003 (22),€250k,2003,250.0,53,46,38,54
+England,Championship,Sheffield United,14,Harrison Burrows,Left-Back,12/01/2002 (24),€10.00m,2002,10000.0,78,72,76,62
+England,Championship,Sheffield United,30,Rhys Norrington-Davies,Left-Back,22/04/1999 (27),€2.50m,1999,2500.0,69,63,67,58
+England,Championship,Sheffield United,3,Sam McCallum,Left-Back,02/09/2000 (26),€2.00m,2000,2000.0,67,71,61,60
+England,Championship,Sheffield United,38,Femi Seriki,Right-Back,28/04/2002 (24),€5.00m,2002,5000.0,73,68,61,59
+England,Championship,Sheffield United,2,Matt Doherty,Right-Back,16/01/1992 (34),€1.00m,1992,1000.0,64,58,66,58
+England,Championship,Sheffield United,16,Jamie Shackleton,Right-Back,08/10/1999 (26),€1.00m,1999,1000.0,63,63,62,62
+England,Championship,Sheffield United,8,Hamza Choudhury,Defensive Midfield,01/10/1997 (28),€4.00m,1997,4000.0,72,46,64,72
+England,Championship,Sheffield United,27,Kalvin Phillips,Defensive Midfield,02/12/1995 (30),€2.50m,1995,2500.0,69,54,67,73
+England,Championship,Sheffield United,44,Jaïro Riedewald,Defensive Midfield,09/09/1996 (30),€1.80m,1996,1800.0,67,43,51,70
+England,Championship,Sheffield United,42,Sydie Peck,Central Midfield,13/09/2004 (22),€14.00m,2004,14000.0,80,56,77,66
+England,Championship,Sheffield United,4,Oliver Arblaster,Central Midfield,08/01/2004 (22),€1.50m,2004,1500.0,65,50,63,54
+England,Championship,Sheffield United,7,Joe Rothwell,Central Midfield,11/01/1995 (31),€600k,1995,600.0,60,54,54,52
+England,Championship,Sheffield United,19,Tahith Chong,Attacking Midfield,04/12/1999 (26),€3.50m,1999,3500.0,71,61,81,52
+England,Championship,Sheffield United,11,Romelle Donovan,Right Winger,30/11/2006 (19),€3.50m,2006,3500.0,69,68,68,62
+England,Championship,Sheffield United,9,Tom Cannon,Centre-Forward,28/12/2002 (23),€7.00m,2002,7000.0,76,53,67,69
+England,Championship,Sheffield United,23,Tyrese Campbell,Centre-Forward,28/12/1999 (26),€7.00m,1999,7000.0,76,50,63,71
+England,Championship,Sheffield United,22,Ben Brereton Díaz,Centre-Forward,18/04/1999 (27),€5.00m,1999,5000.0,74,59,69,77
+England,Championship,Sheffield United,10,Jordan Ayew,Centre-Forward,11/09/1991 (35),€1.00m,1991,1000.0,64,59,66,66
+England,Championship,Sheffield United,45,Patrick Bamford,Centre-Forward,05/09/1993 (33),€1.00m,1993,1000.0,63,46,52,57
+England,Championship,Sheffield United,26,Ryan Oné,Centre-Forward,26/06/2006 (20),€900k,2006,900.0,60,57,54,68

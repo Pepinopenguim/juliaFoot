@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Armenian First League,Avshar Ararat,88,Erik Lyansberg,Goalkeeper,18/05/2004 (22),€10k,2004,10.0,34,24,30,26
+Armenia,Armenian First League,Avshar Ararat,1,Gor Khachatryan,Goalkeeper,17/07/2009 (17),-,2009,87.0,45,32,31,37
+Armenia,Armenian First League,Avshar Ararat,41,Vladimir Zakaryan,Defender,08/09/2006 (20),€10k,2006,10.0,34,39,29,38
+Armenia,Armenian First League,Avshar Ararat,4,Vahan Aslanyan,Defender,18/07/2009 (17),-,2009,76.0,44,37,32,52
+Armenia,Armenian First League,Avshar Ararat,5,Sargis Aghayan,Defender,02/06/2011 (15),-,2011,118.0,47,28,40,51
+Armenia,Armenian First League,Avshar Ararat,19,Armen Khachatryan,Centre-Back,20/01/2004 (22),€10k,2004,10.0,34,25,28,39
+Armenia,Armenian First League,Avshar Ararat,22,Alex Júnior,Left-Back,05/12/1993 (32),€100k,1993,100.0,49,32,49,43
+Armenia,Armenian First League,Avshar Ararat,-,Arman Asilyan,Left-Back,15/04/1999 (27),€25k,1999,25.0,40,35,41,42
+Armenia,Armenian First League,Avshar Ararat,3,Karen Ghazaryan,Left-Back,15/10/2002 (23),€10k,2002,10.0,35,34,31,30
+Armenia,Armenian First League,Avshar Ararat,2,Aram Petrosyan,Right-Back,30/12/2005 (20),€10k,2005,10.0,34,32,40,34
+Armenia,Armenian First League,Avshar Ararat,14,Karen Hovhannisyan,Right-Back,18/01/2000 (26),€10k,2000,10.0,35,30,22,28
+Armenia,Armenian First League,Avshar Ararat,24,Chisom Aluo,Right-Back,13/09/2005 (21),€10k,2005,10.0,34,35,24,30
+Armenia,Armenian First League,Avshar Ararat,-,Narek Nazaretyan,Midfielder,10/10/2007 (18),€10k,2007,10.0,33,28,27,42
+Armenia,Armenian First League,Avshar Ararat,10,Edgar Ghulinyan,Defensive Midfield,15/06/2003 (23),€10k,2003,10.0,35,27,40,36
+Armenia,Armenian First League,Avshar Ararat,21,Ransford Amoako Boadu,Midfielder,(-),€10k,False,10.0,36,25,39,39
+Armenia,Armenian First League,Avshar Ararat,23,Joseph Barnabas,Midfielder,10/06/2008 (18),€10k,2008,10.0,33,26,28,31
+Armenia,Armenian First League,Avshar Ararat,-,Renzo Carrasco,Midfielder,(-),-,False,25.0,41,33,44,32
+Armenia,Armenian First League,Avshar Ararat,6,Vahagn Eghyan,Midfielder,16/06/2011 (15),-,2011,88.0,45,40,40,39
+Armenia,Armenian First League,Avshar Ararat,13,Christian Daniel Niakuri,Midfielder,(-),-,False,59.0,46,37,41,49
+Armenia,Armenian First League,Avshar Ararat,18,Daniel Kirakosyan,Midfielder,(-),-,False,35.0,43,31,39,38
+Armenia,Armenian First League,Avshar Ararat,20,Davit Melkonyan,Midfielder,(-),-,False,54.0,46,45,32,37
+Armenia,Armenian First League,Avshar Ararat,-,David Margaryan,Central Midfield,14/12/1997 (28),€10k,1997,10.0,35,28,35,22
+Armenia,Armenian First League,Avshar Ararat,-,Karen Shirkhanyan,Central Midfield,06/04/2000 (26),€10k,2000,10.0,35,28,43,28
+Armenia,Armenian First League,Avshar Ararat,7,Aram Geghamyan,Central Midfield,17/09/2005 (21),€10k,2005,10.0,34,34,33,29
+Armenia,Armenian First League,Avshar Ararat,8,Martin Shahgeldyan,Central Midfield,05/01/2008 (18),€10k,2008,10.0,33,38,33,24
+Armenia,Armenian First League,Avshar Ararat,11,Erik Ghulinyan,Left Midfield,12/10/2006 (19),€10k,2006,10.0,34,36,25,30
+Armenia,Armenian First League,Avshar Ararat,40,Zhora Veniaminov,Left Midfield,(-),€10k,False,10.0,36,34,43,45
+Armenia,Armenian First League,Avshar Ararat,26,Khalil Hagy,Left Winger,26/04/1998 (28),€25k,1998,25.0,40,42,36,27
+Armenia,Armenian First League,Avshar Ararat,25,Collins Perede Smooth,Left Winger,(-),€10k,False,10.0,36,31,36,10
+Armenia,Armenian First League,Avshar Ararat,17,Mitush Grigoryan,Left Winger,23/02/2002 (24),-,2002,105.0,48,55,42,39
+Armenia,Armenian First League,Avshar Ararat,9,John Lagbel,Right Winger,03/08/2005 (21),€25k,2005,25.0,39,42,35,32
+Armenia,Armenian First League,Avshar Ararat,-,Samvel Hakobyan,Centre-Forward,30/04/2003 (23),€25k,2003,25.0,40,28,27,42
+Armenia,Armenian First League,Avshar Ararat,-,Artur Ordinyan,Centre-Forward,15/01/1998 (28),€10k,1998,10.0,35,36,29,41
+Armenia,Armenian First League,Avshar Ararat,-,Benson Malik,Striker,(-),-,False,55.0,46,37,41,39

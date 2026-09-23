@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belgium,Jupiler Pro League,KV Kortrijk,31,Marko Ilic,Goalkeeper,03/02/1998 (28),€800k,1998,800.0,61,44,43,55
+Belgium,Jupiler Pro League,KV Kortrijk,1,Patrik Gunnarsson,Goalkeeper,15/11/2000 (25),€400k,2000,400.0,57,45,44,55
+Belgium,Jupiler Pro League,KV Kortrijk,13,Ebbe De Vlaeminck,Goalkeeper,04/11/2005 (20),€200k,2005,200.0,51,33,40,49
+Belgium,Jupiler Pro League,KV Kortrijk,77,Tristen Alliet,Goalkeeper,19/04/2005 (21),-,2005,113.0,48,35,30,43
+Belgium,Jupiler Pro League,KV Kortrijk,21,Axel Drouhin,Centre-Back,18/03/2000 (26),€1.20m,2000,1200.0,64,50,46,61
+Belgium,Jupiler Pro League,KV Kortrijk,5,James Ndjeungoue,Centre-Back,04/04/2003 (23),€800k,2003,800.0,61,44,42,54
+Belgium,Jupiler Pro League,KV Kortrijk,36,Rudy Kohon,Centre-Back,23/05/2004 (22),€700k,2004,700.0,60,43,52,59
+Belgium,Jupiler Pro League,KV Kortrijk,22,Gilles Ruyssen,Centre-Back,18/06/1994 (32),€600k,1994,600.0,60,40,53,57
+Belgium,Jupiler Pro League,KV Kortrijk,4,Harrison Murray-Campbell,Centre-Back,04/08/2006 (20),€500k,2006,500.0,57,42,37,55
+Belgium,Jupiler Pro League,KV Kortrijk,3,Matthew Anderson,Left-Back,25/01/2004 (22),€800k,2004,800.0,61,63,57,52
+Belgium,Jupiler Pro League,KV Kortrijk,45,Guust Lamerand,Left-Back,21/03/2008 (18),-,2008,96.0,45,44,42,28
+Belgium,Jupiler Pro League,KV Kortrijk,25,Basile Vroninks,Right-Back,20/11/2006 (19),€400k,2006,400.0,55,53,53,43
+Belgium,Jupiler Pro League,KV Kortrijk,15,Mohamed Fofana,Right-Back,29/12/2005 (20),€250k,2005,250.0,53,51,56,47
+Belgium,Jupiler Pro League,KV Kortrijk,20,Gilles Dewaele,Right-Back,13/02/1996 (30),€200k,1996,200.0,53,50,51,41
+Belgium,Jupiler Pro League,KV Kortrijk,24,Jamie Roche,Defensive Midfield,05/04/2001 (25),€3.50m,2001,3500.0,71,60,80,68
+Belgium,Jupiler Pro League,KV Kortrijk,35,Boris Lambert,Defensive Midfield,10/04/2000 (26),€800k,2000,800.0,61,50,59,62
+Belgium,Jupiler Pro League,KV Kortrijk,8,Nayel Mehssatou,Central Midfield,11/04/2002 (24),€1.50m,2002,1500.0,65,57,71,51
+Belgium,Jupiler Pro League,KV Kortrijk,6,Liam De Smet,Central Midfield,12/04/2004 (22),€450k,2004,450.0,57,42,52,47
+Belgium,Jupiler Pro League,KV Kortrijk,19,Brecht Dejaegere,Central Midfield,29/05/1991 (35),€300k,1991,300.0,56,49,60,45
+Belgium,Jupiler Pro League,KV Kortrijk,71,Ken Masui,Left Midfield,04/04/2001 (25),€900k,2001,900.0,62,57,58,51
+Belgium,Jupiler Pro League,KV Kortrijk,17,Rok Storman,Attacking Midfield,04/09/2004 (22),€1.00m,2004,1000.0,62,58,76,42
+Belgium,Jupiler Pro League,KV Kortrijk,-,Lennard Hens,Attacking Midfield,08/02/1996 (30),€400k,1996,400.0,57,48,49,39
+Belgium,Jupiler Pro League,KV Kortrijk,17,Shandre Campbell,Left Winger,15/07/2005 (21),€1.00m,2005,1000.0,62,61,68,53
+Belgium,Jupiler Pro League,KV Kortrijk,18,Jellert Van Landschoot,Left Winger,27/08/1997 (29),€800k,1997,800.0,62,59,62,44
+Belgium,Jupiler Pro League,KV Kortrijk,14,Lenn De Smet,Left Winger,12/04/2004 (22),€700k,2004,700.0,60,59,62,49
+Belgium,Jupiler Pro League,KV Kortrijk,7,Suf Podgoreanu,Left Winger,20/01/2002 (24),€650k,2002,650.0,60,60,57,46
+Belgium,Jupiler Pro League,KV Kortrijk,70,Anthony Philips,Right Winger,07/04/2009 (17),€400k,2009,400.0,54,56,49,40
+Belgium,Jupiler Pro League,KV Kortrijk,10,Goduine Koyalipou,Centre-Forward,15/02/2000 (26),€2.50m,2000,2500.0,69,63,64,67
+Belgium,Jupiler Pro League,KV Kortrijk,68,Thierry Ambrose,Centre-Forward,28/03/1997 (29),€1.80m,1997,1800.0,67,53,51,64
+Belgium,Jupiler Pro League,KV Kortrijk,90,Sixtus Ogbuehi,Centre-Forward,15/03/2003 (23),€200k,2003,200.0,52,50,49,56
+Belgium,Jupiler Pro League,KV Kortrijk,99,Abdoul Diop,Striker,20/04/2005 (21),-,2005,59.0,44,40,42,40

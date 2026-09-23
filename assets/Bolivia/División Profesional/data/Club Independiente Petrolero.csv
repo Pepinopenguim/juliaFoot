@@ -1,0 +1,38 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Bolivia,División Profesional,Club Independiente Petrolero,1,Jhohan Gutiérrez,Goalkeeper,27/09/1996 (29),€300k,1996,300.0,55,33,51,54
+Bolivia,División Profesional,Club Independiente Petrolero,12,Jhunior Vera,Goalkeeper,24/03/2003 (23),€125k,2003,125.0,49,33,35,43
+Bolivia,División Profesional,Club Independiente Petrolero,35,Dalmiro Chuipa,Defender,14/03/2007 (19),-,2007,57.0,43,45,32,50
+Bolivia,División Profesional,Club Independiente Petrolero,13,Leonardo Montenegro,Centre-Back,22/03/2005 (21),€275k,2005,275.0,53,40,50,53
+Bolivia,División Profesional,Club Independiente Petrolero,28,Wilfredo Soleto,Centre-Back,21/02/1996 (30),€275k,1996,275.0,55,36,41,51
+Bolivia,División Profesional,Club Independiente Petrolero,5,Luis Palma,Centre-Back,03/08/1994 (32),€125k,1994,125.0,50,35,31,48
+Bolivia,División Profesional,Club Independiente Petrolero,77,Rodrigo Zamora,Centre-Back,31/01/2006 (20),€100k,2006,100.0,47,23,32,45
+Bolivia,División Profesional,Club Independiente Petrolero,3,Lázaro Crescencio,Centre-Back,10/04/2003 (23),-,2003,61.0,45,39,26,47
+Bolivia,División Profesional,Club Independiente Petrolero,50,Roni Santos,Centre-Back,29/05/2001 (25),-,2001,74.0,46,35,42,52
+Bolivia,División Profesional,Club Independiente Petrolero,-,Daniel Aponte,Left-Back,28/01/2005 (21),€150k,2005,150.0,49,44,39,41
+Bolivia,División Profesional,Club Independiente Petrolero,4,Luis Rodríguez,Left-Back,17/10/2002 (23),-,2002,65.0,45,41,39,30
+Bolivia,División Profesional,Club Independiente Petrolero,2,Saúl Torres,Right-Back,22/03/1990 (36),€75k,1990,75.0,47,54,33,37
+Bolivia,División Profesional,Club Independiente Petrolero,68,David Morales,Right-Back,08/11/2004 (21),€75k,2004,75.0,46,51,45,42
+Bolivia,División Profesional,Club Independiente Petrolero,6,Daniel Rojas,Defensive Midfield,22/02/2000 (26),€450k,2000,450.0,58,52,61,55
+Bolivia,División Profesional,Club Independiente Petrolero,-,José Gutiérrez,Midfielder,15/12/2004 (21),-,2004,59.0,44,37,52,38
+Bolivia,División Profesional,Club Independiente Petrolero,26,Lucas Sanchez,Midfielder,17/05/2006 (20),-,2006,94.0,46,45,47,30
+Bolivia,División Profesional,Club Independiente Petrolero,38,Kelvin Taborga,Midfielder,07/06/2005 (21),-,2005,91.0,46,38,42,39
+Bolivia,División Profesional,Club Independiente Petrolero,15,Joel Bejarano,Central Midfield,21/03/1996 (30),€200k,1996,200.0,53,51,55,44
+Bolivia,División Profesional,Club Independiente Petrolero,20,Alan Mercado,Central Midfield,27/07/1993 (33),€125k,1993,125.0,50,46,56,46
+Bolivia,División Profesional,Club Independiente Petrolero,7,Rudy Cardozo,Central Midfield,14/02/1990 (36),€75k,1990,75.0,47,34,44,26
+Bolivia,División Profesional,Club Independiente Petrolero,27,Diego Navarro,Central Midfield,08/10/1992 (33),€75k,1992,75.0,47,46,44,36
+Bolivia,División Profesional,Club Independiente Petrolero,39,Pablo Grass,Central Midfield,26/04/2005 (21),€50k,2005,50.0,43,42,47,40
+Bolivia,División Profesional,Club Independiente Petrolero,14,Cristian Urdininea,Central Midfield,06/01/1993 (33),-,1993,58.0,45,38,39,44
+Bolivia,División Profesional,Club Independiente Petrolero,88,José Soria,Central Midfield,03/09/2002 (24),-,2002,78.0,46,40,46,39
+Bolivia,División Profesional,Club Independiente Petrolero,-,Kent Sánchez,Central Midfield,17/05/2006 (20),-,2006,109.0,47,33,40,34
+Bolivia,División Profesional,Club Independiente Petrolero,34,Gustavo Mendoza,Left Midfield,11/05/2004 (22),€500k,2004,500.0,57,48,58,49
+Bolivia,División Profesional,Club Independiente Petrolero,22,Raúl Rocabado,Left Midfield,10/08/2004 (22),€150k,2004,150.0,50,48,50,44
+Bolivia,División Profesional,Club Independiente Petrolero,19,Gustavo Cristaldo,Left Midfield,31/05/1989 (37),€50k,1989,50.0,45,41,39,34
+Bolivia,División Profesional,Club Independiente Petrolero,93,Willie,Attacking Midfield,15/05/1993 (33),€100k,1993,100.0,49,42,46,44
+Bolivia,División Profesional,Club Independiente Petrolero,10,Thomaz,Attacking Midfield,02/05/1986 (40),€25k,1986,25.0,41,30,43,32
+Bolivia,División Profesional,Club Independiente Petrolero,99,Jefferson Carioca,Left Winger,16/11/2001 (24),€100k,2001,100.0,48,50,55,38
+Bolivia,División Profesional,Club Independiente Petrolero,82,Deyvid Sejas,Left Winger,01/06/2005 (21),€75k,2005,75.0,45,44,36,41
+Bolivia,División Profesional,Club Independiente Petrolero,-,Joshua Montaño,Left Winger,22/11/2005 (20),€50k,2005,50.0,43,42,36,37
+Bolivia,División Profesional,Club Independiente Petrolero,59,Roberto Villavicencio,Right Winger,02/07/2007 (19),€200k,2007,200.0,50,42,48,35
+Bolivia,División Profesional,Club Independiente Petrolero,91,Gilbert Álvarez,Centre-Forward,07/04/1992 (34),€125k,1992,125.0,50,43,43,53
+Bolivia,División Profesional,Club Independiente Petrolero,-,Niven Huanca,Striker,05/06/2004 (22),-,2004,81.0,46,42,39,37
+Bolivia,División Profesional,Club Independiente Petrolero,9,Gean,Centre-Forward,11/08/2003 (23),-,2003,107.0,48,44,38,46

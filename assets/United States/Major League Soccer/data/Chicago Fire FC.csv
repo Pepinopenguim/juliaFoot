@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Chicago Fire FC,1,Chris Brady,Goalkeeper,03/03/2004 (22),€2.50m,2004,2500.0,68,48,57,60
+United States,Major League Soccer,Chicago Fire FC,44,Josh Cohen,Goalkeeper,18/08/1992 (34),€100k,1992,100.0,49,37,39,39
+United States,Major League Soccer,Chicago Fire FC,25,Jeff Gal,Goalkeeper,06/04/1993 (33),€75k,1993,75.0,47,37,43,41
+United States,Major League Soccer,Chicago Fire FC,4,Mbekezeli Mbokazi,Centre-Back,19/09/2005 (21),€8.00m,2005,8000.0,76,60,73,74
+United States,Major League Soccer,Chicago Fire FC,21,Andreas Hanche-Olsen,Centre-Back,17/01/1997 (29),€2.80m,1997,2800.0,70,55,58,69
+United States,Major League Soccer,Chicago Fire FC,3,Jack Elliott,Centre-Back,25/08/1995 (31),€2.50m,1995,2500.0,69,49,56,68
+United States,Major League Soccer,Chicago Fire FC,22,Mauricio Pineda,Centre-Back,17/10/1997 (28),€1.20m,1997,1200.0,64,41,49,60
+United States,Major League Soccer,Chicago Fire FC,5,Sam Rogers,Centre-Back,17/05/1999 (27),€500k,1999,500.0,58,43,39,57
+United States,Major League Soccer,Chicago Fire FC,32,Noah Allen,Left-Back,28/04/2004 (22),€2.00m,2004,2000.0,67,67,61,52
+United States,Major League Soccer,Chicago Fire FC,15,Andrew Gutman,Left-Back,02/10/1996 (29),€1.50m,1996,1500.0,66,65,56,58
+United States,Major League Soccer,Chicago Fire FC,2,Leonardo Barroso,Right-Back,12/06/2005 (21),€1.00m,2005,1000.0,62,63,66,47
+United States,Major League Soccer,Chicago Fire FC,24,Jonathan Dean,Right-Back,15/05/1997 (29),€800k,1997,800.0,62,71,55,44
+United States,Major League Soccer,Chicago Fire FC,42,Djé D'Avilla,Defensive Midfield,05/05/2003 (23),€4.00m,2003,4000.0,72,67,75,71
+United States,Major League Soccer,Chicago Fire FC,23,Anzor Mekvabishvili,Defensive Midfield,05/06/2001 (25),€2.50m,2001,2500.0,69,63,55,69
+United States,Major League Soccer,Chicago Fire FC,6,Anton Salétros,Central Midfield,12/04/1996 (30),€2.50m,1996,2500.0,69,48,64,62
+United States,Major League Soccer,Chicago Fire FC,17,Robin Lod,Central Midfield,17/04/1993 (33),€1.00m,1993,1000.0,63,56,61,60
+United States,Major League Soccer,Chicago Fire FC,35,Sergio Oregel,Central Midfield,16/05/2005 (21),€1.00m,2005,1000.0,62,52,69,51
+United States,Major League Soccer,Chicago Fire FC,7,Maren Haile-Selassie,Right Midfield,13/03/1999 (27),€1.80m,1999,1800.0,67,65,63,55
+United States,Major League Soccer,Chicago Fire FC,10,André Franco,Attacking Midfield,12/04/1998 (28),€1.20m,1998,1200.0,64,53,66,54
+United States,Major League Soccer,Chicago Fire FC,18,Johan Gómez,Attacking Midfield,23/07/2001 (25),€800k,2001,800.0,61,63,70,48
+United States,Major League Soccer,Chicago Fire FC,29,David Poreba,Attacking Midfield,01/12/2002 (23),€100k,2002,100.0,48,44,47,47
+United States,Major League Soccer,Chicago Fire FC,37,Robert Turdean,Attacking Midfield,14/01/2010 (16),-,2010,50.0,42,25,46,28
+United States,Major League Soccer,Chicago Fire FC,19,Jonathan Bamba,Left Winger,26/03/1996 (30),€3.50m,1996,3500.0,72,78,70,51
+United States,Major League Soccer,Chicago Fire FC,11,Philip Zinckernagel,Right Winger,16/12/1994 (31),€4.00m,1994,4000.0,73,65,87,67
+United States,Major League Soccer,Chicago Fire FC,12,Puso Dithejane,Right Winger,24/07/2004 (22),€1.00m,2004,1000.0,62,69,61,48
+United States,Major League Soccer,Chicago Fire FC,9,Robert Lewandowski,Centre-Forward,21/08/1988 (38),€7.00m,1988,7000.0,77,62,66,75
+United States,Major League Soccer,Chicago Fire FC,28,Dean Boltz,Centre-Forward,07/06/2006 (20),€125k,2006,125.0,48,46,40,44

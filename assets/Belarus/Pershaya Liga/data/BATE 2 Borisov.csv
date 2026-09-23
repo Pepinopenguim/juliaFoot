@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Belarus,Pershaya Liga,BATE 2 Borisov,16,Mikhail Klyakin,Goalkeeper,29/04/2008 (18),€50k,2008,50.0,42,31,25,38
+Belarus,Pershaya Liga,BATE 2 Borisov,30,Aleksey Shilak,Goalkeeper,12/10/2007 (18),€25k,2007,25.0,38,23,27,46
+Belarus,Pershaya Liga,BATE 2 Borisov,35,Vitaliy Zhurba,Goalkeeper,04/11/2009 (16),€25k,2009,25.0,38,25,31,44
+Belarus,Pershaya Liga,BATE 2 Borisov,18,Marat Litvinov,Defender,09/04/2009 (17),-,2009,48.0,41,33,31,44
+Belarus,Pershaya Liga,BATE 2 Borisov,3,Evgeniy Shakhnovich,Centre-Back,10/03/2007 (19),€75k,2007,75.0,44,33,26,47
+Belarus,Pershaya Liga,BATE 2 Borisov,4,Nazar Shcherbakov,Centre-Back,02/10/2009 (16),€50k,2009,50.0,42,31,45,47
+Belarus,Pershaya Liga,BATE 2 Borisov,47,Egor Makhnach,Centre-Back,28/06/2007 (19),€50k,2007,50.0,42,30,35,39
+Belarus,Pershaya Liga,BATE 2 Borisov,3,Egor Chuevskiy,Centre-Back,23/08/2005 (21),€25k,2005,25.0,39,29,32,44
+Belarus,Pershaya Liga,BATE 2 Borisov,5,Zakhar Shevchik,Centre-Back,06/06/2006 (20),-,2006,61.0,44,38,34,51
+Belarus,Pershaya Liga,BATE 2 Borisov,77,Yaroslav Kuzmenok,Left-Back,21/01/2007 (19),€100k,2007,100.0,46,31,38,42
+Belarus,Pershaya Liga,BATE 2 Borisov,22,Matvey Gavrilov,Left-Back,13/02/2007 (19),€50k,2007,50.0,42,48,25,25
+Belarus,Pershaya Liga,BATE 2 Borisov,27,Dmitriy Karshakevich,Right-Back,09/08/2009 (17),-,2009,117.0,47,40,37,37
+Belarus,Pershaya Liga,BATE 2 Borisov,66,Valeriy Kisel,Defensive Midfield,25/04/2006 (20),€50k,2006,50.0,42,38,39,41
+Belarus,Pershaya Liga,BATE 2 Borisov,11,Yan Shumskiy,Defensive Midfield,18/01/2005 (21),€25k,2005,25.0,39,22,35,38
+Belarus,Pershaya Liga,BATE 2 Borisov,6,Gleb Potapenok,Midfielder,15/07/2008 (18),-,2008,94.0,45,38,42,38
+Belarus,Pershaya Liga,BATE 2 Borisov,8,Platon Kolosovskiy,Central Midfield,18/06/2005 (21),€125k,2005,125.0,48,40,57,48
+Belarus,Pershaya Liga,BATE 2 Borisov,17,Ales Sakhonchik,Central Midfield,16/04/2006 (20),€100k,2006,100.0,47,44,46,42
+Belarus,Pershaya Liga,BATE 2 Borisov,21,Ignat Kuimov,Central Midfield,30/11/2007 (18),€75k,2007,75.0,44,28,48,46
+Belarus,Pershaya Liga,BATE 2 Borisov,6,Maksim Karpovich,Central Midfield,02/04/2009 (17),€25k,2009,25.0,38,44,44,43
+Belarus,Pershaya Liga,BATE 2 Borisov,45,Artem Shreyn,Central Midfield,19/02/2008 (18),€25k,2008,25.0,38,34,35,27
+Belarus,Pershaya Liga,BATE 2 Borisov,5,Gleb Glushko,Central Midfield,16/11/2007 (18),-,2007,59.0,43,46,43,44
+Belarus,Pershaya Liga,BATE 2 Borisov,68,Elisey Starikov,Central Midfield,22/06/2008 (18),-,2008,102.0,46,46,53,42
+Belarus,Pershaya Liga,BATE 2 Borisov,11,Marat Titov,Left Midfield,20/11/2009 (16),-,2009,61.0,43,32,40,33
+Belarus,Pershaya Liga,BATE 2 Borisov,7,Roman Aliev,Attacking Midfield,17/07/2007 (19),€50k,2007,50.0,42,26,38,34
+Belarus,Pershaya Liga,BATE 2 Borisov,5,Aleksey Apanasevich,Left Winger,05/09/2009 (17),€50k,2009,50.0,42,43,47,35
+Belarus,Pershaya Liga,BATE 2 Borisov,45,Egor Nikolaev,Right Winger,08/09/2007 (19),€50k,2007,50.0,42,41,50,35
+Belarus,Pershaya Liga,BATE 2 Borisov,10,Tigran Sarkisyan,Right Winger,12/04/2007 (19),€25k,2007,25.0,38,39,39,31
+Belarus,Pershaya Liga,BATE 2 Borisov,9,Matvey Tolkach,Centre-Forward,29/01/2007 (19),€25k,2007,25.0,38,37,36,37
+Belarus,Pershaya Liga,BATE 2 Borisov,68,Aleksandr Sudnik,Striker,20/02/2009 (17),-,2009,57.0,42,40,40,37

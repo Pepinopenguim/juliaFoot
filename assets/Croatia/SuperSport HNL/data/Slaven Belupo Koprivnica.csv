@@ -1,0 +1,39 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,30,Karlo Sentic,Goalkeeper,03/06/2001 (25),€350k,2001,350.0,56,38,43,52
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,-,Matija Jesenovic,Goalkeeper,19/12/1997 (28),€50k,1997,50.0,44,43,38,45
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,32,Ivan Covic,Goalkeeper,17/09/1990 (36),€50k,1990,50.0,45,32,42,46
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,-,Maj Pavli,Goalkeeper,06/05/2002 (24),-,2002,87.0,47,24,45,52
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,1,Teo Kolar,Goalkeeper,24/01/2007 (19),-,2007,82.0,45,24,44,49
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,4,Dominik Kovacic,Centre-Back,05/01/1994 (32),€500k,1994,500.0,59,43,52,53
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,5,Ivan Cvetko,Centre-Back,23/11/2005 (20),€450k,2005,450.0,56,47,38,51
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,15,Jon Mersinaj,Centre-Back,08/02/1999 (27),€400k,1999,400.0,57,49,45,60
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,2,Vinko Medjimorec,Centre-Back,01/06/1996 (30),€150k,1996,150.0,51,49,42,59
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,20,Marko Petrovic,Centre-Back,06/04/2006 (20),€100k,2006,100.0,47,36,40,54
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,6,Tomislav Bozic,Centre-Back,01/11/1987 (38),€50k,1987,50.0,45,38,36,54
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,13,Ante Bilobrk,Centre-Back,10/02/2007 (19),€25k,2007,25.0,38,39,33,44
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,77,Itsuki Urata,Left-Back,29/01/1997 (29),€300k,1997,300.0,55,48,43,47
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,3,Antonio Jakir,Left-Back,25/01/2003 (23),€200k,2003,200.0,52,42,42,40
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,35,Leonard Zuta,Left-Back,09/08/1992 (34),€50k,1992,50.0,45,51,39,30
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,18,Filip Kruselj,Right-Back,30/03/2005 (21),€500k,2005,500.0,57,49,54,46
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,33,Karlo Isasegi,Right-Back,24/08/2000 (26),€150k,2000,150.0,51,42,45,34
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,21,Ljuban Crepulja,Defensive Midfield,02/09/1993 (33),€350k,1993,350.0,57,49,54,53
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,22,Adetunji Rasaq Adeshina,Defensive Midfield,02/12/2004 (21),€350k,2004,350.0,55,38,47,62
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,88,David Bosak,Defensive Midfield,05/10/2005 (20),€350k,2005,350.0,55,38,52,56
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,24,Leon Bosnjak,Defensive Midfield,23/01/2006 (20),€250k,2006,250.0,52,40,46,53
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,23,Arnór Gauti Jónsson,Defensive Midfield,31/05/2002 (24),€100k,2002,100.0,48,27,40,35
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,-,Filip Bosnjak,Defensive Midfield,31/01/2004 (22),-,2004,70.0,45,33,43,39
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,26,Lovro Loncaric,Midfielder,15/10/2003 (22),-,2003,129.0,49,35,34,35
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,10,Mihail Caimacov,Central Midfield,22/07/1998 (28),€200k,1998,200.0,53,46,43,45
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,17,Filip Mazar,Attacking Midfield,24/03/2005 (21),€400k,2005,400.0,56,42,55,36
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,-,Vito Medic,Attacking Midfield,01/08/2007 (19),€100k,2007,100.0,46,44,44,35
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,-,Leon Geci,Attacking Midfield,11/03/2008 (18),€50k,2008,50.0,42,28,37,41
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,27,Alen Grgic,Left Winger,10/08/1994 (32),€400k,1994,400.0,57,63,50,46
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,-,Lukas Zahora,Left Winger,20/11/2006 (19),€150k,2006,150.0,49,47,36,37
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,28,Patrik Maric,Left Winger,27/07/2007 (19),-,2007,100.0,46,49,51,43
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,-,Lovre Loncar,Left Winger,11/05/2006 (20),-,2006,92.0,46,47,43,37
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,11,Josip Mitrovic,Right Winger,11/06/2000 (26),€1.00m,2000,1000.0,63,54,60,47
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,8,Lovro Banovec,Right Winger,28/10/2001 (24),€600k,2001,600.0,59,66,57,48
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,7,Marko Dabro,Centre-Forward,28/03/1997 (29),€400k,1997,400.0,57,44,48,57
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,90,Ilija Nestorovski,Centre-Forward,12/03/1990 (36),€150k,1990,150.0,52,47,42,59
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,14,Losika Ratshukudu,Centre-Forward,01/02/2006 (20),€50k,2006,50.0,42,35,38,39
+Croatia,SuperSport HNL,Slaven Belupo Koprivnica,-,Joseph Essomba Essomba,Striker,10/07/2004 (22),-,2004,58.0,44,34,38,33

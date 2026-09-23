@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Primera,CD Universidad Católica,1,Vicente Bernedo,Goalkeeper,22/01/2001 (25),€800k,2001,800.0,61,47,46,66
+Chile,Liga de Primera,CD Universidad Católica,27,Darío Melo,Goalkeeper,24/03/1993 (33),€100k,1993,100.0,49,37,32,49
+Chile,Liga de Primera,CD Universidad Católica,2,Daniel González,Centre-Back,20/02/2002 (24),€1.50m,2002,1500.0,65,46,51,61
+Chile,Liga de Primera,CD Universidad Católica,26,Juan Ignacio Díaz,Centre-Back,26/05/1998 (28),€650k,1998,650.0,60,44,49,58
+Chile,Liga de Primera,CD Universidad Católica,19,Branco Ampuero,Centre-Back,19/07/1993 (33),€500k,1993,500.0,59,50,45,61
+Chile,Liga de Primera,CD Universidad Católica,23,Tomás Asta-Buruaga,Centre-Back,11/10/1996 (29),€400k,1996,400.0,57,45,48,54
+Chile,Liga de Primera,CD Universidad Católica,21,Agustín García Basso,Centre-Back,26/03/1992 (34),€300k,1992,300.0,56,43,41,52
+Chile,Liga de Primera,CD Universidad Católica,4,Ignacio Pérez,Centre-Back,06/06/2006 (20),€75k,2006,75.0,45,28,35,56
+Chile,Liga de Primera,CD Universidad Católica,39,Nicolás L'Huillier,Left-Back,15/01/2005 (21),€200k,2005,200.0,51,50,56,40
+Chile,Liga de Primera,CD Universidad Católica,3,Eugenio Mena,Left-Back,18/07/1988 (38),€125k,1988,125.0,51,48,39,38
+Chile,Liga de Primera,CD Universidad Católica,6,Sebastián Arancibia,Right-Back,16/06/2006 (20),€1.00m,2006,1000.0,61,64,48,50
+Chile,Liga de Primera,CD Universidad Católica,28,Bernardo Cerezo,Right-Back,21/01/1995 (31),€400k,1995,400.0,57,48,53,48
+Chile,Liga de Primera,CD Universidad Católica,20,Jhojan Valencia,Defensive Midfield,27/07/1996 (30),€1.20m,1996,1200.0,64,53,58,62
+Chile,Liga de Primera,CD Universidad Católica,13,Alfred Canales,Defensive Midfield,27/04/2000 (26),€600k,2000,600.0,59,35,50,49
+Chile,Liga de Primera,CD Universidad Católica,5,Agustín Farías,Defensive Midfield,25/12/1987 (38),€50k,1987,50.0,45,42,40,35
+Chile,Liga de Primera,CD Universidad Católica,17,Gary Medel,Defensive Midfield,03/08/1987 (39),€25k,1987,25.0,41,34,39,38
+Chile,Liga de Primera,CD Universidad Católica,14,Jimmy Martínez,Central Midfield,26/01/1997 (29),€700k,1997,700.0,61,59,64,58
+Chile,Liga de Primera,CD Universidad Católica,8,Fernando Zuqui,Central Midfield,27/11/1991 (34),€300k,1991,300.0,56,46,51,52
+Chile,Liga de Primera,CD Universidad Católica,10,Matías Palavecino,Attacking Midfield,23/05/1998 (28),€1.00m,1998,1000.0,63,53,66,45
+Chile,Liga de Primera,CD Universidad Católica,22,Martin Gómez,Attacking Midfield,01/05/2006 (20),€50k,2006,50.0,42,34,55,27
+Chile,Liga de Primera,CD Universidad Católica,7,Justo Giani,Left Winger,07/04/1999 (27),€3.00m,1999,3000.0,70,71,64,56
+Chile,Liga de Primera,CD Universidad Católica,11,Clemente Montes,Left Winger,25/04/2001 (25),€1.50m,2001,1500.0,65,62,71,42
+Chile,Liga de Primera,CD Universidad Católica,15,Cristian Cuevas,Left Winger,02/04/1995 (31),€700k,1995,700.0,61,58,55,40
+Chile,Liga de Primera,CD Universidad Católica,25,Diego Corral,Left Winger,09/03/2005 (21),€500k,2005,500.0,57,48,62,48
+Chile,Liga de Primera,CD Universidad Católica,30,Diego Valencia,Centre-Forward,14/01/2000 (26),€500k,2000,500.0,58,42,52,52
+Chile,Liga de Primera,CD Universidad Católica,18,Juan Francisco Rossel,Centre-Forward,17/03/2005 (21),€450k,2005,450.0,56,49,59,67
+Chile,Liga de Primera,CD Universidad Católica,9,Fernando Zampedri,Centre-Forward,14/02/1988 (38),€225k,1988,225.0,54,49,55,56

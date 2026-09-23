@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Denmark,Superliga,AC Horsens,1,Matej Delac,Goalkeeper,20/08/1992 (34),€150k,1992,150.0,51,44,39,46
+Denmark,Superliga,AC Horsens,31,Anders Hoff,Goalkeeper,04/09/2003 (23),€100k,2003,100.0,48,29,28,49
+Denmark,Superliga,AC Horsens,23,Dennis Smarsch,Goalkeeper,14/01/1999 (27),€50k,1999,50.0,44,30,36,47
+Denmark,Superliga,AC Horsens,3,Christian Vestergaard,Centre-Back,26/03/2001 (25),€750k,2001,750.0,61,60,42,57
+Denmark,Superliga,AC Horsens,24,Ole Martin Kolskogen,Centre-Back,20/01/2001 (25),€500k,2001,500.0,58,44,43,70
+Denmark,Superliga,AC Horsens,35,Mikkel Kupijbida,Centre-Back,07/02/2008 (18),€400k,2008,400.0,54,49,46,59
+Denmark,Superliga,AC Horsens,28,Alagie Saine,Centre-Back,20/01/2003 (23),€250k,2003,250.0,53,43,54,50
+Denmark,Superliga,AC Horsens,21,Anestis Tricholidis,Centre-Back,28/05/2010 (16),€200k,2010,200.0,50,42,35,47
+Denmark,Superliga,AC Horsens,26,Victor Pálsson,Centre-Back,30/04/1991 (35),€150k,1991,150.0,51,44,40,72
+Denmark,Superliga,AC Horsens,12,Valassina Diomande,Centre-Back,19/10/2007 (18),-,2007,48.0,42,39,26,36
+Denmark,Superliga,AC Horsens,7,Ivan Milicevic,Left-Back,16/07/1998 (28),€250k,1998,250.0,54,56,55,46
+Denmark,Superliga,AC Horsens,5,Andreas Bruus,Right-Back,16/01/1999 (27),€600k,1999,600.0,59,61,59,55
+Denmark,Superliga,AC Horsens,30,Seniko Doua,Right-Back,01/11/2001 (24),€350k,2001,350.0,56,57,52,52
+Denmark,Superliga,AC Horsens,20,Karlo Lusavec,Defensive Midfield,30/10/2003 (22),€750k,2003,750.0,60,41,58,56
+Denmark,Superliga,AC Horsens,17,Adam Herdonsson,Defensive Midfield,07/04/2004 (22),€700k,2004,700.0,60,44,58,62
+Denmark,Superliga,AC Horsens,16,Abdul Moro,Defensive Midfield,05/05/2006 (20),€250k,2006,250.0,52,43,56,56
+Denmark,Superliga,AC Horsens,29,Frederik Brandhof,Central Midfield,05/07/1996 (30),€350k,1996,350.0,56,42,59,52
+Denmark,Superliga,AC Horsens,6,Jakob Bonde,Central Midfield,29/12/1993 (32),€200k,1993,200.0,53,41,53,41
+Denmark,Superliga,AC Horsens,19,Jimi Tauriainen,Central Midfield,08/03/2004 (22),€200k,2004,200.0,52,48,48,52
+Denmark,Superliga,AC Horsens,37,Abdoulaye Gouba,Central Midfield,31/01/2007 (19),€25k,2007,25.0,38,35,43,32
+Denmark,Superliga,AC Horsens,14,Julius Madsen,Attacking Midfield,01/08/2003 (23),€550k,2003,550.0,58,54,61,57
+Denmark,Superliga,AC Horsens,15,Adrian Justinussen,Left Winger,21/07/1998 (28),€650k,1998,650.0,60,60,54,45
+Denmark,Superliga,AC Horsens,11,Kelvin Ehibhatiomhan,Left Winger,23/04/2003 (23),€450k,2003,450.0,57,57,52,49
+Denmark,Superliga,AC Horsens,22,John Batigi,Left Winger,24/06/2006 (20),€250k,2006,250.0,52,53,39,42
+Denmark,Superliga,AC Horsens,27,Yamirou Ouorou,Right Winger,12/06/2006 (20),€150k,2006,150.0,49,48,51,46
+Denmark,Superliga,AC Horsens,18,Julius Körkkö,Centre-Forward,03/07/2006 (20),€300k,2006,300.0,53,48,52,48
+Denmark,Superliga,AC Horsens,25,Fallou Sene,Centre-Forward,21/08/2004 (22),€100k,2004,100.0,47,35,43,54

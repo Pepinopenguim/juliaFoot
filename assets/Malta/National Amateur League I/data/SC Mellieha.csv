@@ -1,0 +1,42 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Malta,National Amateur League I,SC Mellieha,-,Anthony Curmi,Goalkeeper,20/11/1982 (43),-,1982,96,49,36,51,49
+Malta,National Amateur League I,SC Mellieha,-,Daniel Tonna,Goalkeeper,(-),-,False,72,47,34,31,52
+Malta,National Amateur League I,SC Mellieha,12,James Magro,Goalkeeper,17/12/1999 (26),-,1999,68,46,39,47,42
+Malta,National Amateur League I,SC Mellieha,4,Kieren Micallef,Defender,17/03/2004 (22),-,2004,57,44,33,25,40
+Malta,National Amateur League I,SC Mellieha,15,Neil Apap,Defender,18/09/2006 (20),-,2006,58,43,40,35,43
+Malta,National Amateur League I,SC Mellieha,20,Leon Theuma,Defender,23/01/2000 (26),-,2000,67,46,35,37,46
+Malta,National Amateur League I,SC Mellieha,20,Jordan Busutil,Defender,15/07/2001 (25),-,2001,96,48,42,30,49
+Malta,National Amateur League I,SC Mellieha,6,Ismael Borg,Centre-Back,06/06/2002 (24),-,2002,110,48,25,32,51
+Malta,National Amateur League I,SC Mellieha,24,Dylan Camilleri,Centre-Back,03/10/2000 (25),-,2000,128,50,39,36,42
+Malta,National Amateur League I,SC Mellieha,14,Iven Zammit,Left-Back,17/05/1997 (29),-,1997,98,48,44,53,39
+Malta,National Amateur League I,SC Mellieha,21,David Azzopardi,Left-Back,08/01/1991 (35),-,1991,51,45,51,37,35
+Malta,National Amateur League I,SC Mellieha,7,Sasa Glumac,Left-Back,09/08/2006 (20),-,2006,78,45,48,50,30
+Malta,National Amateur League I,SC Mellieha,4,Wayne Chetcuti,Midfielder,01/09/1993 (33),-,1993,121,50,43,51,55
+Malta,National Amateur League I,SC Mellieha,16,Edafe Uzeh,Defensive Midfield,22/03/1988 (38),-,1988,63,46,30,43,53
+Malta,National Amateur League I,SC Mellieha,-,Matthew Borg,Midfielder,19/01/1985 (41),-,1985,36,43,46,43,40
+Malta,National Amateur League I,SC Mellieha,-,Jonathan Cutajar,Midfielder,15/02/1996 (30),-,1996,120,50,49,52,45
+Malta,National Amateur League I,SC Mellieha,-,John Paul Debattista,Midfielder,02/04/1995 (31),-,1995,99,49,48,53,42
+Malta,National Amateur League I,SC Mellieha,-,Jacob Farrugia,Midfielder,20/04/1996 (30),-,1996,79,47,53,44,40
+Malta,National Amateur League I,SC Mellieha,-,Thomas Sant,Midfielder,05/09/1997 (29),-,1997,75,47,45,44,54
+Malta,National Amateur League I,SC Mellieha,-,Luke Mallia,Midfielder,27/11/1998 (27),-,1998,131,50,50,33,42
+Malta,National Amateur League I,SC Mellieha,-,Miguel Ciappara,Midfielder,30/10/2000 (25),-,2000,119,49,54,42,40
+Malta,National Amateur League I,SC Mellieha,-,Simon Cutajar,Midfielder,02/02/1998 (28),-,1998,92,48,37,57,27
+Malta,National Amateur League I,SC Mellieha,3,Sean Schranz,Midfielder,24/11/1999 (26),-,1999,113,49,35,41,41
+Malta,National Amateur League I,SC Mellieha,10,Kyle Simiana,Midfielder,13/11/1993 (32),-,1993,91,48,41,44,33
+Malta,National Amateur League I,SC Mellieha,17,Alexander Akl,Midfielder,23/05/1995 (31),-,1995,79,47,38,41,38
+Malta,National Amateur League I,SC Mellieha,19,Cody Baguley,Midfielder,31/08/2006 (20),-,2006,87,46,37,29,31
+Malta,National Amateur League I,SC Mellieha,21,Luke Scicluna,Midfielder,11/01/1995 (31),-,1995,55,45,38,45,30
+Malta,National Amateur League I,SC Mellieha,21,Daniel Ighalo,Midfielder,14/06/2006 (20),-,2006,64,44,23,41,38
+Malta,National Amateur League I,SC Mellieha,9,Leon Borg,Central Midfield,27/10/2003 (22),-,2003,82,47,42,57,34
+Malta,National Amateur League I,SC Mellieha,8,Vitinho,Attacking Midfield,18/07/2002 (24),-,2002,118,49,52,49,37
+Malta,National Amateur League I,SC Mellieha,11,Luke Camilleri,Attacking Midfield,21/08/1997 (29),-,1997,78,47,43,52,35
+Malta,National Amateur League I,SC Mellieha,15,Miguel Micallef,Left Winger,19/04/2002 (24),-,2002,71,46,43,33,35
+Malta,National Amateur League I,SC Mellieha,18,Benneth Louniangou,Left Winger,21/07/2006 (20),-,2006,84,46,51,40,24
+Malta,National Amateur League I,SC Mellieha,17,Aron Leal,Centre-Forward,23/04/2004 (22),-,2004,86,46,44,34,41
+Malta,National Amateur League I,SC Mellieha,-,Darren Borg,Striker,12/04/1992 (34),-,1992,70,47,38,49,33
+Malta,National Amateur League I,SC Mellieha,-,Chris Abela,Striker,09/12/1983 (42),-,1983,79,48,41,52,29
+Malta,National Amateur League I,SC Mellieha,-,Julian Tonna,Striker,16/04/1989 (37),-,1989,59,46,42,44,46
+Malta,National Amateur League I,SC Mellieha,-,Mattei Vella,Striker,03/01/2000 (26),-,2000,60,45,42,43,42
+Malta,National Amateur League I,SC Mellieha,-,Giuseppe Galea Curmi,Striker,22/03/2000 (26),-,2000,96,48,39,45,47
+Malta,National Amateur League I,SC Mellieha,-,Luka Nestorovic,Centre-Forward,11/11/2007 (18),-,2007,114,47,29,40,44
+Malta,National Amateur League I,SC Mellieha,23,Craig Cilia,Striker,14/01/2004 (22),-,2004,61,44,47,36,31

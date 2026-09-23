@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,League Two,Crewe Alexandra,1,Tom Booth,Goalkeeper,02/08/2004 (22),€175k,2004,175.0,51,38,37,48
+England,League Two,Crewe Alexandra,13,Ian Lawlor,Goalkeeper,27/10/1994 (31),€75k,1994,75.0,47,32,48,48
+England,League Two,Crewe Alexandra,6,Luke Offord,Centre-Back,19/11/1999 (26),€450k,1999,450.0,58,48,48,55
+England,League Two,Crewe Alexandra,5,Mickey Demetriou,Centre-Back,12/03/1990 (36),€50k,1990,50.0,45,44,38,48
+England,League Two,Crewe Alexandra,12,Josh Stephenson,Centre-Back,15/02/2006 (20),-,2006,88.0,46,29,41,43
+England,League Two,Crewe Alexandra,3,Reece Hutchinson,Left-Back,14/04/2000 (26),€300k,2000,300.0,55,56,48,50
+England,League Two,Crewe Alexandra,2,Lewis Billington,Right-Back,17/02/2004 (22),€300k,2004,300.0,54,59,49,39
+England,League Two,Crewe Alexandra,30,Stan Dancey,Right-Back,08/03/2007 (19),€50k,2007,50.0,42,38,39,44
+England,League Two,Crewe Alexandra,19,Owen Lunt,Defensive Midfield,02/09/2004 (22),€250k,2004,250.0,53,42,52,52
+England,League Two,Crewe Alexandra,8,Conor Thomas,Defensive Midfield,29/10/1993 (32),€50k,1993,50.0,45,32,41,43
+England,League Two,Crewe Alexandra,32,Luca Moore,Defensive Midfield,28/09/2005 (20),€50k,2005,50.0,43,29,36,45
+England,League Two,Crewe Alexandra,17,Matus Holicek,Central Midfield,25/01/2005 (21),€300k,2005,300.0,54,46,51,39
+England,League Two,Crewe Alexandra,11,Joel Tabiner,Central Midfield,30/11/2003 (22),€150k,2003,150.0,50,54,42,50
+England,League Two,Crewe Alexandra,4,Kyle Ure,Central Midfield,14/01/2006 (20),€100k,2006,100.0,47,38,56,39
+England,League Two,Crewe Alexandra,33,Owen Taylor,Central Midfield,06/03/2001 (25),-,2001,101.0,48,28,52,41
+England,League Two,Crewe Alexandra,14,Jordan Gibson,Left Midfield,26/02/1998 (28),€300k,1998,300.0,55,52,60,47
+England,League Two,Crewe Alexandra,7,Jack Lankester,Attacking Midfield,19/01/2000 (26),€200k,2000,200.0,52,42,61,45
+England,League Two,Crewe Alexandra,10,Joe White,Attacking Midfield,01/10/2002 (23),€200k,2002,200.0,52,46,52,45
+England,League Two,Crewe Alexandra,20,Calum Agius,Left Winger,05/09/2005 (21),€250k,2005,250.0,53,56,49,42
+England,League Two,Crewe Alexandra,27,Patrick Mlynarski,Right Winger,26/07/2008 (18),-,2008,82.0,44,49,50,32
+England,League Two,Crewe Alexandra,23,Charlie McNeill,Centre-Forward,09/09/2003 (23),€800k,2003,800.0,61,44,50,60
+England,League Two,Crewe Alexandra,9,Josh March,Centre-Forward,18/03/1997 (29),€150k,1997,150.0,51,42,46,52
+England,League Two,Crewe Alexandra,29,Adrien Thibaut,Centre-Forward,11/07/2004 (22),€100k,2004,100.0,47,33,41,46

@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone E,AC Prato,1,Gabriel Furghieri,Goalkeeper,01/11/2006 (19),€100k,2006,100.0,47,35,40,55
+Italy,Serie D - Girone E,AC Prato,22,Emanuele Ribero,Goalkeeper,27/11/2006 (19),€100k,2006,100.0,47,37,52,53
+Italy,Serie D - Girone E,AC Prato,4,Giacomo Risaliti,Centre-Back,24/04/1995 (31),€100k,1995,100.0,49,37,41,57
+Italy,Serie D - Girone E,AC Prato,6,Lorenzo Polvani,Centre-Back,26/07/1994 (32),€100k,1994,100.0,49,50,34,50
+Italy,Serie D - Girone E,AC Prato,33,Stefan Bajic,Centre-Back,11/09/1997 (29),€100k,1997,100.0,48,32,55,44
+Italy,Serie D - Girone E,AC Prato,23,Erik Panizzi,Centre-Back,15/02/1994 (32),€50k,1994,50.0,45,31,24,46
+Italy,Serie D - Girone E,AC Prato,18,Raphael Giacomelli,Centre-Back,11/08/2008 (18),-,2008,111.0,46,41,34,48
+Italy,Serie D - Girone E,AC Prato,76,Karim Zakaria,Centre-Back,19/01/2008 (18),-,2008,63.0,43,29,29,42
+Italy,Serie D - Girone E,AC Prato,3,Luca Zanon,Left-Back,04/07/1996 (30),€50k,1996,50.0,44,38,44,32
+Italy,Serie D - Girone E,AC Prato,20,Lorenzo Pucci,Right-Back,09/11/2007 (18),€175k,2007,175.0,50,41,44,42
+Italy,Serie D - Girone E,AC Prato,5,Mattia Fiorini,Central Midfield,31/03/2001 (25),€100k,2001,100.0,48,47,56,35
+Italy,Serie D - Girone E,AC Prato,16,Emanuele Spinozzi,Central Midfield,23/07/1998 (28),€100k,1998,100.0,48,34,43,33
+Italy,Serie D - Girone E,AC Prato,26,Simone Greselin,Central Midfield,05/06/1998 (28),€100k,1998,100.0,48,37,46,39
+Italy,Serie D - Girone E,AC Prato,21,Isaia Lattarulo,Central Midfield,08/01/1998 (28),€75k,1998,75.0,47,39,52,54
+Italy,Serie D - Girone E,AC Prato,8,Francesco D'Orsi,Central Midfield,08/08/1997 (29),€50k,1997,50.0,44,34,47,30
+Italy,Serie D - Girone E,AC Prato,19,Luca Sermenghi,Central Midfield,06/02/2008 (18),-,2008,93.0,45,34,55,46
+Italy,Serie D - Girone E,AC Prato,2,Alessandro Eleuteri,Right Midfield,08/06/1998 (28),€75k,1998,75.0,47,39,53,48
+Italy,Serie D - Girone E,AC Prato,71,Riccardo Biguzzi,Right Midfield,06/02/2007 (19),-,2007,114.0,47,35,52,44
+Italy,Serie D - Girone E,AC Prato,10,Francesco Barranca,Left Winger,22/08/1998 (28),€50k,1998,50.0,44,35,52,38
+Italy,Serie D - Girone E,AC Prato,17,Giammarco Caon,Centre-Forward,17/12/2001 (24),€150k,2001,150.0,50,44,44,51
+Italy,Serie D - Girone E,AC Prato,7,Francesco Verde,Centre-Forward,16/08/1999 (27),€100k,1999,100.0,48,37,52,50
+Italy,Serie D - Girone E,AC Prato,9,Edoardo Marzierli,Centre-Forward,08/12/1993 (32),€100k,1993,100.0,49,44,36,40
+Italy,Serie D - Girone E,AC Prato,11,Lorenzo Benedetti,Centre-Forward,24/06/1992 (34),€50k,1992,50.0,45,37,37,54

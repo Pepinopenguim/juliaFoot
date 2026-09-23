@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,Le Puy-en-Velay FC,1,Matis Carvalho,Goalkeeper,28/04/1999 (27),€200k,1999,200.0,52,45,38,47
+France,Ligue 3,Le Puy-en-Velay FC,30,Théo Ramousse,Goalkeeper,06/02/2005 (21),-,2005,94.0,47,35,33,44
+France,Ligue 3,Le Puy-en-Velay FC,40,Amaury Roperti,Goalkeeper,08/08/1995 (31),-,1995,61.0,46,25,43,44
+France,Ligue 3,Le Puy-en-Velay FC,2,Vinicius Gomes,Centre-Back,19/04/1998 (28),€200k,1998,200.0,53,35,39,54
+France,Ligue 3,Le Puy-en-Velay FC,5,Mahamadou Dembélé,Centre-Back,10/04/1999 (27),€200k,1999,200.0,52,41,39,53
+France,Ligue 3,Le Puy-en-Velay FC,4,Ismail Cissé,Centre-Back,04/08/2000 (26),€100k,2000,100.0,48,45,38,56
+France,Ligue 3,Le Puy-en-Velay FC,19,Thomas Ghalem,Centre-Back,13/08/2003 (23),€75k,2003,75.0,46,33,29,47
+France,Ligue 3,Le Puy-en-Velay FC,3,Edson Seidou,Centre-Back,07/10/1991 (34),€50k,1991,50.0,45,35,36,40
+France,Ligue 3,Le Puy-en-Velay FC,13,Anis Fatahine,Left-Back,17/06/2005 (21),€250k,2005,250.0,53,48,45,53
+France,Ligue 3,Le Puy-en-Velay FC,-,Wesley Zahibo,Left-Back,06/02/2003 (23),-,2003,68.0,45,37,44,33
+France,Ligue 3,Le Puy-en-Velay FC,7,Emmanuel Kouassi,Right-Back,23/02/2003 (23),€250k,2003,250.0,53,47,53,46
+France,Ligue 3,Le Puy-en-Velay FC,-,Yazid Aït Moujane,Right-Back,19/01/2001 (25),€100k,2001,100.0,48,40,38,34
+France,Ligue 3,Le Puy-en-Velay FC,12,Salif Lebouath,Right-Back,14/11/2001 (24),€100k,2001,100.0,48,44,26,44
+France,Ligue 3,Le Puy-en-Velay FC,10,Renald Xhemo,Defensive Midfield,24/07/1996 (30),€200k,1996,200.0,53,37,50,45
+France,Ligue 3,Le Puy-en-Velay FC,8,Raouf Mroivili,Central Midfield,14/01/1999 (27),€250k,1999,250.0,54,43,65,48
+France,Ligue 3,Le Puy-en-Velay FC,21,Lilian Baret,Central Midfield,25/05/2006 (20),€100k,2006,100.0,47,29,40,46
+France,Ligue 3,Le Puy-en-Velay FC,18,Antoine Gauthier,Attacking Midfield,01/07/2004 (22),€300k,2004,300.0,54,48,53,36
+France,Ligue 3,Le Puy-en-Velay FC,27,Ilan Ducourtioux,Attacking Midfield,27/04/2007 (19),€75k,2007,75.0,44,38,42,38
+France,Ligue 3,Le Puy-en-Velay FC,17,Plamedi Nsingi,Centre-Forward,17/12/2000 (25),€200k,2000,200.0,52,41,39,50
+France,Ligue 3,Le Puy-en-Velay FC,9,Michaël Faty,Centre-Forward,11/09/1996 (30),€150k,1996,150.0,51,55,54,47
+France,Ligue 3,Le Puy-en-Velay FC,11,Marvin Emmanuel,Centre-Forward,20/06/1996 (30),€150k,1996,150.0,51,42,47,48
+France,Ligue 3,Le Puy-en-Velay FC,23,Josselin Gromat,Centre-Forward,06/09/1997 (29),€100k,1997,100.0,48,27,45,42
+France,Ligue 3,Le Puy-en-Velay FC,14,Mathis Mazaudier,Centre-Forward,10/08/2005 (21),€75k,2005,75.0,45,36,35,46
+France,Ligue 3,Le Puy-en-Velay FC,-,Florian Boulet,Centre-Forward,29/03/2003 (23),€50k,2003,50.0,44,35,40,49
+France,Ligue 3,Le Puy-en-Velay FC,29,Julien Jacquat,Centre-Forward,04/09/1998 (28),€25k,1998,25.0,40,39,42,39

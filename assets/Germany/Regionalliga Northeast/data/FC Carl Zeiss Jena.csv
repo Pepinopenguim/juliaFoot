@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,1,Marius Liesegang,Goalkeeper,07/01/2000 (26),€150k,2000,150.0,51,38,44,51
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,22,Till Härting,Goalkeeper,08/01/2007 (19),€25k,2007,25.0,38,35,38,36
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,27,Luca Mengel,Goalkeeper,07/01/2009 (17),-,2009,74.0,44,33,36,53
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,14,Sebastian Aigner,Centre-Back,03/01/2001 (25),€200k,2001,200.0,52,41,48,48
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,29,Maxim Hessel,Centre-Back,30/03/2005 (21),€175k,2005,175.0,50,36,39,51
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,5,Sören Reddemann,Centre-Back,16/05/1996 (30),€150k,1996,150.0,51,18,38,53
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,25,Miguel Boog,Centre-Back,09/10/2007 (18),€75k,2007,75.0,44,32,33,45
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,2,Lennox Fink,Centre-Back,26/01/2007 (19),-,2007,88.0,45,36,34,57
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,12,Malik Talabidi,Left-Back,16/07/2001 (25),€125k,2001,125.0,49,49,53,43
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,15,Marcel Hoppe,Left-Back,25/01/2000 (26),€100k,2000,100.0,48,55,40,42
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,26,Nils Butzen,Right-Back,02/04/1993 (33),€100k,1993,100.0,49,47,46,37
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,13,Paul Krämer,Right-Back,22/07/2005 (21),€50k,2005,50.0,43,39,38,37
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,6,Maurice Hehne,Defensive Midfield,24/04/1997 (29),€100k,1997,100.0,48,42,52,53
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,23,Moritz Fritz,Defensive Midfield,15/07/1993 (33),€100k,1993,100.0,49,48,43,51
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,24,Jannes Werner,Central Midfield,08/10/2005 (20),€75k,2005,75.0,45,32,53,49
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,4,Osazee Aghatise,Central Midfield,12/11/2002 (23),€25k,2002,25.0,40,45,38,29
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,10,Dion Ajvazi,Attacking Midfield,10/02/2004 (22),€200k,2004,200.0,52,42,53,26
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,16,Emilio Munser,Left Winger,22/05/2008 (18),€125k,2008,125.0,47,42,49,37
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,19,Jona Kratzenberg,Left Winger,14/07/2006 (20),€50k,2006,50.0,42,37,33,34
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,28,Timon Burmeister,Right Winger,22/11/2002 (23),€150k,2002,150.0,50,37,43,47
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,20,Tristan Teuber,Right Winger,03/09/2008 (18),€50k,2008,50.0,42,40,38,34
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,18,Elias Löder,Second Striker,25/04/2000 (26),€250k,2000,250.0,54,48,48,47
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,7,Kevin Lankford,Second Striker,16/11/1998 (27),€100k,1998,100.0,48,45,47,48
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,11,Luca Wollschläger,Centre-Forward,08/02/2003 (23),€150k,2003,150.0,50,36,38,33
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,9,Manassé Eshele,Centre-Forward,28/12/1998 (27),€100k,1998,100.0,48,49,47,46
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,17,Benno Walter,Centre-Forward,21/10/2007 (18),€10k,2007,10.0,33,31,21,36
+Germany,Regionalliga Northeast,FC Carl Zeiss Jena,21,Pit Kirchhoff,Centre-Forward,15/08/2007 (19),€10k,2007,10.0,33,26,27,35

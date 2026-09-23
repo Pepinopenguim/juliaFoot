@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,FC Rouen 1899,1,Axel Maraval,Goalkeeper,20/10/1993 (32),€150k,1993,150.0,51,34,48,42
+France,Ligue 3,FC Rouen 1899,30,Didier Desprez,Goalkeeper,13/03/1999 (27),€100k,1999,100.0,48,36,40,50
+France,Ligue 3,FC Rouen 1899,15,Zakary Lamgahez,Centre-Back,08/04/2003 (23),€300k,2003,300.0,55,51,37,53
+France,Ligue 3,FC Rouen 1899,22,Formose Mendy,Centre-Back,08/10/1993 (32),€200k,1993,200.0,53,37,47,58
+France,Ligue 3,FC Rouen 1899,18,Clément Bassin,Left-Back,11/12/1994 (31),€200k,1994,200.0,53,48,54,50
+France,Ligue 3,FC Rouen 1899,3,Melvin Borne,Left-Back,20/07/2005 (21),€75k,2005,75.0,45,43,43,32
+France,Ligue 3,FC Rouen 1899,5,Jordy Gaspar,Right-Back,23/04/1997 (29),€300k,1997,300.0,55,54,48,58
+France,Ligue 3,FC Rouen 1899,6,Nolan Mbemba,Defensive Midfield,19/02/1995 (31),€200k,1995,200.0,53,39,55,64
+France,Ligue 3,FC Rouen 1899,13,Bakari Camara,Defensive Midfield,04/01/1994 (32),€150k,1994,150.0,51,37,45,56
+France,Ligue 3,FC Rouen 1899,12,Amara Touré,Defensive Midfield,13/12/2004 (21),€75k,2004,75.0,46,50,42,37
+France,Ligue 3,FC Rouen 1899,11,Noé Sommer,Central Midfield,07/06/2001 (25),€250k,2001,250.0,54,44,61,48
+France,Ligue 3,FC Rouen 1899,26,Marvin Gakpa,Central Midfield,01/11/1993 (32),€150k,1993,150.0,51,37,48,37
+France,Ligue 3,FC Rouen 1899,8,Guiry Egny,Central Midfield,24/06/2002 (24),€100k,2002,100.0,48,46,38,48
+France,Ligue 3,FC Rouen 1899,17,Ibrahima Samoura,Attacking Midfield,29/12/2004 (21),€25k,2004,25.0,39,35,37,37
+France,Ligue 3,FC Rouen 1899,10,Issiaka Karamoko,Left Winger,15/07/2001 (25),€400k,2001,400.0,57,60,57,37
+France,Ligue 3,FC Rouen 1899,19,Lisandru Tramoni,Right Winger,18/04/2003 (23),€400k,2003,400.0,56,53,58,51
+France,Ligue 3,FC Rouen 1899,21,Sory Traoré,Right Winger,13/03/2005 (21),€150k,2005,150.0,49,50,38,45
+France,Ligue 3,FC Rouen 1899,25,Salim Diaby,Right Winger,25/04/2001 (25),€100k,2001,100.0,48,52,39,32
+France,Ligue 3,FC Rouen 1899,7,Valentin Fuss,Second Striker,23/07/2000 (26),€150k,2000,150.0,51,60,48,45
+France,Ligue 3,FC Rouen 1899,28,Woobens Pacius,Centre-Forward,11/05/2001 (25),€500k,2001,500.0,58,48,55,51
+France,Ligue 3,FC Rouen 1899,9,Malik Tchokounté,Centre-Forward,11/09/1988 (38),€100k,1988,100.0,49,46,47,47
+France,Ligue 3,FC Rouen 1899,29,Joël Viana,Centre-Forward,25/09/2002 (23),€50k,2002,50.0,44,26,49,45

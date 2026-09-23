@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Canada,Canadian Premier League,Cavalry FC,29,Nathan Ingham,Goalkeeper,27/06/1993 (33),€125k,1993,125.0,50,29,42,53
+Canada,Canadian Premier League,Cavalry FC,21,Joseph Holliday,Goalkeeper,18/01/2005 (21),€10k,2005,10.0,34,30,22,28
+Canada,Canadian Premier League,Cavalry FC,41,Cristiano de Sousa,Goalkeeper,(-),-,False,90.0,49,30,40,54
+Canada,Canadian Premier League,Cavalry FC,-,Daniel Pribytov,Defender,01/01/2009 (17),-,2009,86.0,45,35,34,52
+Canada,Canadian Premier League,Cavalry FC,-,Kacper Plocinski,Defender,01/01/2010 (16),-,2010,85.0,45,39,30,48
+Canada,Canadian Premier League,Cavalry FC,4,Daan Klomp,Centre-Back,10/08/1998 (28),€200k,1998,200.0,53,29,46,54
+Canada,Canadian Premier League,Cavalry FC,55,Amer Didić,Centre-Back,28/12/1994 (31),€200k,1994,200.0,53,35,35,59
+Canada,Canadian Premier League,Cavalry FC,16,Adam Pearlman,Centre-Back,05/04/2005 (21),€175k,2005,175.0,50,32,36,45
+Canada,Canadian Premier League,Cavalry FC,15,Levi Laing,Centre-Back,12/04/2003 (23),€100k,2003,100.0,48,37,32,54
+Canada,Canadian Premier League,Cavalry FC,3,Curtis Ofori,Left-Back,20/11/2005 (20),€150k,2005,150.0,49,47,39,47
+Canada,Canadian Premier League,Cavalry FC,5,Bradley Kamdem,Left-Back,18/08/1994 (32),€100k,1994,100.0,49,46,40,47
+Canada,Canadian Premier League,Cavalry FC,24,Eryk Kobza,Defensive Midfield,23/11/2001 (24),€175k,2001,175.0,51,45,30,45
+Canada,Canadian Premier League,Cavalry FC,6,Michael Baldisimo,Defensive Midfield,13/04/2000 (26),€150k,2000,150.0,51,42,41,53
+Canada,Canadian Premier League,Cavalry FC,30,James McGlinchey,Midfielder,18/05/2007 (19),-,2007,74.0,44,43,46,42
+Canada,Canadian Premier League,Cavalry FC,8,Harry Paton,Central Midfield,23/05/1998 (28),€200k,1998,200.0,53,49,55,50
+Canada,Canadian Premier League,Cavalry FC,17,Nathaniel Edwards,Left Midfield,18/10/2002 (23),€100k,2002,100.0,48,54,46,39
+Canada,Canadian Premier League,Cavalry FC,28,Niko Myroniuk,Left Midfield,21/07/2005 (21),€10k,2005,10.0,34,44,30,21
+Canada,Canadian Premier League,Cavalry FC,10,Sergio Camargo,Attacking Midfield,16/08/1994 (32),€150k,1994,150.0,51,35,52,43
+Canada,Canadian Premier League,Cavalry FC,19,Owen Antoniuk,Attacking Midfield,26/08/2002 (24),-,2002,89.0,47,48,43,31
+Canada,Canadian Premier League,Cavalry FC,20,Goteh Ntignee,Left Winger,10/05/2002 (24),€150k,2002,150.0,50,50,41,34
+Canada,Canadian Premier League,Cavalry FC,-,Hassan Ayari,Left Winger,08/12/2002 (23),€50k,2002,50.0,44,44,37,40
+Canada,Canadian Premier League,Cavalry FC,7,Ali Musse,Right Winger,01/01/1996 (30),€150k,1996,150.0,51,53,52,42
+Canada,Canadian Premier League,Cavalry FC,18,Maël Henry,Right Winger,26/05/2004 (22),€50k,2004,50.0,43,45,34,33
+Canada,Canadian Premier League,Cavalry FC,9,Tobias Warschewski,Centre-Forward,06/02/1998 (28),€200k,1998,200.0,53,37,48,58
+Canada,Canadian Premier League,Cavalry FC,-,Owen Graham-Roache,Centre-Forward,11/02/2008 (18),€150k,2008,150.0,48,35,54,47
+Canada,Canadian Premier League,Cavalry FC,14,Caniggia Elva,Centre-Forward,14/07/1996 (30),€100k,1996,100.0,48,40,44,50

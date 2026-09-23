@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 1,AS Monaco,16,Philipp Köhn,Goalkeeper,02/04/1998 (28),€3.50m,1998,3500.0,71,49,65,76
+France,Ligue 1,AS Monaco,1,Lukas Hradecky,Goalkeeper,24/11/1989 (36),€1.50m,1989,1500.0,67,45,48,56
+France,Ligue 1,AS Monaco,40,Jules Stawiecki,Goalkeeper,10/04/2007 (19),€150k,2007,150.0,49,31,33,44
+France,Ligue 1,AS Monaco,13,Christian Mawissa,Centre-Back,18/04/2005 (21),€15.00m,2005,15000.0,80,61,68,77
+France,Ligue 1,AS Monaco,22,Mohammed Salisu,Centre-Back,17/04/1999 (27),€10.00m,1999,10000.0,78,62,64,84
+France,Ligue 1,AS Monaco,72,Sadibou Sané,Centre-Back,10/06/2004 (22),€7.00m,2004,7000.0,75,54,55,84
+France,Ligue 1,AS Monaco,15,Eric Dier,Centre-Back,15/01/1994 (32),€4.00m,1994,4000.0,73,53,56,69
+France,Ligue 1,AS Monaco,44,Samuel Nibombe,Centre-Back,15/08/2007 (19),€1.00m,2007,1000.0,61,42,48,59
+France,Ligue 1,AS Monaco,20,Nazinho,Left-Back,20/07/2003 (23),€6.00m,2003,6000.0,74,69,79,65
+France,Ligue 1,AS Monaco,2,Vanderson,Right-Back,21/06/2001 (25),€18.00m,2001,18000.0,82,73,78,76
+France,Ligue 1,AS Monaco,4,Jordan Teze,Right-Back,30/09/1999 (26),€15.00m,1999,15000.0,81,69,73,61
+France,Ligue 1,AS Monaco,6,Denis Zakaria,Defensive Midfield,20/11/1996 (29),€25.00m,1996,25000.0,85,67,80,83
+France,Ligue 1,AS Monaco,8,Lamine Camara,Central Midfield,01/01/2004 (22),€40.00m,2004,40000.0,87,73,92,65
+France,Ligue 1,AS Monaco,28,Mamadou Coulibaly,Central Midfield,21/04/2004 (22),€15.00m,2004,15000.0,80,72,80,76
+France,Ligue 1,AS Monaco,37,Edan Diop,Central Midfield,28/08/2004 (22),€3.00m,2004,3000.0,69,59,68,65
+France,Ligue 1,AS Monaco,19,Pape Cabral,Central Midfield,20/01/2007 (19),€1.20m,2007,1200.0,62,57,55,56
+France,Ligue 1,AS Monaco,46,Anis Soubeir,Central Midfield,30/05/2007 (19),€800k,2007,800.0,59,46,51,48
+France,Ligue 1,AS Monaco,10,Aleksandr Golovin,Attacking Midfield,30/05/1996 (30),€18.00m,1996,18000.0,83,76,87,70
+France,Ligue 1,AS Monaco,17,Stanis Idumbo,Attacking Midfield,29/06/2005 (21),€4.00m,2005,4000.0,71,65,66,60
+France,Ligue 1,AS Monaco,7,Mathys Detourbet,Left Winger,29/04/2007 (19),€15.00m,2007,15000.0,79,80,70,58
+France,Ligue 1,AS Monaco,31,Ansu Fati,Left Winger,31/10/2002 (23),€15.00m,2002,15000.0,81,70,73,56
+France,Ligue 1,AS Monaco,18,Takumi Minamino,Left Winger,16/01/1995 (31),€10.00m,1995,10000.0,79,84,72,49
+France,Ligue 1,AS Monaco,9,Folarin Balogun,Centre-Forward,03/07/2001 (25),€50.00m,2001,50000.0,90,72,84,89
+France,Ligue 1,AS Monaco,11,Matthis Abline,Centre-Forward,28/03/2003 (23),€20.00m,2003,20000.0,83,61,75,90
+France,Ligue 1,AS Monaco,14,Mika Biereth,Centre-Forward,08/02/2003 (23),€15.00m,2003,15000.0,81,58,75,75
+France,Ligue 1,AS Monaco,29,Paris Brunner,Centre-Forward,15/02/2006 (20),€1.50m,2006,1500.0,64,42,51,72

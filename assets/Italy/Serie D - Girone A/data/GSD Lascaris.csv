@@ -1,0 +1,44 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone A,GSD Lascaris,-,Alberto Circio,Goalkeeper,03/06/2000 (26),-,2000,57.0,45,18,34,47
+Italy,Serie D - Girone A,GSD Lascaris,-,Alessandro Coroama,Goalkeeper,10/05/2007 (19),-,2007,65.0,44,34,36,37
+Italy,Serie D - Girone A,GSD Lascaris,-,Cristiano Lepore,Goalkeeper,10/05/2008 (18),-,2008,78.0,44,42,42,44
+Italy,Serie D - Girone A,GSD Lascaris,-,Tommaso Castaldi,Goalkeeper,06/01/2008 (18),-,2008,63.0,43,23,36,40
+Italy,Serie D - Girone A,GSD Lascaris,-,Luca Bianco,Defender,29/05/2004 (22),-,2004,94.0,47,47,40,53
+Italy,Serie D - Girone A,GSD Lascaris,-,Lorenzo Dellavalle,Defender,19/11/2009 (16),-,2009,89.0,45,38,40,41
+Italy,Serie D - Girone A,GSD Lascaris,-,Filippo Di Carlo,Defender,06/01/2003 (23),-,2003,131.0,49,47,30,47
+Italy,Serie D - Girone A,GSD Lascaris,-,Eric Savva,Defender,29/07/2004 (22),-,2004,76.0,46,38,39,59
+Italy,Serie D - Girone A,GSD Lascaris,-,Luca Sottil,Defender,21/12/2004 (21),-,2004,91.0,47,37,34,36
+Italy,Serie D - Girone A,GSD Lascaris,-,Nicolò Quattrocchi,Defender,02/05/2008 (18),-,2008,103.0,46,44,40,46
+Italy,Serie D - Girone A,GSD Lascaris,-,Matteo Bruno,Defender,01/01/2008 (18),-,2008,46.0,41,44,33,50
+Italy,Serie D - Girone A,GSD Lascaris,-,Lapo Accorsini,Centre-Back,09/07/2004 (22),€75k,2004,75.0,46,38,38,36
+Italy,Serie D - Girone A,GSD Lascaris,-,Francesco Fiore,Centre-Back,10/05/1993 (33),-,1993,117.0,50,43,40,50
+Italy,Serie D - Girone A,GSD Lascaris,-,Cristian Affinito,Left-Back,10/01/1994 (32),-,1994,126.0,50,55,44,38
+Italy,Serie D - Girone A,GSD Lascaris,-,Sadia Omar Touré,Left-Back,18/02/2003 (23),-,2003,112.0,48,37,46,36
+Italy,Serie D - Girone A,GSD Lascaris,-,Alessandro Capra,Right-Back,13/05/2004 (22),-,2004,63.0,45,34,46,34
+Italy,Serie D - Girone A,GSD Lascaris,-,Flavio Savant,Right-Back,29/04/2009 (17),-,2009,74.0,44,28,33,41
+Italy,Serie D - Girone A,GSD Lascaris,-,Michael Scavone,Midfielder,11/11/1993 (32),-,1993,110.0,49,35,41,34
+Italy,Serie D - Girone A,GSD Lascaris,-,Luca Cena,Defensive Midfield,28/01/1999 (27),-,1999,109.0,49,30,41,50
+Italy,Serie D - Girone A,GSD Lascaris,-,Lorenzo Borlotti,Midfielder,05/11/2006 (19),-,2006,111.0,47,27,38,36
+Italy,Serie D - Girone A,GSD Lascaris,-,Diego Domenico Sussetto,Midfielder,21/04/2005 (21),-,2005,54.0,43,34,38,45
+Italy,Serie D - Girone A,GSD Lascaris,-,Corrado Jannon,Midfielder,06/01/2006 (20),-,2006,124.0,48,40,49,42
+Italy,Serie D - Girone A,GSD Lascaris,-,Paolo Bosio,Midfielder,30/10/2003 (22),-,2003,83.0,47,39,48,43
+Italy,Serie D - Girone A,GSD Lascaris,-,Alessandro Achino,Midfielder,08/10/2003 (22),-,2003,78.0,46,40,35,48
+Italy,Serie D - Girone A,GSD Lascaris,-,Federico Cottafava,Midfielder,10/11/2008 (17),-,2008,54.0,42,39,56,26
+Italy,Serie D - Girone A,GSD Lascaris,-,Flavio Curri,Midfielder,01/01/2008 (18),-,2008,81.0,44,34,44,39
+Italy,Serie D - Girone A,GSD Lascaris,-,Manuel Masi,Midfielder,21/11/2008 (17),-,2008,50.0,42,33,37,36
+Italy,Serie D - Girone A,GSD Lascaris,-,Leonardo Pretti,Midfielder,27/09/2003 (22),-,2003,83.0,47,47,53,43
+Italy,Serie D - Girone A,GSD Lascaris,-,Leonardo Trombin,Midfielder,28/11/2000 (25),-,2000,68.0,46,39,40,46
+Italy,Serie D - Girone A,GSD Lascaris,-,Nicolò Destefano,Midfielder,16/05/2008 (18),-,2008,62.0,43,35,45,30
+Italy,Serie D - Girone A,GSD Lascaris,-,Demis Maugeri,Central Midfield,17/09/2003 (23),€50k,2003,50.0,44,38,47,32
+Italy,Serie D - Girone A,GSD Lascaris,-,Andrea Vanegas,Central Midfield,13/03/2007 (19),-,2007,85.0,45,36,55,38
+Italy,Serie D - Girone A,GSD Lascaris,-,Matteo Fioccardi,Central Midfield,01/01/2008 (18),-,2008,106.0,46,43,40,38
+Italy,Serie D - Girone A,GSD Lascaris,-,Matias Ceschin,Left Midfield,11/06/2004 (22),€50k,2004,50.0,43,47,44,36
+Italy,Serie D - Girone A,GSD Lascaris,-,Francesco Guzman,Attacking Midfield,25/10/2006 (19),€25k,2006,25.0,39,33,42,29
+Italy,Serie D - Girone A,GSD Lascaris,-,Pietro Zeni,Attacking Midfield,26/07/2001 (25),-,2001,69.0,46,40,44,29
+Italy,Serie D - Girone A,GSD Lascaris,-,Emanuele Luxardo,Attacking Midfield,11/10/2005 (20),-,2005,68.0,45,37,43,35
+Italy,Serie D - Girone A,GSD Lascaris,-,Christian Ierinò,Second Striker,16/04/2007 (19),€25k,2007,25.0,38,21,34,25
+Italy,Serie D - Girone A,GSD Lascaris,-,Ryan Odello,Second Striker,06/07/2006 (20),-,2006,82.0,45,45,47,38
+Italy,Serie D - Girone A,GSD Lascaris,-,Federico Albisetti,Centre-Forward,17/07/2003 (23),€25k,2003,25.0,40,42,35,50
+Italy,Serie D - Girone A,GSD Lascaris,-,Ivanildo Siga,Centre-Forward,16/02/2005 (21),-,2005,71.0,45,37,48,54
+Italy,Serie D - Girone A,GSD Lascaris,-,Francesco Giuranna,Centre-Forward,05/09/2009 (17),-,2009,104.0,46,33,48,45
+Italy,Serie D - Girone A,GSD Lascaris,-,Alessandro Martinelli,Striker,01/01/2009 (17),-,2009,93.0,45,42,41,40

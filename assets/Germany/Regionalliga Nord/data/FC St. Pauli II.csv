@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Nord,FC St. Pauli II,1,Niklas Petzsch,Goalkeeper,18/06/2004 (22),€50k,2004,50.0,43,31,39,45
+Germany,Regionalliga Nord,FC St. Pauli II,40,Theo Moerchen,Goalkeeper,18/05/2007 (19),-,2007,81.0,45,31,38,34
+Germany,Regionalliga Nord,FC St. Pauli II,4,Jannik Westphal,Centre-Back,24/07/2004 (22),€125k,2004,125.0,49,40,32,44
+Germany,Regionalliga Nord,FC St. Pauli II,6,Joel Addo,Centre-Back,05/06/2007 (19),€100k,2007,100.0,46,38,47,57
+Germany,Regionalliga Nord,FC St. Pauli II,15,Fynn Braun,Centre-Back,21/11/2007 (18),€100k,2007,100.0,46,44,36,52
+Germany,Regionalliga Nord,FC St. Pauli II,23,Ammon Moser,Centre-Back,13/03/2006 (20),€75k,2006,75.0,45,35,38,41
+Germany,Regionalliga Nord,FC St. Pauli II,32,Anton Lange,Centre-Back,25/05/2006 (20),€75k,2006,75.0,45,31,36,43
+Germany,Regionalliga Nord,FC St. Pauli II,5,Joris Bente,Centre-Back,27/08/2006 (20),€25k,2006,25.0,39,35,26,39
+Germany,Regionalliga Nord,FC St. Pauli II,2,Luca Günther,Right-Back,14/11/2001 (24),€100k,2001,100.0,48,56,41,33
+Germany,Regionalliga Nord,FC St. Pauli II,8,Mats Herrmann,Right-Back,28/12/2007 (18),€100k,2007,100.0,46,53,48,34
+Germany,Regionalliga Nord,FC St. Pauli II,14,Sisco Ngambia,Right-Back,13/09/2005 (21),€75k,2005,75.0,45,39,34,44
+Germany,Regionalliga Nord,FC St. Pauli II,21,Kenan Aydin,Right-Back,02/10/2004 (21),€75k,2004,75.0,46,48,49,42
+Germany,Regionalliga Nord,FC St. Pauli II,42,Marwin Schmitz,Defensive Midfield,07/01/2007 (19),€200k,2007,200.0,50,33,42,47
+Germany,Regionalliga Nord,FC St. Pauli II,10,Noah Gumpert,Defensive Midfield,09/08/2002 (24),€100k,2002,100.0,48,46,46,52
+Germany,Regionalliga Nord,FC St. Pauli II,24,Hendrik Wurr,Defensive Midfield,15/09/1995 (31),€50k,1995,50.0,44,29,48,43
+Germany,Regionalliga Nord,FC St. Pauli II,29,Lucas Schulze,Defensive Midfield,30/06/2005 (21),€10k,2005,10.0,34,20,31,33
+Germany,Regionalliga Nord,FC St. Pauli II,27,Hugo Weber,Central Midfield,06/12/2005 (20),€150k,2005,150.0,49,44,47,40
+Germany,Regionalliga Nord,FC St. Pauli II,44,Nick Schmidt,Central Midfield,12/09/2007 (19),€125k,2007,125.0,47,32,49,34
+Germany,Regionalliga Nord,FC St. Pauli II,22,Abdul Alassani,Attacking Midfield,03/10/2006 (19),€100k,2006,100.0,47,44,49,43
+Germany,Regionalliga Nord,FC St. Pauli II,18,Rawley St. John,Attacking Midfield,23/05/2005 (21),€50k,2005,50.0,43,35,36,24
+Germany,Regionalliga Nord,FC St. Pauli II,7,Haron Sabah,Left Winger,11/08/2004 (22),€150k,2004,150.0,50,48,42,33
+Germany,Regionalliga Nord,FC St. Pauli II,17,Mamadou Djalo,Right Winger,11/05/2006 (20),€100k,2006,100.0,47,48,45,40
+Germany,Regionalliga Nord,FC St. Pauli II,19,Jack Wardius,Centre-Forward,09/12/2007 (18),€300k,2007,300.0,53,51,42,57
+Germany,Regionalliga Nord,FC St. Pauli II,30,Nikky Goguadze,Centre-Forward,15/07/1998 (28),€125k,1998,125.0,50,48,45,45
+Germany,Regionalliga Nord,FC St. Pauli II,20,Wissou Kaba,Centre-Forward,31/05/2008 (18),€100k,2008,100.0,46,38,42,45
+Germany,Regionalliga Nord,FC St. Pauli II,9,Noah Palapies,Centre-Forward,31/08/2007 (19),-,2007,96.0,46,40,40,47

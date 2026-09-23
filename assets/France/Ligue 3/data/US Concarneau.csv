@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,US Concarneau,1,Vincent Viot,Goalkeeper,17/05/1994 (32),€150k,1994,150.0,51,43,44,48
+France,Ligue 3,US Concarneau,40,Pierre Patron,Goalkeeper,20/08/1997 (29),€50k,1997,50.0,44,26,39,47
+France,Ligue 3,US Concarneau,16,Valentin Cenatiempo,Goalkeeper,25/06/2005 (21),-,2005,84.0,46,39,44,37
+France,Ligue 3,US Concarneau,24,Charles Divialle-Corbière,Centre-Back,09/02/2004 (22),€250k,2004,250.0,53,46,52,57
+France,Ligue 3,US Concarneau,6,Djessine Seba,Centre-Back,08/08/1994 (32),€150k,1994,150.0,51,37,39,46
+France,Ligue 3,US Concarneau,15,Demba Yatera,Centre-Back,08/06/2002 (24),€50k,2002,50.0,44,30,25,50
+France,Ligue 3,US Concarneau,5,Baptiste Etcheverria,Left-Back,09/04/1997 (29),€200k,1997,200.0,53,53,48,37
+France,Ligue 3,US Concarneau,2,Kaïs Benabdelouahed,Left-Back,12/03/2005 (21),€50k,2005,50.0,43,51,40,35
+France,Ligue 3,US Concarneau,3,Sacha Inquel,Left-Back,30/01/2004 (22),€50k,2004,50.0,43,42,39,38
+France,Ligue 3,US Concarneau,27,Jimmy Halby Touré,Right-Back,07/02/1997 (29),€200k,1997,200.0,53,50,35,40
+France,Ligue 3,US Concarneau,25,Grégory Lafontaine,Right-Back,13/09/2003 (23),-,2003,122.0,49,39,41,45
+France,Ligue 3,US Concarneau,29,Raimane Daou,Defensive Midfield,20/11/2004 (21),€200k,2004,200.0,52,36,46,51
+France,Ligue 3,US Concarneau,26,Thibault Sinquin,Defensive Midfield,26/05/1992 (34),€100k,1992,100.0,49,39,49,47
+France,Ligue 3,US Concarneau,28,Glenn Hocquet,Defensive Midfield,23/11/2006 (19),-,2006,123.0,48,39,43,40
+France,Ligue 3,US Concarneau,8,Mathis Picouleau,Central Midfield,08/05/2000 (26),€300k,2000,300.0,55,42,57,49
+France,Ligue 3,US Concarneau,23,Loïc Goujon,Central Midfield,09/01/1996 (30),€200k,1996,200.0,53,46,60,38
+France,Ligue 3,US Concarneau,10,Garland Gbellé,Central Midfield,16/12/1992 (33),€100k,1992,100.0,49,38,48,38
+France,Ligue 3,US Concarneau,21,Youssef Ben Mahmoud,Central Midfield,08/05/2009 (17),-,2009,79.0,44,41,45,37
+France,Ligue 3,US Concarneau,22,Baptiste Macon,Left Midfield,12/05/2004 (22),€150k,2004,150.0,50,50,49,44
+France,Ligue 3,US Concarneau,18,Flavio Da Silva,Attacking Midfield,04/03/2001 (25),€200k,2001,200.0,52,44,62,49
+France,Ligue 3,US Concarneau,14,Lucas Rosier,Left Winger,12/03/2007 (19),€300k,2007,300.0,53,47,45,36
+France,Ligue 3,US Concarneau,11,Nicolas Mercier,Left Winger,30/01/2003 (23),€150k,2003,150.0,50,60,47,35
+France,Ligue 3,US Concarneau,17,Aly Sidibé,Right Winger,25/01/2005 (21),€150k,2005,150.0,49,50,45,45
+France,Ligue 3,US Concarneau,19,Omar Daf,Right Winger,23/12/2002 (23),€25k,2002,25.0,40,32,35,30
+France,Ligue 3,US Concarneau,9,Stan Janno,Centre-Forward,01/02/2002 (24),€250k,2002,250.0,54,48,37,56
+France,Ligue 3,US Concarneau,7,Jules Varvat,Centre-Forward,18/10/2000 (25),€100k,2000,100.0,48,32,44,49
+France,Ligue 3,US Concarneau,20,Mathéo Ntumi,Centre-Forward,30/08/2005 (21),€100k,2005,100.0,47,27,47,55

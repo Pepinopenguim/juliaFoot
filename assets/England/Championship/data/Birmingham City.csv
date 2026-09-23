@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Championship,Birmingham City,1,James Beadle,Goalkeeper,16/07/2004 (22),€6.00m,2004,6000.0,74,44,46,79
+England,Championship,Birmingham City,21,Ryan Allsop,Goalkeeper,17/06/1992 (34),€600k,1992,600.0,60,43,51,48
+England,Championship,Birmingham City,30,Bradley Mayo,Goalkeeper,15/09/2004 (22),€50k,2004,50.0,43,30,36,45
+England,Championship,Birmingham City,4,Christoph Klarer,Centre-Back,14/06/2000 (26),€7.00m,2000,7000.0,76,62,62,72
+England,Championship,Birmingham City,23,Dael Fry,Centre-Back,30/08/1997 (29),€4.00m,1997,4000.0,72,60,62,70
+England,Championship,Birmingham City,5,Phil Neumann,Centre-Back,08/07/1997 (29),€2.50m,1997,2500.0,69,54,56,66
+England,Championship,Birmingham City,25,Kristoffer Lund,Left-Back,14/05/2002 (24),€4.00m,2002,4000.0,72,76,66,59
+England,Championship,Birmingham City,20,Alex Cochrane,Left-Back,21/04/2000 (26),€2.50m,2000,2500.0,69,68,63,61
+England,Championship,Birmingham City,3,Lee Buchanan,Left-Back,07/03/2001 (25),€1.20m,2001,1200.0,64,69,60,62
+England,Championship,Birmingham City,26,Bright Osayi-Samuel,Right-Back,31/12/1997 (28),€4.00m,1997,4000.0,72,61,64,65
+England,Championship,Birmingham City,2,Ethan Laird,Right-Back,05/08/2001 (25),€2.50m,2001,2500.0,69,63,57,56
+England,Championship,Birmingham City,19,Taylor Gardner-Hickman,Defensive Midfield,30/12/2001 (24),€2.00m,2001,2000.0,67,55,59,55
+England,Championship,Birmingham City,24,Tomoki Iwata,Defensive Midfield,07/04/1997 (29),€2.00m,1997,2000.0,68,55,62,63
+England,Championship,Birmingham City,14,Jhon Solís,Central Midfield,03/10/2004 (21),€4.50m,2004,4500.0,72,56,68,66
+England,Championship,Birmingham City,18,Max Bird,Central Midfield,18/09/2000 (26),€2.50m,2000,2500.0,69,64,63,55
+England,Championship,Birmingham City,8,Seung-ho Paik,Central Midfield,17/03/1997 (29),€2.00m,1997,2000.0,68,63,67,53
+England,Championship,Birmingham City,12,Marc Leonard,Central Midfield,19/12/2001 (24),€2.00m,2001,2000.0,67,52,63,51
+England,Championship,Birmingham City,17,Liam Millar,Left Winger,27/09/1999 (26),€5.00m,1999,5000.0,74,78,64,61
+England,Championship,Birmingham City,10,Demarai Gray,Left Winger,28/06/1996 (30),€3.50m,1996,3500.0,72,73,78,55
+England,Championship,Birmingham City,7,Carlos Vicente,Right Winger,23/04/1999 (27),€7.00m,1999,7000.0,76,80,67,55
+England,Championship,Birmingham City,16,Patrick Roberts,Right Winger,05/02/1997 (29),€4.00m,1997,4000.0,72,79,79,56
+England,Championship,Birmingham City,11,Scott Wright,Right Winger,08/08/1997 (29),€400k,1997,400.0,57,55,56,48
+England,Championship,Birmingham City,28,Jay Stansfield,Centre-Forward,24/11/2002 (23),€18.00m,2002,18000.0,82,60,74,79
+England,Championship,Birmingham City,9,August Priske,Centre-Forward,23/03/2004 (22),€7.00m,2004,7000.0,75,62,78,63
+England,Championship,Birmingham City,32,Luis Vázquez,Centre-Forward,24/04/2001 (25),€2.50m,2001,2500.0,69,61,62,70
+England,Championship,Birmingham City,33,Marvin Ducksch,Centre-Forward,07/03/1994 (32),€1.50m,1994,1500.0,66,58,51,68

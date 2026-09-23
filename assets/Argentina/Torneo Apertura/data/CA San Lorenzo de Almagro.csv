@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,25,José Devecchi,Goalkeeper,09/07/1995 (31),€400k,1995,400.0,57,44,49,43
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,20,Facundo Altamirano,Goalkeeper,21/03/1996 (30),€375k,1996,375.0,57,44,46,52
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,1,Mateo Clemente,Goalkeeper,12/06/2002 (24),-,2002,97.0,48,36,39,40
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,23,Gastón Hernández,Centre-Back,19/01/1998 (28),€3.50m,1998,3500.0,71,59,69,74
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,36,Daniel Herrera,Centre-Back,06/02/2004 (22),€900k,2004,900.0,61,48,49,61
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,2,Danilo Arboleda,Centre-Back,16/05/1995 (31),€800k,1995,800.0,62,49,50,59
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,19,Emiliano Amor,Centre-Back,16/05/1995 (31),€450k,1995,450.0,58,39,43,58
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,42,Franco Lorenzon,Centre-Back,19/03/2001 (25),€225k,2001,225.0,53,52,35,66
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,16,Guzmán Corujo,Centre-Back,02/08/1996 (30),€200k,1996,200.0,53,34,46,60
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,35,Alejo Córdoba,Centre-Back,17/05/2004 (22),€125k,2004,125.0,49,35,38,47
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,3,Teo Rodríguez Pagano,Left-Back,12/10/2005 (20),€1.50m,2005,1500.0,64,65,57,61
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,6,Mathías De Ritis,Left-Back,31/01/2003 (23),€1.00m,2003,1000.0,62,61,54,49
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,32,Ezequiel Herrera,Right-Back,22/01/2003 (23),€2.50m,2003,2500.0,68,74,56,60
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,30,Nahuel Arias,Right-Back,02/01/2005 (21),€300k,2005,300.0,54,54,45,51
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,5,Ignacio Perruzzi,Defensive Midfield,22/03/2005 (21),€2.50m,2005,2500.0,68,53,63,69
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,24,Nicolás Tripichio,Defensive Midfield,05/01/1996 (30),€2.00m,1996,2000.0,68,39,68,66
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,27,Martín Río,Central Midfield,14/03/2001 (25),€1.50m,2001,1500.0,65,55,59,49
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,26,Gonzalo Abrego,Central Midfield,07/01/2000 (26),€1.20m,2000,1200.0,64,46,49,67
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,8,Manuel Insaurralde,Central Midfield,31/01/1999 (27),€1.00m,1999,1000.0,63,55,70,56
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,15,Mauricio Cardillo,Central Midfield,11/03/2003 (23),€450k,2003,450.0,57,45,55,48
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,13,Juan Rattalino,Central Midfield,23/06/2004 (22),€200k,2004,200.0,52,37,58,40
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,62,Gonzalo Alassia,Central Midfield,13/02/2004 (22),€25k,2004,25.0,39,24,39,41
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,10,Facundo Gulli,Attacking Midfield,25/09/2005 (20),€2.50m,2005,2500.0,68,59,75,56
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,38,Facundo Farías,Attacking Midfield,28/08/2002 (24),€2.50m,2002,2500.0,69,56,66,58
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,28,Nahuel Barrios,Left Winger,07/05/1998 (28),€900k,1998,900.0,62,57,47,52
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,11,Matías Reali,Right Winger,14/11/1997 (28),€1.50m,1997,1500.0,66,74,74,46
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,14,Agustín Ladstatter,Right Winger,05/06/2005 (21),€400k,2005,400.0,56,61,51,44
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,22,Juan Pablo Álvarez,Right Winger,10/02/1996 (30),€250k,1996,250.0,54,48,54,27
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,7,Ezequiel Cerutti,Right Winger,17/01/1992 (34),€150k,1992,150.0,51,55,49,42
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,9,Alexis Cuello,Centre-Forward,18/02/2000 (26),€5.00m,2000,5000.0,74,63,59,74
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,29,Rodrigo Auzmendi,Centre-Forward,02/01/2001 (25),€3.80m,2001,3800.0,72,58,71,87
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,21,Gustavo del Prete,Centre-Forward,12/06/1996 (30),€900k,1996,900.0,62,45,61,69
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,18,Diego Herazo,Centre-Forward,14/04/1996 (30),€400k,1996,400.0,57,44,63,54
+Argentina,Torneo Apertura,CA San Lorenzo de Almagro,-,Branco Salinardi,Centre-Forward,26/04/2007 (19),€300k,2007,300.0,53,50,57,53

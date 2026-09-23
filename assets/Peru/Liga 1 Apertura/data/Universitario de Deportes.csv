@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 1 Apertura,Universitario de Deportes,1,Diego Romero,Goalkeeper,17/08/2001 (25),€1.00m,2001,1000.0,63,40,56,56
+Peru,Liga 1 Apertura,Universitario de Deportes,25,Miguel Vargas,Goalkeeper,15/06/1996 (30),€450k,1996,450.0,58,44,54,64
+Peru,Liga 1 Apertura,Universitario de Deportes,12,Jhefferson Rodríguez,Goalkeeper,13/03/2006 (20),€75k,2006,75.0,45,27,33,49
+Peru,Liga 1 Apertura,Universitario de Deportes,4,Anderson Santamaría,Centre-Back,10/01/1992 (34),€450k,1992,450.0,58,51,46,63
+Peru,Liga 1 Apertura,Universitario de Deportes,3,Williams Riveros,Centre-Back,20/11/1992 (33),€350k,1992,350.0,57,48,50,55
+Peru,Liga 1 Apertura,Universitario de Deportes,2,Caín Fara,Centre-Back,06/03/1994 (32),€250k,1994,250.0,54,40,44,60
+Peru,Liga 1 Apertura,Universitario de Deportes,5,Matías Di Benedetto,Centre-Back,19/11/1992 (33),€250k,1992,250.0,55,36,41,51
+Peru,Liga 1 Apertura,Universitario de Deportes,29,Aldo Corzo,Centre-Back,20/05/1989 (37),€125k,1989,125.0,51,38,42,43
+Peru,Liga 1 Apertura,Universitario de Deportes,33,César Inga,Left-Back,30/04/2002 (24),€1.20m,2002,1200.0,64,49,67,54
+Peru,Liga 1 Apertura,Universitario de Deportes,70,Jorge Gutiérrez,Left-Back,01/09/1998 (28),€800k,1998,800.0,61,67,56,52
+Peru,Liga 1 Apertura,Universitario de Deportes,23,Jorge Murrugarra,Defensive Midfield,22/03/1997 (29),€500k,1997,500.0,59,40,60,56
+Peru,Liga 1 Apertura,Universitario de Deportes,15,Juan Manuel Requena,Defensive Midfield,24/01/1999 (27),€450k,1999,450.0,58,46,57,64
+Peru,Liga 1 Apertura,Universitario de Deportes,35,Diogo Vásquez,Defensive Midfield,17/03/2007 (19),-,2007,49.0,42,31,30,52
+Peru,Liga 1 Apertura,Universitario de Deportes,17,Jairo Concha,Central Midfield,27/05/1999 (27),€1.50m,1999,1500.0,66,48,71,60
+Peru,Liga 1 Apertura,Universitario de Deportes,28,Adrián Quiroz,Central Midfield,08/06/1999 (27),€500k,1999,500.0,58,47,47,51
+Peru,Liga 1 Apertura,Universitario de Deportes,21,Jordan Guivin,Central Midfield,23/02/1998 (28),€400k,1998,400.0,57,53,67,52
+Peru,Liga 1 Apertura,Universitario de Deportes,10,Horacio Calcaterra,Central Midfield,22/02/1989 (37),€150k,1989,150.0,52,53,54,51
+Peru,Liga 1 Apertura,Universitario de Deportes,40,Sebastian Flores,Central Midfield,15/06/2005 (21),-,2005,98.0,47,27,47,45
+Peru,Liga 1 Apertura,Universitario de Deportes,24,Andy Polo,Right Midfield,29/09/1994 (31),€700k,1994,700.0,61,50,60,53
+Peru,Liga 1 Apertura,Universitario de Deportes,39,Piero Quispe,Attacking Midfield,14/08/2001 (25),€1.60m,2001,1600.0,66,61,64,50
+Peru,Liga 1 Apertura,Universitario de Deportes,36,Fabián Cabanillas,Attacking Midfield,05/06/2005 (21),-,2005,117.0,48,34,43,30
+Peru,Liga 1 Apertura,Universitario de Deportes,77,Bryan Reyna,Left Winger,23/08/1998 (28),€500k,1998,500.0,58,64,44,56
+Peru,Liga 1 Apertura,Universitario de Deportes,8,Héctor Fértoli,Left Winger,03/12/1994 (31),€350k,1994,350.0,57,62,55,38
+Peru,Liga 1 Apertura,Universitario de Deportes,34,Christopher Loayza,Left Winger,05/06/2007 (19),-,2007,110.0,47,38,44,29
+Peru,Liga 1 Apertura,Universitario de Deportes,30,Lisandro Alzugaray,Right Winger,17/04/1990 (36),€150k,1990,150.0,52,57,52,40
+Peru,Liga 1 Apertura,Universitario de Deportes,20,Álex Valera,Centre-Forward,16/05/1996 (30),€1.00m,1996,1000.0,63,49,56,60
+Peru,Liga 1 Apertura,Universitario de Deportes,11,José Rivera,Centre-Forward,08/05/1997 (29),€750k,1997,750.0,61,43,58,65
+Peru,Liga 1 Apertura,Universitario de Deportes,19,Edison Flores,Centre-Forward,14/05/1994 (32),€500k,1994,500.0,59,45,50,50
+Peru,Liga 1 Apertura,Universitario de Deportes,18,Gianluca Lapadula,Centre-Forward,07/02/1990 (36),€400k,1990,400.0,58,46,57,54
+Peru,Liga 1 Apertura,Universitario de Deportes,-,Nicolás Rengifo,Centre-Forward,15/02/2007 (19),€25k,2007,25.0,38,27,28,36
+Peru,Liga 1 Apertura,Universitario de Deportes,37,Jhon Guzmán,Centre-Forward,05/06/2010 (16),-,2010,57.0,42,36,45,48

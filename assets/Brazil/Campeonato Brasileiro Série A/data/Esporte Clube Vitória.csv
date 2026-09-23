@@ -1,0 +1,37 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,1,Lucas Arcanjo,Goalkeeper,08/08/1998 (28),€2.50m,1998,2500.0,69,47,62,65
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,35,Fintelman,Goalkeeper,20/07/2001 (25),€100k,2001,100.0,48,40,42,42
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,71,Yuri Sena,Goalkeeper,03/01/2001 (25),-,2001,54.0,44,27,39,48
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,5,Riccieli,Centre-Back,17/09/1998 (28),€1.80m,1998,1800.0,67,52,47,76
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,25,Cacá,Centre-Back,25/04/1999 (27),€1.50m,1999,1500.0,66,46,50,66
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,-,Zé Marcos,Centre-Back,01/02/1998 (28),€1.00m,1998,1000.0,63,52,50,66
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,43,Edu Ribeiro,Centre-Back,16/06/2000 (26),€800k,2000,800.0,61,42,58,72
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,2,Emanuel Brítez,Centre-Back,26/03/1992 (34),€500k,1992,500.0,59,39,50,56
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,4,Camutanga,Centre-Back,27/09/1993 (32),€250k,1993,250.0,54,37,42,55
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,3,Darlan,Centre-Back,03/07/2003 (23),-,2003,70.0,46,38,42,49
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,36,Luan Cândido,Left-Back,02/02/2001 (25),€3.00m,2001,3000.0,70,75,57,69
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,13,Ramon,Left-Back,13/03/2001 (25),€2.00m,2001,2000.0,67,64,52,56
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,83,Jamerson,Left-Back,09/09/1998 (28),€800k,1998,800.0,61,60,51,55
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,45,Nathan Mendes,Right-Back,19/08/2002 (24),€1.50m,2002,1500.0,65,66,62,57
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,70,Fabiano,Right-Back,14/03/2000 (26),€1.50m,2000,1500.0,65,59,61,65
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,98,Mateus Silva,Right-Back,07/10/1998 (27),€800k,1998,800.0,61,74,54,48
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,15,Walace,Defensive Midfield,04/04/1995 (31),€2.50m,1995,2500.0,69,47,78,73
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,44,Baralhas,Defensive Midfield,10/10/1998 (27),€2.50m,1998,2500.0,69,60,56,74
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,16,Rúben Ismael,Defensive Midfield,25/03/1999 (27),€1.20m,1999,1200.0,64,45,53,57
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,21,Dudu,Defensive Midfield,05/06/1999 (27),€600k,1999,600.0,59,43,56,62
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,95,Caíque Gonçalves,Defensive Midfield,10/10/1995 (30),€500k,1995,500.0,59,52,52,54
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,88,Zé Vitor,Central Midfield,02/05/2000 (26),€500k,2000,500.0,58,47,64,44
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,8,Tomás Pochettino,Attacking Midfield,01/02/1996 (30),€3.50m,1996,3500.0,72,65,74,61
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,10,Matheuzinho,Attacking Midfield,18/10/1997 (28),€3.00m,1997,3000.0,70,61,77,53
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,6,Emmanuel Martínez,Attacking Midfield,04/06/1994 (32),€1.20m,1994,1200.0,65,55,69,66
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,12,Diego Tarzia,Left Winger,26/04/2003 (23),€2.00m,2003,2000.0,67,77,62,45
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,91,Renê,Left Winger,07/10/2003 (22),€1.00m,2003,1000.0,62,54,63,54
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,28,Anderson Pato,Left Winger,28/09/2002 (23),€250k,2002,250.0,54,56,53,50
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,33,Erick,Right Winger,10/12/1997 (28),€2.50m,1997,2500.0,69,70,71,55
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,-,Ignacio Laquintana,Right Winger,01/02/1999 (27),€1.00m,1999,1000.0,63,63,58,51
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,20,Lucas Silva,Right Winger,27/08/1999 (27),€700k,1999,700.0,60,74,68,51
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,7,Marinho,Right Winger,29/05/1990 (36),€200k,1990,200.0,53,58,52,45
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,11,Osvaldo,Right Winger,11/04/1987 (39),€75k,1987,75.0,48,42,48,42
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,79,Renato Kayzer,Centre-Forward,17/02/1996 (30),€1.00m,1996,1000.0,63,41,62,69
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,23,Fabri,Centre-Forward,08/10/2000 (25),€900k,2000,900.0,62,55,62,59
+Brazil,Campeonato Brasileiro Série A,Esporte Clube Vitória,9,Alex Bruno,Centre-Forward,07/01/1999 (27),€300k,1999,300.0,55,43,55,56

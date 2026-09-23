@@ -1,0 +1,41 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,Liga 2,Sport Club Popesti Leordeni,1,Marc Rădulescu,Goalkeeper,19/03/2007 (19),€125k,2007,125.0,47,30,40,55
+Romania,Liga 2,Sport Club Popesti Leordeni,90,Alexandru Achiriloaei,Goalkeeper,02/07/2001 (25),€50k,2001,50.0,44,33,33,41
+Romania,Liga 2,Sport Club Popesti Leordeni,-,Rareș Oprea,Goalkeeper,08/12/2005 (20),-,2005,85.0,46,31,39,49
+Romania,Liga 2,Sport Club Popesti Leordeni,12,Răzvan Began,Goalkeeper,12/08/1996 (30),-,1996,92.0,48,37,32,45
+Romania,Liga 2,Sport Club Popesti Leordeni,45,Ștefan Duțu,Centre-Back,16/02/2004 (22),€150k,2004,150.0,50,35,36,44
+Romania,Liga 2,Sport Club Popesti Leordeni,3,Andrei Bobaru,Centre-Back,02/08/2000 (26),€100k,2000,100.0,48,40,35,37
+Romania,Liga 2,Sport Club Popesti Leordeni,16,Răzvan Iacob,Centre-Back,04/07/2008 (18),€100k,2008,100.0,46,36,36,52
+Romania,Liga 2,Sport Club Popesti Leordeni,4,Nicolae Leafu,Centre-Back,14/07/1995 (31),€50k,1995,50.0,44,36,33,42
+Romania,Liga 2,Sport Club Popesti Leordeni,-,David Rusu,Centre-Back,01/01/2009 (17),-,2009,68.0,43,27,31,42
+Romania,Liga 2,Sport Club Popesti Leordeni,19,Ionuț Nadolu,Left-Back,02/06/2003 (23),€150k,2003,150.0,50,49,52,30
+Romania,Liga 2,Sport Club Popesti Leordeni,27,Nicușor Fota,Left-Back,01/12/1996 (29),€50k,1996,50.0,44,40,40,26
+Romania,Liga 2,Sport Club Popesti Leordeni,20,Andrei Sin,Left-Back,26/10/1991 (34),€10k,1991,10.0,36,30,41,39
+Romania,Liga 2,Sport Club Popesti Leordeni,-,Sorin Bustea,Left-Back,22/12/1994 (31),-,1994,62.0,46,41,34,42
+Romania,Liga 2,Sport Club Popesti Leordeni,-,Mario Tănăsescu,Left-Back,19/05/2007 (19),-,2007,127.0,48,54,43,41
+Romania,Liga 2,Sport Club Popesti Leordeni,21,Luca Pătrășcoiu,Right-Back,21/12/2005 (20),€50k,2005,50.0,43,46,44,33
+Romania,Liga 2,Sport Club Popesti Leordeni,14,Alexandru Gheorghe,Right-Back,14/05/1995 (31),-,1995,98.0,48,47,46,44
+Romania,Liga 2,Sport Club Popesti Leordeni,30,Alexandru Nicola,Right-Back,29/05/1997 (29),-,1997,118.0,49,49,39,48
+Romania,Liga 2,Sport Club Popesti Leordeni,-,David Andreescu,Right-Back,03/03/2007 (19),-,2007,77.0,45,52,34,35
+Romania,Liga 2,Sport Club Popesti Leordeni,6,Ayomide Raji,Defensive Midfield,07/02/2006 (20),€100k,2006,100.0,47,37,51,57
+Romania,Liga 2,Sport Club Popesti Leordeni,15,Adrian Căpraru,Defensive Midfield,19/03/2007 (19),€100k,2007,100.0,46,41,40,43
+Romania,Liga 2,Sport Club Popesti Leordeni,-,Eduard Gunciu,Defensive Midfield,28/03/2006 (20),-,2006,98.0,46,43,54,37
+Romania,Liga 2,Sport Club Popesti Leordeni,11,Marius Tudorică,Central Midfield,12/11/1993 (32),€150k,1993,150.0,51,48,45,49
+Romania,Liga 2,Sport Club Popesti Leordeni,17,Robert Enache,Central Midfield,13/02/2002 (24),€75k,2002,75.0,46,41,38,33
+Romania,Liga 2,Sport Club Popesti Leordeni,26,Denis Ciobanu,Central Midfield,24/05/2004 (22),€75k,2004,75.0,46,37,47,36
+Romania,Liga 2,Sport Club Popesti Leordeni,5,Eric Damașcan,Central Midfield,12/01/2008 (18),€50k,2008,50.0,42,42,38,33
+Romania,Liga 2,Sport Club Popesti Leordeni,8,Cristian Balgiu,Central Midfield,03/08/1994 (32),€25k,1994,25.0,40,27,42,51
+Romania,Liga 2,Sport Club Popesti Leordeni,28,Bogdan Fîrținescu,Attacking Midfield,12/02/2006 (20),€100k,2006,100.0,47,39,43,40
+Romania,Liga 2,Sport Club Popesti Leordeni,18,Patrick Mutu,Attacking Midfield,21/04/2007 (19),€50k,2007,50.0,42,29,41,30
+Romania,Liga 2,Sport Club Popesti Leordeni,10,Leonard Boiangiu,Attacking Midfield,07/02/1997 (29),€25k,1997,25.0,40,29,40,34
+Romania,Liga 2,Sport Club Popesti Leordeni,13,Wilfred Njindja,Left Winger,15/06/1997 (29),€25k,1997,25.0,40,39,40,35
+Romania,Liga 2,Sport Club Popesti Leordeni,-,Robert Păpălău,Left Winger,13/04/2004 (22),-,2004,64.0,45,46,41,24
+Romania,Liga 2,Sport Club Popesti Leordeni,7,Robert Mustacă,Right Winger,05/10/2002 (23),€50k,2002,50.0,44,49,49,33
+Romania,Liga 2,Sport Club Popesti Leordeni,-,Claudiu Negoescu,Right Winger,23/04/2003 (23),-,2003,121.0,49,50,47,35
+Romania,Liga 2,Sport Club Popesti Leordeni,-,Alexandru Dițu,Right Winger,13/10/2008 (17),-,2008,52.0,42,45,46,39
+Romania,Liga 2,Sport Club Popesti Leordeni,24,Quadri Taiwo,Centre-Forward,06/01/2006 (20),€150k,2006,150.0,49,25,53,49
+Romania,Liga 2,Sport Club Popesti Leordeni,29,Mihai Neicuțescu,Centre-Forward,29/09/1998 (27),€100k,1998,100.0,48,40,40,50
+Romania,Liga 2,Sport Club Popesti Leordeni,9,Alexandru Dane,Centre-Forward,13/07/2001 (25),€75k,2001,75.0,46,34,39,44
+Romania,Liga 2,Sport Club Popesti Leordeni,25,Mihai Ion,Centre-Forward,02/01/1998 (28),€25k,1998,25.0,40,35,35,36
+Romania,Liga 2,Sport Club Popesti Leordeni,23,Andrei Sora,Centre-Forward,17/01/2008 (18),€10k,2008,10.0,33,31,33,35
+Romania,Liga 2,Sport Club Popesti Leordeni,-,Darius Dobrean,Centre-Forward,27/04/2004 (22),-,2004,108.0,48,34,47,46

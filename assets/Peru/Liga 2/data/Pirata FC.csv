@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 2,Pirata FC,12,Regis Quiroz,Goalkeeper,04/08/1994 (32),€125k,1994,125.0,50,31,27,45
+Peru,Liga 2,Pirata FC,24,Fabián Larrea,Goalkeeper,14/02/2003 (23),€75k,2003,75.0,46,33,39,47
+Peru,Liga 2,Pirata FC,1,Jhonar Torres,Goalkeeper,23/11/2001 (24),-,2001,117.0,49,33,48,52
+Peru,Liga 2,Pirata FC,-,César Torres,Centre-Back,20/04/1999 (27),€100k,1999,100.0,48,27,35,51
+Peru,Liga 2,Pirata FC,2,Alan Ledesma,Centre-Back,15/05/1998 (28),€100k,1998,100.0,48,44,51,54
+Peru,Liga 2,Pirata FC,3,Pedro Diez Canseco,Centre-Back,22/05/1992 (34),€75k,1992,75.0,47,28,39,42
+Peru,Liga 2,Pirata FC,26,Jeanfranco Rojas,Centre-Back,01/09/2005 (21),€50k,2005,50.0,43,36,32,40
+Peru,Liga 2,Pirata FC,30,Fabriccio Butrón,Centre-Back,28/10/1997 (28),-,1997,75.0,47,45,27,55
+Peru,Liga 2,Pirata FC,17,Diego Tapia,Left-Back,17/02/2004 (22),€50k,2004,50.0,43,41,35,38
+Peru,Liga 2,Pirata FC,32,Maycol Súclupe,Right-Back,21/02/2000 (26),€225k,2000,225.0,53,62,56,46
+Peru,Liga 2,Pirata FC,4,Josué Canova,Right-Back,06/10/2004 (21),€150k,2004,150.0,50,37,47,32
+Peru,Liga 2,Pirata FC,19,Mauricio Morales,Right-Back,20/01/2007 (19),€150k,2007,150.0,49,46,38,34
+Peru,Liga 2,Pirata FC,5,Harón Hoyos,Defensive Midfield,15/02/1996 (30),€225k,1996,225.0,54,42,40,45
+Peru,Liga 2,Pirata FC,6,Jeferson Navarro,Defensive Midfield,05/08/2000 (26),€225k,2000,225.0,53,41,42,55
+Peru,Liga 2,Pirata FC,13,Leonardo Carrillo,Defensive Midfield,06/04/1999 (27),€50k,1999,50.0,44,28,33,33
+Peru,Liga 2,Pirata FC,20,Salomé Santos,Central Midfield,06/05/2005 (21),€100k,2005,100.0,47,32,44,37
+Peru,Liga 2,Pirata FC,-,Gustavo Aliaga,Central Midfield,04/02/1991 (35),€50k,1991,50.0,45,32,46,35
+Peru,Liga 2,Pirata FC,10,Kevin Lugo,Attacking Midfield,18/12/1997 (28),€175k,1997,175.0,52,53,48,52
+Peru,Liga 2,Pirata FC,11,Román Cerutti,Attacking Midfield,21/02/2003 (23),€25k,2003,25.0,40,50,40,30
+Peru,Liga 2,Pirata FC,22,Anderson Rodríguez,Left Winger,20/11/2004 (21),€125k,2004,125.0,49,47,38,37
+Peru,Liga 2,Pirata FC,25,Alfredo Chirinos,Left Winger,30/05/2004 (22),€75k,2004,75.0,46,46,46,42
+Peru,Liga 2,Pirata FC,14,Flavio Fernández,Right Winger,06/03/2001 (25),€250k,2001,250.0,54,51,50,43
+Peru,Liga 2,Pirata FC,8,Juan Carlos Carbajal,Right Winger,04/02/2001 (25),€100k,2001,100.0,48,52,37,31
+Peru,Liga 2,Pirata FC,16,Axell Domínguez,Right Winger,16/03/2001 (25),€100k,2001,100.0,48,52,44,41
+Peru,Liga 2,Pirata FC,21,Tin Lozano,Right Winger,14/02/1998 (28),€25k,1998,25.0,40,36,23,31
+Peru,Liga 2,Pirata FC,-,Rodrigo Cacho Sousa,Right Winger,28/06/2005 (21),-,2005,131.0,49,48,40,34
+Peru,Liga 2,Pirata FC,23,Franco La Torre,Right Winger,10/09/2009 (17),-,2009,114.0,46,43,56,36
+Peru,Liga 2,Pirata FC,7,Brian Cordara,Centre-Forward,02/03/2000 (26),€50k,2000,50.0,44,42,34,42

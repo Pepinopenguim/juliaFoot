@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Torneo Apertura,CA Banfield,25,Gino Santilli,Goalkeeper,26/10/2001 (24),€800k,2001,800.0,61,51,55,62
+Argentina,Torneo Apertura,CA Banfield,50,Diego Rodríguez,Goalkeeper,25/06/1989 (37),€200k,1989,200.0,53,34,31,53
+Argentina,Torneo Apertura,CA Banfield,31,Joaquín Molina,Goalkeeper,07/06/2004 (22),-,2004,95.0,47,36,39,43
+Argentina,Torneo Apertura,CA Banfield,6,Nicolás Meriano,Centre-Back,09/11/2000 (25),€700k,2000,700.0,60,44,48,57
+Argentina,Torneo Apertura,CA Banfield,37,Renzo Malanca,Centre-Back,06/05/2003 (23),€650k,2003,650.0,60,52,45,63
+Argentina,Torneo Apertura,CA Banfield,13,Brandon Oviedo,Centre-Back,25/01/2005 (21),€300k,2005,300.0,54,39,45,54
+Argentina,Torneo Apertura,CA Banfield,34,Santiago Daniele,Centre-Back,22/11/2005 (20),€225k,2005,225.0,52,44,38,47
+Argentina,Torneo Apertura,CA Banfield,14,Nehuén Paz,Centre-Back,28/04/1993 (33),€175k,1993,175.0,52,43,45,49
+Argentina,Torneo Apertura,CA Banfield,27,Ignacio Abraham,Left-Back,12/01/1998 (28),€1.50m,1998,1500.0,66,53,57,53
+Argentina,Torneo Apertura,CA Banfield,19,Lautaro Cano,Left-Back,22/08/2002 (24),€250k,2002,250.0,54,52,40,38
+Argentina,Torneo Apertura,CA Banfield,4,Juan Luis Alfaro,Right-Back,16/10/1999 (26),€200k,1999,200.0,52,57,39,46
+Argentina,Torneo Apertura,CA Banfield,29,Juan Iribarren,Right-Back,22/01/2003 (23),€50k,2003,50.0,44,34,33,48
+Argentina,Torneo Apertura,CA Banfield,8,Lautaro Ríos,Defensive Midfield,09/10/2000 (25),€450k,2000,450.0,58,49,50,67
+Argentina,Torneo Apertura,CA Banfield,35,Ignacio Pais,Central Midfield,30/05/2000 (26),€800k,2000,800.0,61,48,70,61
+Argentina,Torneo Apertura,CA Banfield,15,Santiago Esquivel,Central Midfield,02/01/2004 (22),€350k,2004,350.0,55,48,58,52
+Argentina,Torneo Apertura,CA Banfield,21,Lautaro Villegas,Central Midfield,30/12/2003 (22),€325k,2003,325.0,55,53,54,54
+Argentina,Torneo Apertura,CA Banfield,23,Lucas Palavecino,Central Midfield,18/10/2003 (22),€25k,2003,25.0,40,26,42,33
+Argentina,Torneo Apertura,CA Banfield,24,Santiago López García,Right Midfield,04/12/1997 (28),€1.80m,1997,1800.0,67,72,62,56
+Argentina,Torneo Apertura,CA Banfield,20,Tomás Adoryán,Right Midfield,22/09/2001 (25),€350k,2001,350.0,56,52,57,53
+Argentina,Torneo Apertura,CA Banfield,33,Neyder Moreno,Attacking Midfield,09/02/1997 (29),€450k,1997,450.0,58,53,49,56
+Argentina,Torneo Apertura,CA Banfield,10,Lautaro Gómez,Attacking Midfield,08/08/2003 (23),€400k,2003,400.0,56,45,50,46
+Argentina,Torneo Apertura,CA Banfield,11,Favio Álvarez,Attacking Midfield,23/01/1993 (33),€50k,1993,50.0,45,42,48,36
+Argentina,Torneo Apertura,CA Banfield,70,Manuel Arteaga,Attacking Midfield,26/02/1999 (27),-,1999,64.0,46,43,40,43
+Argentina,Torneo Apertura,CA Banfield,7,Lisandro Piñero,Left Winger,15/07/2007 (19),€400k,2007,400.0,55,57,55,41
+Argentina,Torneo Apertura,CA Banfield,40,David Zalazar,Left Winger,09/05/2002 (24),€300k,2002,300.0,55,56,59,40
+Argentina,Torneo Apertura,CA Banfield,18,Federico Medina,Right Winger,16/02/2004 (22),€200k,2004,200.0,52,63,45,48
+Argentina,Torneo Apertura,CA Banfield,77,Thomas Rodríguez,Right Winger,05/04/1996 (30),€100k,1996,100.0,48,41,41,38
+Argentina,Torneo Apertura,CA Banfield,9,Adrián Balboa,Centre-Forward,19/01/1994 (32),€500k,1994,500.0,59,48,53,59
+Argentina,Torneo Apertura,CA Banfield,22,Alexander Machado,Centre-Forward,28/05/2002 (24),€400k,2002,400.0,57,44,58,53
+Argentina,Torneo Apertura,CA Banfield,30,Federico Anselmo,Centre-Forward,11/06/1994 (32),€100k,1994,100.0,49,48,50,45
+Argentina,Torneo Apertura,CA Banfield,28,Matías Hernández,Centre-Forward,06/01/2005 (21),€50k,2005,50.0,43,38,27,42

@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Greece,Super League 2,Niki Volos,34,Themistoklis Tselios,Goalkeeper,06/10/1997 (28),€200k,1997,200.0,53,32,40,51
+Greece,Super League 2,Niki Volos,1,Athanasios Garavelis,Goalkeeper,06/08/1992 (34),€150k,1992,150.0,51,37,39,49
+Greece,Super League 2,Niki Volos,43,Giannis Saltas,Goalkeeper,05/03/2002 (24),-,2002,84.0,47,46,35,40
+Greece,Super League 2,Niki Volos,2,Nikolaos Vafeas,Centre-Back,21/02/1997 (29),€600k,1997,600.0,60,52,44,62
+Greece,Super League 2,Niki Volos,4,Triantafyllos Pasalidis,Centre-Back,19/07/1996 (30),€450k,1996,450.0,58,36,52,60
+Greece,Super League 2,Niki Volos,55,Adam Tzanetopoulos,Centre-Back,10/02/1995 (31),€300k,1995,300.0,55,38,40,57
+Greece,Super League 2,Niki Volos,40,Christos Sioutas,Centre-Back,03/10/2002 (23),€200k,2002,200.0,52,29,42,52
+Greece,Super League 2,Niki Volos,-,Fotis Chachoulis,Centre-Back,08/01/2004 (22),-,2004,76.0,46,34,29,52
+Greece,Super League 2,Niki Volos,3,Sebastian Ring,Left-Back,18/04/1995 (31),€275k,1995,275.0,55,46,50,41
+Greece,Super League 2,Niki Volos,30,Christos Makrygiannis,Left-Back,13/11/2006 (19),€50k,2006,50.0,42,38,38,34
+Greece,Super League 2,Niki Volos,22,Juan Manuel Arias,Right-Back,04/06/1999 (27),€200k,1999,200.0,52,43,52,34
+Greece,Super League 2,Niki Volos,19,Kyriakos Kivrakidis,Right-Back,21/07/1992 (34),€150k,1992,150.0,51,39,39,41
+Greece,Super League 2,Niki Volos,23,Efstathios Panikidis,Right-Back,10/04/2006 (20),€10k,2006,10.0,34,26,26,28
+Greece,Super League 2,Niki Volos,6,Konstantinos Plegas,Defensive Midfield,20/04/1997 (29),€250k,1997,250.0,54,47,50,55
+Greece,Super League 2,Niki Volos,33,Stephane Omeonga,Central Midfield,27/03/1996 (30),€400k,1996,400.0,57,58,60,47
+Greece,Super League 2,Niki Volos,8,Pavlos Eppas,Central Midfield,18/08/1998 (28),€300k,1998,300.0,55,43,64,43
+Greece,Super League 2,Niki Volos,5,Stephen Hammond,Central Midfield,06/08/1996 (30),€250k,1996,250.0,54,40,49,46
+Greece,Super League 2,Niki Volos,21,Achilleas Salamouras,Central Midfield,15/01/2000 (26),€175k,2000,175.0,52,39,44,43
+Greece,Super League 2,Niki Volos,59,Marios Kalaitsidis,Central Midfield,27/07/2006 (20),€75k,2006,75.0,45,44,49,44
+Greece,Super League 2,Niki Volos,26,Argyris Darelas,Attacking Midfield,16/10/2003 (22),€325k,2003,325.0,55,53,58,31
+Greece,Super League 2,Niki Volos,77,Leonidas Raios,Attacking Midfield,21/05/2008 (18),-,2008,89.0,45,31,55,37
+Greece,Super League 2,Niki Volos,10,Panagiotis Tzimas,Left Winger,12/03/2001 (25),€400k,2001,400.0,57,56,49,54
+Greece,Super League 2,Niki Volos,53,Theodosis Macheras,Left Winger,09/05/2000 (26),€400k,2000,400.0,57,57,58,42
+Greece,Super League 2,Niki Volos,7,Lucas Poletto,Left Winger,29/03/1995 (31),€300k,1995,300.0,55,54,57,38
+Greece,Super League 2,Niki Volos,11,Víctor Fernández,Left Winger,02/05/1998 (28),€175k,1998,175.0,52,52,45,48
+Greece,Super League 2,Niki Volos,14,Georgios Pamlidis,Right Winger,13/11/1993 (32),€200k,1993,200.0,53,47,56,37
+Greece,Super League 2,Niki Volos,18,Christos Ligdas,Right Winger,12/10/2006 (19),€50k,2006,50.0,42,34,44,19
+Greece,Super League 2,Niki Volos,27,Emmanouil Tsobanis,Right Winger,14/08/2006 (20),-,2006,127.0,48,46,44,39
+Greece,Super League 2,Niki Volos,25,Giannis Loukinas,Centre-Forward,20/09/1991 (35),€200k,1991,200.0,53,36,55,57
+Greece,Super League 2,Niki Volos,9,Vasilios Mantzis,Centre-Forward,04/12/1991 (34),€150k,1991,150.0,51,44,46,49
+Greece,Super League 2,Niki Volos,17,Aristidis Venetis,Striker,29/04/2004 (22),-,2004,120.0,49,41,53,52

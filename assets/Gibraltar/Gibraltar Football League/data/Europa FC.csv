@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Gibraltar,Gibraltar Football League,Europa FC,1,Christian Lopez,Goalkeeper,10/02/2001 (25),€100k,2001,100.0,48,34,37,52
+Gibraltar,Gibraltar Football League,Europa FC,23,Camillo De Luca,Goalkeeper,23/07/2005 (21),€25k,2005,25.0,39,26,32,39
+Gibraltar,Gibraltar Football League,Europa FC,4,Admonio Vicente,Centre-Back,10/11/1993 (32),€75k,1993,75.0,47,34,33,50
+Gibraltar,Gibraltar Football League,Europa FC,5,Oluwasegun Olalere,Centre-Back,01/12/1999 (26),€25k,1999,25.0,40,25,34,50
+Gibraltar,Gibraltar Football League,Europa FC,3,Marc Vales,Centre-Back,04/04/1990 (36),€10k,1990,10.0,36,28,27,39
+Gibraltar,Gibraltar Football League,Europa FC,16,Aymen Mouelhi,Centre-Back,14/09/1986 (40),€10k,1986,10.0,36,30,37,32
+Gibraltar,Gibraltar Football League,Europa FC,14,Luke Bautista,Left-Back,09/11/2001 (24),€75k,2001,75.0,46,43,39,32
+Gibraltar,Gibraltar Football League,Europa FC,21,Pablo de Castro,Left-Back,25/04/1994 (32),€25k,1994,25.0,40,35,28,36
+Gibraltar,Gibraltar Football League,Europa FC,20,Shay Jones,Right-Back,24/02/2002 (24),€75k,2002,75.0,46,37,49,39
+Gibraltar,Gibraltar Football League,Europa FC,22,Sam Yeo,Right-Back,27/12/2002 (23),€50k,2002,50.0,44,46,43,38
+Gibraltar,Gibraltar Football League,Europa FC,18,Bauti,Defensive Midfield,27/02/1992 (34),€25k,1992,25.0,41,37,51,36
+Gibraltar,Gibraltar Football League,Europa FC,15,Lukas Rickenbach,Defensive Midfield,25/02/2003 (23),-,2003,88.0,47,40,48,46
+Gibraltar,Gibraltar Football League,Europa FC,6,Victor Corral,Central Midfield,04/04/2002 (24),€100k,2002,100.0,48,36,41,44
+Gibraltar,Gibraltar Football League,Europa FC,10,Alberto Quintana,Central Midfield,29/04/1996 (30),€100k,1996,100.0,48,39,44,48
+Gibraltar,Gibraltar Football League,Europa FC,44,Borja Fernández,Central Midfield,16/08/1995 (31),€75k,1995,75.0,47,30,50,38
+Gibraltar,Gibraltar Football League,Europa FC,27,Cristian Boateng,Central Midfield,19/06/2000 (26),-,2000,75.0,46,31,41,42
+Gibraltar,Gibraltar Football League,Europa FC,9,Sergi García,Attacking Midfield,14/04/1999 (27),€150k,1999,150.0,51,56,54,40
+Gibraltar,Gibraltar Football League,Europa FC,-,Jacob Fowler,Attacking Midfield,28/01/2006 (20),-,2006,83.0,45,33,50,39
+Gibraltar,Gibraltar Football League,Europa FC,12,Chardi Landu,Left Winger,18/07/2000 (26),€125k,2000,125.0,49,54,49,39
+Gibraltar,Gibraltar Football League,Europa FC,30,Pepe Carmona,Left Winger,17/02/1995 (31),€75k,1995,75.0,47,62,42,44
+Gibraltar,Gibraltar Football League,Europa FC,7,Jaron Vinet,Right Winger,16/12/1997 (28),€125k,1997,125.0,50,50,48,32
+Gibraltar,Gibraltar Football League,Europa FC,37,Álvaro Rey,Right Winger,11/07/1989 (37),€10k,1989,10.0,36,20,44,27
+Gibraltar,Gibraltar Football League,Europa FC,73,Aldair Ruiz,Centre-Forward,13/11/1997 (28),€100k,1997,100.0,48,40,42,48
+Gibraltar,Gibraltar Football League,Europa FC,99,Francesco Di Piedi,Centre-Forward,17/06/2003 (23),€100k,2003,100.0,48,45,47,35
+Gibraltar,Gibraltar Football League,Europa FC,11,Vittorio Vigolo,Centre-Forward,06/01/2000 (26),€75k,2000,75.0,46,34,43,41
+Gibraltar,Gibraltar Football League,Europa FC,19,Marco Farisato,Centre-Forward,30/01/1998 (28),€75k,1998,75.0,47,33,35,49
+Gibraltar,Gibraltar Football League,Europa FC,29,Patrick Cabezutto,Centre-Forward,10/08/2009 (17),-,2009,78.0,44,34,49,47

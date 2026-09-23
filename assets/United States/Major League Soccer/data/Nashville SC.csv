@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Nashville SC,99,Brian Schwake,Goalkeeper,24/08/2001 (25),€1.00m,2001,1000.0,63,36,59,51
+United States,Major League Soccer,Nashville SC,1,Joe Willis,Goalkeeper,10/08/1988 (38),€125k,1988,125.0,51,34,39,50
+United States,Major League Soccer,Nashville SC,13,Xavier Valdez,Goalkeeper,23/11/2003 (22),€75k,2003,75.0,46,24,37,49
+United States,Major League Soccer,Nashville SC,3,Maxwell Woledzi,Centre-Back,02/07/2001 (25),€3.00m,2001,3000.0,70,63,54,69
+United States,Major League Soccer,Nashville SC,5,Jack Maher,Centre-Back,28/10/1999 (26),€2.00m,1999,2000.0,67,59,46,62
+United States,Major League Soccer,Nashville SC,4,Jeison Palacios,Centre-Back,20/03/1994 (32),€500k,1994,500.0,59,48,42,59
+United States,Major League Soccer,Nashville SC,22,Josh Bauer,Centre-Back,22/07/1998 (28),€400k,1998,400.0,57,45,35,57
+United States,Major League Soccer,Nashville SC,21,Thomas Williams,Centre-Back,15/08/2004 (22),€175k,2004,175.0,51,42,41,56
+United States,Major League Soccer,Nashville SC,27,Reed Baker-Whiting,Left-Back,31/03/2005 (21),€800k,2005,800.0,60,63,53,49
+United States,Major League Soccer,Nashville SC,2,Daniel Lovitz,Left-Back,27/08/1991 (35),€300k,1991,300.0,56,46,54,54
+United States,Major League Soccer,Nashville SC,23,Jordan Knight,Left-Back,13/06/2002 (24),€100k,2002,100.0,48,45,38,34
+United States,Major League Soccer,Nashville SC,-,Isaiah LeFlore,Left-Back,11/12/2002 (23),€25k,2002,25.0,40,34,44,34
+United States,Major League Soccer,Nashville SC,31,Andy Nájar,Right-Back,16/03/1993 (33),€400k,1993,400.0,57,62,55,43
+United States,Major League Soccer,Nashville SC,-,Owen Presthus,Right-Back,21/02/2006 (20),€50k,2006,50.0,42,35,53,30
+United States,Major League Soccer,Nashville SC,35,Malachi Molina,Right-Back,11/10/2006 (19),-,2006,78.0,45,46,43,35
+United States,Major League Soccer,Nashville SC,26,Famara Camara,Defensive Midfield,10/04/2005 (21),€2.00m,2005,2000.0,66,48,53,57
+United States,Major League Soccer,Nashville SC,16,Matthew Corcoran,Defensive Midfield,17/02/2006 (20),€1.50m,2006,1500.0,64,55,64,64
+United States,Major League Soccer,Nashville SC,8,Patrick Yazbek,Central Midfield,05/04/2002 (24),€3.50m,2002,3500.0,71,59,72,58
+United States,Major League Soccer,Nashville SC,20,Edvard Tagseth,Central Midfield,23/01/2001 (25),€3.00m,2001,3000.0,70,55,61,60
+United States,Major League Soccer,Nashville SC,6,Bryan Acosta,Central Midfield,24/11/1993 (32),€600k,1993,600.0,60,58,62,59
+United States,Major League Soccer,Nashville SC,10,Hany Mukhtar,Attacking Midfield,21/03/1995 (31),€6.00m,1995,6000.0,75,66,75,57
+United States,Major League Soccer,Nashville SC,37,Ahmed Qasem,Left Winger,12/07/2003 (23),€3.50m,2003,3500.0,71,69,60,59
+United States,Major League Soccer,Nashville SC,11,Elias Saad,Left Winger,27/12/1999 (26),€2.00m,1999,2000.0,67,68,68,60
+United States,Major League Soccer,Nashville SC,41,Warren Madrigal,Left Winger,24/07/2004 (22),€1.50m,2004,1500.0,65,67,49,43
+United States,Major League Soccer,Nashville SC,7,Cristian Espinoza,Right Winger,03/04/1995 (31),€4.50m,1995,4500.0,73,77,65,51
+United States,Major League Soccer,Nashville SC,19,Alex Muyl,Right Winger,30/09/1995 (30),€2.00m,1995,2000.0,68,72,64,49
+United States,Major League Soccer,Nashville SC,14,Shak Mohammed,Right Winger,27/08/2003 (23),€150k,2003,150.0,50,52,55,40
+United States,Major League Soccer,Nashville SC,9,Sam Surridge,Centre-Forward,28/07/1998 (28),€8.00m,1998,8000.0,77,66,74,72
+United States,Major League Soccer,Nashville SC,25,Zidane Yáñez,Centre-Forward,26/01/2008 (18),-,2008,95.0,45,37,46,38

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Sweden,Superettan,Helsingborgs IF,1,Johan Brattberg,Goalkeeper,28/12/1996 (29),€350k,1996,350.0,56,41,47,50
+Sweden,Superettan,Helsingborgs IF,30,Emil Rådahl,Goalkeeper,02/08/2005 (21),€50k,2005,50.0,43,38,38,46
+Sweden,Superettan,Helsingborgs IF,2,Femi Awodesu,Centre-Back,05/04/2001 (25),€700k,2001,700.0,60,39,50,74
+Sweden,Superettan,Helsingborgs IF,4,Marcus Gudmann,Centre-Back,27/02/2000 (26),€350k,2000,350.0,56,47,45,49
+Sweden,Superettan,Helsingborgs IF,42,Lino Wernberg Hyppänen,Centre-Back,26/01/2009 (17),€300k,2009,300.0,52,40,30,57
+Sweden,Superettan,Helsingborgs IF,27,Demba N'Diaye,Centre-Back,18/08/2005 (21),€50k,2005,50.0,43,39,29,39
+Sweden,Superettan,Helsingborgs IF,15,Ture Görefält,Centre-Back,11/04/2006 (20),€10k,2006,10.0,34,36,30,32
+Sweden,Superettan,Helsingborgs IF,5,Simon Bengtsson,Left-Back,23/04/2004 (22),€300k,2004,300.0,54,51,51,55
+Sweden,Superettan,Helsingborgs IF,3,Jakob Voelkerling Persson,Right-Back,27/09/2000 (25),€250k,2000,250.0,54,55,45,53
+Sweden,Superettan,Helsingborgs IF,31,Erik Lindell,Right-Back,14/02/1996 (30),€200k,1996,200.0,53,52,46,49
+Sweden,Superettan,Helsingborgs IF,58,Clancy Biten,Right-Back,05/04/2005 (21),€25k,2005,25.0,39,40,37,30
+Sweden,Superettan,Helsingborgs IF,45,Daouda Amadou,Defensive Midfield,02/10/2002 (23),€150k,2002,150.0,50,33,47,41
+Sweden,Superettan,Helsingborgs IF,26,Loret Sadiku,Defensive Midfield,28/07/1991 (35),€75k,1991,75.0,47,32,53,47
+Sweden,Superettan,Helsingborgs IF,14,Lukas Kjellnäs,Central Midfield,20/06/2004 (22),€400k,2004,400.0,56,48,51,46
+Sweden,Superettan,Helsingborgs IF,6,Samuel Asoma,Central Midfield,15/07/2002 (24),€325k,2002,325.0,55,40,58,54
+Sweden,Superettan,Helsingborgs IF,22,Timothé Rupil,Central Midfield,12/06/2003 (23),€75k,2003,75.0,46,40,52,51
+Sweden,Superettan,Helsingborgs IF,20,Leo Hedenberg,Attacking Midfield,02/01/2004 (22),€75k,2004,75.0,46,38,43,40
+Sweden,Superettan,Helsingborgs IF,10,Max Svensson,Left Winger,19/06/1998 (28),€375k,1998,375.0,57,52,51,39
+Sweden,Superettan,Helsingborgs IF,8,Osman Addo,Left Winger,31/03/2004 (22),€300k,2004,300.0,54,52,48,34
+Sweden,Superettan,Helsingborgs IF,19,Lucas Landgren Persson,Left Winger,09/07/2009 (17),€300k,2009,300.0,52,49,48,49
+Sweden,Superettan,Helsingborgs IF,11,Adam Akimey,Left Winger,25/02/2004 (22),€175k,2004,175.0,51,51,42,29
+Sweden,Superettan,Helsingborgs IF,9,Alexander Johansson,Centre-Forward,27/01/2000 (26),€500k,2000,500.0,58,40,56,54
+Sweden,Superettan,Helsingborgs IF,7,Alexander Fesshaie,Centre-Forward,29/02/2004 (22),€350k,2004,350.0,55,41,50,66
+Sweden,Superettan,Helsingborgs IF,16,Amin Al-Hamawi,Centre-Forward,17/12/2003 (22),€250k,2003,250.0,53,34,57,50
+Sweden,Superettan,Helsingborgs IF,21,Julian Larsson,Centre-Forward,21/04/2001 (25),€150k,2001,150.0,50,40,41,47
+Sweden,Superettan,Helsingborgs IF,36,Jonathan Hasselqvist,Striker,18/09/2008 (18),€100k,2008,100.0,46,43,40,44

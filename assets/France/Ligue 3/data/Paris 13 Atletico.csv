@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 3,Paris 13 Atletico,30,Axel Temperton,Goalkeeper,08/03/1998 (28),€250k,1998,250.0,54,47,40,41
+France,Ligue 3,Paris 13 Atletico,16,Sasha Bernard,Goalkeeper,18/12/1999 (26),-,1999,102.0,48,33,39,59
+France,Ligue 3,Paris 13 Atletico,5,Jordan Poha,Centre-Back,08/07/2003 (23),€300k,2003,300.0,55,31,35,52
+France,Ligue 3,Paris 13 Atletico,20,Jésah Ayessa,Centre-Back,09/01/2000 (26),€300k,2000,300.0,55,42,44,50
+France,Ligue 3,Paris 13 Atletico,-,Hady Camara,Centre-Back,17/01/2002 (24),€200k,2002,200.0,52,44,46,51
+France,Ligue 3,Paris 13 Atletico,4,Christophe Diedhiou,Centre-Back,08/01/1988 (38),€50k,1988,50.0,45,32,38,39
+France,Ligue 3,Paris 13 Atletico,18,Enzo-Noël Dodé,Left-Back,25/12/2006 (19),€250k,2006,250.0,52,48,41,35
+France,Ligue 3,Paris 13 Atletico,19,Ibrahim Koné,Right-Back,27/12/1998 (27),€200k,1998,200.0,53,51,40,36
+France,Ligue 3,Paris 13 Atletico,24,Nicolas Bernardiño,Right-Back,29/09/2002 (23),€200k,2002,200.0,52,53,50,46
+France,Ligue 3,Paris 13 Atletico,26,Stacy Misiatu,Defensive Midfield,17/07/1997 (29),€50k,1997,50.0,44,32,45,39
+France,Ligue 3,Paris 13 Atletico,6,Ibrahim Camara,Central Midfield,12/09/2000 (26),€150k,2000,150.0,51,36,55,45
+France,Ligue 3,Paris 13 Atletico,8,Omar Bezzekhami,Central Midfield,18/12/1995 (30),€150k,1995,150.0,51,47,49,43
+France,Ligue 3,Paris 13 Atletico,28,Qays Salhi,Left Midfield,06/10/2002 (23),-,2002,128.0,49,32,53,45
+France,Ligue 3,Paris 13 Atletico,29,Noa Donat,Attacking Midfield,29/09/2003 (22),€300k,2003,300.0,55,50,57,46
+France,Ligue 3,Paris 13 Atletico,22,Etienne Michut,Attacking Midfield,16/12/2006 (19),€150k,2006,150.0,49,43,50,45
+France,Ligue 3,Paris 13 Atletico,13,Leny Marthe,Attacking Midfield,16/08/2005 (21),-,2005,127.0,48,40,55,32
+France,Ligue 3,Paris 13 Atletico,10,Abdelmalek Amara,Left Winger,16/03/2000 (26),€150k,2000,150.0,51,50,44,47
+France,Ligue 3,Paris 13 Atletico,21,Mattheo Guendez,Left Winger,16/10/2005 (20),€150k,2005,150.0,49,51,42,28
+France,Ligue 3,Paris 13 Atletico,27,Fodié Camara,Left Winger,22/05/2003 (23),€25k,2003,25.0,40,40,22,38
+France,Ligue 3,Paris 13 Atletico,11,Aboubacar Sidibé,Centre-Forward,07/02/2006 (20),€250k,2006,250.0,52,50,48,48
+France,Ligue 3,Paris 13 Atletico,9,Bonota Traoré,Centre-Forward,30/06/2003 (23),€100k,2003,100.0,48,46,41,62
+France,Ligue 3,Paris 13 Atletico,17,Mamadou Kébé,Centre-Forward,13/11/2003 (22),€50k,2003,50.0,44,37,37,37
+France,Ligue 3,Paris 13 Atletico,23,Inza Koné,Striker,05/11/2001 (24),-,2001,88.0,47,33,46,48

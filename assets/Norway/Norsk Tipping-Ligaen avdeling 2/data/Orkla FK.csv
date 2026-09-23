@@ -1,0 +1,53 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Even Rønningsbakk,Goalkeeper,08/03/1989 (37),-,1989,80,48,26,34,45
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Brage Heggem,Goalkeeper,29/08/2005 (21),-,2005,72,45,39,32,34
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Kristoffer Sollien-Klo,Goalkeeper,26/07/2001 (25),-,2001,106,48,51,38,52
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,1,Håkon Andreas de Jong,Goalkeeper,(-),-,False,65,47,36,42,43
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,12,Ola Fjelldal By,Goalkeeper,21/03/2008 (18),-,2008,124,47,23,35,44
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Morten Grøset,Defender,31/12/1998 (27),-,1998,82,47,38,31,47
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Sindre Tørset Valø,Defender,16/01/1997 (29),-,1997,117,49,34,42,52
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Lars Dybdahl,Defender,22/02/2003 (23),-,2003,54,44,32,38,39
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Erlend Garberg Solligård,Defender,24/12/2006 (19),-,2006,56,43,29,42,40
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Espen Løfshus Staveli,Defender,12/11/1996 (29),-,1996,122,50,43,48,50
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,3,Emil Eker Haugen,Defender,11/01/1998 (28),-,1998,59,45,35,37,50
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,4,Erik Haegstad Johnsen,Defender,24/02/1997 (29),-,1997,55,45,31,37,47
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,5,Aleksander Tøndel,Defender,10/11/2008 (17),-,2008,68,43,19,30,39
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,6,Erik Børset Solbu,Defender,14/07/2008 (18),-,2008,84,45,40,33,44
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,7,Espen Grøset,Defender,30/10/1998 (27),-,1998,55,45,34,38,42
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,22,Felix Kjerstad,Defender,11/04/2009 (17),-,2009,81,44,28,36,28
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,27,Isac Wisløff,Defender,14/08/2004 (22),-,2004,99,47,34,30,47
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,28,Vegard Mogset,Defender,30/06/2008 (18),-,2008,56,42,42,36,35
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,29,Markus Alejandro Prieto Øie,Left-Back,01/06/2005 (21),-,2005,87,46,51,50,44
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Jørgen Krogstad,Midfielder,(-),-,False,92,49,50,44,40
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Tobias Forbord Bergsrønning,Midfielder,25/01/2004 (22),-,2004,96,47,38,37,36
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Ådne Engelsen Aarberg,Midfielder,26/08/2000 (26),-,2000,71,46,33,40,48
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Victor Wisløff,Midfielder,10/02/1999 (27),-,1999,115,49,47,43,40
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Sondre Fagerholt,Midfielder,14/01/2004 (22),-,2004,90,47,52,46,41
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Ola Morten Forren,Midfielder,26/01/1998 (28),-,1998,102,48,37,41,45
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Emil Rundtom,Midfielder,24/02/2006 (20),-,2006,83,45,41,39,33
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Ole Aamo Hervik,Midfielder,24/03/2006 (20),-,2006,54,43,34,39,31
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Mohammad Farzad Asghari,Midfielder,04/08/2006 (20),-,2006,90,46,47,39,29
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Erlend Løkken,Midfielder,20/06/1994 (32),-,1994,86,48,44,39,45
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Martin Garberg,Midfielder,17/05/2003 (23),-,2003,117,49,42,56,46
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,8,Daniel Landrø,Midfielder,29/11/2005 (20),-,2005,130,49,40,42,39
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,10,Lukas Landrø,Midfielder,27/08/2008 (18),-,2008,82,44,37,44,36
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,11,Pål Fredrik Simonsen,Midfielder,(-),-,False,69,47,38,48,47
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,14,Eirik Johansen Forbord,Midfielder,02/09/2002 (24),-,2002,96,48,48,33,27
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,18,Gustav Støbakk,Midfielder,18/03/2006 (20),-,2006,113,47,37,48,39
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,19,Sigurd Støbakk,Midfielder,22/04/2002 (24),-,2002,123,49,40,49,35
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,24,Gaute Mjønestrø,Midfielder,19/12/2001 (24),-,2001,99,48,37,41,51
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,30,Storm Fagerthun,Midfielder,18/03/2003 (23),-,2003,54,44,37,42,39
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,18,Peder Melien Ree,Central Midfield,01/10/2008 (17),-,2008,57,42,40,51,31
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Emil Solemsløkk Lynum,Striker,21/01/1992 (34),-,1992,81,48,42,49,42
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Håkon Sanden,Striker,10/12/1993 (32),-,1993,76,47,43,48,38
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Tor Egil Johansen,Striker,15/06/1997 (29),-,1997,71,46,30,40,42
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Andreas Jonli,Striker,23/11/2003 (22),-,2003,127,49,37,46,42
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Ahmad Mahmoud Mohamad Alali,Striker,23/08/2006 (20),-,2006,61,44,33,49,42
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Mads Sandvik,Striker,19/05/2006 (20),-,2006,84,46,45,39,40
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Brage Schive-Berg,Striker,27/02/2004 (22),-,2004,108,48,46,43,46
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,-,Martin Dybdahl,Striker,26/07/1996 (30),-,1996,56,45,38,44,42
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,9,Henning Føll Pedersen,Striker,08/04/2002 (24),-,2002,89,47,34,47,46
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,16,Martin Slupphaug Tallerås,Striker,01/02/2005 (21),-,2005,112,48,50,52,44
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,18,Markus Dølgaard Marthinussen,Striker,13/11/2003 (22),-,2003,68,45,39,40,48
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,19,Sondre Ysland,Striker,07/12/1998 (27),-,1998,127,50,46,54,41
+Norway,Norsk Tipping-Ligaen avdeling 2,Orkla FK,23,Martin Hoff Harsvik,Striker,08/05/2002 (24),-,2002,97,48,43,38,42

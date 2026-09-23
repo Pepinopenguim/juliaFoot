@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ukraine,Premier Liga,Livyi Bereg Kyiv,12,Roman Zhmurko,Goalkeeper,27/07/1997 (29),€250k,1997,250.0,54,37,41,49
+Ukraine,Premier Liga,Livyi Bereg Kyiv,23,Oleksandr Domolega,Goalkeeper,22/09/2003 (23),€100k,2003,100.0,48,38,49,46
+Ukraine,Premier Liga,Livyi Bereg Kyiv,74,Denys Ignatenko,Goalkeeper,11/01/2003 (23),€50k,2003,50.0,44,33,29,40
+Ukraine,Premier Liga,Livyi Bereg Kyiv,97,Andriy Yakymiv,Centre-Back,15/06/1997 (29),€400k,1997,400.0,57,42,40,58
+Ukraine,Premier Liga,Livyi Bereg Kyiv,5,Valeriy Samar,Centre-Back,31/08/2001 (25),€300k,2001,300.0,55,38,36,68
+Ukraine,Premier Liga,Livyi Bereg Kyiv,13,Ilya Kovalenko,Centre-Back,23/07/2001 (25),€250k,2001,250.0,54,38,47,54
+Ukraine,Premier Liga,Livyi Bereg Kyiv,4,Valeriy Bondarenko,Centre-Back,03/02/1994 (32),€200k,1994,200.0,53,36,31,53
+Ukraine,Premier Liga,Livyi Bereg Kyiv,-,Bogdan Chuev,Centre-Back,23/02/2000 (26),€100k,2000,100.0,48,38,41,50
+Ukraine,Premier Liga,Livyi Bereg Kyiv,6,Sidnney,Left-Back,15/05/2000 (26),€400k,2000,400.0,57,49,51,44
+Ukraine,Premier Liga,Livyi Bereg Kyiv,90,Nicholas Osei Bonsu,Left-Back,01/05/2001 (25),€250k,2001,250.0,54,50,39,46
+Ukraine,Premier Liga,Livyi Bereg Kyiv,14,Séverin Tatolna,Left-Back,10/01/2002 (24),€100k,2002,100.0,48,51,48,31
+Ukraine,Premier Liga,Livyi Bereg Kyiv,2,Oleg Sokolov,Right-Back,12/07/1999 (27),€400k,1999,400.0,57,57,54,46
+Ukraine,Premier Liga,Livyi Bereg Kyiv,27,Ernest Astakhov,Right-Back,21/08/1998 (28),€100k,1998,100.0,48,48,38,34
+Ukraine,Premier Liga,Livyi Bereg Kyiv,3,Ivan Kotukha,Right-Back,04/04/2005 (21),€50k,2005,50.0,43,43,38,30
+Ukraine,Premier Liga,Livyi Bereg Kyiv,38,Artem Chelyadin,Defensive Midfield,29/12/1999 (26),€250k,1999,250.0,54,40,62,49
+Ukraine,Premier Liga,Livyi Bereg Kyiv,25,Sergiy Kosovskyi,Defensive Midfield,19/05/1998 (28),€200k,1998,200.0,53,47,46,52
+Ukraine,Premier Liga,Livyi Bereg Kyiv,22,Vitaliy Tishchenko,Defensive Midfield,27/12/2005 (20),€50k,2005,50.0,43,41,45,29
+Ukraine,Premier Liga,Livyi Bereg Kyiv,8,Oleg Kryvoruchko,Central Midfield,10/11/2004 (21),€200k,2004,200.0,52,43,53,43
+Ukraine,Premier Liga,Livyi Bereg Kyiv,44,Yevgen Banada,Central Midfield,29/02/1992 (34),€100k,1992,100.0,49,41,49,37
+Ukraine,Premier Liga,Livyi Bereg Kyiv,17,Nazariy Vorobchak,Right Midfield,22/03/2000 (26),€350k,2000,350.0,56,51,67,41
+Ukraine,Premier Liga,Livyi Bereg Kyiv,10,Diego Henrique,Attacking Midfield,23/08/2003 (23),€400k,2003,400.0,56,44,50,42
+Ukraine,Premier Liga,Livyi Bereg Kyiv,15,Vikentiy Voloshyn,Attacking Midfield,17/04/2001 (25),€250k,2001,250.0,54,47,48,44
+Ukraine,Premier Liga,Livyi Bereg Kyiv,7,Dmytro Shastal,Left Winger,30/12/1995 (30),€350k,1995,350.0,56,55,54,51
+Ukraine,Premier Liga,Livyi Bereg Kyiv,11,Ilya Kvasnytsya,Right Winger,20/03/2003 (23),€700k,2003,700.0,60,57,55,46
+Ukraine,Premier Liga,Livyi Bereg Kyiv,9,Wendell,Centre-Forward,11/07/2006 (20),€300k,2006,300.0,53,46,41,48
+Ukraine,Premier Liga,Livyi Bereg Kyiv,21,Nazar Voloshyn,Centre-Forward,04/09/2000 (26),€150k,2000,150.0,51,32,46,54
+Ukraine,Premier Liga,Livyi Bereg Kyiv,20,Pape Fall,Centre-Forward,15/05/2006 (20),€100k,2006,100.0,47,47,39,48
+Ukraine,Premier Liga,Livyi Bereg Kyiv,37,Roman Geresh,Centre-Forward,14/10/2005 (20),€100k,2005,100.0,47,36,43,49

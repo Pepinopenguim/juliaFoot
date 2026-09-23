@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,1,Pablo García,Goalkeeper,04/05/2002 (24),€100k,2002,100.0,48,25,43,46
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,13,David Gil,Goalkeeper,17/12/2003 (22),€25k,2003,25.0,40,32,28,44
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,5,Sebas Holgado,Centre-Back,04/05/2003 (23),€100k,2003,100.0,48,31,40,51
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,15,Álex Salto,Centre-Back,15/04/1997 (29),€100k,1997,100.0,48,35,40,49
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,21,Samu Clavero,Centre-Back,01/01/2005 (21),€50k,2005,50.0,43,29,34,48
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,3,Nani,Left-Back,09/12/1997 (28),€50k,1997,50.0,44,37,33,47
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,18,Román Fita,Left-Back,29/01/2004 (22),€50k,2004,50.0,43,41,35,42
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,4,Joan Campins,Right-Back,24/06/1995 (31),€150k,1995,150.0,51,55,46,42
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,2,Javi Gordo,Right-Back,01/01/2005 (21),€50k,2005,50.0,43,40,36,42
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,17,Carlos Arauz,Right-Back,23/04/2003 (23),€50k,2003,50.0,44,43,39,36
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,6,Rafa Parejo,Central Midfield,11/04/2000 (26),€100k,2000,100.0,48,35,46,48
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,14,Joselu Guerra,Central Midfield,27/06/2000 (26),€100k,2000,100.0,48,36,52,39
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,23,Marcos Montero,Central Midfield,07/08/2005 (21),€100k,2005,100.0,47,48,42,33
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,20,Mario Marín,Central Midfield,01/01/2005 (21),-,2005,116.0,48,36,39,45
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,8,Iván Quivira,Attacking Midfield,18/11/1999 (26),€50k,1999,50.0,44,33,37,26
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,7,Ayán Galván,Left Winger,04/05/2002 (24),€100k,2002,100.0,48,54,40,32
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,11,Javi Rodríguez,Right Winger,30/05/1997 (29),€150k,1997,150.0,51,49,47,36
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,22,Javi Borrego,Right Winger,22/10/1996 (29),€100k,1996,100.0,48,53,56,40
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,10,Jorge Borona,Right Winger,22/06/1999 (27),€50k,1999,50.0,44,40,39,36
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,9,Fernando Harta,Centre-Forward,09/02/2000 (26),€200k,2000,200.0,52,48,36,56
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,24,Álex Altube,Centre-Forward,08/07/1997 (29),€150k,1997,150.0,51,50,49,45
+Spain,Segunda Federación - Grupo III,Yeclano Deportivo,19,Dani Herrera,Centre-Forward,01/05/2007 (19),-,2007,66.0,44,40,32,43

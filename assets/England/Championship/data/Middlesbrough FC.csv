@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Championship,Middlesbrough FC,31,Sol Brynn,Goalkeeper,30/10/2000 (25),€9.00m,2000,9000.0,78,48,60,69
+England,Championship,Middlesbrough FC,1,Radek Vítek,Goalkeeper,24/10/2003 (22),€6.00m,2003,6000.0,74,50,67,70
+England,Championship,Middlesbrough FC,33,Jon McLaughlin,Goalkeeper,09/09/1987 (39),€50k,1987,50.0,45,32,35,41
+England,Championship,Middlesbrough FC,29,Adilson Malanda,Centre-Back,29/10/2001 (24),€8.00m,2001,8000.0,77,58,63,79
+England,Championship,Middlesbrough FC,4,Ashley Phillips,Centre-Back,26/06/2005 (21),€7.00m,2005,7000.0,75,62,56,85
+England,Championship,Middlesbrough FC,5,Alfie Jones,Centre-Back,07/10/1997 (28),€6.00m,1997,6000.0,75,72,59,78
+England,Championship,Middlesbrough FC,25,George Edmundson,Centre-Back,15/08/1997 (29),€600k,1997,600.0,60,47,53,60
+England,Championship,Middlesbrough FC,12,Luke Ayling,Centre-Back,25/08/1991 (35),€350k,1991,350.0,57,53,46,56
+England,Championship,Middlesbrough FC,30,Neto Borges,Left-Back,13/09/1996 (30),€2.50m,1996,2500.0,69,61,49,60
+England,Championship,Middlesbrough FC,24,Alex Bangura,Left-Back,13/07/1999 (27),€700k,1999,700.0,60,56,35,64
+England,Championship,Middlesbrough FC,2,Callum Brittain,Right-Back,12/03/1998 (28),€7.00m,1998,7000.0,76,78,63,66
+England,Championship,Middlesbrough FC,3,Sam Byram,Right-Back,16/09/1993 (33),€400k,1993,400.0,57,57,47,53
+England,Championship,Middlesbrough FC,18,Connor Barron,Defensive Midfield,29/08/2002 (24),€2.50m,2002,2500.0,69,62,67,63
+England,Championship,Middlesbrough FC,10,Aidan Morris,Central Midfield,16/11/2001 (24),€10.00m,2001,10000.0,78,62,74,63
+England,Championship,Middlesbrough FC,6,Sebastian Berhalter,Central Midfield,10/05/2001 (25),€8.00m,2001,8000.0,77,64,78,65
+England,Championship,Middlesbrough FC,8,Riley McGree,Central Midfield,02/11/1998 (27),€3.50m,1998,3500.0,71,55,69,58
+England,Championship,Middlesbrough FC,28,Law McCabe,Central Midfield,16/01/2006 (20),€100k,2006,100.0,47,39,50,50
+England,Championship,Middlesbrough FC,21,Rokas Pukstas,Attacking Midfield,25/08/2004 (22),€6.00m,2004,6000.0,74,64,80,52
+England,Championship,Middlesbrough FC,19,Leo Castledine,Attacking Midfield,20/08/2005 (21),€2.00m,2005,2000.0,66,62,61,51
+England,Championship,Middlesbrough FC,14,Myles Peart-Harris,Attacking Midfield,18/09/2002 (24),€900k,2002,900.0,62,51,61,54
+England,Championship,Middlesbrough FC,16,Jeremy Sarmiento,Left Winger,16/06/2002 (24),€5.00m,2002,5000.0,73,71,71,52
+England,Championship,Middlesbrough FC,17,Max Arfsten,Left Winger,19/04/2001 (25),€5.00m,2001,5000.0,73,67,68,57
+England,Championship,Middlesbrough FC,17,Micah Hamilton,Left Winger,13/11/2003 (22),€1.80m,2003,1800.0,66,65,60,61
+England,Championship,Middlesbrough FC,11,Amario Cozier-Duberry,Right Winger,29/05/2005 (21),€5.00m,2005,5000.0,72,65,68,59
+England,Championship,Middlesbrough FC,9,Tommy Conway,Centre-Forward,06/08/2002 (24),€14.00m,2002,14000.0,80,55,71,84
+England,Championship,Middlesbrough FC,13,David Strelec,Centre-Forward,04/04/2001 (25),€8.00m,2001,8000.0,77,70,74,78
+England,Championship,Middlesbrough FC,7,Will Lankshear,Centre-Forward,20/04/2005 (21),€7.00m,2005,7000.0,75,60,80,91
+England,Championship,Middlesbrough FC,22,Kyle Joseph,Centre-Forward,10/09/2001 (25),€6.00m,2001,6000.0,75,57,64,78

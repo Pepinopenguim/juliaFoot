@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Red Bull New York,34,Ethan Horvath,Goalkeeper,09/06/1995 (31),€1.00m,1995,1000.0,63,48,50,59
+United States,Major League Soccer,Red Bull New York,77,John McCarthy,Goalkeeper,04/07/1992 (34),€300k,1992,300.0,56,35,40,53
+United States,Major League Soccer,Red Bull New York,1,AJ Marcucci,Goalkeeper,31/07/1999 (27),€200k,1999,200.0,52,35,37,45
+United States,Major League Soccer,Red Bull New York,72,Tobias Szewczyk,Goalkeeper,26/01/2009 (17),-,2009,108.0,46,30,40,38
+United States,Major League Soccer,Red Bull New York,6,Robert Voloder,Centre-Back,09/05/2001 (25),€800k,2001,800.0,61,48,45,61
+United States,Major League Soccer,Red Bull New York,14,Julián Bazán,Centre-Back,25/11/2005 (20),€600k,2005,600.0,58,60,48,60
+United States,Major League Soccer,Red Bull New York,26,Tim Parker,Centre-Back,23/02/1993 (33),€300k,1993,300.0,56,47,36,66
+United States,Major League Soccer,Red Bull New York,56,Matthew Dos Santos,Left-Back,05/06/2008 (18),€3.50m,2008,3500.0,68,65,54,59
+United States,Major League Soccer,Red Bull New York,5,Omar Valencia,Left-Back,08/06/2004 (22),€1.00m,2004,1000.0,62,58,56,46
+United States,Major League Soccer,Red Bull New York,59,Devin Padelford,Left-Back,03/01/2003 (23),€500k,2003,500.0,58,60,45,57
+United States,Major League Soccer,Red Bull New York,3,Jahkeele Marshall-Rutty,Right-Back,16/06/2004 (22),€2.00m,2004,2000.0,67,53,62,60
+United States,Major League Soccer,Red Bull New York,12,Dylan Nealis,Right-Back,30/07/1998 (28),€1.80m,1998,1800.0,67,60,57,65
+United States,Major League Soccer,Red Bull New York,2,Justin Che,Right-Back,18/11/2003 (22),€1.00m,2003,1000.0,62,56,55,51
+United States,Major League Soccer,Red Bull New York,20,Juan Mina,Right-Back,27/07/2004 (22),€400k,2004,400.0,56,51,45,49
+United States,Major League Soccer,Red Bull New York,8,David Ruíz,Defensive Midfield,08/02/2004 (22),€1.50m,2004,1500.0,65,58,65,62
+United States,Major League Soccer,Red Bull New York,15,Adri Mehmeti,Central Midfield,06/04/2009 (17),€8.00m,2009,8000.0,74,59,81,63
+United States,Major League Soccer,Red Bull New York,48,Ronald Donkor,Central Midfield,20/11/2004 (21),€2.00m,2004,2000.0,67,53,63,62
+United States,Major League Soccer,Red Bull New York,39,Nehuén Benedetti,Central Midfield,24/02/2005 (21),€100k,2005,100.0,47,42,57,40
+United States,Major League Soccer,Red Bull New York,11,Jorge Ruvalcaba,Left Winger,23/07/2001 (25),€6.00m,2001,6000.0,75,76,75,62
+United States,Major League Soccer,Red Bull New York,7,Cade Cowell,Left Winger,14/10/2003 (22),€3.80m,2003,3800.0,71,76,70,59
+United States,Major League Soccer,Red Bull New York,10,Emil Forsberg,Left Winger,23/10/1991 (34),€1.80m,1991,1800.0,68,72,74,54
+United States,Major League Soccer,Red Bull New York,37,Mohammed Sofo,Left Winger,30/11/2004 (21),€1.00m,2004,1000.0,62,61,63,54
+United States,Major League Soccer,Red Bull New York,70,Andy Rojas,Left Winger,05/12/2005 (20),€1.00m,2005,1000.0,62,63,60,46
+United States,Major League Soccer,Red Bull New York,79,Rafael Mosquera,Left Winger,24/05/2005 (21),€300k,2005,300.0,54,54,53,43
+United States,Major League Soccer,Red Bull New York,92,Dennis Nelich,Left Winger,03/03/2008 (18),€200k,2008,200.0,50,45,52,41
+United States,Major League Soccer,Red Bull New York,17,Cameron Harper,Right Winger,19/11/2001 (24),€600k,2001,600.0,59,61,52,58
+United States,Major League Soccer,Red Bull New York,16,Julian Hall,Centre-Forward,24/03/2008 (18),€8.00m,2008,8000.0,74,57,65,72
+United States,Major League Soccer,Red Bull New York,13,Eric-Maxim Choupo-Moting,Centre-Forward,23/03/1989 (37),€1.00m,1989,1000.0,64,58,55,71
+United States,Major League Soccer,Red Bull New York,91,Mijahir Jiménez,Centre-Forward,28/03/2007 (19),€800k,2007,800.0,59,52,51,56
+United States,Major League Soccer,Red Bull New York,66,Tanner Rosborough,Centre-Forward,21/03/2008 (18),€200k,2008,200.0,50,44,44,47

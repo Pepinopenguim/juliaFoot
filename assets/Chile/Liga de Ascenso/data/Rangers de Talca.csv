@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Chile,Liga de Ascenso,Rangers de Talca,-,José Luis Gamonal,Goalkeeper,09/10/1989 (36),€50k,1989,50.0,45,23,35,40
+Chile,Liga de Ascenso,Rangers de Talca,25,Fabián Cerda,Goalkeeper,07/02/1989 (37),€25k,1989,25.0,41,34,30,45
+Chile,Liga de Ascenso,Rangers de Talca,17,Cristian Campestrini,Goalkeeper,16/06/1980 (46),€10k,1980,10.0,36,32,27,38
+Chile,Liga de Ascenso,Rangers de Talca,12,Martín Torres,Goalkeeper,09/02/2005 (21),-,2005,86.0,46,22,38,49
+Chile,Liga de Ascenso,Rangers de Talca,14,Sebastián Acuña,Centre-Back,15/03/2003 (23),€250k,2003,250.0,53,42,42,53
+Chile,Liga de Ascenso,Rangers de Talca,27,Claudio Servetti,Centre-Back,28/11/1994 (31),€225k,1994,225.0,54,32,49,57
+Chile,Liga de Ascenso,Rangers de Talca,16,Lautaro Rigazzi,Centre-Back,20/05/1998 (28),€200k,1998,200.0,53,48,46,50
+Chile,Liga de Ascenso,Rangers de Talca,2,Carlos Labrín,Centre-Back,02/12/1990 (35),€100k,1990,100.0,49,42,34,52
+Chile,Liga de Ascenso,Rangers de Talca,5,Sebastián Silva,Centre-Back,16/07/1991 (35),€100k,1991,100.0,49,33,55,44
+Chile,Liga de Ascenso,Rangers de Talca,34,Renato Valenzuela,Centre-Back,27/05/2006 (20),€100k,2006,100.0,47,28,35,54
+Chile,Liga de Ascenso,Rangers de Talca,13,Agustín Mora,Left-Back,08/01/2004 (22),€175k,2004,175.0,51,49,44,41
+Chile,Liga de Ascenso,Rangers de Talca,6,Matías Cortés,Left-Back,28/02/2003 (23),€150k,2003,150.0,50,42,34,43
+Chile,Liga de Ascenso,Rangers de Talca,3,Kevin Vásquez,Right-Back,27/06/1997 (29),€200k,1997,200.0,53,54,52,47
+Chile,Liga de Ascenso,Rangers de Talca,4,José Navarrete,Right-Back,25/01/1998 (28),€200k,1998,200.0,53,50,47,49
+Chile,Liga de Ascenso,Rangers de Talca,18,Alonso Rodríguez,Defensive Midfield,08/06/1998 (28),€200k,1998,200.0,53,47,43,44
+Chile,Liga de Ascenso,Rangers de Talca,23,Juan Méndez,Central Midfield,26/06/1996 (30),€300k,1996,300.0,55,58,53,50
+Chile,Liga de Ascenso,Rangers de Talca,20,Gary Moya,Central Midfield,23/10/2001 (24),€250k,2001,250.0,54,42,58,37
+Chile,Liga de Ascenso,Rangers de Talca,22,Diego Plaza,Central Midfield,22/02/2001 (25),€250k,2001,250.0,54,48,56,45
+Chile,Liga de Ascenso,Rangers de Talca,10,Iván Rozas,Central Midfield,01/07/1998 (28),€200k,1998,200.0,53,57,47,37
+Chile,Liga de Ascenso,Rangers de Talca,24,Tomás Gómez,Central Midfield,28/06/2005 (21),€100k,2005,100.0,47,35,44,55
+Chile,Liga de Ascenso,Rangers de Talca,8,Alejandro Márquez,Central Midfield,31/10/1991 (34),€75k,1991,75.0,47,39,31,47
+Chile,Liga de Ascenso,Rangers de Talca,11,Manuel Vicuña,Left Winger,31/10/1999 (26),€200k,1999,200.0,52,59,46,42
+Chile,Liga de Ascenso,Rangers de Talca,19,Damián González,Left Winger,05/01/1993 (33),€150k,1993,150.0,51,46,61,42
+Chile,Liga de Ascenso,Rangers de Talca,32,Pablo Obrador,Left Winger,01/04/2002 (24),-,2002,131.0,50,51,39,49
+Chile,Liga de Ascenso,Rangers de Talca,7,Ignacio Ibáñez,Right Winger,08/10/1996 (29),€275k,1996,275.0,55,57,62,46
+Chile,Liga de Ascenso,Rangers de Talca,39,Ignacio Mesías,Centre-Forward,16/10/2000 (25),€500k,2000,500.0,58,57,44,55
+Chile,Liga de Ascenso,Rangers de Talca,9,Junior Arias,Centre-Forward,17/05/1993 (33),€250k,1993,250.0,54,54,48,50
+Chile,Liga de Ascenso,Rangers de Talca,31,Cristóbal Muñoz,Centre-Forward,22/01/2002 (24),€175k,2002,175.0,51,47,51,54
+Chile,Liga de Ascenso,Rangers de Talca,26,José Tomás Herrera,Centre-Forward,30/09/2002 (23),€150k,2002,150.0,50,44,44,49
+Chile,Liga de Ascenso,Rangers de Talca,37,Martín Castro,Centre-Forward,19/03/2008 (18),-,2008,94.0,45,32,33,44

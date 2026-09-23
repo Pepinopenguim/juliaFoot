@@ -1,0 +1,1052 @@
+[
+    {
+        "country": "England",
+        "title": "Premier League",
+        "url": "https://www.transfermarkt.com/premier-league/startseite/wettbewerb/GB1",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie A",
+        "url": "https://www.transfermarkt.com/serie-a/startseite/wettbewerb/IT1",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "LaLiga",
+        "url": "https://www.transfermarkt.com/laliga/startseite/wettbewerb/ES1",
+        "saved": true
+    },
+    {
+        "country": "Germany",
+        "title": "Bundesliga",
+        "url": "https://www.transfermarkt.com/bundesliga/startseite/wettbewerb/L1",
+        "saved": true
+    },
+    {
+        "country": "France",
+        "title": "Ligue 1",
+        "url": "https://www.transfermarkt.com/ligue-1/startseite/wettbewerb/FR1",
+        "saved": true
+    },
+    {
+        "country": "Portugal",
+        "title": "Liga Portugal",
+        "url": "https://www.transfermarkt.com/liga-portugal/startseite/wettbewerb/PO1",
+        "saved": true
+    },
+    {
+        "country": "T\u00fcrkiye",
+        "title": "S\u00fcper Lig",
+        "url": "https://www.transfermarkt.com/super-lig/startseite/wettbewerb/TR1",
+        "saved": true
+    },
+    {
+        "country": "Netherlands",
+        "title": "Eredivisie",
+        "url": "https://www.transfermarkt.com/eredivisie/startseite/wettbewerb/NL1",
+        "saved": true
+    },
+    {
+        "country": "Belgium",
+        "title": "Jupiler Pro League",
+        "url": "https://www.transfermarkt.com/jupiler-pro-league/startseite/wettbewerb/BE1",
+        "saved": true
+    },
+    {
+        "country": "Russia",
+        "title": "Premier Liga",
+        "url": "https://www.transfermarkt.com/premier-liga/startseite/wettbewerb/RU1",
+        "saved": true
+    },
+    {
+        "country": "Greece",
+        "title": "Super League 1",
+        "url": "https://www.transfermarkt.com/super-league-1/startseite/wettbewerb/GR1",
+        "saved": true
+    },
+    {
+        "country": "Ukraine",
+        "title": "Premier Liga",
+        "url": "https://www.transfermarkt.com/premier-liga/startseite/wettbewerb/UKR1",
+        "saved": true
+    },
+    {
+        "country": "Czech Republic",
+        "title": "Chance Liga",
+        "url": "https://www.transfermarkt.com/chance-liga/startseite/wettbewerb/TS1",
+        "saved": true
+    },
+    {
+        "country": "Poland",
+        "title": "PKO BP Ekstraklasa",
+        "url": "https://www.transfermarkt.com/pko-bp-ekstraklasa/startseite/wettbewerb/PL1",
+        "saved": true
+    },
+    {
+        "country": "Norway",
+        "title": "Eliteserien",
+        "url": "https://www.transfermarkt.com/eliteserien/startseite/wettbewerb/NO1",
+        "saved": true
+    },
+    {
+        "country": "Switzerland",
+        "title": "Super League",
+        "url": "https://www.transfermarkt.com/super-league/startseite/wettbewerb/C1",
+        "saved": true
+    },
+    {
+        "country": "Scotland",
+        "title": "Scottish Premiership",
+        "url": "https://www.transfermarkt.com/scottish-premiership/startseite/wettbewerb/SC1",
+        "saved": true
+    },
+    {
+        "country": "Denmark",
+        "title": "Superliga",
+        "url": "https://www.transfermarkt.com/superliga/startseite/wettbewerb/DK1",
+        "saved": true
+    },
+    {
+        "country": "Austria",
+        "title": "Bundesliga",
+        "url": "https://www.transfermarkt.com/bundesliga/startseite/wettbewerb/A1",
+        "saved": true
+    },
+    {
+        "country": "Sweden",
+        "title": "Allsvenskan",
+        "url": "https://www.transfermarkt.com/allsvenskan/startseite/wettbewerb/SE1",
+        "saved": true
+    },
+    {
+        "country": "Serbia",
+        "title": "Super liga Srbije",
+        "url": "https://www.transfermarkt.com/super-liga-srbije/startseite/wettbewerb/SER1",
+        "saved": true
+    },
+    {
+        "country": "Romania",
+        "title": "SuperLiga",
+        "url": "https://www.transfermarkt.com/superliga/startseite/wettbewerb/RO1",
+        "saved": true
+    },
+    {
+        "country": "Bulgaria",
+        "title": "efbet Liga",
+        "url": "https://www.transfermarkt.com/efbet-liga/startseite/wettbewerb/BU1",
+        "saved": true
+    },
+    {
+        "country": "Croatia",
+        "title": "SuperSport HNL",
+        "url": "https://www.transfermarkt.com/supersport-hnl/startseite/wettbewerb/KR1",
+        "saved": true
+    },
+    {
+        "country": "Israel",
+        "title": "Ligat ha'Al",
+        "url": "https://www.transfermarkt.com/ligat-haal/startseite/wettbewerb/ISR1",
+        "saved": true
+    },
+    {
+        "country": "Cyprus",
+        "title": "Cyprus League",
+        "url": "https://www.transfermarkt.com/cyprus-league/startseite/wettbewerb/ZYP1",
+        "saved": true
+    },
+    {
+        "country": "Hungary",
+        "title": "Nemzeti Bajnoks\u00e1g",
+        "url": "https://www.transfermarkt.com/nemzeti-bajnoksag/startseite/wettbewerb/UNG1",
+        "saved": true
+    },
+    {
+        "country": "Azerbaijan",
+        "title": "Premyer Liqa",
+        "url": "https://www.transfermarkt.com/premyer-liqa/startseite/wettbewerb/AZ1",
+        "saved": true
+    },
+    {
+        "country": "Slovakia",
+        "title": "Nik\u00e9 Liga",
+        "url": "https://www.transfermarkt.com/nike-liga/startseite/wettbewerb/SLO1",
+        "saved": true
+    },
+    {
+        "country": "Kazakhstan",
+        "title": "Premier Liga",
+        "url": "https://www.transfermarkt.com/premier-liga/startseite/wettbewerb/KAS1",
+        "saved": true
+    },
+    {
+        "country": "Slovenia",
+        "title": "Prva Liga",
+        "url": "https://www.transfermarkt.com/prva-liga/startseite/wettbewerb/SL1",
+        "saved": true
+    },
+    {
+        "country": "Belarus",
+        "title": "Vysheyshaya Liga",
+        "url": "https://www.transfermarkt.com/vysheyshaya-liga/startseite/wettbewerb/WER1",
+        "saved": true
+    },
+    {
+        "country": "Armenia",
+        "title": "Premier League",
+        "url": "https://www.transfermarkt.com/premier-league/startseite/wettbewerb/ARM1",
+        "saved": true
+    },
+    {
+        "country": "Latvia",
+        "title": "Virsliga",
+        "url": "https://www.transfermarkt.com/virsliga/startseite/wettbewerb/LET1",
+        "saved": true
+    },
+    {
+        "country": "Lithuania",
+        "title": "Toplyga",
+        "url": "https://www.transfermarkt.com/toplyga/startseite/wettbewerb/LI1",
+        "saved": true
+    },
+    {
+        "country": "Bosnia-Herzegovina",
+        "title": "Premijer Liga Bosne i Hercegovine",
+        "url": "https://www.transfermarkt.com/premijer-liga-bosne-i-hercegovine/startseite/wettbewerb/BOS1",
+        "saved": true
+    },
+    {
+        "country": "Albania",
+        "title": "Kategoria Superiore",
+        "url": "https://www.transfermarkt.com/kategoria-superiore/startseite/wettbewerb/ALB1",
+        "saved": true
+    },
+    {
+        "country": "Georgia",
+        "title": "Erovnuli Liga",
+        "url": "https://www.transfermarkt.com/erovnuli-liga/startseite/wettbewerb/GE1N",
+        "saved": true
+    },
+    {
+        "country": "Malta",
+        "title": "Premier League Opening Round",
+        "url": "https://www.transfermarkt.com/premier-league-opening-round/startseite/wettbewerb/MT1N",
+        "saved": true
+    },
+    {
+        "country": "Finland",
+        "title": "Veikkausliiga",
+        "url": "https://www.transfermarkt.com/veikkausliiga/startseite/wettbewerb/FI1",
+        "saved": true
+    },
+    {
+        "country": "Kosovo",
+        "title": "Superliga e Kosov\u00ebs",
+        "url": "https://www.transfermarkt.com/superliga-e-kosoves/startseite/wettbewerb/KO1",
+        "saved": true
+    },
+    {
+        "country": "Ireland",
+        "title": "League of Ireland Premier Division",
+        "url": "https://www.transfermarkt.com/league-of-ireland-premier-division/startseite/wettbewerb/IR1",
+        "saved": true
+    },
+    {
+        "country": "North Macedonia",
+        "title": "Prva Makedonska Fudbalska Liga",
+        "url": "https://www.transfermarkt.com/prva-makedonska-fudbalska-liga/startseite/wettbewerb/MAZ1",
+        "saved": true
+    },
+    {
+        "country": "Iceland",
+        "title": "Besta deild",
+        "url": "https://www.transfermarkt.com/besta-deild/startseite/wettbewerb/IS1",
+        "saved": true
+    },
+    {
+        "country": "Montenegro",
+        "title": "Meridianbet 1. CFL",
+        "url": "https://www.transfermarkt.com/meridianbet-1-cfl/startseite/wettbewerb/MNE1",
+        "saved": true
+    },
+    {
+        "country": "Estonia",
+        "title": "Premium Liiga",
+        "url": "https://www.transfermarkt.com/premium-liiga/startseite/wettbewerb/EST1",
+        "saved": true
+    },
+    {
+        "country": "Northern Ireland",
+        "title": "Premiership",
+        "url": "https://www.transfermarkt.com/premiership/startseite/wettbewerb/NIR1",
+        "saved": true
+    },
+    {
+        "country": "Andorra",
+        "title": "Primera Divisi\u00f3",
+        "url": "https://www.transfermarkt.com/primera-divisio/startseite/wettbewerb/AND1",
+        "saved": true
+    },
+    {
+        "country": "Moldova",
+        "title": "Super Liga",
+        "url": "https://www.transfermarkt.com/super-liga/startseite/wettbewerb/MO1N",
+        "saved": true
+    },
+    {
+        "country": "Luxembourg",
+        "title": "BGL Ligue",
+        "url": "https://www.transfermarkt.com/bgl-ligue/startseite/wettbewerb/LUX1",
+        "saved": true
+    },
+    {
+        "country": "Wales",
+        "title": "Cymru Premier",
+        "url": "https://www.transfermarkt.com/cymru-premier/startseite/wettbewerb/WAL1",
+        "saved": true
+    },
+    {
+        "country": "Faroe Islands",
+        "title": "Meistaradeildin",
+        "url": "https://www.transfermarkt.com/meistaradeildin/startseite/wettbewerb/FARO",
+        "saved": true
+    },
+    {
+        "country": "Gibraltar",
+        "title": "Gibraltar Football League",
+        "url": "https://www.transfermarkt.com/gibraltar-football-league/startseite/wettbewerb/GI1",
+        "saved": true
+    },
+    {
+        "country": "San Marino",
+        "title": "Campionato Sammarinese",
+        "url": "https://www.transfermarkt.com/campionato-sammarinese/startseite/wettbewerb/SMR1",
+        "saved": true
+    },
+    {
+        "country": "Malta",
+        "title": "Gozo Football League First Division",
+        "url": "https://www.transfermarkt.com/gozo-football-league-first-division/startseite/wettbewerb/GZO1",
+        "saved": true
+    },
+    {
+        "country": "England",
+        "title": "Championship",
+        "url": "https://www.transfermarkt.com/championship/startseite/wettbewerb/GB2",
+        "saved": true
+    },
+    {
+        "country": "Germany",
+        "title": "2. Bundesliga",
+        "url": "https://www.transfermarkt.com/2-bundesliga/startseite/wettbewerb/L2",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie B",
+        "url": "https://www.transfermarkt.com/serie-b/startseite/wettbewerb/IT2",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "LaLiga2",
+        "url": "https://www.transfermarkt.com/laliga2/startseite/wettbewerb/ES2",
+        "saved": true
+    },
+    {
+        "country": "France",
+        "title": "Ligue 2",
+        "url": "https://www.transfermarkt.com/ligue-2/startseite/wettbewerb/FR2",
+        "saved": true
+    },
+    {
+        "country": "T\u00fcrkiye",
+        "title": "1.Lig",
+        "url": "https://www.transfermarkt.com/1-lig/startseite/wettbewerb/TR2",
+        "saved": true
+    },
+    {
+        "country": "Portugal",
+        "title": "Liga Portugal 2 ",
+        "url": "https://www.transfermarkt.com/liga-portugal-2/startseite/wettbewerb/PO2",
+        "saved": true
+    },
+    {
+        "country": "Russia",
+        "title": "1.Division",
+        "url": "https://www.transfermarkt.com/1-division/startseite/wettbewerb/RU2",
+        "saved": true
+    },
+    {
+        "country": "Netherlands",
+        "title": "Keuken Kampioen Divisie",
+        "url": "https://www.transfermarkt.com/keuken-kampioen-divisie/startseite/wettbewerb/NL2",
+        "saved": true
+    },
+    {
+        "country": "Norway",
+        "title": "OBOS-ligaen",
+        "url": "https://www.transfermarkt.com/obos-ligaen/startseite/wettbewerb/NO2",
+        "saved": true
+    },
+    {
+        "country": "Belgium",
+        "title": "Challenger Pro League",
+        "url": "https://www.transfermarkt.com/challenger-pro-league/startseite/wettbewerb/BE2",
+        "saved": true
+    },
+    {
+        "country": "Sweden",
+        "title": "Superettan",
+        "url": "https://www.transfermarkt.com/superettan/startseite/wettbewerb/SE2",
+        "saved": true
+    },
+    {
+        "country": "Greece",
+        "title": "Super League 2",
+        "url": "https://www.transfermarkt.com/super-league-2/startseite/wettbewerb/GRS2",
+        "saved": true
+    },
+    {
+        "country": "Denmark",
+        "title": "1.Division",
+        "url": "https://www.transfermarkt.com/1-division/startseite/wettbewerb/DK2",
+        "saved": true
+    },
+    {
+        "country": "Austria",
+        "title": "2. Liga",
+        "url": "https://www.transfermarkt.com/2-liga/startseite/wettbewerb/A2",
+        "saved": true
+    },
+    {
+        "country": "Serbia",
+        "title": "Prva liga Srbije",
+        "url": "https://www.transfermarkt.com/prva-liga-srbije/startseite/wettbewerb/SER2",
+        "saved": true
+    },
+    {
+        "country": "Poland",
+        "title": "Betclic 1 Liga",
+        "url": "https://www.transfermarkt.com/betclic-1-liga/startseite/wettbewerb/PL2",
+        "saved": true
+    },
+    {
+        "country": "Romania",
+        "title": "Liga 2",
+        "url": "https://www.transfermarkt.com/liga-2/startseite/wettbewerb/RO2",
+        "saved": true
+    },
+    {
+        "country": "Czech Republic",
+        "title": "Chance Narodni Liga",
+        "url": "https://www.transfermarkt.com/chance-narodni-liga/startseite/wettbewerb/TS2",
+        "saved": true
+    },
+    {
+        "country": "Switzerland",
+        "title": "Challenge League",
+        "url": "https://www.transfermarkt.com/challenge-league/startseite/wettbewerb/C2",
+        "saved": true
+    },
+    {
+        "country": "Ukraine",
+        "title": "Persha Liga",
+        "url": "https://www.transfermarkt.com/persha-liga/startseite/wettbewerb/UKR2",
+        "saved": true
+    },
+    {
+        "country": "Bulgaria",
+        "title": "Vtora Liga",
+        "url": "https://www.transfermarkt.com/vtora-liga/startseite/wettbewerb/BU2",
+        "saved": true
+    },
+    {
+        "country": "Israel",
+        "title": "Liga Leumit",
+        "url": "https://www.transfermarkt.com/liga-leumit/startseite/wettbewerb/ISR2",
+        "saved": true
+    },
+    {
+        "country": "Croatia",
+        "title": "Prva Nogometna Liga",
+        "url": "https://www.transfermarkt.com/prva-nogometna-liga/startseite/wettbewerb/KR2",
+        "saved": true
+    },
+    {
+        "country": "Hungary",
+        "title": "Nemzeti Bajnoks\u00e1g II.",
+        "url": "https://www.transfermarkt.com/nemzeti-bajnoksag-ii-/startseite/wettbewerb/UN2",
+        "saved": true
+    },
+    {
+        "country": "Belarus",
+        "title": "Pershaya Liga",
+        "url": "https://www.transfermarkt.com/pershaya-liga/startseite/wettbewerb/WER2",
+        "saved": true
+    },
+    {
+        "country": "Slovenia",
+        "title": "Druga Liga",
+        "url": "https://www.transfermarkt.com/druga-liga/startseite/wettbewerb/SL2",
+        "saved": true
+    },
+    {
+        "country": "Bosnia-Herzegovina",
+        "title": "Prva liga FBiH",
+        "url": "https://www.transfermarkt.com/prva-liga-fbih/startseite/wettbewerb/BOS2",
+        "saved": true
+    },
+    {
+        "country": "Scotland",
+        "title": "Scottish Championship",
+        "url": "https://www.transfermarkt.com/scottish-championship/startseite/wettbewerb/SC2",
+        "saved": true
+    },
+    {
+        "country": "Albania",
+        "title": "Kategoria e Par\u00eb",
+        "url": "https://www.transfermarkt.com/kategoria-e-pare/startseite/wettbewerb/ALB2",
+        "saved": true
+    },
+    {
+        "country": "Bosnia-Herzegovina",
+        "title": "Prva Liga RS",
+        "url": "https://www.transfermarkt.com/prva-liga-rs/startseite/wettbewerb/BH2S",
+        "saved": true
+    },
+    {
+        "country": "Slovakia",
+        "title": "MONACObet Liga",
+        "url": "https://www.transfermarkt.com/monacobet-liga/startseite/wettbewerb/SK2",
+        "saved": true
+    },
+    {
+        "country": "Iceland",
+        "title": "Lengjudeild",
+        "url": "https://www.transfermarkt.com/lengjudeild/startseite/wettbewerb/IS2",
+        "saved": true
+    },
+    {
+        "country": "Finland",
+        "title": "Ykk\u00f6sliiga",
+        "url": "https://www.transfermarkt.com/ykkosliiga/startseite/wettbewerb/FI2",
+        "saved": true
+    },
+    {
+        "country": "Armenia",
+        "title": "Armenian First League",
+        "url": "https://www.transfermarkt.com/armenian-first-league/startseite/wettbewerb/ARM2",
+        "saved": true
+    },
+    {
+        "country": "Malta",
+        "title": "Challenge League",
+        "url": "https://www.transfermarkt.com/challenge-league/startseite/wettbewerb/MAL2",
+        "saved": true
+    },
+    {
+        "country": "Cyprus",
+        "title": "2. Division",
+        "url": "https://www.transfermarkt.com/2-division/startseite/wettbewerb/CYP2",
+        "saved": true
+    },
+    {
+        "country": "Luxembourg",
+        "title": "Ehrenpromotion",
+        "url": "https://www.transfermarkt.com/ehrenpromotion/startseite/wettbewerb/LUX2",
+        "saved": true
+    },
+    {
+        "country": "Lithuania",
+        "title": "I Lyga",
+        "url": "https://www.transfermarkt.com/i-lyga/startseite/wettbewerb/LTU2",
+        "saved": true
+    },
+    {
+        "country": "Kazakhstan",
+        "title": "Pervaya Liga",
+        "url": "https://www.transfermarkt.com/pervaya-liga/startseite/wettbewerb/KAS2",
+        "saved": true
+    },
+    {
+        "country": "Montenegro",
+        "title": "2. CFL",
+        "url": "https://www.transfermarkt.com/2-cfl/startseite/wettbewerb/MNE2",
+        "saved": true
+    },
+    {
+        "country": "Northern Ireland",
+        "title": "Championship",
+        "url": "https://www.transfermarkt.com/championship/startseite/wettbewerb/NIR2",
+        "saved": true
+    },
+    {
+        "country": "Georgia",
+        "title": "Erovnuli Liga 2",
+        "url": "https://www.transfermarkt.com/erovnuli-liga-2/startseite/wettbewerb/GEO2",
+        "saved": true
+    },
+    {
+        "country": "Wales",
+        "title": "Cymru North",
+        "url": "https://www.transfermarkt.com/cymru-north/startseite/wettbewerb/WAL2",
+        "saved": true
+    },
+    {
+        "country": "Latvia",
+        "title": "Futbola Pirm\u0101 l\u012bga",
+        "url": "https://www.transfermarkt.com/futbola-pirma-liga/startseite/wettbewerb/LET2",
+        "saved": true
+    },
+    {
+        "country": "Ireland",
+        "title": "League of Ireland First Division",
+        "url": "https://www.transfermarkt.com/league-of-ireland-first-division/startseite/wettbewerb/IR2",
+        "saved": true
+    },
+    {
+        "country": "Faroe Islands",
+        "title": "1. deild",
+        "url": "https://www.transfermarkt.com/1-deild/startseite/wettbewerb/FAR2",
+        "saved": true
+    },
+    {
+        "country": "Wales",
+        "title": "Cymru South",
+        "url": "https://www.transfermarkt.com/cymru-south/startseite/wettbewerb/WA2S",
+        "saved": true
+    },
+    {
+        "country": "Moldova",
+        "title": "Liga 1",
+        "url": "https://www.transfermarkt.com/liga-1/startseite/wettbewerb/MDL2",
+        "saved": true
+    },
+    {
+        "country": "Estonia",
+        "title": "Esiliiga",
+        "url": "https://www.transfermarkt.com/esiliiga/startseite/wettbewerb/EST2",
+        "saved": true
+    },
+    {
+        "country": "Andorra",
+        "title": "Segona Divisi\u00f3",
+        "url": "https://www.transfermarkt.com/segona-divisio/startseite/wettbewerb/AND2",
+        "saved": true
+    },
+    {
+        "country": "England",
+        "title": "League One",
+        "url": "https://www.transfermarkt.com/league-one/startseite/wettbewerb/GB3",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "Primera Federaci\u00f3n - Grupo II",
+        "url": "https://www.transfermarkt.com/primera-federacion-grupo-ii/startseite/wettbewerb/E3G2",
+        "saved": true
+    },
+    {
+        "country": "Germany",
+        "title": "3. Liga",
+        "url": "https://www.transfermarkt.com/3-liga/startseite/wettbewerb/L3",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie C - Girone B",
+        "url": "https://www.transfermarkt.com/serie-c-girone-b/startseite/wettbewerb/IT3B",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie C - Girone C",
+        "url": "https://www.transfermarkt.com/serie-c-girone-c/startseite/wettbewerb/IT3C",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie C - Girone A",
+        "url": "https://www.transfermarkt.com/serie-c-girone-a/startseite/wettbewerb/IT3A",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "Primera Federaci\u00f3n - Grupo I",
+        "url": "https://www.transfermarkt.com/primera-federacion-grupo-i/startseite/wettbewerb/E3G1",
+        "saved": true
+    },
+    {
+        "country": "France",
+        "title": "Ligue 3",
+        "url": "https://www.transfermarkt.com/ligue-3/startseite/wettbewerb/FR3",
+        "saved": true
+    },
+    {
+        "country": "Russia",
+        "title": "2. Division A (Phase 2)",
+        "url": "https://www.transfermarkt.com/2-division-a-phase-2-/startseite/wettbewerb/R3D2",
+        "saved": true
+    },
+    {
+        "country": "Russia",
+        "title": "2. Division A (Phase 1)",
+        "url": "https://www.transfermarkt.com/2-division-a-phase-1-/startseite/wettbewerb/R3D1",
+        "saved": true
+    },
+    {
+        "country": "T\u00fcrkiye",
+        "title": "2.Lig Kirmizi",
+        "url": "https://www.transfermarkt.com/2-lig-kirmizi/startseite/wettbewerb/TR3B",
+        "saved": true
+    },
+    {
+        "country": "T\u00fcrkiye",
+        "title": "2.Lig Beyaz",
+        "url": "https://www.transfermarkt.com/2-lig-beyaz/startseite/wettbewerb/TR3A",
+        "saved": true
+    },
+    {
+        "country": "Portugal",
+        "title": "Liga 3",
+        "url": "https://www.transfermarkt.com/liga-3/startseite/wettbewerb/PT3A",
+        "saved": true
+    },
+    {
+        "country": "Czech Republic",
+        "title": "Ceska fotbalova liga",
+        "url": "https://www.transfermarkt.com/ceska-fotbalova-liga/startseite/wettbewerb/CZ3C",
+        "saved": true
+    },
+    {
+        "country": "Denmark",
+        "title": "2.Division",
+        "url": "https://www.transfermarkt.com/2-division/startseite/wettbewerb/DK3O",
+        "saved": true
+    },
+    {
+        "country": "Belgium",
+        "title": "1ste Nationale FFA",
+        "url": "https://www.transfermarkt.com/1ste-nationale-ffa/startseite/wettbewerb/BE3A",
+        "saved": true
+    },
+    {
+        "country": "Czech Republic",
+        "title": "Moravskoslezska fotbalova liga",
+        "url": "https://www.transfermarkt.com/moravskoslezska-fotbalova-liga/startseite/wettbewerb/CZ3M",
+        "saved": true
+    },
+    {
+        "country": "Belgium",
+        "title": "1ste Nationale VV",
+        "url": "https://www.transfermarkt.com/1ste-nationale-vv/startseite/wettbewerb/BE3V",
+        "saved": true
+    },
+    {
+        "country": "Poland",
+        "title": "Betclic 2 Liga",
+        "url": "https://www.transfermarkt.com/betclic-2-liga/startseite/wettbewerb/PL2L",
+        "saved": true
+    },
+    {
+        "country": "Scotland",
+        "title": "Scottish League One",
+        "url": "https://www.transfermarkt.com/scottish-league-one/startseite/wettbewerb/SC3",
+        "saved": true
+    },
+    {
+        "country": "Netherlands",
+        "title": "Tweede Divisie",
+        "url": "https://www.transfermarkt.com/tweede-divisie/startseite/wettbewerb/NTD",
+        "saved": true
+    },
+    {
+        "country": "Switzerland",
+        "title": "Promotion League",
+        "url": "https://www.transfermarkt.com/promotion-league/startseite/wettbewerb/CHPR",
+        "saved": true
+    },
+    {
+        "country": "Norway",
+        "title": "PostNord-ligaen Avd. 2",
+        "url": "https://www.transfermarkt.com/postnord-ligaen-avd-2/startseite/wettbewerb/NO32",
+        "saved": true
+    },
+    {
+        "country": "Sweden",
+        "title": "Ettan Norra",
+        "url": "https://www.transfermarkt.com/ettan-norra/startseite/wettbewerb/SE3N",
+        "saved": true
+    },
+    {
+        "country": "Ukraine",
+        "title": "Druga Liga",
+        "url": "https://www.transfermarkt.com/druga-liga/startseite/wettbewerb/UA3L",
+        "saved": true
+    },
+    {
+        "country": "Sweden",
+        "title": "Ettan S\u00f6dra",
+        "url": "https://www.transfermarkt.com/ettan-sodra/startseite/wettbewerb/SE3S",
+        "saved": true
+    },
+    {
+        "country": "Norway",
+        "title": "PostNord-ligaen Avd. 1",
+        "url": "https://www.transfermarkt.com/postnord-ligaen-avd-1/startseite/wettbewerb/NO31",
+        "saved": true
+    },
+    {
+        "country": "Austria",
+        "title": "Regionalliga Nord",
+        "url": "https://www.transfermarkt.com/regionalliga-nord/startseite/wettbewerb/RLNA",
+        "saved": true
+    },
+    {
+        "country": "Austria",
+        "title": "Regionalliga S\u00fcd",
+        "url": "https://www.transfermarkt.com/regionalliga-sud/startseite/wettbewerb/ARLS",
+        "saved": true
+    },
+    {
+        "country": "Austria",
+        "title": "Regionalliga West",
+        "url": "https://www.transfermarkt.com/regionalliga-west/startseite/wettbewerb/RLWA",
+        "saved": true
+    },
+    {
+        "country": "Finland",
+        "title": "Ykk\u00f6nen",
+        "url": "https://www.transfermarkt.com/ykkonen/startseite/wettbewerb/FIYK",
+        "saved": true
+    },
+    {
+        "country": "Austria",
+        "title": "Regional League East",
+        "url": "https://www.transfermarkt.com/regional-league-east/startseite/wettbewerb/ATRO",
+        "saved": true
+    },
+    {
+        "country": "Iceland",
+        "title": "2. deild",
+        "url": "https://www.transfermarkt.com/2-deild/startseite/wettbewerb/ISL3",
+        "saved": true
+    },
+    {
+        "country": "Malta",
+        "title": "National Amateur League I",
+        "url": "https://www.transfermarkt.com/national-amateur-league-i/startseite/wettbewerb/MAL3",
+        "saved": true
+    },
+    {
+        "country": "Northern Ireland",
+        "title": "National Conference League",
+        "url": "https://www.transfermarkt.com/national-conference-league/startseite/wettbewerb/NIR3",
+        "saved": true
+    },
+    {
+        "country": "Estonia",
+        "title": "Esiliiga B",
+        "url": "https://www.transfermarkt.com/esiliiga-b/startseite/wettbewerb/EST3",
+        "saved": true
+    },
+    {
+        "country": "Ireland",
+        "title": "FAI National League",
+        "url": "https://www.transfermarkt.com/fai-national-league/startseite/wettbewerb/IRL3",
+        "saved": true
+    },
+    {
+        "country": "England",
+        "title": "League Two",
+        "url": "https://www.transfermarkt.com/league-two/startseite/wettbewerb/GB4",
+        "saved": true
+    },
+    {
+        "country": "Germany",
+        "title": "Regionalliga S\u00fcdwest",
+        "url": "https://www.transfermarkt.com/regionalliga-sudwest/startseite/wettbewerb/RLSW",
+        "saved": true
+    },
+    {
+        "country": "Germany",
+        "title": "Regionalliga Bayern",
+        "url": "https://www.transfermarkt.com/regionalliga-bayern/startseite/wettbewerb/RLB3",
+        "saved": true
+    },
+    {
+        "country": "Germany",
+        "title": "Regionalliga Northeast",
+        "url": "https://www.transfermarkt.com/regionalliga-northeast/startseite/wettbewerb/RLN4",
+        "saved": true
+    },
+    {
+        "country": "Germany",
+        "title": "Regionalliga West",
+        "url": "https://www.transfermarkt.com/regionalliga-west/startseite/wettbewerb/RLW3",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "Segunda Federaci\u00f3n - Grupo II",
+        "url": "https://www.transfermarkt.com/segunda-federacion-grupo-ii/startseite/wettbewerb/E4G2",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "Segunda Federaci\u00f3n - Grupo III",
+        "url": "https://www.transfermarkt.com/segunda-federacion-grupo-iii/startseite/wettbewerb/E4G3",
+        "saved": true
+    },
+    {
+        "country": "Germany",
+        "title": "Regionalliga Nord",
+        "url": "https://www.transfermarkt.com/regionalliga-nord/startseite/wettbewerb/RLN3",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "Segunda Federaci\u00f3n - Grupo V",
+        "url": "https://www.transfermarkt.com/segunda-federacion-grupo-v/startseite/wettbewerb/E4G5",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "Segunda Federaci\u00f3n - Grupo IV",
+        "url": "https://www.transfermarkt.com/segunda-federacion-grupo-iv/startseite/wettbewerb/E4G4",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone B",
+        "url": "https://www.transfermarkt.com/serie-d-girone-b/startseite/wettbewerb/IT4B",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone D",
+        "url": "https://www.transfermarkt.com/serie-d-girone-d/startseite/wettbewerb/IT4D",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone E",
+        "url": "https://www.transfermarkt.com/serie-d-girone-e/startseite/wettbewerb/IT4E",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone C",
+        "url": "https://www.transfermarkt.com/serie-d-girone-c/startseite/wettbewerb/IT4C",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone H",
+        "url": "https://www.transfermarkt.com/serie-d-girone-h/startseite/wettbewerb/IT4H",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone F",
+        "url": "https://www.transfermarkt.com/serie-d-girone-f/startseite/wettbewerb/IT4F",
+        "saved": true
+    },
+    {
+        "country": "Spain",
+        "title": "Segunda Federaci\u00f3n - Grupo I",
+        "url": "https://www.transfermarkt.com/segunda-federacion-grupo-i/startseite/wettbewerb/E4G1",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone A",
+        "url": "https://www.transfermarkt.com/serie-d-girone-a/startseite/wettbewerb/IT4A",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone G",
+        "url": "https://www.transfermarkt.com/serie-d-girone-g/startseite/wettbewerb/IT4G",
+        "saved": true
+    },
+    {
+        "country": "Italy",
+        "title": "Serie D - Girone I",
+        "url": "https://www.transfermarkt.com/serie-d-girone-i/startseite/wettbewerb/IT4I",
+        "saved": true
+    },
+    {
+        "country": "Norway",
+        "title": "Norsk Tipping-Ligaen avdeling 4",
+        "url": "https://www.transfermarkt.com/norsk-tipping-ligaen-avdeling-4/startseite/wettbewerb/NO44",
+        "saved": true
+    },
+    {
+        "country": "Russia",
+        "title": "2. Division B",
+        "url": "https://www.transfermarkt.com/2-division-b/startseite/wettbewerb/2DVB",
+        "saved": true
+    },
+    {
+        "country": "Poland",
+        "title": "Betclic 3 Liga - Group IV",
+        "url": "https://www.transfermarkt.com/betclic-3-liga-group-iv/startseite/wettbewerb/PL34",
+        "saved": true
+    },
+    {
+        "country": "France",
+        "title": "Championnat National 1 - Groupe C",
+        "url": "https://www.transfermarkt.com/championnat-national-1-groupe-c/startseite/wettbewerb/FR4C",
+        "saved": true
+    },
+    {
+        "country": "Norway",
+        "title": "Norsk Tipping-Ligaen avdeling 5",
+        "url": "https://www.transfermarkt.com/norsk-tipping-ligaen-avdeling-5/startseite/wettbewerb/NO45",
+        "saved": true
+    },
+    {
+        "country": "France",
+        "title": "Championnat National 1 - Groupe B",
+        "url": "https://www.transfermarkt.com/championnat-national-1-groupe-b/startseite/wettbewerb/FR4B",
+        "saved": true
+    },
+    {
+        "country": "France",
+        "title": "Championnat National 1 - Groupe A",
+        "url": "https://www.transfermarkt.com/championnat-national-1-groupe-a/startseite/wettbewerb/FR4A",
+        "saved": true
+    },
+    {
+        "country": "Norway",
+        "title": "Norsk Tipping-Ligaen avdeling 2",
+        "url": "https://www.transfermarkt.com/norsk-tipping-ligaen-avdeling-2/startseite/wettbewerb/NO42",
+        "saved": true
+    },
+    {
+        "country": "Poland",
+        "title": "Betclic 3 Liga - Group III",
+        "url": "https://www.transfermarkt.com/betclic-3-liga-group-iii/startseite/wettbewerb/PL33",
+        "saved": true
+    },
+    {
+        "country": "Switzerland",
+        "title": "1. Liga Classic group 1",
+        "url": "https://www.transfermarkt.com/1-liga-classic-group-1/startseite/wettbewerb/CHC1",
+        "saved": true
+    },
+    {
+        "country": "T\u00fcrkiye",
+        "title": "3.Lig Grup 1",
+        "url": "https://www.transfermarkt.com/3-lig-grup-1/startseite/wettbewerb/TR4A",
+        "saved": true
+    },
+    {
+        "country": "T\u00fcrkiye",
+        "title": "3.Lig Grup 3",
+        "url": "https://www.transfermarkt.com/3-lig-grup-3/startseite/wettbewerb/TR4C",
+        "saved": true
+    }
+]

@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone C,AC Este 1920,1,Igor Zanin,Goalkeeper,15/03/2006 (20),€50k,2006,50.0,42,27,37,38
+Italy,Serie D - Girone C,AC Este 1920,22,Riccardo Rossi,Goalkeeper,10/11/2006 (19),€10k,2006,10.0,34,26,25,28
+Italy,Serie D - Girone C,AC Este 1920,44,Gabriele Dalla Bernardina,Centre-Back,11/01/1999 (27),€100k,1999,100.0,48,36,41,40
+Italy,Serie D - Girone C,AC Este 1920,48,Nicolò Sergio Scarpa,Centre-Back,26/01/2007 (19),€10k,2007,10.0,33,31,25,32
+Italy,Serie D - Girone C,AC Este 1920,55,Tommaso Calgaro,Centre-Back,26/07/2001 (25),-,2001,61.0,45,34,42,46
+Italy,Serie D - Girone C,AC Este 1920,32,Elia Pomiato,Centre-Back,09/02/2009 (17),-,2009,80.0,44,29,37,43
+Italy,Serie D - Girone C,AC Este 1920,21,Francesco Piccardi,Left-Back,06/02/2000 (26),€75k,2000,75.0,46,45,29,36
+Italy,Serie D - Girone C,AC Este 1920,23,Christian Zuolo,Left-Back,21/04/2007 (19),€50k,2007,50.0,42,34,37,36
+Italy,Serie D - Girone C,AC Este 1920,28,Daniele Grosu,Left-Back,20/11/2005 (20),-,2005,111.0,48,56,37,39
+Italy,Serie D - Girone C,AC Este 1920,7,Giacomo Zanetti,Right-Back,31/01/1998 (28),€75k,1998,75.0,47,45,46,41
+Italy,Serie D - Girone C,AC Este 1920,27,Ruben Trolese,Right-Back,01/07/2007 (19),€50k,2007,50.0,42,38,43,42
+Italy,Serie D - Girone C,AC Este 1920,9,Nicolò Dal Lago,Defensive Midfield,03/09/2004 (22),€50k,2004,50.0,43,41,34,50
+Italy,Serie D - Girone C,AC Este 1920,4,Tommaso Pegoraro,Central Midfield,23/10/1999 (26),€100k,1999,100.0,48,39,43,44
+Italy,Serie D - Girone C,AC Este 1920,5,Mattia Poletto,Central Midfield,01/07/1999 (27),€75k,1999,75.0,46,39,49,43
+Italy,Serie D - Girone C,AC Este 1920,6,Filippo Piva,Central Midfield,04/11/2006 (19),€10k,2006,10.0,34,27,44,33
+Italy,Serie D - Girone C,AC Este 1920,-,Matteo Morittu,Central Midfield,17/03/2006 (20),-,2006,110.0,47,42,42,37
+Italy,Serie D - Girone C,AC Este 1920,17,Elia Bertazzo,Right Midfield,13/01/2009 (17),-,2009,108.0,46,48,43,28
+Italy,Serie D - Girone C,AC Este 1920,11,Giovanni Zito,Attacking Midfield,11/08/2003 (23),€100k,2003,100.0,48,47,42,49
+Italy,Serie D - Girone C,AC Este 1920,45,Antonio Kasala,Second Striker,03/03/2007 (19),€25k,2007,25.0,38,30,38,36
+Italy,Serie D - Girone C,AC Este 1920,10,Giulio Fasolo,Centre-Forward,14/10/1998 (27),€125k,1998,125.0,50,40,46,55
+Italy,Serie D - Girone C,AC Este 1920,90,Giovanni Cogo,Centre-Forward,16/07/2006 (20),€100k,2006,100.0,47,36,50,48
+Italy,Serie D - Girone C,AC Este 1920,20,Antonio Calabrese,Centre-Forward,11/06/1996 (30),€75k,1996,75.0,47,29,40,49
+Italy,Serie D - Girone C,AC Este 1920,-,Matteo Colombi,Centre-Forward,13/06/1994 (32),€50k,1994,50.0,45,39,48,39

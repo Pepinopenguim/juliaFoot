@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Championship,Cardiff City,1,Nathan Trott,Goalkeeper,21/11/1998 (27),€1.50m,1998,1500.0,66,46,48,73
+England,Championship,Cardiff City,30,Harry Tyrer,Goalkeeper,06/12/2001 (24),€400k,2001,400.0,57,38,47,63
+England,Championship,Cardiff City,41,Matthew Turner,Goalkeeper,27/03/2002 (24),€50k,2002,50.0,44,26,44,50
+England,Championship,Cardiff City,5,Krystian Bielik,Centre-Back,04/01/1998 (28),€2.20m,1998,2200.0,68,52,55,65
+England,Championship,Cardiff City,48,Dylan Lawlor,Centre-Back,01/01/2006 (20),€1.80m,2006,1800.0,65,40,57,70
+England,Championship,Cardiff City,4,Gabriel Osho,Centre-Back,14/08/1998 (28),€1.20m,1998,1200.0,64,50,49,58
+England,Championship,Cardiff City,12,Calum Chambers,Centre-Back,20/01/1995 (31),€900k,1995,900.0,63,56,47,69
+England,Championship,Cardiff City,2,Will Fish,Centre-Back,17/02/2003 (23),€800k,2003,800.0,61,46,45,62
+England,Championship,Cardiff City,3,Joel Bagan,Left-Back,03/09/2001 (25),€1.00m,2001,1000.0,63,62,57,54
+England,Championship,Cardiff City,23,Calum Scanlon,Left-Back,14/02/2005 (21),€450k,2005,450.0,56,39,53,51
+England,Championship,Cardiff City,38,Perry Ng,Right-Back,24/06/1996 (30),€1.20m,1996,1200.0,64,62,54,61
+England,Championship,Cardiff City,44,Ronan Kpakio,Right-Back,25/05/2007 (19),€1.20m,2007,1200.0,62,58,53,38
+England,Championship,Cardiff City,14,David Turnbull,Central Midfield,10/07/1999 (27),€2.00m,1999,2000.0,67,61,67,57
+England,Championship,Cardiff City,18,Alex Robertson,Central Midfield,17/04/2003 (23),€1.50m,2003,1500.0,65,58,66,53
+England,Championship,Cardiff City,33,Rob Tankiewicz,Central Midfield,12/06/2009 (17),-,2009,46.0,41,36,40,32
+England,Championship,Cardiff City,10,Rubin Colwill,Attacking Midfield,27/04/2002 (24),€2.00m,2002,2000.0,67,60,75,48
+England,Championship,Cardiff City,27,Joel Colwill,Attacking Midfield,27/10/2004 (21),€900k,2004,900.0,61,52,65,45
+England,Championship,Cardiff City,8,Jack Moylan,Attacking Midfield,01/09/2001 (25),€800k,2001,800.0,61,54,59,49
+England,Championship,Cardiff City,16,Chris Willock,Left Winger,31/01/1998 (28),€1.20m,1998,1200.0,64,59,63,53
+England,Championship,Cardiff City,39,Isaak Davies,Left Winger,25/09/2001 (24),€1.00m,2001,1000.0,63,74,69,49
+England,Championship,Cardiff City,45,Cian Ashford,Right Winger,24/09/2004 (21),€1.50m,2004,1500.0,65,61,58,60
+England,Championship,Cardiff City,11,Ollie Tanner,Right Winger,13/05/2002 (24),€1.20m,2002,1200.0,64,70,60,56
+England,Championship,Cardiff City,9,Yousef Salech,Centre-Forward,17/01/2002 (24),€3.80m,2002,3800.0,71,52,64,72
+England,Championship,Cardiff City,47,Callum Robinson,Centre-Forward,02/02/1995 (31),€700k,1995,700.0,61,48,45,62

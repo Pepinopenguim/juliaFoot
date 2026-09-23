@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Wales,Cymru Premier,Penybont FC,1,Daniel Higgs,Goalkeeper,14/09/2007 (19),€75k,2007,75.0,44,27,36,42
+Wales,Cymru Premier,Penybont FC,25,Alex Pennock,Goalkeeper,07/02/2001 (25),€75k,2001,75.0,46,38,41,47
+Wales,Cymru Premier,Penybont FC,2,Kai Ludvigsen,Centre-Back,26/03/2004 (22),€50k,2004,50.0,43,34,37,45
+Wales,Cymru Premier,Penybont FC,15,Jac Clay,Centre-Back,02/09/2003 (23),€50k,2003,50.0,44,27,33,44
+Wales,Cymru Premier,Penybont FC,16,Billy Borge,Centre-Back,20/01/1996 (30),€50k,1996,50.0,44,44,36,53
+Wales,Cymru Premier,Penybont FC,17,Dan Jefferies,Centre-Back,30/01/1999 (27),€50k,1999,50.0,44,39,28,46
+Wales,Cymru Premier,Penybont FC,5,Alyas Debono,Centre-Back,03/09/2006 (20),-,2006,90.0,46,37,37,53
+Wales,Cymru Premier,Penybont FC,18,Morgan Weaver,Centre-Back,01/09/2002 (24),-,2002,61.0,45,32,43,53
+Wales,Cymru Premier,Penybont FC,3,Max Melbourne,Left-Back,24/10/1998 (27),€75k,1998,75.0,47,56,34,34
+Wales,Cymru Premier,Penybont FC,33,Ethan Vaughan,Left-Back,03/08/2003 (23),-,2003,74.0,46,35,49,27
+Wales,Cymru Premier,Penybont FC,12,Eduino Vaz,Left-Back,20/03/2002 (24),-,2002,104.0,48,50,52,41
+Wales,Cymru Premier,Penybont FC,32,Liam Shephard,Right-Back,22/11/1994 (31),€75k,1994,75.0,47,49,41,44
+Wales,Cymru Premier,Penybont FC,20,Marinho Manga,Defensive Midfield,06/01/2000 (26),€50k,2000,50.0,44,36,34,33
+Wales,Cymru Premier,Penybont FC,4,Tom Mehew,Central Midfield,26/05/2001 (25),€75k,2001,75.0,46,36,59,39
+Wales,Cymru Premier,Penybont FC,21,Ash Baker,Central Midfield,30/10/1996 (29),€50k,1996,50.0,44,39,46,40
+Wales,Cymru Premier,Penybont FC,6,Mael Davies,Right Midfield,10/10/1998 (27),€100k,1998,100.0,48,51,38,38
+Wales,Cymru Premier,Penybont FC,8,Owen Pritchard,Attacking Midfield,01/09/2002 (24),€75k,2002,75.0,46,41,57,35
+Wales,Cymru Premier,Penybont FC,7,Nathan Wood,Left Winger,07/01/1998 (28),€100k,1998,100.0,48,51,44,44
+Wales,Cymru Premier,Penybont FC,19,Ryan Hill,Left Winger,19/03/1998 (28),€50k,1998,50.0,44,43,48,21
+Wales,Cymru Premier,Penybont FC,-,Owain Warlow,Left Winger,25/10/1987 (38),€25k,1987,25.0,41,43,38,40
+Wales,Cymru Premier,Penybont FC,11,Jonathan Leko,Right Winger,24/04/1999 (27),€100k,1999,100.0,48,33,42,43
+Wales,Cymru Premier,Penybont FC,24,Danny Barrow,Right Winger,16/11/1995 (30),€75k,1995,75.0,47,48,45,36
+Wales,Cymru Premier,Penybont FC,23,Tyler Walker,Centre-Forward,17/10/1996 (29),€100k,1996,100.0,48,42,43,52
+Wales,Cymru Premier,Penybont FC,9,Chris Venables,Centre-Forward,23/07/1985 (41),€50k,1985,50.0,45,36,31,43
+Wales,Cymru Premier,Penybont FC,10,Ethan Cann,Centre-Forward,18/07/2002 (24),€50k,2002,50.0,44,36,39,39
+Wales,Cymru Premier,Penybont FC,14,Ioan Phillips,Centre-Forward,09/04/2008 (18),€50k,2008,50.0,42,32,42,44

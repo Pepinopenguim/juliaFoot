@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Malta,Premier League Opening Round,Valletta FC,90,Adilson Maringá,Goalkeeper,22/08/1990 (36),€150k,1990,150.0,52,34,36,46
+Malta,Premier League Opening Round,Valletta FC,1,Julani Archibald,Goalkeeper,18/05/1991 (35),€25k,1991,25.0,41,33,44,42
+Malta,Premier League Opening Round,Valletta FC,13,Liam Frendo,Goalkeeper,16/03/2006 (20),€10k,2006,10.0,34,15,26,27
+Malta,Premier League Opening Round,Valletta FC,33,Emmanuel Mbende,Centre-Back,03/03/1996 (30),€350k,1996,350.0,56,44,43,61
+Malta,Premier League Opening Round,Valletta FC,55,Sava Radic,Centre-Back,04/03/1998 (28),€350k,1998,350.0,56,42,44,53
+Malta,Premier League Opening Round,Valletta FC,4,Ermin Bicakcic,Centre-Back,24/01/1990 (36),€200k,1990,200.0,53,54,39,52
+Malta,Premier League Opening Round,Valletta FC,94,Manuel Morello,Left-Back,20/10/1994 (31),€350k,1994,350.0,57,64,52,58
+Malta,Premier League Opening Round,Valletta FC,3,Matthias Ellul,Left-Back,03/12/2004 (21),€150k,2004,150.0,50,42,42,45
+Malta,Premier League Opening Round,Valletta FC,21,Roko Prsa,Defensive Midfield,16/02/1996 (30),€300k,1996,300.0,55,34,46,50
+Malta,Premier League Opening Round,Valletta FC,11,Jake Azzopardi,Midfielder,13/02/2006 (20),€250k,2006,250.0,52,46,47,45
+Malta,Premier League Opening Round,Valletta FC,42,Mohamad Sylla,Defensive Midfield,01/12/1993 (32),€75k,1993,75.0,47,35,48,39
+Malta,Premier League Opening Round,Valletta FC,10,Brandon Paiber,Central Midfield,05/06/1995 (31),€350k,1995,350.0,56,41,51,50
+Malta,Premier League Opening Round,Valletta FC,44,Neil Anthony Micallef,Central Midfield,23/11/1998 (27),€250k,1998,250.0,54,47,42,53
+Malta,Premier League Opening Round,Valletta FC,23,Petar Sekulovic,Central Midfield,14/08/1998 (28),€200k,1998,200.0,53,34,63,42
+Malta,Premier League Opening Round,Valletta FC,20,Yannick Yankam,Attacking Midfield,12/12/1997 (28),€350k,1997,350.0,56,46,62,37
+Malta,Premier League Opening Round,Valletta FC,80,Keyon Ewurum,Attacking Midfield,20/04/2007 (19),€75k,2007,75.0,44,38,45,43
+Malta,Premier League Opening Round,Valletta FC,77,Thaylor,Right Winger,27/02/1994 (32),€250k,1994,250.0,54,53,51,51
+Malta,Premier League Opening Round,Valletta FC,19,Diogo Tavares,Right Winger,19/02/1998 (28),€150k,1998,150.0,51,61,57,37
+Malta,Premier League Opening Round,Valletta FC,32,Alex Tanque,Centre-Forward,14/04/1994 (32),€300k,1994,300.0,56,41,49,54
+Malta,Premier League Opening Round,Valletta FC,8,Andrea Zammit,Centre-Forward,05/04/2003 (23),€250k,2003,250.0,53,51,50,59
+Malta,Premier League Opening Round,Valletta FC,9,Bruno Gomes,Centre-Forward,19/07/1996 (30),€150k,1996,150.0,51,49,48,51
+Malta,Premier League Opening Round,Valletta FC,98,Matteo Paolo Grech,Centre-Forward,28/02/2008 (18),-,2008,79.0,44,29,42,48

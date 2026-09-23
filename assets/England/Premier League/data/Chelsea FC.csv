@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Premier League,Chelsea FC,39,Mike Penders,Goalkeeper,31/07/2005 (21),€25.00m,2005,25000.0,84,52,67,90
+England,Premier League,Chelsea FC,1,Emiliano Martínez,Goalkeeper,02/09/1992 (34),€12.00m,1992,12000.0,81,64,58,68
+England,Premier League,Chelsea FC,44,Gabriel Slonina,Goalkeeper,15/05/2004 (22),€3.00m,2004,3000.0,69,43,56,66
+England,Premier League,Chelsea FC,28,Teddy Sharman-Lowe,Goalkeeper,30/03/2003 (23),€500k,2003,500.0,58,35,51,55
+England,Premier League,Chelsea FC,5,Maxence Lacroix,Centre-Back,06/04/2000 (26),€50.00m,2000,50000.0,90,67,72,98
+England,Premier League,Chelsea FC,6,Levi Colwill,Centre-Back,26/02/2003 (23),€50.00m,2003,50000.0,89,67,76,91
+England,Premier League,Chelsea FC,3,Wesley Fofana,Centre-Back,17/12/2000 (25),€28.00m,2000,28000.0,86,73,66,94
+England,Premier League,Chelsea FC,34,Josh Acheampong,Centre-Back,05/05/2006 (20),€25.00m,2006,25000.0,83,61,57,82
+England,Premier League,Chelsea FC,30,Aarón Anselmino,Centre-Back,29/04/2005 (21),€10.00m,2005,10000.0,77,62,70,78
+England,Premier League,Chelsea FC,21,Jorrel Hato,Left-Back,07/03/2006 (20),€40.00m,2006,40000.0,86,91,78,79
+England,Premier League,Chelsea FC,29,Pep Chavarría,Left-Back,10/04/1998 (28),€10.00m,1998,10000.0,79,82,72,68
+England,Premier League,Chelsea FC,24,Reece James,Right-Back,08/12/1999 (26),€60.00m,1999,60000.0,91,95,73,76
+England,Premier League,Chelsea FC,2,Marco Palestra,Right-Back,03/03/2005 (21),€35.00m,2005,35000.0,86,92,69,73
+England,Premier League,Chelsea FC,27,Malo Gusto,Right-Back,19/05/2003 (23),€35.00m,2003,35000.0,87,81,79,75
+England,Premier League,Chelsea FC,25,Moisés Caicedo,Defensive Midfield,02/11/2001 (24),€100.00m,2001,100000.0,95,75,95,85
+England,Premier League,Chelsea FC,45,Roméo Lavia,Defensive Midfield,06/01/2004 (22),€22.00m,2004,22000.0,83,73,93,75
+England,Premier League,Chelsea FC,4,Valentín Barco,Central Midfield,23/07/2004 (22),€40.00m,2004,40000.0,87,73,86,74
+England,Premier League,Chelsea FC,14,Jordan Henderson,Central Midfield,17/06/1990 (36),€1.20m,1990,1200.0,65,52,57,55
+England,Premier League,Chelsea FC,17,Morgan Rogers,Attacking Midfield,26/07/2002 (24),€110.00m,2002,110000.0,95,84,100,73
+England,Premier League,Chelsea FC,10,Cole Palmer,Attacking Midfield,06/05/2002 (24),€100.00m,2002,100000.0,95,86,100,75
+England,Premier League,Chelsea FC,11,Jamie Gittens,Left Winger,08/08/2004 (22),€30.00m,2004,30000.0,85,80,84,64
+England,Premier League,Chelsea FC,41,Estêvão,Right Winger,24/04/2007 (19),€80.00m,2007,80000.0,91,86,79,81
+England,Premier League,Chelsea FC,7,Pedro Neto,Right Winger,09/03/2000 (26),€60.00m,2000,60000.0,91,86,84,77
+England,Premier League,Chelsea FC,23,Geovany Quenda,Right Winger,30/04/2007 (19),€42.00m,2007,42000.0,86,89,74,62
+England,Premier League,Chelsea FC,9,João Pedro,Centre-Forward,26/09/2001 (24),€80.00m,2001,80000.0,93,84,86,100
+England,Premier League,Chelsea FC,22,Emmanuel Emegha,Centre-Forward,03/02/2003 (23),€25.00m,2003,25000.0,84,70,75,84
+England,Premier League,Chelsea FC,18,Danny Welbeck,Centre-Forward,26/11/1990 (35),€3.00m,1990,3000.0,71,49,62,81

@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Türkiye,1.Lig,Sivasspor,1,Göktuğ Bakırbaş,Goalkeeper,01/06/1996 (30),€350k,1996,350.0,56,40,40,57
+Türkiye,1.Lig,Sivasspor,16,Arda Erdursun,Goalkeeper,08/03/2007 (19),€50k,2007,50.0,42,29,31,43
+Türkiye,1.Lig,Sivasspor,35,Ali Şaşal Vural,Goalkeeper,10/07/1990 (36),-,1990,106.0,49,28,43,49
+Türkiye,1.Lig,Sivasspor,53,Yiğit Baynazoğlu,Goalkeeper,23/04/2010 (16),-,2010,87.0,45,39,50,41
+Türkiye,1.Lig,Sivasspor,22,Okan Erdoğan,Centre-Back,29/09/1998 (27),€700k,1998,700.0,61,45,42,59
+Türkiye,1.Lig,Sivasspor,4,Mert Çelik,Centre-Back,10/06/2000 (26),€450k,2000,450.0,58,49,53,70
+Türkiye,1.Lig,Sivasspor,2,Aaron Appindangoyé,Centre-Back,20/02/1992 (34),€200k,1992,200.0,53,33,42,55
+Türkiye,1.Lig,Sivasspor,34,Turan Tuzlacık,Centre-Back,02/03/2001 (25),€75k,2001,75.0,46,35,39,46
+Türkiye,1.Lig,Sivasspor,25,Süleyman Özdamar,Centre-Back,25/02/1993 (33),€50k,1993,50.0,45,39,40,49
+Türkiye,1.Lig,Sivasspor,90,Mehmet Albayrak,Centre-Back,05/01/2004 (22),€50k,2004,50.0,43,36,33,45
+Türkiye,1.Lig,Sivasspor,-,Efe Şanlı,Centre-Back,04/01/2006 (20),-,2006,100.0,47,29,39,48
+Türkiye,1.Lig,Sivasspor,77,Yusuf Kefkir,Centre-Back,06/11/2006 (19),-,2006,74.0,45,46,29,48
+Türkiye,1.Lig,Sivasspor,58,Uğur Çiftçi,Left-Back,04/05/1992 (34),€250k,1992,250.0,55,49,36,46
+Türkiye,1.Lig,Sivasspor,7,Murat Paluli,Right-Back,09/08/1994 (32),€400k,1994,400.0,57,52,49,45
+Türkiye,1.Lig,Sivasspor,26,Feyzi Yıldırım,Right-Back,23/01/1996 (30),€150k,1996,150.0,51,52,44,50
+Türkiye,1.Lig,Sivasspor,20,Musah Mohammed,Defensive Midfield,05/01/2002 (24),€900k,2002,900.0,62,35,62,64
+Türkiye,1.Lig,Sivasspor,6,Kamil Fidan,Central Midfield,29/12/2002 (23),€550k,2002,550.0,59,45,57,58
+Türkiye,1.Lig,Sivasspor,8,Charilaos Charisis,Central Midfield,12/01/1995 (31),€550k,1995,550.0,59,46,53,54
+Türkiye,1.Lig,Sivasspor,23,Cihat Çelik,Central Midfield,02/01/1996 (30),€400k,1996,400.0,57,52,61,48
+Türkiye,1.Lig,Sivasspor,60,Kerem Atakan Kesgin,Central Midfield,05/11/2000 (25),€300k,2000,300.0,55,38,48,51
+Türkiye,1.Lig,Sivasspor,43,Eymen Yurdcu,Central Midfield,20/07/2009 (17),-,2009,99.0,46,33,47,39
+Türkiye,1.Lig,Sivasspor,92,Savaş Ala,Central Midfield,25/07/2007 (19),-,2007,94.0,46,41,37,46
+Türkiye,1.Lig,Sivasspor,66,Oğuzhan Aksoy,Attacking Midfield,24/11/2006 (19),€150k,2006,150.0,49,56,40,36
+Türkiye,1.Lig,Sivasspor,27,Valon Ethemi,Left Winger,03/10/1997 (28),€800k,1997,800.0,62,74,63,49
+Türkiye,1.Lig,Sivasspor,28,Salih Kavrazlı,Left Winger,16/03/2002 (24),€200k,2002,200.0,52,53,52,41
+Türkiye,1.Lig,Sivasspor,-,Sinan Kaya,Left Winger,25/07/2006 (20),€50k,2006,50.0,42,41,37,34
+Türkiye,1.Lig,Sivasspor,19,Emre Gökay,Right Winger,18/02/2006 (20),€450k,2006,450.0,56,55,52,40
+Türkiye,1.Lig,Sivasspor,17,Clinton Duodu,Right Winger,20/06/2005 (21),€350k,2005,350.0,55,56,57,35
+Türkiye,1.Lig,Sivasspor,11,Burak Kapacak,Right Winger,08/12/1999 (26),€200k,1999,200.0,52,60,57,32
+Türkiye,1.Lig,Sivasspor,89,Amilton,Right Winger,12/08/1989 (37),€75k,1989,75.0,47,47,53,39
+Türkiye,1.Lig,Sivasspor,9,Rey Manaj,Centre-Forward,24/02/1997 (29),€1.80m,1997,1800.0,67,55,59,74
+Türkiye,1.Lig,Sivasspor,99,Yılmaz Cin,Centre-Forward,11/07/2008 (18),€100k,2008,100.0,46,42,40,41
+Türkiye,1.Lig,Sivasspor,30,Ebrima Ceesay,Centre-Forward,01/06/2006 (20),€50k,2006,50.0,42,42,35,48

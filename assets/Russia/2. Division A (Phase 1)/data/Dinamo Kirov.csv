@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Russia,2. Division A (Phase 1),Dinamo Kirov,1,Vladimir Zadiraka,Goalkeeper,12/09/2003 (23),€250k,2003,250.0,53,42,40,54
+Russia,2. Division A (Phase 1),Dinamo Kirov,16,Andrey Savin,Goalkeeper,30/08/1999 (27),€200k,1999,200.0,52,39,36,47
+Russia,2. Division A (Phase 1),Dinamo Kirov,96,Kirill Belevskikh,Goalkeeper,20/04/2008 (18),-,2008,48.0,41,26,38,37
+Russia,2. Division A (Phase 1),Dinamo Kirov,27,Aleksandr Chizh,Centre-Back,10/02/1997 (29),€150k,1997,150.0,51,37,39,51
+Russia,2. Division A (Phase 1),Dinamo Kirov,29,Evgeniy Ignatovich,Centre-Back,09/05/2000 (26),€150k,2000,150.0,51,41,30,52
+Russia,2. Division A (Phase 1),Dinamo Kirov,19,Aleksandr Stepanov,Centre-Back,05/06/1996 (30),€125k,1996,125.0,50,45,34,50
+Russia,2. Division A (Phase 1),Dinamo Kirov,3,Efim Kolobov,Centre-Back,05/01/2006 (20),-,2006,85.0,46,31,35,54
+Russia,2. Division A (Phase 1),Dinamo Kirov,24,Timofey Sitnikov,Centre-Back,24/08/2006 (20),-,2006,111.0,47,46,29,54
+Russia,2. Division A (Phase 1),Dinamo Kirov,47,Valentin Solodarenko,Left-Back,04/10/2000 (25),€125k,2000,125.0,49,43,52,43
+Russia,2. Division A (Phase 1),Dinamo Kirov,5,Ivan Goryainov,Left-Back,26/04/2005 (21),-,2005,90.0,46,47,46,34
+Russia,2. Division A (Phase 1),Dinamo Kirov,73,Stefan Kalinov,Right-Back,03/07/2005 (21),€175k,2005,175.0,50,50,50,41
+Russia,2. Division A (Phase 1),Dinamo Kirov,12,Andrey Malykh,Right-Back,24/08/1988 (38),€25k,1988,25.0,41,33,30,31
+Russia,2. Division A (Phase 1),Dinamo Kirov,17,Timur Bulatsev,Right-Back,30/09/2006 (19),€25k,2006,25.0,39,53,25,31
+Russia,2. Division A (Phase 1),Dinamo Kirov,75,Ivan Veselkov,Right-Back,13/03/2006 (20),-,2006,98.0,46,46,46,45
+Russia,2. Division A (Phase 1),Dinamo Kirov,8,Nikolay Kamaev,Defensive Midfield,24/07/2004 (22),€275k,2004,275.0,54,42,45,61
+Russia,2. Division A (Phase 1),Dinamo Kirov,91,Artem Filippov,Defensive Midfield,17/07/1997 (29),€200k,1997,200.0,53,40,50,45
+Russia,2. Division A (Phase 1),Dinamo Kirov,98,Egor Pozdnyakov,Defensive Midfield,19/01/2000 (26),€175k,2000,175.0,52,35,56,52
+Russia,2. Division A (Phase 1),Dinamo Kirov,99,Aleksandr Burkov,Defensive Midfield,11/12/2005 (20),-,2005,76.0,45,37,37,55
+Russia,2. Division A (Phase 1),Dinamo Kirov,89,Nikita Dorofeev,Central Midfield,15/02/1998 (28),€225k,1998,225.0,53,43,51,44
+Russia,2. Division A (Phase 1),Dinamo Kirov,42,Rodion Romanov,Central Midfield,14/02/2009 (17),-,2009,121.0,47,41,46,45
+Russia,2. Division A (Phase 1),Dinamo Kirov,6,Matvey Martinkevich,Attacking Midfield,02/11/2002 (23),€250k,2002,250.0,54,36,57,39
+Russia,2. Division A (Phase 1),Dinamo Kirov,7,Ismail Dibirov,Attacking Midfield,15/07/2004 (22),€125k,2004,125.0,49,40,55,31
+Russia,2. Division A (Phase 1),Dinamo Kirov,9,Bilal Bilalov,Centre-Forward,25/10/2002 (23),€200k,2002,200.0,52,35,40,56
+Russia,2. Division A (Phase 1),Dinamo Kirov,13,Mikhail Ageev,Centre-Forward,22/04/2000 (26),€125k,2000,125.0,49,47,54,53
+Russia,2. Division A (Phase 1),Dinamo Kirov,10,Maksim Lauk,Centre-Forward,22/01/1995 (31),€100k,1995,100.0,49,33,42,46
+Russia,2. Division A (Phase 1),Dinamo Kirov,22,Daniil Maltsev,Centre-Forward,22/01/2005 (21),-,2005,77.0,45,32,48,53

@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Eredivisie,Fortuna Sittard,31,Mattijs Branderhorst,Goalkeeper,31/12/1993 (32),€800k,1993,800.0,62,42,47,57
+Netherlands,Eredivisie,Fortuna Sittard,1,Luuk Koopmans,Goalkeeper,18/11/1993 (32),€200k,1993,200.0,53,38,46,53
+Netherlands,Eredivisie,Fortuna Sittard,33,Kaylen,Goalkeeper,05/04/2004 (22),-,2004,83.0,46,27,38,45
+Netherlands,Eredivisie,Fortuna Sittard,3,Rodrigo Guth,Centre-Back,10/11/2000 (25),€1.20m,2000,1200.0,64,51,33,68
+Netherlands,Eredivisie,Fortuna Sittard,28,Justin Hubner,Centre-Back,14/09/2003 (23),€1.00m,2003,1000.0,62,45,53,69
+Netherlands,Eredivisie,Fortuna Sittard,6,Syb van Ottele,Centre-Back,02/02/2002 (24),€600k,2002,600.0,59,41,53,59
+Netherlands,Eredivisie,Fortuna Sittard,44,Iván Márquez,Centre-Back,09/06/1994 (32),€450k,1994,450.0,58,43,49,52
+Netherlands,Eredivisie,Fortuna Sittard,8,Jasper Dahlhaus,Left-Back,27/11/2001 (24),€1.40m,2001,1400.0,65,64,54,57
+Netherlands,Eredivisie,Fortuna Sittard,15,Nick de Groot,Left-Back,20/08/2001 (25),€400k,2001,400.0,57,55,50,51
+Netherlands,Eredivisie,Fortuna Sittard,2,Siebe Wylin,Right-Back,27/05/2003 (23),€300k,2003,300.0,55,59,53,53
+Netherlands,Eredivisie,Fortuna Sittard,12,Ivo Pinto,Right-Back,07/01/1990 (36),€250k,1990,250.0,55,52,48,46
+Netherlands,Eredivisie,Fortuna Sittard,23,Philip Brittijn,Defensive Midfield,09/04/2004 (22),€1.60m,2004,1600.0,65,49,68,53
+Netherlands,Eredivisie,Fortuna Sittard,20,Edouard Michut,Central Midfield,04/03/2003 (23),€1.20m,2003,1200.0,64,54,64,54
+Netherlands,Eredivisie,Fortuna Sittard,5,Yassin Oukili,Central Midfield,03/01/2001 (25),€700k,2001,700.0,60,53,66,56
+Netherlands,Eredivisie,Fortuna Sittard,14,Sven Simons,Central Midfield,02/03/2004 (22),€450k,2004,450.0,57,53,54,56
+Netherlands,Eredivisie,Fortuna Sittard,38,Moussa Gbemou,Central Midfield,09/09/2007 (19),€200k,2007,200.0,50,40,44,45
+Netherlands,Eredivisie,Fortuna Sittard,52,Mohamed Ihattaren,Attacking Midfield,12/02/2002 (24),€3.00m,2002,3000.0,70,56,69,56
+Netherlands,Eredivisie,Fortuna Sittard,22,Shiloh 't Zand,Attacking Midfield,14/05/2003 (23),€300k,2003,300.0,55,50,49,45
+Netherlands,Eredivisie,Fortuna Sittard,39,Gani Büyükhan,Attacking Midfield,07/10/2009 (16),€150k,2009,150.0,48,38,48,34
+Netherlands,Eredivisie,Fortuna Sittard,7,Kristoffer Peterson,Left Winger,28/11/1994 (31),€450k,1994,450.0,58,65,64,44
+Netherlands,Eredivisie,Fortuna Sittard,25,Lequincio Zeefuik,Centre-Forward,26/11/2004 (21),€850k,2004,850.0,61,47,66,60
+Netherlands,Eredivisie,Fortuna Sittard,10,Ole Romeny,Centre-Forward,20/06/2000 (26),€800k,2000,800.0,61,55,60,65
+Netherlands,Eredivisie,Fortuna Sittard,9,Anthony Descotte,Centre-Forward,03/08/2003 (23),€600k,2003,600.0,59,51,52,54

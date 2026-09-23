@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+El Salvador,Primera División Apertura,CA Atletico Balboa,13,Daniel Arroyo,Goalkeeper,28/01/1990 (36),€25k,1990,25.0,41,25,24,43
+El Salvador,Primera División Apertura,CA Atletico Balboa,22,Alcides Gómez,Goalkeeper,07/11/2001 (24),-,2001,77.0,46,33,37,42
+El Salvador,Primera División Apertura,CA Atletico Balboa,-,Carlos Aleman,Goalkeeper,(-),-,False,26.0,41,25,37,40
+El Salvador,Primera División Apertura,CA Atletico Balboa,15,Ariel Romero,Defender,16/04/2003 (23),-,2003,64.0,45,34,35,49
+El Salvador,Primera División Apertura,CA Atletico Balboa,37,Ronaldo Cabrera,Defender,02/12/2007 (18),-,2007,65.0,44,39,50,46
+El Salvador,Primera División Apertura,CA Atletico Balboa,24,Alexander Rodríguez,Centre-Back,27/06/1999 (27),€150k,1999,150.0,51,43,46,50
+El Salvador,Primera División Apertura,CA Atletico Balboa,26,Mario Martínez,Centre-Back,20/02/1999 (27),€125k,1999,125.0,50,25,37,44
+El Salvador,Primera División Apertura,CA Atletico Balboa,3,Mauricio Cuellar,Centre-Back,17/06/1995 (31),€100k,1995,100.0,49,38,41,51
+El Salvador,Primera División Apertura,CA Atletico Balboa,5,Juan Benítez,Centre-Back,24/06/1994 (32),-,1994,91.0,48,45,41,57
+El Salvador,Primera División Apertura,CA Atletico Balboa,2,William Molina,Left-Back,14/03/2005 (21),€50k,2005,50.0,43,36,41,41
+El Salvador,Primera División Apertura,CA Atletico Balboa,23,Nelson Moreno,Left-Back,23/11/1996 (29),€50k,1996,50.0,44,50,38,37
+El Salvador,Primera División Apertura,CA Atletico Balboa,27,Bayron López,Right-Back,15/12/2000 (25),€150k,2000,150.0,51,38,48,48
+El Salvador,Primera División Apertura,CA Atletico Balboa,16,Anthony Díaz,Midfielder,22/09/2003 (23),-,2003,64.0,45,24,35,37
+El Salvador,Primera División Apertura,CA Atletico Balboa,17,Gabriel Álvarez,Midfielder,04/03/1996 (30),-,1996,123.0,50,45,47,43
+El Salvador,Primera División Apertura,CA Atletico Balboa,6,Gil Sánchez,Central Midfield,07/03/2002 (24),-,2002,92.0,47,34,51,46
+El Salvador,Primera División Apertura,CA Atletico Balboa,8,Orlando Martínez,Central Midfield,31/10/2000 (25),-,2000,113.0,49,42,57,47
+El Salvador,Primera División Apertura,CA Atletico Balboa,20,Saúl Cabrera,Central Midfield,22/08/1998 (28),-,1998,129.0,50,53,40,53
+El Salvador,Primera División Apertura,CA Atletico Balboa,7,Juan José Hernández,Central Midfield,24/07/1996 (30),-,1996,71.0,46,41,52,40
+El Salvador,Primera División Apertura,CA Atletico Balboa,36,Franklin Villatoro,Central Midfield,(-),-,False,90.0,49,36,50,55
+El Salvador,Primera División Apertura,CA Atletico Balboa,28,Álvaro Lizama,Right Midfield,24/05/1995 (31),-,1995,113.0,49,40,49,45
+El Salvador,Primera División Apertura,CA Atletico Balboa,30,Rodolfo Orellana,Left Midfield,01/06/1995 (31),-,1995,53.0,45,52,44,31
+El Salvador,Primera División Apertura,CA Atletico Balboa,12,Juan Carlos Hernández,Attacking Midfield,11/06/2004 (22),-,2004,121.0,49,48,57,41
+El Salvador,Primera División Apertura,CA Atletico Balboa,32,Jefferson Díaz,Attacking Midfield,30/07/2006 (20),-,2006,86.0,46,30,45,25
+El Salvador,Primera División Apertura,CA Atletico Balboa,38,José Canales,Attacking Midfield,05/11/2008 (17),-,2008,67.0,43,36,44,26
+El Salvador,Primera División Apertura,CA Atletico Balboa,21,Jean Rentería,Left Winger,11/07/1995 (31),€50k,1995,50.0,44,43,47,37
+El Salvador,Primera División Apertura,CA Atletico Balboa,14,Ronaldo Royero,Left Winger,11/10/2004 (21),€25k,2004,25.0,39,45,36,26
+El Salvador,Primera División Apertura,CA Atletico Balboa,31,Ángel Reyes,Left Winger,09/11/2006 (19),-,2006,55.0,43,42,56,29
+El Salvador,Primera División Apertura,CA Atletico Balboa,11,Víctor Landazuri,Right Winger,04/03/1997 (29),€150k,1997,150.0,51,52,43,39
+El Salvador,Primera División Apertura,CA Atletico Balboa,19,Ghilbert Parra,Centre-Forward,25/04/2002 (24),€50k,2002,50.0,44,39,33,48
+El Salvador,Primera División Apertura,CA Atletico Balboa,9,Yerson Tobar,Centre-Forward,01/02/1996 (30),-,1996,53.0,45,48,35,42
+El Salvador,Primera División Apertura,CA Atletico Balboa,10,Edgar Cruz,Centre-Forward,20/11/1993 (32),-,1993,64.0,46,39,38,42

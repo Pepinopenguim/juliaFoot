@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,32,Balázs Tóth,Goalkeeper,29/04/2004 (22),€250k,2004,250.0,53,34,36,52
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,57,Martin Dala,Goalkeeper,26/04/2004 (22),€200k,2004,200.0,52,26,40,56
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,22,Mátyás Molnár,Goalkeeper,30/12/2006 (19),€100k,2006,100.0,47,32,42,49
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,31,Levente Katona,Centre-Back,31/12/2001 (24),€400k,2001,400.0,57,38,48,60
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,15,Attila Temesvári,Centre-Back,03/06/2000 (26),€300k,2000,300.0,55,47,43,58
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,99,Áron Alaxai,Centre-Back,11/04/2003 (23),€300k,2003,300.0,55,43,45,58
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,39,Rocco Zikovic,Centre-Back,21/01/2005 (21),€250k,2005,250.0,53,44,34,52
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,74,Dominik Kaczvinszki,Centre-Back,01/03/2006 (20),€250k,2006,250.0,52,46,47,61
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,66,Barna Benczenleitner,Left-Back,16/09/2003 (23),€350k,2003,350.0,56,50,53,39
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,7,Nemanja Antonov,Left-Back,06/05/1995 (31),€250k,1995,250.0,54,52,44,47
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,-,Sandro Ingolitsch,Right-Back,18/04/1997 (29),€400k,1997,400.0,57,55,53,41
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,24,Vane Jovanov,Right-Back,28/12/1998 (27),€250k,1998,250.0,54,49,45,45
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,12,Milán Kovács,Defensive Midfield,24/09/1999 (26),€350k,1999,350.0,56,41,51,57
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,8,Zsombor Hős,Defensive Midfield,13/08/2007 (19),€200k,2007,200.0,50,39,45,41
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,18,Bojan Sankovic,Defensive Midfield,21/11/1993 (32),€150k,1993,150.0,51,53,47,46
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,21,Zsombor Vukk,Midfielder,07/07/2006 (20),€75k,2006,75.0,45,42,45,34
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,6,Yuriy Toma,Central Midfield,27/04/1996 (30),€250k,1996,250.0,54,48,49,54
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,-,Csaba Máté,Central Midfield,23/04/2006 (20),€150k,2006,150.0,49,48,55,39
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,10,Balázs Manner,Attacking Midfield,26/04/2005 (21),€400k,2005,400.0,56,35,69,39
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,55,Bálint Katona,Attacking Midfield,07/09/2002 (24),€350k,2002,350.0,56,47,55,38
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,70,Mátyás Katona,Attacking Midfield,30/12/1999 (26),€300k,1999,300.0,55,45,52,43
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,11,Milán Májer,Right Winger,28/06/1999 (27),€200k,1999,200.0,52,58,56,42
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,-,Ákos Kun,Right Winger,15/01/2007 (19),€50k,2007,50.0,42,41,46,32
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,9,Marko Kvasina,Centre-Forward,20/12/1996 (29),€400k,1996,400.0,57,38,44,73
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,24,Marko Regza,Centre-Forward,20/01/1999 (27),€350k,1999,350.0,56,51,49,48
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,29,Jean Batoum,Centre-Forward,28/03/2002 (24),€350k,2002,350.0,56,46,48,55
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,26,Zan Medved,Centre-Forward,14/06/1999 (27),€150k,1999,150.0,51,41,44,42
+Hungary,Nemzeti Bajnokság,Nyíregyháza Spartacus,77,Róbert Tarcsi,Centre-Forward,20/02/2004 (22),€50k,2004,50.0,43,30,47,53

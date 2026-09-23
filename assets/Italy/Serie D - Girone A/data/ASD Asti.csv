@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie D - Girone A,ASD Asti,1,Silvio Brustolin,Goalkeeper,29/10/1995 (30),€50k,1995,50.0,44,34,34,41
+Italy,Serie D - Girone A,ASD Asti,12,Stefano Ferlisi,Goalkeeper,13/01/2006 (20),-,2006,61.0,44,31,29,43
+Italy,Serie D - Girone A,ASD Asti,22,Davide Gaiotto,Goalkeeper,01/01/2009 (17),-,2009,76.0,44,34,34,44
+Italy,Serie D - Girone A,ASD Asti,17,Matteo Mana,Defender,01/01/2008 (18),-,2008,83.0,45,41,32,52
+Italy,Serie D - Girone A,ASD Asti,24,Mattia Toso,Defender,20/09/2008 (18),-,2008,103.0,46,28,45,37
+Italy,Serie D - Girone A,ASD Asti,5,Kleto Gjura,Centre-Back,30/11/1999 (26),€100k,1999,100.0,48,32,46,35
+Italy,Serie D - Girone A,ASD Asti,16,Valentino Soplantai,Centre-Back,12/06/2001 (25),€75k,2001,75.0,46,39,35,52
+Italy,Serie D - Girone A,ASD Asti,3,Paolo Ropolo,Centre-Back,18/07/1993 (33),€50k,1993,50.0,45,31,34,39
+Italy,Serie D - Girone A,ASD Asti,13,Luca Filippo Screpis,Centre-Back,01/01/2004 (22),-,2004,113.0,48,37,46,55
+Italy,Serie D - Girone A,ASD Asti,4,Vincenzo Isoldi,Left-Back,09/07/2007 (19),€25k,2007,25.0,38,34,27,25
+Italy,Serie D - Girone A,ASD Asti,6,Gabriele Ciucci,Left-Back,20/01/2008 (18),-,2008,103.0,46,46,31,48
+Italy,Serie D - Girone A,ASD Asti,77,Robert Carakciev,Left-Back,15/06/2008 (18),-,2008,87.0,45,51,37,39
+Italy,Serie D - Girone A,ASD Asti,90,Riccardo Marchioretti,Right-Back,01/01/2009 (17),-,2009,57.0,42,52,38,34
+Italy,Serie D - Girone A,ASD Asti,8,Emanuele Gatto,Defensive Midfield,11/08/1994 (32),€75k,1994,75.0,47,38,45,40
+Italy,Serie D - Girone A,ASD Asti,73,Nicolò Sacco,Central Midfield,09/07/2006 (20),€50k,2006,50.0,42,32,34,34
+Italy,Serie D - Girone A,ASD Asti,15,Filippo Ortolano,Central Midfield,16/05/2008 (18),€25k,2008,25.0,38,34,34,37
+Italy,Serie D - Girone A,ASD Asti,18,Lorenzo Pellegrini,Central Midfield,17/05/2003 (23),-,2003,91.0,47,44,44,42
+Italy,Serie D - Girone A,ASD Asti,19,Filippo Gatti,Central Midfield,01/01/2008 (18),-,2008,79.0,44,40,49,37
+Italy,Serie D - Girone A,ASD Asti,10,Daniel Bresciani,Left Midfield,17/11/2006 (19),€50k,2006,50.0,42,49,52,31
+Italy,Serie D - Girone A,ASD Asti,7,Cristiano Podestà,Left Winger,25/11/2000 (25),€50k,2000,50.0,44,40,43,36
+Italy,Serie D - Girone A,ASD Asti,23,Moro Tola Masawoud,Second Striker,20/09/2000 (26),€50k,2000,50.0,44,41,41,35
+Italy,Serie D - Girone A,ASD Asti,70,Andrea Cirillo,Second Striker,14/06/2006 (20),€25k,2006,25.0,39,34,39,36
+Italy,Serie D - Girone A,ASD Asti,21,Cristian Marmo,Second Striker,06/01/2007 (19),€10k,2007,10.0,33,37,33,23
+Italy,Serie D - Girone A,ASD Asti,14,Riccardo Moreo,Centre-Forward,24/02/1996 (30),€50k,1996,50.0,44,35,44,51
+Italy,Serie D - Girone A,ASD Asti,46,Luca Mazzucco,Centre-Forward,16/05/2004 (22),€25k,2004,25.0,39,36,35,39
+Italy,Serie D - Girone A,ASD Asti,11,Riccardo Cussotto,Striker,25/09/2008 (17),-,2008,85.0,45,44,33,41
+Italy,Serie D - Girone A,ASD Asti,47,Enea Milaqi,Striker,04/08/2008 (18),-,2008,59.0,43,43,34,31

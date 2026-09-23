@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,OBOS-ligaen,Bryne FK,1,Magnus Rugland Ree,Goalkeeper,26/04/2004 (22),€400k,2004,400.0,56,33,44,61
+Norway,OBOS-ligaen,Bryne FK,12,Jan de Boer,Goalkeeper,20/05/2000 (26),€250k,2000,250.0,54,46,49,41
+Norway,OBOS-ligaen,Bryne FK,3,Patrick Wik,Centre-Back,05/10/2004 (21),€300k,2004,300.0,54,39,48,50
+Norway,OBOS-ligaen,Bryne FK,5,Jacob Haahr,Centre-Back,10/03/2002 (24),€275k,2002,275.0,54,34,48,46
+Norway,OBOS-ligaen,Bryne FK,33,Adrian Røragen Hermansen,Centre-Back,04/12/2005 (20),€200k,2005,200.0,51,43,40,55
+Norway,OBOS-ligaen,Bryne FK,15,Kristoffer Hay,Centre-Back,28/08/1998 (28),€175k,1998,175.0,52,34,50,49
+Norway,OBOS-ligaen,Bryne FK,2,Sander Elias Fjelldalselv,Centre-Back,24/05/2007 (19),€50k,2007,50.0,42,36,40,37
+Norway,OBOS-ligaen,Bryne FK,14,Anders Molund,Left-Back,31/03/2004 (22),€250k,2004,250.0,53,48,42,38
+Norway,OBOS-ligaen,Bryne FK,17,Lasse Qvigstad,Right-Back,10/08/2003 (23),€275k,2003,275.0,54,56,50,38
+Norway,OBOS-ligaen,Bryne FK,16,Dadi Dodou Gaye,Right-Back,21/03/1995 (31),€150k,1995,150.0,51,40,44,40
+Norway,OBOS-ligaen,Bryne FK,19,Torjus Engebakken,Defensive Midfield,20/12/2006 (19),€200k,2006,200.0,51,35,43,51
+Norway,OBOS-ligaen,Bryne FK,8,Lars Erik Sødal,Central Midfield,26/05/2002 (24),€350k,2002,350.0,56,49,55,47
+Norway,OBOS-ligaen,Bryne FK,29,Martin Åmot Lye,Central Midfield,08/02/2008 (18),€300k,2008,300.0,52,40,50,38
+Norway,OBOS-ligaen,Bryne FK,77,Paya Pichkah,Central Midfield,21/03/2000 (26),€225k,2000,225.0,53,55,47,42
+Norway,OBOS-ligaen,Bryne FK,7,Mats Thornes,Central Midfield,25/08/2002 (24),€175k,2002,175.0,51,53,50,44
+Norway,OBOS-ligaen,Bryne FK,-,Davíd Jóhannsson,Attacking Midfield,15/06/2002 (24),€300k,2002,300.0,55,54,60,42
+Norway,OBOS-ligaen,Bryne FK,10,Kristian Skurve Håland,Right Winger,15/04/2007 (19),€600k,2007,600.0,57,57,43,45
+Norway,OBOS-ligaen,Bryne FK,6,Remi-André Svindland,Right Winger,29/10/1997 (28),€200k,1997,200.0,53,45,51,44
+Norway,OBOS-ligaen,Bryne FK,11,Alfred Scriven,Centre-Forward,26/01/1998 (28),€400k,1998,400.0,57,50,50,52
+Norway,OBOS-ligaen,Bryne FK,9,Sjur Jonassen,Centre-Forward,03/10/2004 (21),€300k,2004,300.0,54,46,46,44
+Norway,OBOS-ligaen,Bryne FK,18,Luka Fajfric,Centre-Forward,01/08/1999 (27),€150k,1999,150.0,51,47,42,50
+Norway,OBOS-ligaen,Bryne FK,28,Jaran Eike Østrem,Centre-Forward,28/09/2007 (18),€50k,2007,50.0,42,27,39,46
+Norway,OBOS-ligaen,Bryne FK,42,Håkon Tveit,Striker,19/06/2007 (19),€50k,2007,50.0,42,39,37,40

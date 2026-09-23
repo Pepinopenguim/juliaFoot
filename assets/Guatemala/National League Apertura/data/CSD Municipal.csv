@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Guatemala,National League Apertura,CSD Municipal,1,Braulio Linares,Goalkeeper,29/01/1996 (30),€250k,1996,250.0,54,46,44,50
+Guatemala,National League Apertura,CSD Municipal,12,Kenderson Navarro,Goalkeeper,25/02/2002 (24),€200k,2002,200.0,52,23,49,53
+Guatemala,National League Apertura,CSD Municipal,35,David Aldana,Goalkeeper,24/04/2003 (23),-,2003,112.0,48,43,39,44
+Guatemala,National League Apertura,CSD Municipal,4,Nicolás Samayoa,Centre-Back,02/08/1995 (31),€500k,1995,500.0,59,43,47,55
+Guatemala,National League Apertura,CSD Municipal,13,Carlos Estrada,Centre-Back,12/09/1997 (29),€225k,1997,225.0,53,34,48,50
+Guatemala,National League Apertura,CSD Municipal,3,José Mena,Centre-Back,02/02/1989 (37),€75k,1989,75.0,47,37,35,46
+Guatemala,National League Apertura,CSD Municipal,52,Aubrey David,Centre-Back,11/10/1990 (35),€75k,1990,75.0,47,32,44,47
+Guatemala,National League Apertura,CSD Municipal,16,José Morales,Left-Back,03/12/1996 (29),€500k,1996,500.0,59,68,58,53
+Guatemala,National League Apertura,CSD Municipal,23,Carlos Aguilar,Left-Back,25/10/2006 (19),€150k,2006,150.0,49,50,53,45
+Guatemala,National League Apertura,CSD Municipal,31,César Calderón,Right-Back,11/10/1994 (31),€175k,1994,175.0,52,48,34,43
+Guatemala,National League Apertura,CSD Municipal,14,Jonathan Franco,Defensive Midfield,26/07/2003 (23),€400k,2003,400.0,56,49,46,58
+Guatemala,National League Apertura,CSD Municipal,43,Yunior Pérez,Defensive Midfield,12/03/2001 (25),€250k,2001,250.0,54,37,51,56
+Guatemala,National League Apertura,CSD Municipal,8,Rodrigo Saravia,Defensive Midfield,22/02/1993 (33),€125k,1993,125.0,50,38,43,55
+Guatemala,National League Apertura,CSD Municipal,26,Rudy Barrientos,Central Midfield,01/03/1999 (27),€200k,1999,200.0,52,38,49,49
+Guatemala,National League Apertura,CSD Municipal,17,Elvi Elington,Left Midfield,17/05/2006 (20),€125k,2006,125.0,48,44,43,35
+Guatemala,National League Apertura,CSD Municipal,10,Pedro Altán,Attacking Midfield,04/06/1997 (29),€350k,1997,350.0,56,43,48,51
+Guatemala,National League Apertura,CSD Municipal,19,Cristian Hernández,Attacking Midfield,24/08/1995 (31),€350k,1995,350.0,56,45,68,45
+Guatemala,National League Apertura,CSD Municipal,11,Jhon Méndez,Attacking Midfield,24/06/1999 (27),€250k,1999,250.0,54,54,51,41
+Guatemala,National League Apertura,CSD Municipal,7,Rudy Muñoz,Left Winger,06/02/2005 (21),€600k,2005,600.0,58,59,70,56
+Guatemala,National League Apertura,CSD Municipal,21,Yorman Baltazar,Right Winger,24/10/2002 (23),€125k,2002,125.0,49,44,42,43
+Guatemala,National League Apertura,CSD Municipal,99,Erick Japa,Right Winger,06/04/1999 (27),€125k,1999,125.0,50,58,48,36
+Guatemala,National League Apertura,CSD Municipal,20,César Archila,Right Winger,30/07/1993 (33),€100k,1993,100.0,49,54,45,37
+Guatemala,National League Apertura,CSD Municipal,24,Anthony Salamá,Right Winger,22/08/2006 (20),€75k,2006,75.0,45,41,41,34
+Guatemala,National League Apertura,CSD Municipal,32,Erik López,Second Striker,27/11/2001 (24),€350k,2001,350.0,56,59,53,44
+Guatemala,National League Apertura,CSD Municipal,9,José Carlos Martinez,Centre-Forward,10/10/1997 (28),€250k,1997,250.0,54,48,56,56
+Guatemala,National League Apertura,CSD Municipal,22,Jefry Bantes,Centre-Forward,08/03/2004 (22),€200k,2004,200.0,52,47,49,62
+Guatemala,National League Apertura,CSD Municipal,33,Alejandro Cabeza,Centre-Forward,11/03/1997 (29),€150k,1997,150.0,51,41,47,56
+Guatemala,National League Apertura,CSD Municipal,-,Jair Asprilla,Centre-Forward,03/03/2006 (20),€50k,2006,50.0,42,34,46,38

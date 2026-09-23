@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Eliteserien,Kristiansund BK,12,Adrian Sæther,Goalkeeper,01/06/2001 (25),€700k,2001,700.0,60,48,45,54
+Norway,Eliteserien,Kristiansund BK,1,Michael Lansing,Goalkeeper,13/06/1994 (32),€300k,1994,300.0,56,43,49,54
+Norway,Eliteserien,Kristiansund BK,4,Júlíus Mar Júlíusson,Centre-Back,07/06/2004 (22),€600k,2004,600.0,59,36,45,54
+Norway,Eliteserien,Kristiansund BK,17,Max Williamsen,Centre-Back,24/07/2003 (23),€400k,2003,400.0,56,44,43,43
+Norway,Eliteserien,Kristiansund BK,2,Anders Børset,Centre-Back,22/02/2006 (20),€150k,2006,150.0,49,26,46,54
+Norway,Eliteserien,Kristiansund BK,5,Dan Peter Ulvestad,Centre-Back,04/04/1989 (37),€100k,1989,100.0,49,41,41,55
+Norway,Eliteserien,Kristiansund BK,-,Isak Hagen Aalberg,Centre-Back,11/05/2005 (21),-,2005,88.0,46,40,29,42
+Norway,Eliteserien,Kristiansund BK,3,Frederik Flex,Left-Back,11/03/2004 (22),€500k,2004,500.0,57,52,53,45
+Norway,Eliteserien,Kristiansund BK,25,John Kitolano,Left-Back,18/10/1999 (26),€250k,1999,250.0,54,52,51,51
+Norway,Eliteserien,Kristiansund BK,22,Haakon Haugen,Right-Back,10/01/2007 (19),€400k,2007,400.0,55,44,51,47
+Norway,Eliteserien,Kristiansund BK,20,Wilfred George Igor,Defensive Midfield,20/02/2005 (21),€2.00m,2005,2000.0,66,53,62,67
+Norway,Eliteserien,Kristiansund BK,14,Syver Skeide,Defensive Midfield,28/08/2004 (22),€400k,2004,400.0,56,40,48,54
+Norway,Eliteserien,Kristiansund BK,-,Eron Isufi,Defensive Midfield,02/10/2007 (18),€300k,2007,300.0,53,41,58,39
+Norway,Eliteserien,Kristiansund BK,10,Heine Gikling Bruseth,Central Midfield,06/04/2004 (22),€900k,2004,900.0,61,52,62,38
+Norway,Eliteserien,Kristiansund BK,6,Jesper Isaksen,Central Midfield,13/10/1999 (26),€400k,1999,400.0,57,40,62,43
+Norway,Eliteserien,Kristiansund BK,23,Tobias Svendsen,Central Midfield,31/08/1999 (27),€350k,1999,350.0,56,63,61,42
+Norway,Eliteserien,Kristiansund BK,59,Marius Elvius,Right Midfield,01/06/2002 (24),€900k,2002,900.0,62,57,59,37
+Norway,Eliteserien,Kristiansund BK,27,Adrian Kurd Rønning,Attacking Midfield,17/03/2006 (20),€600k,2006,600.0,58,42,64,46
+Norway,Eliteserien,Kristiansund BK,11,Zymer Bytyqi,Left Winger,11/09/1996 (30),€1.00m,1996,1000.0,63,57,63,48
+Norway,Eliteserien,Kristiansund BK,7,Sander Svendsen,Left Winger,06/08/1997 (29),€600k,1997,600.0,60,64,61,42
+Norway,Eliteserien,Kristiansund BK,24,Gustav Christensen,Left Winger,07/09/2004 (22),€350k,2004,350.0,55,55,60,34
+Norway,Eliteserien,Kristiansund BK,16,David Tufekcic,Right Winger,22/01/2004 (22),€600k,2004,600.0,59,59,51,52
+Norway,Eliteserien,Kristiansund BK,19,Leander Alvheim,Centre-Forward,15/09/2004 (22),€2.80m,2004,2800.0,69,57,68,76

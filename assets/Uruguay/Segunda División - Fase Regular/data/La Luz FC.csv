@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Uruguay,Segunda División - Fase Regular,La Luz FC,30,Juan Moreno,Goalkeeper,09/07/1999 (27),€300k,1999,300.0,55,37,44,45
+Uruguay,Segunda División - Fase Regular,La Luz FC,-,Facundo Méndez,Goalkeeper,23/07/2004 (22),-,2004,90.0,47,32,30,41
+Uruguay,Segunda División - Fase Regular,La Luz FC,1,Lusiel Gómez,Goalkeeper,29/10/2003 (22),-,2003,69.0,46,29,42,45
+Uruguay,Segunda División - Fase Regular,La Luz FC,-,Nahuel Pintado,Defender,24/09/2000 (25),-,2000,56.0,45,34,43,51
+Uruguay,Segunda División - Fase Regular,La Luz FC,25,Germán Peralta,Centre-Back,17/01/2004 (22),€375k,2004,375.0,56,36,45,55
+Uruguay,Segunda División - Fase Regular,La Luz FC,4,Francisco Martirena,Centre-Back,09/06/1999 (27),€300k,1999,300.0,55,46,40,59
+Uruguay,Segunda División - Fase Regular,La Luz FC,15,Tadeo Aguiar,Centre-Back,15/09/2004 (22),€125k,2004,125.0,49,33,39,43
+Uruguay,Segunda División - Fase Regular,La Luz FC,3,Nicolás Rodríguez,Centre-Back,01/05/2001 (25),€100k,2001,100.0,48,31,32,41
+Uruguay,Segunda División - Fase Regular,La Luz FC,22,Alejandro Prieto,Centre-Back,20/04/1991 (35),€25k,1991,25.0,41,36,37,43
+Uruguay,Segunda División - Fase Regular,La Luz FC,13,Germán Gabriel,Left-Back,04/09/1994 (32),€150k,1994,150.0,51,39,43,53
+Uruguay,Segunda División - Fase Regular,La Luz FC,2,Gabriel de León,Right-Back,03/03/1993 (33),€125k,1993,125.0,50,45,41,52
+Uruguay,Segunda División - Fase Regular,La Luz FC,6,Rodrigo Izquierdo,Right-Back,19/11/1992 (33),-,1992,50.0,45,39,38,40
+Uruguay,Segunda División - Fase Regular,La Luz FC,24,Jonathan Baeza,Defensive Midfield,31/05/2002 (24),€150k,2002,150.0,50,44,57,53
+Uruguay,Segunda División - Fase Regular,La Luz FC,23,Jonathan Barboza,Defensive Midfield,02/11/1990 (35),€25k,1990,25.0,41,38,43,35
+Uruguay,Segunda División - Fase Regular,La Luz FC,14,Pablo Porcile,Central Midfield,24/06/1996 (30),€250k,1996,250.0,54,52,50,41
+Uruguay,Segunda División - Fase Regular,La Luz FC,5,Juan Pérez,Central Midfield,24/03/2002 (24),€100k,2002,100.0,48,36,41,37
+Uruguay,Segunda División - Fase Regular,La Luz FC,8,Diego Vicente,Central Midfield,19/07/1998 (28),€100k,1998,100.0,48,48,48,36
+Uruguay,Segunda División - Fase Regular,La Luz FC,5,Matías Silva,Central Midfield,19/09/2004 (22),€50k,2004,50.0,43,34,40,33
+Uruguay,Segunda División - Fase Regular,La Luz FC,7,Joaquín Gottesman,Central Midfield,05/02/1996 (30),€50k,1996,50.0,44,31,41,36
+Uruguay,Segunda División - Fase Regular,La Luz FC,16,Luca Barreto,Right Midfield,24/04/2003 (23),€100k,2003,100.0,48,40,49,41
+Uruguay,Segunda División - Fase Regular,La Luz FC,19,Lucas Suárez,Attacking Midfield,02/07/2005 (21),€100k,2005,100.0,47,35,46,40
+Uruguay,Segunda División - Fase Regular,La Luz FC,10,Gonzalo Vega,Left Winger,29/06/1992 (34),€75k,1992,75.0,47,40,44,35
+Uruguay,Segunda División - Fase Regular,La Luz FC,17,Facundo Sosa,Right Winger,09/10/1995 (30),€150k,1995,150.0,51,46,46,43
+Uruguay,Segunda División - Fase Regular,La Luz FC,27,Nahuel Albano,Right Winger,12/02/2004 (22),€50k,2004,50.0,43,31,46,32
+Uruguay,Segunda División - Fase Regular,La Luz FC,26,Lucas Pias,Right Winger,16/02/2004 (22),€25k,2004,25.0,39,45,31,29
+Uruguay,Segunda División - Fase Regular,La Luz FC,18,Carlos Torres,Right Winger,20/10/2002 (23),-,2002,104.0,48,39,41,42
+Uruguay,Segunda División - Fase Regular,La Luz FC,-,Nicolás Sosa,Second Striker,20/04/2005 (21),€10k,2005,10.0,34,29,47,26
+Uruguay,Segunda División - Fase Regular,La Luz FC,29,Juan Facundo Crisafi,Centre-Forward,17/06/2004 (22),€50k,2004,50.0,43,31,32,44
+Uruguay,Segunda División - Fase Regular,La Luz FC,9,Federico Rodríguez,Centre-Forward,03/04/1991 (35),€25k,1991,25.0,41,26,31,35
+Uruguay,Segunda División - Fase Regular,La Luz FC,11,Federico Millacet,Centre-Forward,21/07/1991 (35),€25k,1991,25.0,41,32,38,42
+Uruguay,Segunda División - Fase Regular,La Luz FC,28,Maximiliano Brito,Centre-Forward,19/07/1991 (35),€25k,1991,25.0,41,34,32,44
+Uruguay,Segunda División - Fase Regular,La Luz FC,20,Jhonathan Ramis,Centre-Forward,06/11/1989 (36),€10k,1989,10.0,36,32,39,34
+Uruguay,Segunda División - Fase Regular,La Luz FC,21,Nawel Cayetano,Centre-Forward,27/09/2005 (20),-,2005,58.0,44,41,46,48

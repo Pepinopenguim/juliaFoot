@@ -1,0 +1,35 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Serbia,Super liga Srbije,FK Partizan Belgrade,1,Marko Milosevic,Goalkeeper,07/02/1991 (35),€100k,1991,100.0,49,44,36,39
+Serbia,Super liga Srbije,FK Partizan Belgrade,31,Milos Krunic,Goalkeeper,22/11/1996 (29),€100k,1996,100.0,48,30,45,47
+Serbia,Super liga Srbije,FK Partizan Belgrade,41,Tarik Banjic,Goalkeeper,02/02/2008 (18),-,2008,124.0,47,27,40,48
+Serbia,Super liga Srbije,FK Partizan Belgrade,40,Nikola Simic,Centre-Back,30/03/2007 (19),€6.00m,2007,6000.0,73,53,56,76
+Serbia,Super liga Srbije,FK Partizan Belgrade,21,Sidney Lima,Centre-Back,17/01/1997 (29),€2.50m,1997,2500.0,69,51,53,70
+Serbia,Super liga Srbije,FK Partizan Belgrade,24,Vukasin Djurdjevic,Centre-Back,24/01/2004 (22),€1.00m,2004,1000.0,62,44,56,66
+Serbia,Super liga Srbije,FK Partizan Belgrade,44,Stefan Milic,Centre-Back,06/07/2000 (26),€800k,2000,800.0,61,41,46,60
+Serbia,Super liga Srbije,FK Partizan Belgrade,5,Mateja Milovanovic,Centre-Back,18/04/2004 (22),€400k,2004,400.0,56,46,49,53
+Serbia,Super liga Srbije,FK Partizan Belgrade,23,Stefan Mitrovic,Centre-Back,22/05/1990 (36),€200k,1990,200.0,53,39,50,63
+Serbia,Super liga Srbije,FK Partizan Belgrade,66,Vojin Marinkovic,Centre-Back,14/02/2009 (17),€100k,2009,100.0,46,35,32,37
+Serbia,Super liga Srbije,FK Partizan Belgrade,33,Stefan Petrovic,Left-Back,01/03/2008 (18),€500k,2008,500.0,56,55,58,52
+Serbia,Super liga Srbije,FK Partizan Belgrade,4,Mario Jurcevic,Left-Back,01/06/1995 (31),€350k,1995,350.0,56,53,52,45
+Serbia,Super liga Srbije,FK Partizan Belgrade,20,Samson Nwulu,Right-Back,28/03/2007 (19),€400k,2007,400.0,55,62,40,47
+Serbia,Super liga Srbije,FK Partizan Belgrade,50,Milan Lazarevic,Right-Back,10/01/1997 (29),€100k,1997,100.0,48,48,36,35
+Serbia,Super liga Srbije,FK Partizan Belgrade,-,Vanja Djordjevic,Right-Back,17/01/2006 (20),€50k,2006,50.0,42,39,36,44
+Serbia,Super liga Srbije,FK Partizan Belgrade,88,Dusan Makevic,Defensive Midfield,30/04/2007 (19),€50k,2007,50.0,42,36,41,47
+Serbia,Super liga Srbije,FK Partizan Belgrade,14,Iddrisu Baba,Central Midfield,22/01/1996 (30),€900k,1996,900.0,62,53,65,52
+Serbia,Super liga Srbije,FK Partizan Belgrade,8,Aleks Zekovic,Central Midfield,16/11/2006 (19),€200k,2006,200.0,51,43,44,42
+Serbia,Super liga Srbije,FK Partizan Belgrade,11,Milan Vukotic,Attacking Midfield,05/10/2002 (23),€3.00m,2002,3000.0,70,64,74,57
+Serbia,Super liga Srbije,FK Partizan Belgrade,99,Bogdan Kostic,Attacking Midfield,17/01/2007 (19),€3.00m,2007,3000.0,68,54,66,61
+Serbia,Super liga Srbije,FK Partizan Belgrade,10,Igor Miladinovic,Attacking Midfield,08/06/2003 (23),€2.20m,2003,2200.0,68,59,67,43
+Serbia,Super liga Srbije,FK Partizan Belgrade,-,Mihajlo Petkovic,Attacking Midfield,27/05/2004 (22),€1.30m,2004,1300.0,64,63,61,55
+Serbia,Super liga Srbije,FK Partizan Belgrade,17,Milan Aleksic,Attacking Midfield,30/08/2005 (21),€800k,2005,800.0,60,50,54,42
+Serbia,Super liga Srbije,FK Partizan Belgrade,90,Zoran Alilovic,Attacking Midfield,14/03/2006 (20),€800k,2006,800.0,60,46,66,39
+Serbia,Super liga Srbije,FK Partizan Belgrade,32,Nemanja Trifunovic,Left Winger,29/06/2004 (22),€2.50m,2004,2500.0,68,74,56,46
+Serbia,Super liga Srbije,FK Partizan Belgrade,39,Ibrahim Zubairu,Left Winger,02/06/2004 (22),€1.60m,2004,1600.0,65,65,59,51
+Serbia,Super liga Srbije,FK Partizan Belgrade,7,Chaka Traorè,Left Winger,23/12/2004 (21),€900k,2004,900.0,61,66,62,47
+Serbia,Super liga Srbije,FK Partizan Belgrade,79,Dusan Jovanovic,Left Winger,07/02/2008 (18),€50k,2008,50.0,42,50,39,40
+Serbia,Super liga Srbije,FK Partizan Belgrade,19,Demba Seck,Right Winger,10/02/2001 (25),€2.50m,2001,2500.0,69,77,65,43
+Serbia,Super liga Srbije,FK Partizan Belgrade,27,Nikola Cumic,Right Winger,20/11/1998 (27),€800k,1998,800.0,61,69,64,44
+Serbia,Super liga Srbije,FK Partizan Belgrade,42,Matija Ninic,Right Winger,13/03/2006 (20),€150k,2006,150.0,49,54,56,33
+Serbia,Super liga Srbije,FK Partizan Belgrade,9,Erik Kojzek,Centre-Forward,02/01/2006 (20),€2.00m,2006,2000.0,66,54,63,56
+Serbia,Super liga Srbije,FK Partizan Belgrade,89,Jeh,Centre-Forward,24/10/1999 (26),€1.00m,1999,1000.0,63,56,57,58
+Serbia,Super liga Srbije,FK Partizan Belgrade,46,Marko Lekic,Centre-Forward,03/08/2003 (23),€50k,2003,50.0,44,37,34,40

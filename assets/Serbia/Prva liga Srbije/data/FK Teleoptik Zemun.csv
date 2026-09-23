@@ -1,0 +1,34 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,1,Marko Stailkovic,Goalkeeper,07/06/1997 (29),-,1997,92.0,48,32,34,51
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,12,Pavel Trajkovski,Goalkeeper,15/10/2007 (18),-,2007,104.0,46,40,38,46
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,31,Veljko Popovic,Goalkeeper,05/08/2009 (17),-,2009,102.0,46,26,29,44
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,4,Vojin Marinkovic,Centre-Back,14/02/2009 (17),€100k,2009,100.0,46,34,36,48
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,5,Dusan Cvetinovic,Centre-Back,24/12/1988 (37),€25k,1988,25.0,41,17,33,43
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,-,Vuk Toplicevic,Centre-Back,30/10/2006 (19),-,2006,97.0,46,34,35,44
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,15,Nikola Popovic,Centre-Back,22/10/2006 (19),-,2006,118.0,48,43,29,52
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,23,Matija Ljubojevic,Centre-Back,13/10/2007 (18),-,2007,87.0,45,30,28,33
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,27,Danilo Vukovic,Centre-Back,01/03/2008 (18),-,2008,57.0,42,31,15,46
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,16,Abdulmalik Mohammed,Left-Back,09/05/2007 (19),€150k,2007,150.0,49,56,52,42
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,3,Relja Premovic,Left-Back,03/11/2007 (18),-,2007,118.0,47,37,49,41
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,33,Despot Obrenovic,Right-Back,17/09/1998 (28),€25k,1998,25.0,40,44,30,42
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,2,Uros Stevanovic,Right-Back,14/04/2008 (18),-,2008,98.0,46,57,40,36
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,21,Danilo Bulatovic,Right-Back,04/06/2007 (19),-,2007,126.0,48,53,41,37
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,19,Filip Ivelja,Defensive Midfield,05/07/2002 (24),€200k,2002,200.0,52,35,59,68
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,26,Dusan Makevic,Defensive Midfield,30/04/2007 (19),€50k,2007,50.0,42,22,42,37
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,6,Filip Markisic,Defensive Midfield,19/04/1998 (28),-,1998,89.0,48,30,43,44
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,14,Vuk Adzic,Central Midfield,16/10/2007 (18),-,2007,93.0,46,41,54,39
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,25,Sergej Mladenovic,Central Midfield,04/04/2007 (19),-,2007,95.0,46,42,46,39
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,30,Danilo Bacanovic,Attacking Midfield,12/08/2000 (26),-,2000,56.0,45,36,39,37
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,11,Filip Ristic,Attacking Midfield,27/02/2004 (22),-,2004,95.0,47,42,46,33
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,20,Nikola Virijevic,Attacking Midfield,28/02/2007 (19),-,2007,53.0,42,44,42,32
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,22,Dusko Janackovic,Attacking Midfield,23/06/2008 (18),-,2008,113.0,46,35,40,39
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,8,Viktor Zivojinovic,Left Winger,15/03/1999 (27),€150k,1999,150.0,51,46,50,37
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,28,Dusan Jovanovic,Left Winger,07/02/2008 (18),€50k,2008,50.0,42,31,45,48
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,24,Ivan Martinovic,Left Winger,31/05/2007 (19),-,2007,76.0,44,48,52,37
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,10,Matija Ninic,Right Winger,13/03/2006 (20),€150k,2006,150.0,49,43,51,43
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,18,Stefan Djurovic,Right Winger,12/08/2008 (18),-,2008,78.0,44,48,36,49
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,29,Lazar Radosavljevic,Right Winger,09/02/2007 (19),-,2007,84.0,45,47,41,34
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,40,Stefan Scepovic,Centre-Forward,10/01/1990 (36),€25k,1990,25.0,41,35,36,41
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,7,Dusan Radovic,Centre-Forward,05/01/2008 (18),-,2008,78.0,44,37,44,43
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,9,Vasilije Krackovic,Centre-Forward,11/05/2007 (19),-,2007,75.0,44,40,42,41
+Serbia,Prva liga Srbije,FK Teleoptik Zemun,32,Bradley Besnard,Centre-Forward,12/11/2007 (18),-,2007,128.0,48,32,41,54

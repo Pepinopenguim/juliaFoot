@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,3. Liga,TSG 1899 Hoffenheim II,1,Lúkas Petersson,Goalkeeper,09/02/2004 (22),€600k,2004,600.0,59,44,57,55
+Germany,3. Liga,TSG 1899 Hoffenheim II,27,Tobias Trautner,Goalkeeper,05/03/1995 (31),€25k,1995,25.0,40,31,30,30
+Germany,3. Liga,TSG 1899 Hoffenheim II,32,Tim Philipp,Goalkeeper,21/12/2005 (20),-,2005,96.0,47,35,36,48
+Germany,3. Liga,TSG 1899 Hoffenheim II,33,Nils Schlosser,Goalkeeper,01/04/2007 (19),-,2007,57.0,43,30,32,35
+Germany,3. Liga,TSG 1899 Hoffenheim II,34,Nico Biedermann,Goalkeeper,19/02/2008 (18),-,2008,65.0,43,25,37,40
+Germany,3. Liga,TSG 1899 Hoffenheim II,6,Valentin Lässig,Centre-Back,03/03/2003 (23),€800k,2003,800.0,61,39,45,66
+Germany,3. Liga,TSG 1899 Hoffenheim II,13,Tristan Spranger,Centre-Back,27/09/2007 (18),€200k,2007,200.0,50,39,25,49
+Germany,3. Liga,TSG 1899 Hoffenheim II,40,Santino Pistrol,Centre-Back,26/08/2007 (19),€175k,2007,175.0,50,40,45,63
+Germany,3. Liga,TSG 1899 Hoffenheim II,44,Maxime Ndong-Penda,Centre-Back,01/03/2007 (19),€75k,2007,75.0,44,22,29,45
+Germany,3. Liga,TSG 1899 Hoffenheim II,47,Maximilian Theuer,Left-Back,13/12/2008 (17),€300k,2008,300.0,52,56,44,34
+Germany,3. Liga,TSG 1899 Hoffenheim II,22,Tim Müller,Left-Back,23/09/2004 (21),€175k,2004,175.0,51,46,45,40
+Germany,3. Liga,TSG 1899 Hoffenheim II,41,Finn Sherlock,Left-Back,04/07/2008 (18),-,2008,55.0,42,48,33,35
+Germany,3. Liga,TSG 1899 Hoffenheim II,2,Natnael Abraha,Right-Back,14/03/2008 (18),€400k,2008,400.0,54,46,45,48
+Germany,3. Liga,TSG 1899 Hoffenheim II,21,Timo Hildmann,Right-Back,01/10/2004 (21),€175k,2004,175.0,51,48,41,42
+Germany,3. Liga,TSG 1899 Hoffenheim II,4,Lars Strobl,Right-Back,15/04/2005 (21),€100k,2005,100.0,47,48,52,43
+Germany,3. Liga,TSG 1899 Hoffenheim II,15,Matthew Moore,Defensive Midfield,27/03/2007 (19),€750k,2007,750.0,59,42,46,56
+Germany,3. Liga,TSG 1899 Hoffenheim II,5,Klaus Gjasula,Defensive Midfield,14/12/1989 (36),€200k,1989,200.0,53,47,51,45
+Germany,3. Liga,TSG 1899 Hoffenheim II,8,Diren Dağdeviren,Defensive Midfield,08/03/2005 (21),€200k,2005,200.0,51,44,51,54
+Germany,3. Liga,TSG 1899 Hoffenheim II,20,Tiago Poller,Central Midfield,27/02/2007 (19),€250k,2007,250.0,52,48,54,44
+Germany,3. Liga,TSG 1899 Hoffenheim II,26,Krystof Cizek,Central Midfield,04/01/2008 (18),-,2008,81.0,44,37,45,41
+Germany,3. Liga,TSG 1899 Hoffenheim II,28,Florian Micheler,Attacking Midfield,17/05/2005 (21),€400k,2005,400.0,56,45,59,46
+Germany,3. Liga,TSG 1899 Hoffenheim II,23,Alex Honajzer,Attacking Midfield,20/02/2006 (20),€200k,2006,200.0,51,46,43,43
+Germany,3. Liga,TSG 1899 Hoffenheim II,10,Yasin Zor,Left Winger,25/10/2005 (20),€500k,2005,500.0,57,58,57,45
+Germany,3. Liga,TSG 1899 Hoffenheim II,19,Zain Biazid,Left Winger,14/01/2008 (18),€200k,2008,200.0,50,40,39,39
+Germany,3. Liga,TSG 1899 Hoffenheim II,7,Oskar Hencke,Right Winger,02/10/2007 (18),€400k,2007,400.0,55,50,51,43
+Germany,3. Liga,TSG 1899 Hoffenheim II,17,Blessing Makanda,Right Winger,14/02/2006 (20),€150k,2006,150.0,49,51,52,28
+Germany,3. Liga,TSG 1899 Hoffenheim II,30,Nader Jindaoui,Right Winger,16/11/1996 (29),€150k,1996,150.0,51,54,52,46
+Germany,3. Liga,TSG 1899 Hoffenheim II,18,Lion Wagenbach,Right Winger,16/04/2007 (19),€125k,2007,125.0,47,41,43,38
+Germany,3. Liga,TSG 1899 Hoffenheim II,25,Konstantin Aleksa,Centre-Forward,25/04/2007 (19),€1.00m,2007,1000.0,61,55,57,71
+Germany,3. Liga,TSG 1899 Hoffenheim II,11,Jykese Fields,Centre-Forward,14/06/2007 (19),€500k,2007,500.0,56,44,44,59
+Germany,3. Liga,TSG 1899 Hoffenheim II,9,Ben Opoku Labes,Centre-Forward,02/03/2004 (22),€200k,2004,200.0,52,43,45,45
+Germany,3. Liga,TSG 1899 Hoffenheim II,36,Jakov Dedic,Centre-Forward,27/08/2009 (17),€200k,2009,200.0,50,41,47,53

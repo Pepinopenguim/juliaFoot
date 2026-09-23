@@ -1,0 +1,36 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,1,Amil Siljevic,Goalkeeper,19/01/2007 (19),€400k,2007,400.0,55,40,45,42
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,33,Emil Möhler,Goalkeeper,16/06/2008 (18),€200k,2008,200.0,50,38,49,50
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,40,Sissis Efthimiou,Goalkeeper,18/08/2006 (20),-,2006,54.0,43,33,34,39
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,45,Benjamin Speight,Goalkeeper,14/01/2006 (20),-,2006,89.0,46,30,48,44
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,30,Jeremiaha Maluze,Centre-Back,11/11/2004 (21),€500k,2004,500.0,57,50,58,56
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,4,Julian Etse,Centre-Back,23/03/2006 (20),€300k,2006,300.0,53,31,40,57
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,21,Niklas Scheller,Centre-Back,13/10/2008 (17),€300k,2008,300.0,52,36,43,53
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,24,Derek Boakye Osei,Centre-Back,03/12/2006 (19),€150k,2006,150.0,49,45,46,56
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,5,Benjamin Kirchhoff,Centre-Back,11/11/1994 (31),-,1994,110.0,49,42,36,46
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,20,Philipp Eisele Yupanqui,Centre-Back,19/01/2007 (19),-,2007,106.0,46,37,32,51
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,25,Nicolas Peter,Centre-Back,14/05/2008 (18),-,2008,82.0,44,33,24,46
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,3,Pedro Guimaraes,Left-Back,10/04/2008 (18),€250k,2008,250.0,51,47,40,46
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,15,Nilo Neuendorff,Left-Back,15/12/2007 (18),-,2007,121.0,47,45,49,32
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,29,Nico Ochojski,Right-Back,09/01/1999 (27),€200k,1999,200.0,52,38,45,39
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,2,Maurice Spahn,Right-Back,21/11/2006 (19),€100k,2006,100.0,47,43,33,47
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,6,Ebu Bekir Is,Defensive Midfield,01/10/2008 (17),€700k,2008,700.0,58,47,59,61
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,27,Collin Owusu Etse,Defensive Midfield,13/07/2005 (21),€150k,2005,150.0,49,37,51,37
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,16,Davyd Ramaki,Defensive Midfield,18/08/2006 (20),€125k,2006,125.0,48,37,40,47
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,42,Rinto Hanashiro,Central Midfield,12/09/2005 (21),-,2005,119.0,48,38,42,51
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,8,Marvin Dills,Attacking Midfield,25/04/2007 (19),€800k,2007,800.0,59,49,58,52
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,19,George Didoss,Attacking Midfield,09/12/2004 (21),€150k,2004,150.0,50,42,44,45
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,39,Christian Prenaj,Attacking Midfield,16/01/2008 (18),€125k,2008,125.0,47,43,40,35
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,18,Metehan Yildirim,Attacking Midfield,07/03/2005 (21),€100k,2005,100.0,47,37,43,36
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,31,Henrik Peter,Attacking Midfield,28/09/2006 (19),€50k,2006,50.0,42,47,44,34
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,38,Lawrence Setordjie,Attacking Midfield,16/07/2008 (18),-,2008,61.0,43,34,45,36
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,23,Niko Ilicevic,Attacking Midfield,30/10/2010 (15),-,2010,117.0,47,42,49,43
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,14,Sadiki Chemwor,Left Winger,19/01/2008 (18),€100k,2008,100.0,46,54,36,42
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,17,Paul Wünsch,Left Winger,05/07/2005 (21),€100k,2005,100.0,47,39,49,33
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,22,Clement Nana-Sarhene,Left Winger,13/10/2006 (19),€75k,2006,75.0,45,45,47,37
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,37,Tobias Weigel,Right Winger,26/04/2007 (19),€300k,2007,300.0,53,51,58,50
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,10,Jonas Bauer,Right Winger,03/08/2003 (23),€100k,2003,100.0,48,52,43,46
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,36,Keito Kumashiro,Centre-Forward,25/10/2007 (18),€700k,2007,700.0,58,48,48,55
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,11,Cherif Cisse,Centre-Forward,20/11/2006 (19),€200k,2006,200.0,51,43,55,52
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,13,Alessandro Gaul Souza,Centre-Forward,20/06/2007 (19),€100k,2007,100.0,46,49,40,43
+Germany,Regionalliga Südwest,Eintracht Frankfurt II,9,Lukas Sonnenwald,Centre-Forward,09/02/2003 (23),€75k,2003,75.0,46,44,46,41

@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,2. Bundesliga,Arminia Bielefeld,1,Jonas Kersken,Goalkeeper,01/09/2000 (26),€1.00m,2000,1000.0,63,36,50,56
+Germany,2. Bundesliga,Arminia Bielefeld,18,Leo Oppermann,Goalkeeper,28/08/2001 (25),€250k,2001,250.0,54,42,45,53
+Germany,2. Bundesliga,Arminia Bielefeld,47,Philip Hildesheim,Goalkeeper,09/02/2005 (21),-,2005,80.0,46,35,43,50
+Germany,2. Bundesliga,Arminia Bielefeld,5,Maximilian Bauer,Centre-Back,09/02/2000 (26),€1.50m,2000,1500.0,65,48,45,74
+Germany,2. Bundesliga,Arminia Bielefeld,19,Maximilian Großer,Centre-Back,23/07/2001 (25),€700k,2001,700.0,60,38,44,56
+Germany,2. Bundesliga,Arminia Bielefeld,23,Leon Schneider,Centre-Back,19/06/2000 (26),€600k,2000,600.0,59,47,46,62
+Germany,2. Bundesliga,Arminia Bielefeld,3,Joel Felix,Centre-Back,13/01/1998 (28),€500k,1998,500.0,58,48,61,57
+Germany,2. Bundesliga,Arminia Bielefeld,29,Tim Handwerker,Left-Back,19/05/1998 (28),€600k,1998,600.0,60,65,54,42
+Germany,2. Bundesliga,Arminia Bielefeld,17,Arne Sicker,Left-Back,17/04/1997 (29),€400k,1997,400.0,57,52,52,44
+Germany,2. Bundesliga,Arminia Bielefeld,7,Henri Koudossou,Right-Back,03/09/1999 (27),€1.20m,1999,1200.0,64,74,60,49
+Germany,2. Bundesliga,Arminia Bielefeld,2,Felix Hagmann,Right-Back,29/01/2004 (22),€500k,2004,500.0,57,61,47,42
+Germany,2. Bundesliga,Arminia Bielefeld,21,Stefano Russo,Defensive Midfield,29/06/2000 (26),€1.20m,2000,1200.0,64,45,59,61
+Germany,2. Bundesliga,Arminia Bielefeld,38,Marius Wörl,Central Midfield,05/04/2004 (22),€1.50m,2004,1500.0,65,43,73,58
+Germany,2. Bundesliga,Arminia Bielefeld,31,Leon Jensen,Central Midfield,19/05/1997 (29),€700k,1997,700.0,61,52,60,52
+Germany,2. Bundesliga,Arminia Bielefeld,42,Till Wegener,Central Midfield,01/02/2009 (17),€500k,2009,500.0,56,45,51,54
+Germany,2. Bundesliga,Arminia Bielefeld,8,Sam Schreck,Central Midfield,29/01/1999 (27),€350k,1999,350.0,56,49,51,43
+Germany,2. Bundesliga,Arminia Bielefeld,13,Lukas Kunze,Central Midfield,14/06/1998 (28),€300k,1998,300.0,55,54,58,40
+Germany,2. Bundesliga,Arminia Bielefeld,44,Eyyüb Yasar,Central Midfield,21/01/2008 (18),€250k,2008,250.0,51,45,43,51
+Germany,2. Bundesliga,Arminia Bielefeld,6,Marvin Mehlem,Attacking Midfield,11/09/1997 (29),€800k,1997,800.0,62,47,55,52
+Germany,2. Bundesliga,Arminia Bielefeld,27,Benjamin Boakye,Left Winger,07/03/2005 (21),€1.20m,2005,1200.0,63,70,62,50
+Germany,2. Bundesliga,Arminia Bielefeld,10,Jannik Rochelt,Left Winger,27/09/1998 (27),€800k,1998,800.0,61,56,51,51
+Germany,2. Bundesliga,Arminia Bielefeld,43,Daniel Richter,Left Winger,08/04/2008 (18),€500k,2008,500.0,56,60,58,48
+Germany,2. Bundesliga,Arminia Bielefeld,14,Monju Momuluh,Right Winger,18/02/2002 (24),€1.80m,2002,1800.0,66,59,58,53
+Germany,2. Bundesliga,Arminia Bielefeld,30,Isaiah Young,Right Winger,30/03/1998 (28),€300k,1998,300.0,55,50,45,40
+Germany,2. Bundesliga,Arminia Bielefeld,9,David Min,Centre-Forward,23/06/1999 (27),€1.50m,1999,1500.0,66,65,61,69
+Germany,2. Bundesliga,Arminia Bielefeld,11,Joel Grodowski,Centre-Forward,30/11/1997 (28),€750k,1997,750.0,61,42,59,58

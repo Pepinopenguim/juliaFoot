@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Bayern,TSV 1860 Munich,30,Vitus Eicher,Goalkeeper,05/11/1990 (35),€100k,1990,100.0,49,24,35,58
+Germany,Regionalliga Bayern,TSV 1860 Munich,1,Paul Bachmann,Goalkeeper,19/07/2005 (21),€25k,2005,25.0,39,26,29,42
+Germany,Regionalliga Bayern,TSV 1860 Munich,23,Stefan Musa,Goalkeeper,23/05/2002 (24),-,2002,132.0,50,50,39,42
+Germany,Regionalliga Bayern,TSV 1860 Munich,33,Lasse Faßmann,Centre-Back,06/06/2006 (20),€200k,2006,200.0,51,45,41,52
+Germany,Regionalliga Bayern,TSV 1860 Munich,4,Felix Weber,Centre-Back,18/01/1995 (31),€100k,1995,100.0,49,35,48,54
+Germany,Regionalliga Bayern,TSV 1860 Munich,6,Benedikt Hoppe,Centre-Back,16/02/2001 (25),€50k,2001,50.0,44,40,32,44
+Germany,Regionalliga Bayern,TSV 1860 Munich,39,Ludwig Estermann,Centre-Back,06/02/2008 (18),-,2008,107.0,46,36,31,37
+Germany,Regionalliga Bayern,TSV 1860 Munich,47,Lance Fiedler,Left-Back,06/02/2007 (19),€200k,2007,200.0,50,57,55,48
+Germany,Regionalliga Bayern,TSV 1860 Munich,21,Moritz Seiffert,Left-Back,04/11/2000 (25),€150k,2000,150.0,51,52,47,41
+Germany,Regionalliga Bayern,TSV 1860 Munich,24,Mark Gevorgyan,Right-Back,01/06/2005 (21),€100k,2005,100.0,47,57,47,30
+Germany,Regionalliga Bayern,TSV 1860 Munich,2,Julian Bell,Right-Back,10/01/2003 (23),€75k,2003,75.0,46,45,49,44
+Germany,Regionalliga Bayern,TSV 1860 Munich,34,Edon Krasniqi,Right-Back,02/04/2008 (18),€25k,2008,25.0,38,37,34,30
+Germany,Regionalliga Bayern,TSV 1860 Munich,14,Dennis Dressel,Defensive Midfield,26/10/1998 (27),€300k,1998,300.0,55,40,47,52
+Germany,Regionalliga Bayern,TSV 1860 Munich,18,Eric Uhlmann,Defensive Midfield,05/01/2003 (23),€300k,2003,300.0,55,37,44,53
+Germany,Regionalliga Bayern,TSV 1860 Munich,25,Damjan Dordan,Defensive Midfield,11/01/2003 (23),€200k,2003,200.0,52,41,42,50
+Germany,Regionalliga Bayern,TSV 1860 Munich,10,Tunay Deniz,Central Midfield,02/02/1994 (32),€225k,1994,225.0,54,37,58,57
+Germany,Regionalliga Bayern,TSV 1860 Munich,8,Raphael Wach,Central Midfield,14/08/2003 (23),€75k,2003,75.0,46,43,55,32
+Germany,Regionalliga Bayern,TSV 1860 Munich,5,Mathew Collins,Central Midfield,01/12/2004 (21),€50k,2004,50.0,43,36,40,37
+Germany,Regionalliga Bayern,TSV 1860 Munich,13,Michael Eberwein,Attacking Midfield,11/03/1996 (30),€200k,1996,200.0,53,45,57,31
+Germany,Regionalliga Bayern,TSV 1860 Munich,19,Emre Erdoğan,Left Winger,24/02/2007 (19),€150k,2007,150.0,49,64,51,42
+Germany,Regionalliga Bayern,TSV 1860 Munich,27,Raphael Ott,Left Winger,15/12/2005 (20),€150k,2005,150.0,49,46,44,35
+Germany,Regionalliga Bayern,TSV 1860 Munich,11,Brahim Moumou,Left Winger,06/05/2001 (25),€25k,2001,25.0,40,38,40,40
+Germany,Regionalliga Bayern,TSV 1860 Munich,9,Fabio Wagner,Right Winger,09/12/2006 (19),€150k,2006,150.0,49,40,40,42
+Germany,Regionalliga Bayern,TSV 1860 Munich,17,Cristian Leone,Right Winger,12/01/2005 (21),€25k,2005,25.0,39,35,37,27
+Germany,Regionalliga Bayern,TSV 1860 Munich,7,Florian Niederlechner,Centre-Forward,24/10/1990 (35),€200k,1990,200.0,53,44,57,56
+Germany,Regionalliga Bayern,TSV 1860 Munich,12,Arian Ortivero Calderon,Centre-Forward,25/09/2007 (18),€75k,2007,75.0,44,46,35,46
+Germany,Regionalliga Bayern,TSV 1860 Munich,20,Noah Klose,Centre-Forward,30/01/2005 (21),-,2005,121.0,48,31,45,44

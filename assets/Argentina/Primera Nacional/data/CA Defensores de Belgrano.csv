@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Alejandro Medina,Goalkeeper,17/12/1986 (39),€25k,1986,25.0,41,31,30,44
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Nicolás Nocetti,Goalkeeper,18/08/2000 (26),€10k,2000,10.0,35,17,26,35
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Lautaro Daus,Goalkeeper,11/02/2004 (22),-,2004,104.0,48,34,30,52
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Nicolás Morro,Centre-Back,29/08/1997 (29),€100k,1997,100.0,48,38,34,54
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Diego Magallanes,Centre-Back,31/03/1997 (29),€100k,1997,100.0,48,34,37,48
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Gonzalo Gamarra,Centre-Back,13/06/1997 (29),€75k,1997,75.0,47,42,27,45
+Argentina,Primera Nacional,CA Defensores de Belgrano,6,Leonel Gigli,Centre-Back,11/12/1990 (35),€10k,1990,10.0,36,26,35,40
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Valentín Pisacreta,Centre-Back,21/02/2000 (26),-,2000,53.0,44,27,24,47
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Martín Rodríguez,Left-Back,29/05/1998 (28),€75k,1998,75.0,47,37,41,45
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Ian Pérez,Left-Back,12/05/1999 (27),€25k,1999,25.0,40,34,35,24
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Juan De Tomaso,Defensive Midfield,30/06/1993 (33),€125k,1993,125.0,50,34,34,51
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Luis Jérez Silva,Defensive Midfield,20/02/1989 (37),€10k,1989,10.0,36,30,37,27
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Agustín Benítez,Central Midfield,11/10/1999 (26),€325k,1999,325.0,56,47,60,56
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Ignacio Gutiérrez,Central Midfield,23/05/2002 (24),€225k,2002,225.0,53,50,62,46
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Leonardo Landriel,Central Midfield,14/07/1996 (30),€25k,1996,25.0,40,30,45,29
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Nicolás Borsotti,Central Midfield,30/10/2005 (20),€10k,2005,10.0,34,30,38,30
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Diego García,Attacking Midfield,21/06/1986 (40),€10k,1986,10.0,36,38,34,24
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Patricio Moyano,Left Winger,04/07/2003 (23),€275k,2003,275.0,54,63,60,45
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Brian Gómez,Left Winger,15/02/1994 (32),€100k,1994,100.0,49,56,52,42
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Ezequiel Aguirre,Right Winger,10/01/1992 (34),€250k,1992,250.0,55,61,56,47
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Leandro Ciccolini,Right Winger,22/04/1995 (31),€150k,1995,150.0,51,55,47,48
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Enzo González,Second Striker,25/09/2000 (25),€400k,2000,400.0,57,53,58,51
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Joaquín Ardaiz,Centre-Forward,11/01/1999 (27),€175k,1999,175.0,52,52,48,48
+Argentina,Primera Nacional,CA Defensores de Belgrano,-,Francisco Tcherkaski,Centre-Forward,20/09/2005 (21),€100k,2005,100.0,47,40,33,43

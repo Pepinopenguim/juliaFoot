@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Switzerland,Super League,FC Thun,1,Niklas Steffen,Goalkeeper,19/01/2001 (25),€2.00m,2001,2000.0,67,47,53,65
+Switzerland,Super League,FC Thun,25,Tim Spycher,Goalkeeper,13/04/2004 (22),€300k,2004,300.0,54,37,39,51
+Switzerland,Super League,FC Thun,22,Dario Wälti,Goalkeeper,23/01/2006 (20),-,2006,94.0,46,29,37,32
+Switzerland,Super League,FC Thun,34,Leo Stucki,Goalkeeper,20/12/2007 (18),-,2007,127.0,48,39,33,56
+Switzerland,Super League,FC Thun,19,Jan Bamert,Centre-Back,09/03/1998 (28),€1.00m,1998,1000.0,63,50,50,60
+Switzerland,Super League,FC Thun,4,Genís Montolio,Centre-Back,23/07/1996 (30),€800k,1996,800.0,62,34,55,67
+Switzerland,Super League,FC Thun,5,Nicolas Bürgy,Centre-Back,07/08/1995 (31),€800k,1995,800.0,62,46,48,68
+Switzerland,Super League,FC Thun,54,Louis Passavant,Centre-Back,06/03/2006 (20),€200k,2006,200.0,51,38,45,57
+Switzerland,Super League,FC Thun,23,Marco Bürki,Centre-Back,10/07/1993 (33),€150k,1993,150.0,51,50,38,54
+Switzerland,Super League,FC Thun,24,Mats Seiler,Centre-Back,04/08/2005 (21),€100k,2005,100.0,47,33,30,38
+Switzerland,Super League,FC Thun,2,Olivier Mambwa,Left-Back,05/12/2008 (17),€1.00m,2008,1000.0,60,57,64,46
+Switzerland,Super League,FC Thun,17,Ashvin Balaruban,Left-Back,08/08/2001 (25),€125k,2001,125.0,49,52,52,44
+Switzerland,Super League,FC Thun,47,Fabio Fehr,Right-Back,15/01/2000 (26),€1.50m,2000,1500.0,65,60,54,50
+Switzerland,Super League,FC Thun,37,Lucien Dähler,Right-Back,22/03/2001 (25),€500k,2001,500.0,58,42,49,47
+Switzerland,Super League,FC Thun,16,Justin Roth,Defensive Midfield,29/10/2000 (25),€700k,2000,700.0,60,47,43,50
+Switzerland,Super League,FC Thun,8,Fabio Saiz,Defensive Midfield,01/03/2001 (25),€600k,2001,600.0,59,47,49,58
+Switzerland,Super League,FC Thun,13,Nassim Zoukit,Defensive Midfield,30/04/2001 (25),€600k,2001,600.0,59,44,50,47
+Switzerland,Super League,FC Thun,14,Mattias Käit,Central Midfield,29/06/1998 (28),€1.20m,1998,1200.0,64,50,66,62
+Switzerland,Super League,FC Thun,21,Dorian Derbaci,Central Midfield,25/03/2006 (20),€700k,2006,700.0,59,54,58,51
+Switzerland,Super League,FC Thun,15,Patrik Kristal,Central Midfield,12/11/2007 (18),€175k,2007,175.0,50,35,51,40
+Switzerland,Super League,FC Thun,52,Adam Ilic,Central Midfield,03/05/2008 (18),€150k,2008,150.0,48,33,42,33
+Switzerland,Super League,FC Thun,70,Nils Reichmuth,Right Midfield,22/02/2002 (24),€1.00m,2002,1000.0,62,55,53,57
+Switzerland,Super League,FC Thun,18,Tom Strannegård,Left Midfield,29/04/2002 (24),€600k,2002,600.0,59,59,57,52
+Switzerland,Super League,FC Thun,30,Nico Maier,Attacking Midfield,02/07/2000 (26),€400k,2000,400.0,57,55,63,42
+Switzerland,Super League,FC Thun,20,Riccardo Braschi,Centre-Forward,24/08/2006 (20),€2.00m,2006,2000.0,66,56,63,72
+Switzerland,Super League,FC Thun,9,Furkan Dursun,Centre-Forward,14/03/2005 (21),€800k,2005,800.0,60,52,55,72
+Switzerland,Super League,FC Thun,26,Noah Christoffersson,Centre-Forward,11/05/1999 (27),€800k,1999,800.0,61,48,60,61
+Switzerland,Super League,FC Thun,33,Marc Gutbub,Centre-Forward,04/02/2003 (23),€600k,2003,600.0,59,42,64,69
+Switzerland,Super League,FC Thun,96,Brighton Labeau,Centre-Forward,01/01/1996 (30),€500k,1996,500.0,59,45,43,63
+Switzerland,Super League,FC Thun,80,Simon Lengen,Centre-Forward,04/09/2006 (20),€400k,2006,400.0,55,47,53,50

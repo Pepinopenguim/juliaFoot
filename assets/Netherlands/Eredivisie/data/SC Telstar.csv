@@ -1,0 +1,28 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Netherlands,Eredivisie,SC Telstar,1,Ronald Koeman Jr.,Goalkeeper,23/05/1995 (31),€700k,1995,700.0,61,43,52,60
+Netherlands,Eredivisie,SC Telstar,20,Daan Reiziger,Goalkeeper,18/06/2001 (25),€100k,2001,100.0,48,35,44,40
+Netherlands,Eredivisie,SC Telstar,13,Finn Mulder,Goalkeeper,01/02/2008 (18),-,2008,100.0,46,30,34,37
+Netherlands,Eredivisie,SC Telstar,16,Sem Valk,Centre-Back,16/02/2002 (24),€400k,2002,400.0,57,42,48,50
+Netherlands,Eredivisie,SC Telstar,4,Abdelnour Soualhia,Centre-Back,27/06/2001 (25),€300k,2001,300.0,55,42,48,48
+Netherlands,Eredivisie,SC Telstar,43,Marvin Peersman,Centre-Back,10/02/1991 (35),€250k,1991,250.0,55,36,43,55
+Netherlands,Eredivisie,SC Telstar,24,Abdelraffie Benzzine,Centre-Back,04/04/2006 (20),-,2006,97.0,46,32,38,32
+Netherlands,Eredivisie,SC Telstar,25,Yamano Olfers,Centre-Back,02/08/2006 (20),-,2006,56.0,43,36,33,40
+Netherlands,Eredivisie,SC Telstar,15,Nigel Ogidi Nwankwo,Left-Back,04/08/1998 (28),€125k,1998,125.0,50,37,35,40
+Netherlands,Eredivisie,SC Telstar,18,Gabi Caschili,Right-Back,14/07/2003 (23),€200k,2003,200.0,52,55,44,51
+Netherlands,Eredivisie,SC Telstar,17,Nils Rossen,Defensive Midfield,01/08/2004 (22),€700k,2004,700.0,60,49,56,53
+Netherlands,Eredivisie,SC Telstar,23,Noach Shenkman,Defensive Midfield,02/10/2006 (19),€150k,2006,150.0,49,41,44,47
+Netherlands,Eredivisie,SC Telstar,30,Tyrone Owusu,Central Midfield,05/03/1999 (27),€600k,1999,600.0,59,55,61,59
+Netherlands,Eredivisie,SC Telstar,6,Isaiah Ahmed,Central Midfield,28/12/2005 (20),€125k,2005,125.0,48,52,47,43
+Netherlands,Eredivisie,SC Telstar,3,Gerald Alders,Right Midfield,07/05/2005 (21),€700k,2005,700.0,59,55,53,46
+Netherlands,Eredivisie,SC Telstar,28,Rojendro Oudsten,Right Midfield,12/11/2007 (18),€100k,2007,100.0,46,38,57,44
+Netherlands,Eredivisie,SC Telstar,2,Jeff Hardeveld,Left Midfield,27/02/1995 (31),€450k,1995,450.0,58,50,48,54
+Netherlands,Eredivisie,SC Telstar,5,Prince Aning,Left Midfield,23/04/2004 (22),€175k,2004,175.0,51,45,47,42
+Netherlands,Eredivisie,SC Telstar,27,Patrick Brouwer,Attacking Midfield,19/03/2001 (25),€750k,2001,750.0,61,51,55,49
+Netherlands,Eredivisie,SC Telstar,14,Harrie Kuster,Attacking Midfield,11/09/2005 (21),€650k,2005,650.0,59,50,51,45
+Netherlands,Eredivisie,SC Telstar,7,Rui Mendes,Attacking Midfield,10/11/1999 (26),€200k,1999,200.0,52,48,43,51
+Netherlands,Eredivisie,SC Telstar,19,Fabiano Rust,Attacking Midfield,16/01/2005 (21),€125k,2005,125.0,48,40,49,47
+Netherlands,Eredivisie,SC Telstar,8,Emirhan Demircan,Left Winger,20/01/2005 (21),€450k,2005,450.0,56,48,48,40
+Netherlands,Eredivisie,SC Telstar,21,Fofin Turay,Left Winger,07/06/2004 (22),€100k,2004,100.0,47,51,39,32
+Netherlands,Eredivisie,SC Telstar,42,Ar'jany Martha,Right Winger,04/09/2003 (23),€700k,2003,700.0,60,70,48,35
+Netherlands,Eredivisie,SC Telstar,11,Nökkvi Thórisson,Centre-Forward,13/08/1999 (27),€400k,1999,400.0,57,45,55,50
+Netherlands,Eredivisie,SC Telstar,9,Jelani Seedorf,Centre-Forward,12/12/2004 (21),€250k,2004,250.0,53,45,48,55

@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Italy,Serie B,US Catanzaro,22,Mirko Pigliacelli,Goalkeeper,30/06/1993 (33),€400k,1993,400.0,57,35,50,53
+Italy,Serie B,US Catanzaro,1,Christian Marietta,Goalkeeper,14/04/2002 (24),€250k,2002,250.0,54,25,40,57
+Italy,Serie B,US Catanzaro,99,Edoardo Borrelli,Goalkeeper,23/07/2004 (22),€50k,2004,50.0,43,19,31,46
+Italy,Serie B,US Catanzaro,4,Matias Antonini,Centre-Back,09/04/1998 (28),€1.50m,1998,1500.0,66,48,60,71
+Italy,Serie B,US Catanzaro,3,Marco Imperiale,Centre-Back,01/05/1999 (27),€1.00m,1999,1000.0,63,47,50,63
+Italy,Serie B,US Catanzaro,24,Marco Ruggero,Centre-Back,01/06/2000 (26),€900k,2000,900.0,62,49,55,71
+Italy,Serie B,US Catanzaro,6,Niccolò Postiglione,Centre-Back,16/04/2005 (21),€600k,2005,600.0,58,50,41,54
+Italy,Serie B,US Catanzaro,26,Bruno Verrengia,Centre-Back,22/09/2003 (23),€400k,2003,400.0,56,40,47,70
+Italy,Serie B,US Catanzaro,93,Mehdi Dorval,Left-Back,09/02/2001 (25),€1.80m,2001,1800.0,67,63,65,56
+Italy,Serie B,US Catanzaro,27,Antonio Candela,Right-Back,27/04/2000 (26),€700k,2000,700.0,60,60,58,55
+Italy,Serie B,US Catanzaro,62,Ruggero Frosinini,Right-Back,16/02/2001 (25),€500k,2001,500.0,58,60,52,56
+Italy,Serie B,US Catanzaro,10,Jacopo Petriccione,Defensive Midfield,22/02/1995 (31),€500k,1995,500.0,59,49,51,55
+Italy,Serie B,US Catanzaro,14,Samuel Giovane,Central Midfield,28/03/2003 (23),€1.20m,2003,1200.0,64,48,58,56
+Italy,Serie B,US Catanzaro,28,Franky Tchaouna,Central Midfield,19/09/2005 (21),€250k,2005,250.0,53,50,52,41
+Italy,Serie B,US Catanzaro,20,Simone Pafundi,Attacking Midfield,14/03/2006 (20),€4.50m,2006,4500.0,71,59,71,63
+Italy,Serie B,US Catanzaro,30,Gabriele Alesi,Attacking Midfield,28/01/2004 (22),€1.40m,2004,1400.0,64,55,70,44
+Italy,Serie B,US Catanzaro,21,Federico Cassa,Attacking Midfield,01/02/2006 (20),€700k,2006,700.0,59,54,59,50
+Italy,Serie B,US Catanzaro,98,Nicola Mosti,Attacking Midfield,07/02/1998 (28),€600k,1998,600.0,60,54,59,42
+Italy,Serie B,US Catanzaro,8,Andrej Pogacar,Attacking Midfield,20/08/2002 (24),€400k,2002,400.0,57,54,58,45
+Italy,Serie B,US Catanzaro,29,Federico Di Francesco,Left Winger,14/06/1994 (32),€600k,1994,600.0,60,51,61,52
+Italy,Serie B,US Catanzaro,77,Marco D'Alessandro,Right Winger,17/02/1991 (35),€150k,1991,150.0,51,54,59,38
+Italy,Serie B,US Catanzaro,18,Alejo Garnica,Right Winger,31/03/2004 (22),€125k,2004,125.0,49,51,46,38
+Italy,Serie B,US Catanzaro,7,Nicolò Buso,Second Striker,01/02/2000 (26),€800k,2000,800.0,61,59,61,59
+Italy,Serie B,US Catanzaro,80,Francesco Reita,Second Striker,23/10/2008 (17),-,2008,98.0,46,41,48,31
+Italy,Serie B,US Catanzaro,9,Pietro Iemmello,Centre-Forward,06/03/1992 (34),€700k,1992,700.0,61,55,45,63
+Italy,Serie B,US Catanzaro,31,Emanuele Pecorino,Centre-Forward,15/07/2001 (25),€600k,2001,600.0,59,47,61,53
+Italy,Serie B,US Catanzaro,19,N'Dri Koffi,Centre-Forward,09/03/2002 (24),€400k,2002,400.0,57,45,56,66
+Italy,Serie B,US Catanzaro,44,Solomon Loubao,Centre-Forward,03/12/2005 (20),€300k,2005,300.0,54,48,52,55
+Italy,Serie B,US Catanzaro,91,Gabriel Arditi,Centre-Forward,13/10/2006 (19),€250k,2006,250.0,52,45,48,54
+Italy,Serie B,US Catanzaro,25,Franck Tchaouna,Centre-Forward,19/09/2005 (21),€125k,2005,125.0,48,44,34,58

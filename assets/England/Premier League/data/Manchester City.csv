@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+England,Premier League,Manchester City,1,Gianluigi Donnarumma,Goalkeeper,25/02/1999 (27),€45.00m,1999,45000.0,89,62,72,88
+England,Premier League,Manchester City,28,Gerónimo Rulli,Goalkeeper,20/05/1992 (34),€6.00m,1992,6000.0,76,52,62,71
+England,Premier League,Manchester City,13,Marcus Bettinelli,Goalkeeper,24/05/1992 (34),€300k,1992,300.0,56,38,52,55
+England,Premier League,Manchester City,6,Marc Guéhi,Centre-Back,13/07/2000 (26),€70.00m,2000,70000.0,92,73,68,97
+England,Premier League,Manchester City,24,Josko Gvardiol,Centre-Back,23/01/2002 (24),€70.00m,2002,70000.0,92,75,71,96
+England,Premier League,Manchester City,3,Rúben Dias,Centre-Back,14/05/1997 (29),€55.00m,1997,55000.0,91,62,79,97
+England,Premier League,Manchester City,45,Abdukodir Khusanov,Centre-Back,29/02/2004 (22),€50.00m,2004,50000.0,89,68,74,90
+England,Premier League,Manchester City,22,Vitor Reis,Centre-Back,12/01/2006 (20),€30.00m,2006,30000.0,84,81,72,86
+England,Premier League,Manchester City,33,Nico O'Reilly,Left-Back,21/03/2005 (21),€70.00m,2005,70000.0,91,88,81,81
+England,Premier League,Manchester City,21,Rayan Aït-Nouri,Left-Back,06/06/2001 (25),€40.00m,2001,40000.0,88,89,82,69
+England,Premier League,Manchester City,59,Josh Wilson-Esbrand,Left-Back,26/12/2002 (23),€2.50m,2002,2500.0,69,65,65,59
+England,Premier League,Manchester City,27,Matheus Nunes,Right-Back,27/08/1998 (28),€50.00m,1998,50000.0,90,87,78,81
+England,Premier League,Manchester City,82,Rico Lewis,Right-Back,21/11/2004 (21),€28.00m,2004,28000.0,85,89,81,73
+England,Premier League,Manchester City,5,Elliot Anderson,Defensive Midfield,06/11/2002 (23),€110.00m,2002,110000.0,95,65,87,91
+England,Premier League,Manchester City,32,Ayyoub Bouaddi,Defensive Midfield,02/10/2007 (18),€80.00m,2007,80000.0,91,72,84,86
+England,Premier League,Manchester City,17,Enzo Fernández,Central Midfield,17/01/2001 (25),€100.00m,2001,100000.0,95,78,97,85
+England,Premier League,Manchester City,8,Mateo Kovacic,Central Midfield,06/05/1994 (32),€10.00m,1994,10000.0,79,71,82,74
+England,Premier League,Manchester City,10,Rayan Cherki,Attacking Midfield,17/08/2003 (23),€90.00m,2003,90000.0,94,79,91,70
+England,Premier League,Manchester City,47,Phil Foden,Attacking Midfield,28/05/2000 (26),€70.00m,2000,70000.0,92,79,89,81
+England,Premier League,Manchester City,11,Jérémy Doku,Left Winger,27/05/2002 (24),€75.00m,2002,75000.0,92,98,80,69
+England,Premier League,Manchester City,7,Iliman Ndiaye,Left Winger,06/03/2000 (26),€55.00m,2000,55000.0,90,88,84,78
+England,Premier League,Manchester City,42,Antoine Semenyo,Right Winger,07/01/2000 (26),€80.00m,2000,80000.0,93,84,91,76
+England,Premier League,Manchester City,37,Allan,Right Winger,19/04/2004 (22),€20.00m,2004,20000.0,82,88,72,62
+England,Premier League,Manchester City,56,Ryan McAidoo,Right Winger,24/06/2008 (18),€8.00m,2008,8000.0,74,81,66,59
+England,Premier League,Manchester City,9,Erling Haaland,Centre-Forward,21/07/2000 (26),€220.00m,2000,220000.0,100,78,86,96

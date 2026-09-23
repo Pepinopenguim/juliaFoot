@@ -1,0 +1,33 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,31,Denilson Ojeda,Goalkeeper,12/08/2001 (25),€125k,2001,125.0,49,36,41,46
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,1,Yosmel Gil,Goalkeeper,11/05/2001 (25),€75k,2001,75.0,46,35,41,42
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,22,Carlos Hernández,Goalkeeper,06/11/2002 (23),€50k,2002,50.0,44,30,25,46
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,3,Mauricio Labranche,Centre-Back,17/02/2006 (20),€75k,2006,75.0,45,42,35,43
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,25,Jader Córdoba,Centre-Back,05/08/2006 (20),€75k,2006,75.0,45,23,38,48
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,27,Deibert Figueroa,Centre-Back,16/06/2008 (18),€75k,2008,75.0,44,30,26,46
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,17,Gerson Freitez,Centre-Back,(-),€25k,False,25.0,41,32,24,37
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,18,Eliel Alejos,Centre-Back,05/07/2002 (24),-,2002,112.0,49,31,33,52
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,2,Manuel Tapia,Left-Back,28/06/2007 (19),-,2007,52.0,42,46,37,42
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,16,Luis David Ibargüen,Right-Back,29/01/2005 (21),€125k,2005,125.0,48,54,41,45
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,6,José Mendoza,Right-Back,10/05/2007 (19),€75k,2007,75.0,44,41,37,33
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,26,Yeiber Perlaza,Right-Back,05/06/2008 (18),€25k,2008,25.0,38,45,28,34
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,29,Samuel Machado,Right-Back,24/10/2003 (22),€25k,2003,25.0,40,40,38,43
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,8,Jesús Chacón,Defensive Midfield,08/06/2001 (25),€175k,2001,175.0,51,32,50,49
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,30,Brayan Suárez,Central Midfield,17/08/2003 (23),€125k,2003,125.0,49,46,47,48
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,16,Gustavo Sequera,Central Midfield,13/11/2006 (19),€50k,2006,50.0,42,34,47,32
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,19,Farid Cardenas,Central Midfield,22/12/2006 (19),€50k,2006,50.0,42,36,38,31
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,10,José Torres,Central Midfield,19/06/1993 (33),€25k,1993,25.0,41,31,43,41
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,11,José Castillo,Attacking Midfield,02/07/2004 (22),€175k,2004,175.0,51,44,56,52
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,32,Santiago Garzón,Attacking Midfield,20/12/2004 (21),€175k,2004,175.0,51,37,53,31
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,24,Yonkeli Palmera,Attacking Midfield,(-),€50k,False,50.0,45,41,37,39
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,8,Jesus Fachetti,Attacking Midfield,19/02/2009 (17),-,2009,113.0,46,42,60,40
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,28,David Loreto,Left Winger,20/10/2001 (24),€150k,2001,150.0,50,48,52,38
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,19,Álvaro Buitrago,Left Winger,10/04/2005 (21),€50k,2005,50.0,43,39,47,42
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,21,Kevin González,Left Winger,19/10/2003 (22),€50k,2003,50.0,44,41,45,35
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,33,Cesar Abreu,Left Winger,(-),-,False,29.0,42,31,30,26
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,20,Eli Ordóñez,Right Winger,05/01/2005 (21),€150k,2005,150.0,49,50,46,37
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,-,Edwuin Rodríguez,Right Winger,23/07/2004 (22),€50k,2004,50.0,43,42,44,24
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,7,Luis Alvarez,Centre-Forward,24/03/2007 (19),€200k,2007,200.0,50,41,46,55
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,9,Víctor Viez,Centre-Forward,10/01/1999 (27),€75k,1999,75.0,46,35,39,44
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,26,Jeremi Marquez,Centre-Forward,02/02/2008 (18),€50k,2008,50.0,42,32,39,54
+Venezuela,Liga FUTVE 2,Yaracuyanos FC,19,Joshiel Varoni,Centre-Forward,(-),-,False,58.0,46,44,37,49

@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Scotland,Scottish Championship,Greenock Morton FC,1,Elyh Harrison,Goalkeeper,19/02/2006 (20),€75k,2006,75.0,45,40,46,45
+Scotland,Scottish Championship,Greenock Morton FC,41,Sam Murdoch,Goalkeeper,19/07/2007 (19),€25k,2007,25.0,38,23,30,37
+Scotland,Scottish Championship,Greenock Morton FC,31,Brian Kinnear,Goalkeeper,16/01/2001 (25),-,2001,96.0,48,37,38,47
+Scotland,Scottish Championship,Greenock Morton FC,4,Christopher Cupps,Centre-Back,26/05/2008 (18),€100k,2008,100.0,46,37,48,43
+Scotland,Scottish Championship,Greenock Morton FC,5,Phil Croker,Centre-Back,09/10/2006 (19),-,2006,121.0,48,41,37,48
+Scotland,Scottish Championship,Greenock Morton FC,6,Calvin Okike,Centre-Back,10/10/2007 (18),-,2007,57.0,43,37,34,49
+Scotland,Scottish Championship,Greenock Morton FC,52,Laiith Fairnie,Centre-Back,21/04/2005 (21),-,2005,72.0,45,38,37,46
+Scotland,Scottish Championship,Greenock Morton FC,23,Jackson Longridge,Left-Back,12/04/1995 (31),€25k,1995,25.0,40,45,42,30
+Scotland,Scottish Championship,Greenock Morton FC,2,Cammy Ballantyne,Right-Back,13/04/1997 (29),€75k,1997,75.0,47,42,42,42
+Scotland,Scottish Championship,Greenock Morton FC,27,Iain Wilson,Defensive Midfield,15/12/1998 (27),€75k,1998,75.0,47,42,59,44
+Scotland,Scottish Championship,Greenock Morton FC,47,Harry Cochrane,Central Midfield,24/04/2001 (25),€100k,2001,100.0,48,35,45,39
+Scotland,Scottish Championship,Greenock Morton FC,19,Kerr Robertson,Central Midfield,19/03/2006 (20),€75k,2006,75.0,45,36,46,43
+Scotland,Scottish Championship,Greenock Morton FC,21,Grant Gillespie,Central Midfield,02/07/1991 (35),€25k,1991,25.0,41,38,37,34
+Scotland,Scottish Championship,Greenock Morton FC,25,MacKenzie Carse,Central Midfield,29/02/2004 (22),-,2004,84.0,46,31,41,38
+Scotland,Scottish Championship,Greenock Morton FC,8,Grant Savoury,Attacking Midfield,07/07/2000 (26),€125k,2000,125.0,49,46,43,35
+Scotland,Scottish Championship,Greenock Morton FC,20,Callum Sandilands,Attacking Midfield,07/09/2005 (21),-,2005,121.0,48,44,63,37
+Scotland,Scottish Championship,Greenock Morton FC,17,Sahil Bashir,Left Winger,26/01/2006 (20),€125k,2006,125.0,48,58,46,49
+Scotland,Scottish Championship,Greenock Morton FC,18,Michael Garrity,Left Winger,06/07/2002 (24),€100k,2002,100.0,48,52,53,39
+Scotland,Scottish Championship,Greenock Morton FC,12,Dylan Borso,Right Winger,02/06/2006 (20),€200k,2006,200.0,51,56,46,42
+Scotland,Scottish Championship,Greenock Morton FC,29,Michael O'Halloran,Right Winger,06/01/1991 (35),€25k,1991,25.0,41,48,39,33
+Scotland,Scottish Championship,Greenock Morton FC,-,Zach Robinson,Centre-Forward,11/06/2002 (24),€250k,2002,250.0,54,48,49,58
+Scotland,Scottish Championship,Greenock Morton FC,10,Eamonn Brophy,Centre-Forward,10/03/1996 (30),€75k,1996,75.0,47,49,34,43
+Scotland,Scottish Championship,Greenock Morton FC,9,Jayden Gorman,Centre-Forward,25/01/2003 (23),-,2003,93.0,47,31,46,53

@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Serbia,Super liga Srbije,FK Zemun,1,Marko Knezevic,Goalkeeper,29/03/1989 (37),€50k,1989,50.0,45,24,27,33
+Serbia,Super liga Srbije,FK Zemun,89,Mladen Zivkovic,Goalkeeper,26/08/1989 (37),€50k,1989,50.0,45,29,39,42
+Serbia,Super liga Srbije,FK Zemun,53,Leon Borkovic,Goalkeeper,11/08/2003 (23),-,2003,117.0,49,39,38,46
+Serbia,Super liga Srbije,FK Zemun,5,Djordje Jovanovic,Centre-Back,07/01/2001 (25),€450k,2001,450.0,57,39,54,52
+Serbia,Super liga Srbije,FK Zemun,66,Vasilije Bakic,Centre-Back,24/05/2000 (26),€150k,2000,150.0,51,41,38,48
+Serbia,Super liga Srbije,FK Zemun,21,Ivan Ostojic,Centre-Back,26/06/1989 (37),€50k,1989,50.0,45,32,25,48
+Serbia,Super liga Srbije,FK Zemun,4,Ilija Kostic,Centre-Back,07/07/2006 (20),-,2006,118.0,48,30,38,48
+Serbia,Super liga Srbije,FK Zemun,88,Aleksandar Kadijevic,Left-Back,11/10/2002 (23),€150k,2002,150.0,50,55,43,42
+Serbia,Super liga Srbije,FK Zemun,16,Milan Spremo,Left-Back,27/04/1995 (31),€100k,1995,100.0,49,43,53,45
+Serbia,Super liga Srbije,FK Zemun,25,Dejan Paradjina,Right-Back,05/02/1999 (27),€150k,1999,150.0,51,51,46,42
+Serbia,Super liga Srbije,FK Zemun,-,Marko Ivanovic,Right-Back,30/09/2004 (21),-,2004,127.0,49,40,44,45
+Serbia,Super liga Srbije,FK Zemun,81,Strahinja Belacevic,Right-Back,18/10/2006 (19),-,2006,99.0,47,40,44,31
+Serbia,Super liga Srbije,FK Zemun,23,Milan Jokic,Defensive Midfield,21/03/1995 (31),€250k,1995,250.0,54,46,48,58
+Serbia,Super liga Srbije,FK Zemun,32,Mykhailo Meskhi,Defensive Midfield,26/02/1997 (29),€200k,1997,200.0,53,42,48,47
+Serbia,Super liga Srbije,FK Zemun,6,Zarko Bogdanovic,Defensive Midfield,18/03/2006 (20),€50k,2006,50.0,42,39,40,41
+Serbia,Super liga Srbije,FK Zemun,8,Ognjen Ilic,Central Midfield,02/09/1999 (27),€350k,1999,350.0,56,38,50,55
+Serbia,Super liga Srbije,FK Zemun,20,Djordje Petrovic,Central Midfield,30/03/1998 (28),€200k,1998,200.0,53,42,48,48
+Serbia,Super liga Srbije,FK Zemun,29,Andrej Milosevic,Central Midfield,22/11/2007 (18),€50k,2007,50.0,42,40,44,35
+Serbia,Super liga Srbije,FK Zemun,27,Uros Ljubomirac,Central Midfield,12/04/1990 (36),€25k,1990,25.0,41,35,41,38
+Serbia,Super liga Srbije,FK Zemun,19,Godswill Vadze,Attacking Midfield,04/09/2001 (25),€150k,2001,150.0,50,42,52,30
+Serbia,Super liga Srbije,FK Zemun,77,Leon Iliev,Attacking Midfield,26/03/2006 (20),-,2006,66.0,44,32,37,31
+Serbia,Super liga Srbije,FK Zemun,31,Nemanja Kalat,Left Winger,13/10/2005 (20),€500k,2005,500.0,57,57,54,39
+Serbia,Super liga Srbije,FK Zemun,7,Dimitrije Tabakovic,Left Winger,03/06/2004 (22),€450k,2004,450.0,57,59,49,46
+Serbia,Super liga Srbije,FK Zemun,10,Nemanja Belakovic,Left Winger,08/01/1997 (29),€400k,1997,400.0,57,53,50,39
+Serbia,Super liga Srbije,FK Zemun,11,Sasa Knezevic,Right Winger,18/08/2004 (22),€250k,2004,250.0,53,50,51,33
+Serbia,Super liga Srbije,FK Zemun,75,Ilija Pesic,Right Winger,06/08/2007 (19),€100k,2007,100.0,46,58,48,34
+Serbia,Super liga Srbije,FK Zemun,45,Marko Saric,Centre-Forward,28/11/1998 (27),€250k,1998,250.0,54,37,50,59
+Serbia,Super liga Srbije,FK Zemun,9,Novak Petrusic,Centre-Forward,02/03/2005 (21),€100k,2005,100.0,47,40,38,54
+Serbia,Super liga Srbije,FK Zemun,12,Eduvie Ikoba,Centre-Forward,26/10/1997 (28),€50k,1997,50.0,44,35,43,37

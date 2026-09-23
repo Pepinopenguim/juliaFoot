@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Romania,SuperLiga,Petrolul Ploiesti,38,Lukas Zima,Goalkeeper,09/01/1994 (32),€450k,1994,450.0,58,33,51,39
+Romania,SuperLiga,Petrolul Ploiesti,12,Ștefan Georgescu,Goalkeeper,30/09/2001 (24),-,2001,78.0,46,37,35,38
+Romania,SuperLiga,Petrolul Ploiesti,1,Ștefan Rădulescu,Goalkeeper,02/03/2010 (16),-,2010,50.0,42,24,37,53
+Romania,SuperLiga,Petrolul Ploiesti,71,Breston Malula,Centre-Back,31/10/2000 (25),€400k,2000,400.0,57,38,54,61
+Romania,SuperLiga,Petrolul Ploiesti,24,Adam Zaian,Centre-Back,14/06/2004 (22),€300k,2004,300.0,54,41,46,51
+Romania,SuperLiga,Petrolul Ploiesti,4,Paul Papp,Centre-Back,11/11/1989 (36),€150k,1989,150.0,52,43,42,62
+Romania,SuperLiga,Petrolul Ploiesti,2,Andres Dumitrescu,Left-Back,11/03/2001 (25),€650k,2001,650.0,60,54,61,50
+Romania,SuperLiga,Petrolul Ploiesti,22,Mark Țuțu,Right-Back,02/01/2004 (22),€750k,2004,750.0,60,65,62,39
+Romania,SuperLiga,Petrolul Ploiesti,66,Tiberiu Căpușă,Right-Back,06/04/1998 (28),€550k,1998,550.0,59,57,52,54
+Romania,SuperLiga,Petrolul Ploiesti,29,Kilian Ludewig,Right-Back,05/03/2000 (26),€150k,2000,150.0,51,49,52,49
+Romania,SuperLiga,Petrolul Ploiesti,-,Atay Akgün,Right-Back,28/06/2008 (18),-,2008,112.0,46,42,42,39
+Romania,SuperLiga,Petrolul Ploiesti,18,Calal Hüseynov,Defensive Midfield,02/01/2003 (23),€700k,2003,700.0,60,41,67,59
+Romania,SuperLiga,Petrolul Ploiesti,26,Liviu Argeșanu,Defensive Midfield,26/01/2010 (16),€25k,2010,25.0,38,28,35,39
+Romania,SuperLiga,Petrolul Ploiesti,10,Alejandro Bran,Central Midfield,05/03/2001 (25),€550k,2001,550.0,59,45,62,47
+Romania,SuperLiga,Petrolul Ploiesti,80,Mario Ioniță,Central Midfield,17/03/2007 (19),€250k,2007,250.0,52,39,53,47
+Romania,SuperLiga,Petrolul Ploiesti,8,Lucho Vega,Central Midfield,09/04/1999 (27),€225k,1999,225.0,53,44,54,49
+Romania,SuperLiga,Petrolul Ploiesti,21,David Paraschiv,Central Midfield,28/09/2006 (19),€100k,2006,100.0,47,44,52,43
+Romania,SuperLiga,Petrolul Ploiesti,99,Dele Israel,Central Midfield,27/10/2001 (24),€100k,2001,100.0,48,45,57,39
+Romania,SuperLiga,Petrolul Ploiesti,20,Sergiu Hanca,Right Midfield,04/04/1992 (34),€100k,1992,100.0,49,51,45,41
+Romania,SuperLiga,Petrolul Ploiesti,19,Léo Teixeira,Left Winger,18/07/1999 (27),€600k,1999,600.0,59,60,56,53
+Romania,SuperLiga,Petrolul Ploiesti,7,Rodrigo Martins,Left Winger,15/09/1998 (28),€350k,1998,350.0,56,54,44,43
+Romania,SuperLiga,Petrolul Ploiesti,28,Marius Costache,Left Winger,02/02/2005 (21),-,2005,79.0,46,39,48,45
+Romania,SuperLiga,Petrolul Ploiesti,9,Dan Nlundulu,Centre-Forward,05/02/1999 (27),€550k,1999,550.0,59,53,53,63
+Romania,SuperLiga,Petrolul Ploiesti,98,Robert Jerdea,Centre-Forward,28/09/2003 (22),€300k,2003,300.0,55,48,52,58
+Romania,SuperLiga,Petrolul Ploiesti,30,Rareş Leescu,Centre-Forward,07/08/2009 (17),€25k,2009,25.0,38,32,32,26
+Romania,SuperLiga,Petrolul Ploiesti,40,Rareș Manolache,Centre-Forward,11/01/2010 (16),-,2010,59.0,43,38,43,55

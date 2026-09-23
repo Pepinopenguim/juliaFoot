@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,CD Tenerife,1,Dani Martín,Goalkeeper,08/07/1998 (28),€600k,1998,600.0,60,40,53,59
+Spain,LaLiga2,CD Tenerife,40,Gabriel De Vuyst,Goalkeeper,06/07/2004 (22),€50k,2004,50.0,43,25,31,45
+Spain,LaLiga2,CD Tenerife,5,Jorge Moreno,Centre-Back,25/07/2001 (25),€500k,2001,500.0,58,33,48,55
+Spain,LaLiga2,CD Tenerife,12,Anthony Landázuri,Centre-Back,19/04/1997 (29),€500k,1997,500.0,59,45,46,50
+Spain,LaLiga2,CD Tenerife,27,Neal Viereck,Centre-Back,03/05/2004 (22),€300k,2004,300.0,54,39,45,43
+Spain,LaLiga2,CD Tenerife,4,José León,Centre-Back,03/02/1995 (31),€200k,1995,200.0,53,42,42,47
+Spain,LaLiga2,CD Tenerife,3,Roko Jureskin,Left-Back,29/09/2000 (25),€275k,2000,275.0,54,46,46,37
+Spain,LaLiga2,CD Tenerife,21,Marc Mateu,Left-Back,16/06/1990 (36),€50k,1990,50.0,45,44,35,41
+Spain,LaLiga2,CD Tenerife,2,David Rodríguez,Right-Back,26/06/2000 (26),€500k,2000,500.0,58,57,50,51
+Spain,LaLiga2,CD Tenerife,19,César Álvarez,Right-Back,15/04/2003 (23),€500k,2003,500.0,58,54,49,50
+Spain,LaLiga2,CD Tenerife,20,Mauro Pittón,Defensive Midfield,08/08/1994 (32),€2.30m,1994,2300.0,69,61,60,74
+Spain,LaLiga2,CD Tenerife,16,Jesús Álvarez,Central Midfield,17/11/1999 (26),€800k,1999,800.0,61,57,54,50
+Spain,LaLiga2,CD Tenerife,6,Juanjo Sánchez,Central Midfield,22/03/2000 (26),€300k,2000,300.0,55,50,56,65
+Spain,LaLiga2,CD Tenerife,23,Anes Krdzalic,Central Midfield,28/08/2004 (22),€250k,2004,250.0,53,36,55,43
+Spain,LaLiga2,CD Tenerife,15,Fabricio,Central Midfield,27/01/1998 (28),€200k,1998,200.0,53,38,54,49
+Spain,LaLiga2,CD Tenerife,29,Dani Fernández,Attacking Midfield,26/01/2008 (18),€300k,2008,300.0,52,43,61,38
+Spain,LaLiga2,CD Tenerife,10,Nacho Gil,Left Winger,09/09/1995 (31),€400k,1995,400.0,57,58,59,44
+Spain,LaLiga2,CD Tenerife,-,Alassan Manjam,Left Winger,12/09/2002 (24),€300k,2002,300.0,55,61,57,38
+Spain,LaLiga2,CD Tenerife,14,Gerard Valentín,Right Winger,28/07/1993 (33),€550k,1993,550.0,60,60,54,44
+Spain,LaLiga2,CD Tenerife,24,Iván Chapela,Right Winger,21/05/1999 (27),€500k,1999,500.0,58,64,62,52
+Spain,LaLiga2,CD Tenerife,26,Baba Diocou,Right Winger,10/06/2005 (21),€500k,2005,500.0,57,61,53,42
+Spain,LaLiga2,CD Tenerife,8,Víctor Moreno,Right Winger,30/09/2005 (20),€300k,2005,300.0,54,50,49,50
+Spain,LaLiga2,CD Tenerife,17,Christian Gomis,Centre-Forward,09/08/2000 (26),€1.20m,2000,1200.0,64,55,59,58
+Spain,LaLiga2,CD Tenerife,7,Martin Pecar,Centre-Forward,05/07/2002 (24),€700k,2002,700.0,60,52,49,61
+Spain,LaLiga2,CD Tenerife,9,Jesús de Miguel,Centre-Forward,21/09/1996 (30),€600k,1996,600.0,60,57,38,64
+Spain,LaLiga2,CD Tenerife,22,Grant-Leon Ranos,Centre-Forward,20/07/2003 (23),€600k,2003,600.0,59,44,51,54
+Spain,LaLiga2,CD Tenerife,11,Noel López,Centre-Forward,17/03/2003 (23),€200k,2003,200.0,52,28,53,54
+Spain,LaLiga2,CD Tenerife,18,Enric Gallego,Centre-Forward,12/09/1986 (40),€100k,1986,100.0,49,34,46,60

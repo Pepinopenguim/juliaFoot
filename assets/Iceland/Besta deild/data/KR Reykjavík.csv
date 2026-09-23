@@ -1,0 +1,21 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Iceland,Besta deild,KR Reykjavík,12,Halldór Snaer Georgsson,Goalkeeper,05/01/2004 (22),€125k,2004,125.0,49,38,36,43
+Iceland,Besta deild,KR Reykjavík,1,Arnar Freyr Ólafsson,Goalkeeper,06/03/1993 (33),€25k,1993,25.0,41,30,30,42
+Iceland,Besta deild,KR Reykjavík,-,Sigurpáll Sören Ingólfsson,Goalkeeper,27/03/2003 (23),-,2003,132.0,49,32,42,44
+Iceland,Besta deild,KR Reykjavík,4,Michael Akoto,Centre-Back,03/10/1997 (28),€200k,1997,200.0,53,33,45,47
+Iceland,Besta deild,KR Reykjavík,7,Finnur Tómas Pálmason,Centre-Back,12/02/2001 (25),€175k,2001,175.0,51,40,32,37
+Iceland,Besta deild,KR Reykjavík,-,Sölvi Snær Ásgeirsson,Centre-Back,29/05/2008 (18),-,2008,112.0,46,36,42,40
+Iceland,Besta deild,KR Reykjavík,21,Gabriel Hrannar Eyjólfsson,Left-Back,12/09/1999 (27),€150k,1999,150.0,51,39,41,46
+Iceland,Besta deild,KR Reykjavík,22,Ástbjörn Thórdarson,Right-Back,26/07/1999 (27),€125k,1999,125.0,50,54,49,45
+Iceland,Besta deild,KR Reykjavík,28,Hjalti Sigurdsson,Right-Back,19/09/2000 (26),€50k,2000,50.0,44,45,46,42
+Iceland,Besta deild,KR Reykjavík,29,Aron Thórdur Albertsson,Defensive Midfield,27/06/1996 (30),€50k,1996,50.0,44,25,37,36
+Iceland,Besta deild,KR Reykjavík,23,Arnór Ingvi Traustason,Central Midfield,30/04/1993 (33),€600k,1993,600.0,60,47,66,59
+Iceland,Besta deild,KR Reykjavík,26,Hrafn Tómasson,Attacking Midfield,15/07/2003 (23),€100k,2003,100.0,48,42,43,18
+Iceland,Besta deild,KR Reykjavík,30,Sigurdur Breki Kárason,Attacking Midfield,10/12/2009 (16),€100k,2009,100.0,46,34,45,36
+Iceland,Besta deild,KR Reykjavík,77,Orri Hrafn Kjartansson,Attacking Midfield,05/02/2002 (24),€100k,2002,100.0,48,40,59,40
+Iceland,Besta deild,KR Reykjavík,11,Aron Sigurdarson,Left Winger,08/10/1993 (32),€250k,1993,250.0,54,59,55,42
+Iceland,Besta deild,KR Reykjavík,8,Stefán Árni Geirsson,Left Winger,06/11/2000 (25),€50k,2000,50.0,44,39,45,33
+Iceland,Besta deild,KR Reykjavík,17,Luke Rae,Right Winger,27/12/2000 (25),€150k,2000,150.0,51,49,55,35
+Iceland,Besta deild,KR Reykjavík,-,Jason Dadi Svanthórsson,Right Winger,31/12/1999 (26),€100k,1999,100.0,48,49,52,33
+Iceland,Besta deild,KR Reykjavík,45,Galdur Guðmundsson,Right Winger,14/04/2006 (20),€10k,2006,10.0,34,45,37,21
+Iceland,Besta deild,KR Reykjavík,9,Eidur Gauti Saebjörnsson,Centre-Forward,07/07/1999 (27),€175k,1999,175.0,52,55,52,52

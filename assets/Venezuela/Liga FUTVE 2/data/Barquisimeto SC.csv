@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Venezuela,Liga FUTVE 2,Barquisimeto SC,22,Jesús Parra,Goalkeeper,04/03/2000 (26),€200k,2000,200.0,52,38,38,34
+Venezuela,Liga FUTVE 2,Barquisimeto SC,1,Manuel Sanhouse,Goalkeeper,23/01/2000 (26),€100k,2000,100.0,48,39,33,38
+Venezuela,Liga FUTVE 2,Barquisimeto SC,2,Luis Jiménez,Centre-Back,13/09/1997 (29),€175k,1997,175.0,52,35,53,62
+Venezuela,Liga FUTVE 2,Barquisimeto SC,26,Jean Lossada,Centre-Back,15/02/2005 (21),€175k,2005,175.0,50,47,34,49
+Venezuela,Liga FUTVE 2,Barquisimeto SC,4,Miguel Carrasco,Centre-Back,01/01/2005 (21),€100k,2005,100.0,47,45,37,49
+Venezuela,Liga FUTVE 2,Barquisimeto SC,-,Ignacio Anzola,Centre-Back,28/07/1999 (27),€10k,1999,10.0,35,32,22,43
+Venezuela,Liga FUTVE 2,Barquisimeto SC,-,Luis Linares,Centre-Back,13/10/2009 (16),-,2009,78.0,44,40,39,50
+Venezuela,Liga FUTVE 2,Barquisimeto SC,18,Iván Campos,Left-Back,18/04/2004 (22),€125k,2004,125.0,49,56,38,36
+Venezuela,Liga FUTVE 2,Barquisimeto SC,13,Fabian Romero,Left-Back,(-),€50k,False,50.0,45,40,40,40
+Venezuela,Liga FUTVE 2,Barquisimeto SC,-,Greyberth Trompetera,Right-Back,13/10/2004 (21),€150k,2004,150.0,50,38,46,46
+Venezuela,Liga FUTVE 2,Barquisimeto SC,3,Kevin Sequera,Right-Back,02/03/1999 (27),€150k,1999,150.0,51,39,39,35
+Venezuela,Liga FUTVE 2,Barquisimeto SC,5,Aarón Rodríguez,Defensive Midfield,28/02/2004 (22),€175k,2004,175.0,51,41,42,54
+Venezuela,Liga FUTVE 2,Barquisimeto SC,6,Daniel Chirinos,Central Midfield,21/04/2009 (17),€200k,2009,200.0,50,39,39,42
+Venezuela,Liga FUTVE 2,Barquisimeto SC,8,Luis Montero,Central Midfield,28/01/2004 (22),€175k,2004,175.0,51,43,61,55
+Venezuela,Liga FUTVE 2,Barquisimeto SC,24,Thaiderson Durán,Central Midfield,10/01/2001 (25),€50k,2001,50.0,44,27,52,44
+Venezuela,Liga FUTVE 2,Barquisimeto SC,10,Frank Ramos,Left Winger,09/01/2006 (20),€150k,2006,150.0,49,41,56,35
+Venezuela,Liga FUTVE 2,Barquisimeto SC,11,Yonaiker Martínez,Left Winger,02/01/2004 (22),€100k,2004,100.0,47,37,51,47
+Venezuela,Liga FUTVE 2,Barquisimeto SC,25,Jose Ferrer,Left Winger,(-),€75k,False,75.0,48,53,43,39
+Venezuela,Liga FUTVE 2,Barquisimeto SC,20,Luis Martell,Left Winger,07/10/1994 (31),€50k,1994,50.0,45,47,47,25
+Venezuela,Liga FUTVE 2,Barquisimeto SC,25,Daniel Gutierrez,Left Winger,07/07/2008 (18),-,2008,52.0,42,42,41,18
+Venezuela,Liga FUTVE 2,Barquisimeto SC,42,Antoni Castillo,Right Winger,07/12/2007 (18),€175k,2007,175.0,50,62,59,43
+Venezuela,Liga FUTVE 2,Barquisimeto SC,77,Estiven Sanchez,Right Winger,16/10/2008 (17),€150k,2008,150.0,48,49,56,33
+Venezuela,Liga FUTVE 2,Barquisimeto SC,-,Angel Flores,Centre-Forward,02/10/2005 (20),€250k,2005,250.0,53,39,49,55
+Venezuela,Liga FUTVE 2,Barquisimeto SC,99,José Rondón,Centre-Forward,19/07/2005 (21),€100k,2005,100.0,47,40,36,47

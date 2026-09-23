@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Bundesliga,VfB Stuttgart,41,Dennis Seimen,Goalkeeper,01/12/2005 (20),€10.00m,2005,10000.0,77,51,70,82
+Germany,Bundesliga,VfB Stuttgart,1,Fabian Bredlow,Goalkeeper,02/03/1995 (31),€700k,1995,700.0,61,38,55,75
+Germany,Bundesliga,VfB Stuttgart,33,Marius Funk,Goalkeeper,01/01/1996 (30),€300k,1996,300.0,55,26,44,60
+Germany,Bundesliga,VfB Stuttgart,46,Stefan Drljaca,Goalkeeper,20/04/1999 (27),€300k,1999,300.0,55,39,53,57
+Germany,Bundesliga,VfB Stuttgart,29,Finn Jeltsch,Centre-Back,17/07/2006 (20),€35.00m,2006,35000.0,85,73,77,88
+Germany,Bundesliga,VfB Stuttgart,3,Ramon Hendriks,Centre-Back,18/07/2001 (25),€25.00m,2001,25000.0,85,72,63,90
+Germany,Bundesliga,VfB Stuttgart,24,Jeff Chabot,Centre-Back,12/02/1998 (28),€15.00m,1998,15000.0,81,60,60,85
+Germany,Bundesliga,VfB Stuttgart,14,Luca Jaquez,Centre-Back,02/06/2003 (23),€10.00m,2003,10000.0,78,60,64,76
+Germany,Bundesliga,VfB Stuttgart,2,Ameen Al-Dakhil,Centre-Back,06/03/2002 (24),€3.00m,2002,3000.0,70,63,68,72
+Germany,Bundesliga,VfB Stuttgart,23,Dan-Axel Zagadou,Centre-Back,03/06/1999 (27),€2.00m,1999,2000.0,67,48,55,70
+Germany,Bundesliga,VfB Stuttgart,7,Maximilian Mittelstädt,Left-Back,18/03/1997 (29),€18.00m,1997,18000.0,83,77,69,68
+Germany,Bundesliga,VfB Stuttgart,4,Josha Vagnoman,Right-Back,11/12/2000 (25),€10.00m,2000,10000.0,78,79,74,64
+Germany,Bundesliga,VfB Stuttgart,22,Lorenz Assignon,Right-Back,22/06/2000 (26),€9.00m,2000,9000.0,78,87,70,55
+Germany,Bundesliga,VfB Stuttgart,20,Leonidas Stergiou,Right-Back,03/03/2002 (24),€2.50m,2002,2500.0,69,62,65,60
+Germany,Bundesliga,VfB Stuttgart,6,Angelo Stiller,Defensive Midfield,04/04/2001 (25),€45.00m,2001,45000.0,89,69,92,84
+Germany,Bundesliga,VfB Stuttgart,16,Atakan Karazor,Defensive Midfield,13/10/1996 (29),€8.00m,1996,8000.0,77,60,70,78
+Germany,Bundesliga,VfB Stuttgart,28,Nikolas Nartey,Central Midfield,22/02/2000 (26),€10.00m,2000,10000.0,78,69,77,63
+Germany,Bundesliga,VfB Stuttgart,21,Grischa Prömel,Central Midfield,09/01/1995 (31),€3.50m,1995,3500.0,72,62,64,64
+Germany,Bundesliga,VfB Stuttgart,39,Ertugrul Yigit,Central Midfield,08/01/2009 (17),€750k,2009,750.0,58,48,62,37
+Germany,Bundesliga,VfB Stuttgart,47,Yanik Spalt,Central Midfield,03/09/2007 (19),€750k,2007,750.0,59,46,63,51
+Germany,Bundesliga,VfB Stuttgart,11,Bilal El Khannouss,Attacking Midfield,10/05/2004 (22),€35.00m,2004,35000.0,86,68,93,61
+Germany,Bundesliga,VfB Stuttgart,43,Jarzinho Malanga,Attacking Midfield,10/07/2006 (20),€1.70m,2006,1700.0,65,59,65,49
+Germany,Bundesliga,VfB Stuttgart,10,Chris Führich,Left Winger,09/01/1998 (28),€12.00m,1998,12000.0,80,81,66,57
+Germany,Bundesliga,VfB Stuttgart,44,Leo Sauer,Left Winger,16/12/2005 (20),€7.00m,2005,7000.0,75,88,78,52
+Germany,Bundesliga,VfB Stuttgart,31,Justin Diehl,Left Winger,27/11/2004 (21),€1.20m,2004,1200.0,63,73,57,45
+Germany,Bundesliga,VfB Stuttgart,18,Jamie Leweling,Right Winger,26/02/2001 (25),€40.00m,2001,40000.0,88,94,88,69
+Germany,Bundesliga,VfB Stuttgart,8,Tiago Tomás,Right Winger,16/06/2002 (24),€15.00m,2002,15000.0,81,92,77,70
+Germany,Bundesliga,VfB Stuttgart,9,Ermedin Demirovic,Centre-Forward,25/03/1998 (28),€22.00m,1998,22000.0,84,74,77,73
+Germany,Bundesliga,VfB Stuttgart,26,Deniz Undav,Centre-Forward,19/07/1996 (30),€22.00m,1996,22000.0,84,64,61,79
+Germany,Bundesliga,VfB Stuttgart,17,Dzenan Pejcinovic,Centre-Forward,15/02/2005 (21),€15.00m,2005,15000.0,80,70,63,81

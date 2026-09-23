@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Armenia,Premier League,FC Shirak Gyumri,55,Lyova Karapetyan,Goalkeeper,01/03/2001 (25),€125k,2001,125.0,49,29,49,44
+Armenia,Premier League,FC Shirak Gyumri,45,Vsevolod Ermakov,Goalkeeper,06/01/1996 (30),€100k,1996,100.0,48,35,38,56
+Armenia,Premier League,FC Shirak Gyumri,96,Sokrat Hovhannisyan,Goalkeeper,05/04/1996 (30),€100k,1996,100.0,48,31,40,43
+Armenia,Premier League,FC Shirak Gyumri,1,Hovhannes Hovhannisyan,Goalkeeper,29/03/2008 (18),€10k,2008,10.0,33,20,31,29
+Armenia,Premier League,FC Shirak Gyumri,4,Hamlet Mnatsakanyan,Centre-Back,21/08/2002 (24),€200k,2002,200.0,52,46,39,49
+Armenia,Premier League,FC Shirak Gyumri,5,Tigran Sumbulyan,Centre-Back,27/12/2004 (21),€150k,2004,150.0,50,43,35,46
+Armenia,Premier League,FC Shirak Gyumri,3,Ruben Karagulyan,Centre-Back,15/05/2003 (23),€125k,2003,125.0,49,48,31,40
+Armenia,Premier League,FC Shirak Gyumri,3,Donassy Ibrahim Coulibaly,Centre-Back,(-),€25k,False,25.0,41,33,27,37
+Armenia,Premier League,FC Shirak Gyumri,60,Tigran Khachiyan,Centre-Back,06/01/2005 (21),-,2005,71.0,45,41,42,49
+Armenia,Premier League,FC Shirak Gyumri,19,Suren Tsarukyan,Left-Back,19/08/2005 (21),€150k,2005,150.0,49,45,50,51
+Armenia,Premier League,FC Shirak Gyumri,25,Gagik Akulyan,Left-Back,02/01/2005 (21),€50k,2005,50.0,43,44,29,32
+Armenia,Premier League,FC Shirak Gyumri,22,Mher Tarloyan,Right-Back,07/03/2005 (21),€150k,2005,150.0,49,39,53,51
+Armenia,Premier League,FC Shirak Gyumri,2,Hovhannes Pahlevanyan,Right-Back,02/09/2005 (21),€125k,2005,125.0,48,47,42,42
+Armenia,Premier League,FC Shirak Gyumri,18,Samvel Ghukasyan,Right-Back,19/05/2002 (24),€50k,2002,50.0,44,56,37,38
+Armenia,Premier League,FC Shirak Gyumri,6,Rafik Misakyan,Defensive Midfield,02/01/2000 (26),€225k,2000,225.0,53,47,46,48
+Armenia,Premier League,FC Shirak Gyumri,20,Rudik Mkrtchyan,Defensive Midfield,26/10/1998 (27),€175k,1998,175.0,52,40,41,56
+Armenia,Premier League,FC Shirak Gyumri,8,Levon Darbinyan,Central Midfield,24/01/2002 (24),€150k,2002,150.0,50,50,67,32
+Armenia,Premier League,FC Shirak Gyumri,11,Sergey Manukyan,Right Midfield,03/04/2004 (22),€150k,2004,150.0,50,48,48,38
+Armenia,Premier League,FC Shirak Gyumri,66,Vazgen Sargsyan,Right Midfield,12/11/2004 (21),€125k,2004,125.0,49,47,51,37
+Armenia,Premier League,FC Shirak Gyumri,27,Amara Karamoko Fofana,Left Midfield,13/05/2006 (20),€50k,2006,50.0,42,35,43,38
+Armenia,Premier League,FC Shirak Gyumri,7,Narek Janoyan,Attacking Midfield,28/10/2005 (20),€125k,2005,125.0,48,37,45,38
+Armenia,Premier League,FC Shirak Gyumri,10,Donald Alvine Kodia,Left Winger,01/01/2003 (23),€200k,2003,200.0,52,59,56,45
+Armenia,Premier League,FC Shirak Gyumri,90,Raymond Gyamfi,Left Winger,30/06/2007 (19),€100k,2007,100.0,46,52,55,30
+Armenia,Premier League,FC Shirak Gyumri,28,Ladji Lancine Bamba,Left Winger,01/01/2003 (23),€50k,2003,50.0,44,53,46,26
+Armenia,Premier League,FC Shirak Gyumri,9,Lyova Mryan,Centre-Forward,11/05/2000 (26),€150k,2000,150.0,51,35,41,48
+Armenia,Premier League,FC Shirak Gyumri,71,Bamba Mesamba,Centre-Forward,04/11/2006 (19),€150k,2006,150.0,49,54,48,50
+Armenia,Premier League,FC Shirak Gyumri,77,Grigor Ghumashyan,Centre-Forward,16/01/2004 (22),€100k,2004,100.0,47,35,41,44
+Armenia,Premier League,FC Shirak Gyumri,17,Emil Papikyan,Centre-Forward,21/01/2007 (19),€50k,2007,50.0,42,39,38,47
+Armenia,Premier League,FC Shirak Gyumri,53,Mher Harutyunyan,Centre-Forward,22/07/2009 (17),€25k,2009,25.0,38,39,38,36

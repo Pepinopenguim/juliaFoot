@@ -1,0 +1,25 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Südwest,FC 08 Homburg,1,Michael Gelt,Goalkeeper,05/02/2002 (24),€200k,2002,200.0,52,48,48,48
+Germany,Regionalliga Südwest,FC 08 Homburg,33,Jonas Weyand,Goalkeeper,03/12/2000 (25),€100k,2000,100.0,48,29,44,44
+Germany,Regionalliga Südwest,FC 08 Homburg,37,Lukas Hoffmann,Goalkeeper,09/11/2003 (22),€75k,2003,75.0,46,33,34,51
+Germany,Regionalliga Südwest,FC 08 Homburg,4,Aaron Manu,Centre-Back,02/12/1999 (26),€100k,1999,100.0,48,42,44,50
+Germany,Regionalliga Südwest,FC 08 Homburg,30,Michael Heilig,Centre-Back,05/07/1998 (28),€100k,1998,100.0,48,30,38,46
+Germany,Regionalliga Südwest,FC 08 Homburg,3,Frederik Schumann,Left-Back,15/11/2002 (23),€150k,2002,150.0,50,39,53,43
+Germany,Regionalliga Südwest,FC 08 Homburg,36,Phillipp Steinhart,Left-Back,07/07/1992 (34),€100k,1992,100.0,49,60,45,33
+Germany,Regionalliga Südwest,FC 08 Homburg,13,Kristijan Taseski,Left-Back,11/10/2003 (22),€75k,2003,75.0,46,38,34,35
+Germany,Regionalliga Südwest,FC 08 Homburg,16,Jan-Erik Eichhorn,Left-Back,15/01/2002 (24),€75k,2002,75.0,46,57,38,32
+Germany,Regionalliga Südwest,FC 08 Homburg,2,Yohann Torres,Right-Back,06/12/2004 (21),€150k,2004,150.0,50,35,46,45
+Germany,Regionalliga Südwest,FC 08 Homburg,26,Tim Steinmetz,Right-Back,15/09/1999 (27),€150k,1999,150.0,51,50,48,47
+Germany,Regionalliga Südwest,FC 08 Homburg,6,Nicolas Andermatt,Central Midfield,06/11/1995 (30),€125k,1995,125.0,50,46,46,48
+Germany,Regionalliga Südwest,FC 08 Homburg,17,Justin Petermann,Central Midfield,01/11/1998 (27),€75k,1998,75.0,47,54,47,37
+Germany,Regionalliga Südwest,FC 08 Homburg,7,Armend Qenaj,Left Midfield,07/08/2003 (23),€125k,2003,125.0,49,33,51,43
+Germany,Regionalliga Südwest,FC 08 Homburg,11,Nicolas Jörg,Left Midfield,30/07/2004 (22),€75k,2004,75.0,46,41,49,34
+Germany,Regionalliga Südwest,FC 08 Homburg,8,Simon Joachims,Attacking Midfield,06/12/2001 (24),€150k,2001,150.0,50,46,57,32
+Germany,Regionalliga Südwest,FC 08 Homburg,20,Julian Günther-Schmidt,Attacking Midfield,13/09/1994 (32),€150k,1994,150.0,51,47,49,37
+Germany,Regionalliga Südwest,FC 08 Homburg,28,Birkan Celik,Attacking Midfield,10/04/2002 (24),€150k,2002,150.0,50,49,49,40
+Germany,Regionalliga Südwest,FC 08 Homburg,5,Michael Guthörl,Attacking Midfield,26/01/1999 (27),€75k,1999,75.0,46,47,52,37
+Germany,Regionalliga Südwest,FC 08 Homburg,-,Manuel Feil,Right Winger,08/10/1994 (31),€350k,1994,350.0,57,53,48,37
+Germany,Regionalliga Südwest,FC 08 Homburg,10,Hilal El-Helwe,Centre-Forward,24/11/1994 (31),€150k,1994,150.0,51,43,50,50
+Germany,Regionalliga Südwest,FC 08 Homburg,23,Emir Kuhinja,Centre-Forward,19/04/2002 (24),€150k,2002,150.0,50,41,40,46
+Germany,Regionalliga Südwest,FC 08 Homburg,9,Marc Ehrhart,Centre-Forward,06/03/2002 (24),€50k,2002,50.0,44,38,48,41
+Germany,Regionalliga Südwest,FC 08 Homburg,27,Jacob Roden,Centre-Forward,14/05/2002 (24),€25k,2002,25.0,40,32,35,44

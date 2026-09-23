@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,Segunda Federación - Grupo I,Club Portugalete,1,Ibón González,Goalkeeper,05/12/1995 (30),-,1995,130.0,50,27,38,47
+Spain,Segunda Federación - Grupo I,Club Portugalete,13,Kevin Ríos,Goalkeeper,11/11/2003 (22),-,2003,67.0,45,31,37,43
+Spain,Segunda Federación - Grupo I,Club Portugalete,2,Anartz Amilibia,Centre-Back,01/01/2003 (23),€150k,2003,150.0,50,42,42,44
+Spain,Segunda Federación - Grupo I,Club Portugalete,4,Unai Lechosa,Centre-Back,25/06/2004 (22),-,2004,104.0,48,40,46,49
+Spain,Segunda Federación - Grupo I,Club Portugalete,5,Ander González,Centre-Back,07/05/2002 (24),-,2002,127.0,49,35,46,46
+Spain,Segunda Federación - Grupo I,Club Portugalete,-,Javier Elías,Left-Back,01/11/2004 (21),€100k,2004,100.0,47,39,44,46
+Spain,Segunda Federación - Grupo I,Club Portugalete,3,Iñaki Recio,Left-Back,01/02/2000 (26),-,2000,118.0,49,46,46,33
+Spain,Segunda Federación - Grupo I,Club Portugalete,15,Uztaritz Expósito,Left-Back,01/03/2006 (20),-,2006,60.0,44,36,42,32
+Spain,Segunda Federación - Grupo I,Club Portugalete,18,Gorka Tapiador,Left-Back,18/03/2001 (25),-,2001,126.0,49,59,48,36
+Spain,Segunda Federación - Grupo I,Club Portugalete,22,Iván Del Campo,Right-Back,01/01/2006 (20),-,2006,124.0,48,38,41,35
+Spain,Segunda Federación - Grupo I,Club Portugalete,14,Diego Lamadrid,Central Midfield,29/09/1999 (26),€200k,1999,200.0,52,48,58,39
+Spain,Segunda Federación - Grupo I,Club Portugalete,8,Oier Erdozia,Central Midfield,22/02/2003 (23),€100k,2003,100.0,48,37,49,43
+Spain,Segunda Federación - Grupo I,Club Portugalete,23,Markel Mayo,Central Midfield,16/05/2000 (26),-,2000,103.0,48,41,49,40
+Spain,Segunda Federación - Grupo I,Club Portugalete,6,Iker Llamazares,Central Midfield,11/01/2004 (22),-,2004,53.0,44,33,37,42
+Spain,Segunda Federación - Grupo I,Club Portugalete,16,Yeray Cuello,Central Midfield,07/06/2002 (24),-,2002,85.0,47,34,54,38
+Spain,Segunda Federación - Grupo I,Club Portugalete,10,Jorge García,Attacking Midfield,08/03/1993 (33),€100k,1993,100.0,49,46,47,28
+Spain,Segunda Federación - Grupo I,Club Portugalete,19,Jon López,Attacking Midfield,14/10/2003 (22),€50k,2003,50.0,44,33,46,26
+Spain,Segunda Federación - Grupo I,Club Portugalete,20,Ander Honrado,Attacking Midfield,08/10/2006 (19),-,2006,55.0,43,36,36,39
+Spain,Segunda Federación - Grupo I,Club Portugalete,17,Unax Odriozola,Attacking Midfield,01/01/2004 (22),-,2004,74.0,46,40,49,26
+Spain,Segunda Federación - Grupo I,Club Portugalete,11,Aimar Barrera,Left Winger,03/08/2002 (24),€50k,2002,50.0,44,47,47,19
+Spain,Segunda Federación - Grupo I,Club Portugalete,21,Gorka Crespo,Left Winger,01/01/2004 (22),-,2004,108.0,48,48,40,37
+Spain,Segunda Federación - Grupo I,Club Portugalete,7,Alain Arreitunandia,Right Winger,13/05/1999 (27),-,1999,77.0,47,39,45,38
+Spain,Segunda Federación - Grupo I,Club Portugalete,9,Imanol Aránburu,Centre-Forward,(-),-,False,52.0,45,43,41,45

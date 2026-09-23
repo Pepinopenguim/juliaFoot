@@ -1,0 +1,41 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Anders Gundersen,Goalkeeper,10/04/1994 (32),-,1994,97,48,39,42,44
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,1,Anders Gausen,Goalkeeper,22/11/2004 (21),-,2004,129,49,42,51,37
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Simen Havig,Goalkeeper,04/09/2004 (22),-,2004,57,44,30,35,48
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Emil Moen,Goalkeeper,07/01/2006 (20),-,2006,80,45,33,30,44
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,12,Léo Banino-Rokkones,Goalkeeper,(-),-,False,35,43,22,32,41
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,3,Sverre Espolin Hals,Defender,22/08/2006 (20),-,2006,69,44,31,38,49
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,5,Henrik Rian,Defender,01/12/2004 (21),-,2004,132,49,31,45,47
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,25,Joakim Blengsli,Defender,03/07/2006 (20),-,2006,102,47,32,44,45
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,17,Adrian Henrik Kojen,Centre-Back,22/03/2005 (21),-,2005,92,47,35,33,46
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Noah Sevaldsen Aarmo,Left-Back,08/02/2003 (23),-,2003,127,49,39,60,48
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,15,Erik Tønne,Left-Back,03/07/1991 (35),-,1991,113,50,51,50,38
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,4,Jakob Nordland,Right-Back,21/05/2004 (22),-,2004,56,44,44,40,43
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,22,Trym Leer Hokstad,Right-Back,01/04/2006 (20),-,2006,58,43,46,42,41
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Morten Strand,Defensive Midfield,20/05/1995 (31),-,1995,68,46,42,46,49
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Andreas Bergo Krokbø,Defensive Midfield,18/06/1999 (27),-,1999,84,47,24,40,50
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Mohamed Ahmed,Midfielder,21/12/2005 (20),-,2005,96,47,35,39,38
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Martin Nygård Erland,Midfielder,23/04/2003 (23),-,2003,126,49,42,49,36
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Mats Slyngstad Wiggen,Midfielder,11/01/2006 (20),-,2006,64,44,36,45,38
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Bo Johannes Bromset Sætran,Midfielder,29/01/2005 (21),-,2005,89,46,38,54,47
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Johannes Grythe Olden,Midfielder,04/05/2006 (20),-,2006,100,47,38,44,34
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,6,Sander Sommerseth,Defensive Midfield,22/01/2006 (20),-,2006,86,46,23,46,45
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,7,Martin Wang,Midfielder,25/05/2006 (20),-,2006,113,47,47,53,46
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,8,Magnus Zahl-Johansen,Midfielder,24/07/2005 (21),-,2005,75,45,38,48,32
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,13,Jakob Jordet Hollås,Midfielder,02/07/2008 (18),-,2008,108,46,37,50,49
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,21,Leonard Fossen Digre,Midfielder,09/12/2006 (19),-,2006,126,48,29,46,39
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,24,Karl Viktor Ileby,Midfielder,10/03/2004 (22),-,2004,60,44,37,34,45
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,10,Kristoffer Halvorsen,Central Midfield,15/01/2002 (24),-,2002,100,48,46,44,37
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,11,Ulrik Nordland,Attacking Midfield,21/05/2004 (22),-,2004,107,48,34,43,33
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Erik Rotlid,Left Winger,01/10/1997 (28),-,1997,72,46,42,56,27
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,19,Fridtjof Killi Olsen,Left Winger,15/08/2005 (21),-,2005,111,48,46,49,32
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Yafet Bahta Kahsay,Right Winger,29/12/2004 (21),-,2004,130,49,53,46,38
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,17,Marius Hovde Johansen,Second Striker,17/03/2006 (20),-,2006,120,48,41,41,47
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,9,Bendik Bye,Centre-Forward,09/03/1990 (36),-,1990,66,47,35,40,41
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Adrian Tørstad,Striker,31/12/2000 (25),-,2000,83,47,41,48,46
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Oskar Elinas Kvisten,Striker,26/04/2003 (23),-,2003,96,48,42,44,50
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,-,Even-Andre Høyer Valde,Striker,22/03/2005 (21),-,2005,91,46,44,42,42
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,14,Mussie Solomon Berhane,Striker,12/07/2008 (18),-,2008,50,42,43,41,47
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,16,Joshua Mugishu,Striker,16/12/2004 (21),-,2004,65,45,38,50,45
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,23,Fabian Maaø Isaksson,Striker,13/02/2005 (21),-,2005,99,47,42,32,42
+Norway,Norsk Tipping-Ligaen avdeling 2,Nardo FK,26,Sigurd Sæther,Striker,06/01/2005 (21),-,2005,69,45,34,43,42

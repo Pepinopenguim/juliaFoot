@@ -1,0 +1,31 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Ecuador,LigaPro Serie A,Técnico Universitario,1,Santiago Razzeto,Goalkeeper,04/05/2001 (25),€350k,2001,350.0,56,34,52,48
+Ecuador,LigaPro Serie A,Técnico Universitario,12,Ayrton Morales,Goalkeeper,19/05/1995 (31),€25k,1995,25.0,40,39,28,24
+Ecuador,LigaPro Serie A,Técnico Universitario,-,Juan López,Goalkeeper,12/01/2005 (21),-,2005,131.0,49,41,46,49
+Ecuador,LigaPro Serie A,Técnico Universitario,13,Julián Anaya,Centre-Back,13/06/1999 (27),€350k,1999,350.0,56,45,49,52
+Ecuador,LigaPro Serie A,Técnico Universitario,4,Luis Córdova,Centre-Back,17/01/2003 (23),€250k,2003,250.0,53,43,43,51
+Ecuador,LigaPro Serie A,Técnico Universitario,-,Mauricio Cagua,Centre-Back,17/02/2004 (22),€200k,2004,200.0,52,46,56,53
+Ecuador,LigaPro Serie A,Técnico Universitario,5,Stiwar Mena,Centre-Back,02/10/1994 (31),€100k,1994,100.0,49,44,45,44
+Ecuador,LigaPro Serie A,Técnico Universitario,19,Carlos Cuero,Left-Back,17/02/1996 (30),€200k,1996,200.0,53,40,49,41
+Ecuador,LigaPro Serie A,Técnico Universitario,16,José Caicedo,Left-Back,20/11/2003 (22),€150k,2003,150.0,50,49,46,42
+Ecuador,LigaPro Serie A,Técnico Universitario,23,Edwin Mesa,Right-Back,09/07/1998 (28),€300k,1998,300.0,55,65,55,45
+Ecuador,LigaPro Serie A,Técnico Universitario,67,Marco Carrasco,Right-Back,03/01/1993 (33),€50k,1993,50.0,45,43,39,33
+Ecuador,LigaPro Serie A,Técnico Universitario,85,Yorlin Arce,Defensive Midfield,07/10/2000 (25),€350k,2000,350.0,56,55,49,59
+Ecuador,LigaPro Serie A,Técnico Universitario,33,Jonathan Majao,Defensive Midfield,19/12/2002 (23),€300k,2002,300.0,55,40,44,52
+Ecuador,LigaPro Serie A,Técnico Universitario,29,Adrian Cela,Defensive Midfield,11/04/1997 (29),€250k,1997,250.0,54,43,53,44
+Ecuador,LigaPro Serie A,Técnico Universitario,6,Liberman Torres,Defensive Midfield,16/05/2002 (24),€100k,2002,100.0,48,37,46,52
+Ecuador,LigaPro Serie A,Técnico Universitario,15,Felipe Castillo,Midfielder,29/06/2007 (19),€100k,2007,100.0,46,41,46,46
+Ecuador,LigaPro Serie A,Técnico Universitario,30,Kener Arce,Defensive Midfield,17/06/1988 (38),€50k,1988,50.0,45,37,48,39
+Ecuador,LigaPro Serie A,Técnico Universitario,53,Rafael Chila,Defensive Midfield,20/02/2006 (20),€50k,2006,50.0,42,36,34,45
+Ecuador,LigaPro Serie A,Técnico Universitario,77,Carlos Estupiñán,Midfielder,11/06/1994 (32),€50k,1994,50.0,45,40,38,36
+Ecuador,LigaPro Serie A,Técnico Universitario,70,Matheo Castaño,Central Midfield,15/04/1999 (27),€450k,1999,450.0,58,54,60,42
+Ecuador,LigaPro Serie A,Técnico Universitario,10,Johan Bocanegra,Attacking Midfield,20/10/1998 (27),€350k,1998,350.0,56,45,51,46
+Ecuador,LigaPro Serie A,Técnico Universitario,8,Diego Armas,Attacking Midfield,02/07/1990 (36),€125k,1990,125.0,50,49,52,50
+Ecuador,LigaPro Serie A,Técnico Universitario,11,Cristopher Arteaga,Attacking Midfield,02/01/2000 (26),€100k,2000,100.0,48,50,39,28
+Ecuador,LigaPro Serie A,Técnico Universitario,7,Luis Estupiñán,Left Winger,13/05/1999 (27),€450k,1999,450.0,58,49,63,46
+Ecuador,LigaPro Serie A,Técnico Universitario,25,Bagner Delgado,Left Winger,20/11/1995 (30),€250k,1995,250.0,54,46,48,44
+Ecuador,LigaPro Serie A,Técnico Universitario,19,Anthony Castillo,Right Winger,19/02/2007 (19),€100k,2007,100.0,46,52,41,35
+Ecuador,LigaPro Serie A,Técnico Universitario,14,Bryan Oña,Right Winger,12/12/1993 (32),€50k,1993,50.0,45,50,36,28
+Ecuador,LigaPro Serie A,Técnico Universitario,9,Heuyín Guardia,Centre-Forward,24/10/2001 (24),€300k,2001,300.0,55,49,40,56
+Ecuador,LigaPro Serie A,Técnico Universitario,90,Wagner Caicedo,Striker,03/07/2000 (26),€100k,2000,100.0,48,45,48,40
+Ecuador,LigaPro Serie A,Técnico Universitario,60,Santiago Freire,Centre-Forward,18/09/2004 (22),-,2004,54.0,44,40,41,37

@@ -1,0 +1,29 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Germany,Regionalliga Südwest,Kickers Offenbach,1,Johannes Brinkies,Goalkeeper,20/06/1993 (33),€125k,1993,125.0,50,36,44,47
+Germany,Regionalliga Südwest,Kickers Offenbach,16,Angelo Tramontana,Goalkeeper,05/08/2001 (25),-,2001,60.0,45,25,41,29
+Germany,Regionalliga Südwest,Kickers Offenbach,33,Nikolas Tatomirovic,Goalkeeper,30/08/2007 (19),-,2007,79.0,45,37,37,40
+Germany,Regionalliga Südwest,Kickers Offenbach,4,Jakob Lewald,Centre-Back,26/02/1999 (27),€200k,1999,200.0,52,42,45,66
+Germany,Regionalliga Südwest,Kickers Offenbach,3,Maximilian Rossmann,Centre-Back,06/05/1995 (31),€100k,1995,100.0,49,31,32,50
+Germany,Regionalliga Südwest,Kickers Offenbach,20,Dominik Crljenec,Centre-Back,09/12/1999 (26),€100k,1999,100.0,48,37,35,48
+Germany,Regionalliga Südwest,Kickers Offenbach,21,Mohamadaziz Abdelhadi,Centre-Back,09/05/2006 (20),€100k,2006,100.0,47,28,38,58
+Germany,Regionalliga Südwest,Kickers Offenbach,5,Alexander Sorge,Centre-Back,21/04/1993 (33),€75k,1993,75.0,47,33,37,48
+Germany,Regionalliga Südwest,Kickers Offenbach,31,Ronny Marcos,Centre-Back,01/10/1993 (32),€75k,1993,75.0,47,42,37,52
+Germany,Regionalliga Südwest,Kickers Offenbach,26,Bastian Frölich,Centre-Back,08/03/2000 (26),€50k,2000,50.0,44,34,32,36
+Germany,Regionalliga Südwest,Kickers Offenbach,18,Noah Lehmann,Centre-Back,29/01/2007 (19),€25k,2007,25.0,38,25,23,35
+Germany,Regionalliga Südwest,Kickers Offenbach,39,Robin Krauße,Defensive Midfield,02/04/1994 (32),€200k,1994,200.0,53,46,56,49
+Germany,Regionalliga Südwest,Kickers Offenbach,6,Daniel Dejanovic,Defensive Midfield,30/04/2001 (25),€125k,2001,125.0,49,50,43,37
+Germany,Regionalliga Südwest,Kickers Offenbach,25,Adam Loune,Defensive Midfield,17/11/2006 (19),€50k,2006,50.0,42,47,37,33
+Germany,Regionalliga Südwest,Kickers Offenbach,7,Luka Garic,Central Midfield,13/06/2000 (26),€100k,2000,100.0,48,48,49,44
+Germany,Regionalliga Südwest,Kickers Offenbach,32,Jan-Hendrik Marx,Right Midfield,26/04/1995 (31),€200k,1995,200.0,53,54,52,44
+Germany,Regionalliga Südwest,Kickers Offenbach,27,Jayson Breitenbach,Right Midfield,12/05/1998 (28),€125k,1998,125.0,50,47,43,51
+Germany,Regionalliga Südwest,Kickers Offenbach,14,Kristjan Arh Cesen,Left Midfield,17/07/1997 (29),€125k,1997,125.0,50,42,50,42
+Germany,Regionalliga Südwest,Kickers Offenbach,22,Nathan Doganay,Left Midfield,01/08/2006 (20),€50k,2006,50.0,42,44,39,32
+Germany,Regionalliga Südwest,Kickers Offenbach,35,Faris El Ouali,Left Midfield,02/10/2007 (18),€50k,2007,50.0,42,37,39,35
+Germany,Regionalliga Südwest,Kickers Offenbach,8,Maximilian Wolfram,Attacking Midfield,21/02/1997 (29),€225k,1997,225.0,53,46,50,47
+Germany,Regionalliga Südwest,Kickers Offenbach,11,Keanu Staude,Attacking Midfield,26/01/1997 (29),€100k,1997,100.0,48,45,58,39
+Germany,Regionalliga Südwest,Kickers Offenbach,28,Tom Reuter,Attacking Midfield,26/03/2008 (18),-,2008,57.0,42,37,38,28
+Germany,Regionalliga Südwest,Kickers Offenbach,30,Alessandro Pistritto,Attacking Midfield,06/02/2007 (19),-,2007,106.0,46,35,55,29
+Germany,Regionalliga Südwest,Kickers Offenbach,9,Maximilian Schmid,Centre-Forward,05/03/2003 (23),€150k,2003,150.0,50,40,49,47
+Germany,Regionalliga Südwest,Kickers Offenbach,10,Jan Becker,Centre-Forward,12/04/2007 (19),€100k,2007,100.0,46,39,44,39
+Germany,Regionalliga Südwest,Kickers Offenbach,17,Benedikt von Hagen,Centre-Forward,20/07/2003 (23),€100k,2003,100.0,48,43,39,43
+Germany,Regionalliga Südwest,Kickers Offenbach,19,Jelle Goselink,Centre-Forward,31/07/1999 (27),€100k,1999,100.0,48,32,46,56

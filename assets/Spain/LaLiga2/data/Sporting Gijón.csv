@@ -1,0 +1,24 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga2,Sporting Gijón,1,Rubén Yáñez,Goalkeeper,12/10/1993 (32),€800k,1993,800.0,62,35,42,57
+Spain,LaLiga2,Sporting Gijón,13,Egoitz Arana,Goalkeeper,19/02/2002 (24),€100k,2002,100.0,48,34,39,47
+Spain,LaLiga2,Sporting Gijón,4,Emanuel Gularte,Centre-Back,30/09/1997 (28),€2.00m,1997,2000.0,68,48,53,71
+Spain,LaLiga2,Sporting Gijón,5,Diego Sánchez,Centre-Back,18/07/2003 (23),€1.50m,2003,1500.0,65,54,58,62
+Spain,LaLiga2,Sporting Gijón,23,Jorge Sáenz,Centre-Back,17/11/1996 (29),€600k,1996,600.0,60,35,53,71
+Spain,LaLiga2,Sporting Gijón,44,Andrés Cuenca,Centre-Back,11/06/2007 (19),€500k,2007,500.0,56,41,40,56
+Spain,LaLiga2,Sporting Gijón,15,Pablo Vázquez,Centre-Back,07/10/1994 (31),€300k,1994,300.0,56,31,50,61
+Spain,LaLiga2,Sporting Gijón,24,Aimar Duñabeitia,Centre-Back,26/02/2003 (23),€200k,2003,200.0,52,45,55,61
+Spain,LaLiga2,Sporting Gijón,3,Pablo García,Left-Back,05/06/2000 (26),€600k,2000,600.0,59,54,62,49
+Spain,LaLiga2,Sporting Gijón,2,Guille Rosas,Right-Back,17/05/2000 (26),€2.00m,2000,2000.0,67,59,60,52
+Spain,LaLiga2,Sporting Gijón,22,Hugo Guillamón,Defensive Midfield,31/01/2000 (26),€1.50m,2000,1500.0,65,52,58,65
+Spain,LaLiga2,Sporting Gijón,21,Mamadou Loum,Defensive Midfield,30/12/1996 (29),€500k,1996,500.0,59,39,58,59
+Spain,LaLiga2,Sporting Gijón,6,Nacho Martín,Central Midfield,19/03/2002 (24),€1.00m,2002,1000.0,62,50,73,61
+Spain,LaLiga2,Sporting Gijón,8,Manu Rodríguez,Central Midfield,16/11/2005 (20),€1.00m,2005,1000.0,62,58,65,37
+Spain,LaLiga2,Sporting Gijón,14,Àlex Corredera,Central Midfield,19/03/1996 (30),€800k,1996,800.0,62,51,68,41
+Spain,LaLiga2,Sporting Gijón,10,César Gelabert,Attacking Midfield,31/10/2000 (25),€4.00m,2000,4000.0,72,70,66,63
+Spain,LaLiga2,Sporting Gijón,7,Gaspar Campos,Left Winger,27/03/2000 (26),€2.00m,2000,2000.0,67,71,55,53
+Spain,LaLiga2,Sporting Gijón,20,Nikita Iosifov,Left Winger,11/04/2001 (25),€1.50m,2001,1500.0,65,72,62,52
+Spain,LaLiga2,Sporting Gijón,11,Konrad de la Fuente,Left Winger,16/07/2001 (25),€700k,2001,700.0,60,67,62,48
+Spain,LaLiga2,Sporting Gijón,16,Alejo Sarco,Centre-Forward,06/01/2006 (20),€2.00m,2006,2000.0,66,64,60,58
+Spain,LaLiga2,Sporting Gijón,9,Andrés Ferrari,Centre-Forward,03/01/2003 (23),€1.80m,2003,1800.0,66,48,59,65
+Spain,LaLiga2,Sporting Gijón,19,Juan Otero,Centre-Forward,26/05/1995 (31),€1.80m,1995,1800.0,67,56,66,63
+Spain,LaLiga2,Sporting Gijón,17,Antonio Casas,Centre-Forward,30/03/2000 (26),€650k,2000,650.0,60,56,55,58

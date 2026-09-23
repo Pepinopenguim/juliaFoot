@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Gibraltar,Gibraltar Football League,St Joseph's FC,1,Bradley Banda,Goalkeeper,20/01/1998 (28),€175k,1998,175.0,52,34,50,57
+Gibraltar,Gibraltar Football League,St Joseph's FC,13,Iván Villanueva,Goalkeeper,28/02/1996 (30),€75k,1996,75.0,47,41,46,45
+Gibraltar,Gibraltar Football League,St Joseph's FC,30,Gonzalo Paz,Goalkeeper,29/05/1996 (30),€25k,1996,25.0,40,30,26,45
+Gibraltar,Gibraltar Football League,St Joseph's FC,-,Gato Romero,Goalkeeper,17/01/1990 (36),€10k,1990,10.0,36,27,34,37
+Gibraltar,Gibraltar Football League,St Joseph's FC,4,Javi Paul,Centre-Back,30/04/1999 (27),€175k,1999,175.0,52,44,32,62
+Gibraltar,Gibraltar Football League,St Joseph's FC,5,Geovanni Barba,Centre-Back,17/05/2001 (25),€125k,2001,125.0,49,44,47,44
+Gibraltar,Gibraltar Football League,St Joseph's FC,15,Ethan Santos,Centre-Back,22/12/1998 (27),€125k,1998,125.0,50,39,43,55
+Gibraltar,Gibraltar Football League,St Joseph's FC,20,Álex Cortijo,Centre-Back,13/11/1996 (29),€50k,1996,50.0,44,36,43,46
+Gibraltar,Gibraltar Football League,St Joseph's FC,24,Julio Algar,Centre-Back,23/10/1996 (29),-,1996,78.0,47,38,35,48
+Gibraltar,Gibraltar Football League,St Joseph's FC,25,Paddy McClafferty,Centre-Back,19/09/2004 (22),-,2004,116.0,48,38,34,48
+Gibraltar,Gibraltar Football League,St Joseph's FC,21,Alain Pons,Left-Back,16/09/1995 (31),€75k,1995,75.0,47,35,42,49
+Gibraltar,Gibraltar Football League,St Joseph's FC,3,Julian Valarino,Left-Back,23/06/2000 (26),€50k,2000,50.0,44,34,43,46
+Gibraltar,Gibraltar Football League,St Joseph's FC,2,Kingsley Fobi,Right-Back,20/09/1998 (28),-,1998,130.0,50,54,47,33
+Gibraltar,Gibraltar Football League,St Joseph's FC,6,Evan De Haro,Defensive Midfield,28/09/2002 (23),€100k,2002,100.0,48,43,59,46
+Gibraltar,Gibraltar Football League,St Joseph's FC,8,Javi Moreno,Central Midfield,18/01/1999 (27),€100k,1999,100.0,48,54,45,44
+Gibraltar,Gibraltar Football League,St Joseph's FC,10,Marco Rosa,Central Midfield,30/11/1995 (30),€75k,1995,75.0,47,38,48,35
+Gibraltar,Gibraltar Football League,St Joseph's FC,16,Bakary Essamay Diedhiou,Central Midfield,16/01/2003 (23),-,2003,102.0,48,42,44,41
+Gibraltar,Gibraltar Football League,St Joseph's FC,-,Carlos Pérez,Attacking Midfield,05/02/2000 (26),€100k,2000,100.0,48,47,51,41
+Gibraltar,Gibraltar Football League,St Joseph's FC,17,Jamie Coombes,Attacking Midfield,27/05/1996 (30),€25k,1996,25.0,40,37,38,30
+Gibraltar,Gibraltar Football League,St Joseph's FC,22,Juanma,Attacking Midfield,02/05/1991 (35),€25k,1991,25.0,41,39,48,37
+Gibraltar,Gibraltar Football League,St Joseph's FC,11,Taufek Bayoud,Left Winger,15/03/2001 (25),€100k,2001,100.0,48,54,39,30
+Gibraltar,Gibraltar Football League,St Joseph's FC,12,Mitch Gibson,Left Winger,08/10/2001 (24),€50k,2001,50.0,44,48,40,26
+Gibraltar,Gibraltar Football League,St Joseph's FC,19,Álvaro Cascajo,Left Winger,18/11/2000 (25),-,2000,72.0,46,44,45,39
+Gibraltar,Gibraltar Football League,St Joseph's FC,18,Miguel Pérez,Right Winger,16/11/2003 (22),€100k,2003,100.0,48,47,57,34
+Gibraltar,Gibraltar Football League,St Joseph's FC,7,Javi Forján,Centre-Forward,05/05/1995 (31),€75k,1995,75.0,47,48,34,43
+Gibraltar,Gibraltar Football League,St Joseph's FC,9,Francis Ferrón,Centre-Forward,07/09/1989 (37),€50k,1989,50.0,45,42,30,39

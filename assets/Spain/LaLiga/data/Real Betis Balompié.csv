@@ -1,0 +1,26 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Spain,LaLiga,Real Betis Balompié,1,Álvaro Valles,Goalkeeper,25/07/1997 (29),€7.00m,1997,7000.0,76,45,50,75
+Spain,LaLiga,Real Betis Balompié,13,Diego Conde,Goalkeeper,28/10/1998 (27),€3.00m,1998,3000.0,70,43,58,74
+Spain,LaLiga,Real Betis Balompié,4,Natan,Centre-Back,06/02/2001 (25),€25.00m,2001,25000.0,85,58,70,84
+Spain,LaLiga,Real Betis Balompié,16,Valentín Gómez,Centre-Back,26/06/2003 (23),€12.00m,2003,12000.0,79,57,56,77
+Spain,LaLiga,Real Betis Balompié,3,Diego Llorente,Centre-Back,16/08/1993 (33),€2.50m,1993,2500.0,70,57,62,69
+Spain,LaLiga,Real Betis Balompié,5,Marc Bartra,Centre-Back,15/01/1991 (35),€900k,1991,900.0,63,49,51,56
+Spain,LaLiga,Real Betis Balompié,11,Fran García,Left-Back,14/08/1999 (27),€10.00m,1999,10000.0,78,82,63,64
+Spain,LaLiga,Real Betis Balompié,23,Junior Firpo,Left-Back,22/08/1996 (30),€3.50m,1996,3500.0,72,75,57,61
+Spain,LaLiga,Real Betis Balompié,12,Ángel Ortiz,Right-Back,25/07/2004 (22),€4.00m,2004,4000.0,71,64,56,62
+Spain,LaLiga,Real Betis Balompié,2,Héctor Bellerín,Right-Back,19/03/1995 (31),€2.40m,1995,2400.0,69,62,66,58
+Spain,LaLiga,Real Betis Balompié,6,Facundo Bernal,Defensive Midfield,21/08/2003 (23),€6.00m,2003,6000.0,74,59,65,61
+Spain,LaLiga,Real Betis Balompié,21,Marc Roca,Defensive Midfield,26/11/1996 (29),€4.00m,1996,4000.0,72,44,63,68
+Spain,LaLiga,Real Betis Balompié,18,Nelson Deossa,Central Midfield,06/02/2000 (26),€9.00m,2000,9000.0,78,62,71,69
+Spain,LaLiga,Real Betis Balompié,8,Pablo Fornals,Central Midfield,22/02/1996 (30),€8.00m,1996,8000.0,77,56,79,70
+Spain,LaLiga,Real Betis Balompié,25,Dani Ceballos,Central Midfield,07/08/1996 (30),€7.00m,1996,7000.0,76,68,79,65
+Spain,LaLiga,Real Betis Balompié,15,Álvaro Fidalgo,Central Midfield,09/04/1997 (29),€6.00m,1997,6000.0,75,65,74,70
+Spain,LaLiga,Real Betis Balompié,20,Giovani Lo Celso,Attacking Midfield,09/04/1996 (30),€8.00m,1996,8000.0,77,67,81,51
+Spain,LaLiga,Real Betis Balompié,22,Isco,Attacking Midfield,21/04/1992 (34),€3.50m,1992,3500.0,72,58,72,45
+Spain,LaLiga,Real Betis Balompié,14,Iker Losada,Attacking Midfield,01/08/2001 (25),€1.80m,2001,1800.0,67,59,71,58
+Spain,LaLiga,Real Betis Balompié,10,Abde Ezzalzouli,Left Winger,17/12/2001 (24),€40.00m,2001,40000.0,88,93,92,59
+Spain,LaLiga,Real Betis Balompié,17,Rodrigo Riquelme,Left Winger,02/04/2000 (26),€4.00m,2000,4000.0,72,82,66,57
+Spain,LaLiga,Real Betis Balompié,7,Antony,Right Winger,24/02/2000 (26),€40.00m,2000,40000.0,88,90,88,72
+Spain,LaLiga,Real Betis Balompié,24,Aitor Ruibal,Right Winger,22/03/1996 (30),€4.00m,1996,4000.0,72,76,64,62
+Spain,LaLiga,Real Betis Balompié,19,Troy Parrott,Centre-Forward,04/02/2002 (24),€25.00m,2002,25000.0,85,70,73,76
+Spain,LaLiga,Real Betis Balompié,9,Cucho Hernández,Centre-Forward,20/04/1999 (27),€18.00m,1999,18000.0,83,68,70,86

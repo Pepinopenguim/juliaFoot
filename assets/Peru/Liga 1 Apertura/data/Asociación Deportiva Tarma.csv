@@ -1,0 +1,30 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,30,Juan Valencia,Goalkeeper,19/03/1993 (33),€150k,1993,150.0,51,34,50,52
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,33,Carlos Solís,Goalkeeper,20/09/1990 (36),€100k,1990,100.0,49,36,32,49
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,35,Enzo Mori,Goalkeeper,21/04/2006 (20),-,2006,123.0,48,34,47,58
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,28,Jhair Soto,Centre-Back,03/06/2003 (23),€600k,2003,600.0,59,44,46,62
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,99,Joaquín Pereyra,Centre-Back,10/07/1994 (32),€300k,1994,300.0,56,44,47,59
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,3,Leonardo Rugel,Centre-Back,02/06/2001 (25),€275k,2001,275.0,54,36,28,61
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,44,Horacio Benincasa,Centre-Back,11/04/1994 (32),€250k,1994,250.0,54,41,45,53
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,23,John Narváez,Centre-Back,12/06/1991 (35),€150k,1991,150.0,51,42,57,51
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,59,Orlando Núñez,Left-Back,16/01/2000 (26),€400k,2000,400.0,57,51,48,38
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,98,Alejandro Ramos,Right-Back,13/09/1998 (28),€400k,1998,400.0,57,62,45,43
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,31,Jerry Navarro,Right-Back,26/04/2002 (24),€250k,2002,250.0,54,52,48,41
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,16,Luis Pérez,Defensive Midfield,28/05/1996 (30),€300k,1996,300.0,55,48,52,52
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,6,Ángel Ojeda,Defensive Midfield,11/08/1992 (34),€100k,1992,100.0,49,38,50,47
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,15,Josue Alvino,Central Midfield,24/09/2003 (22),€225k,2003,225.0,53,49,54,55
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,2,Jair Reyes,Central Midfield,09/02/2004 (22),€75k,2004,75.0,46,42,46,43
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,29,Emerson García,Central Midfield,11/02/2008 (18),€25k,2008,25.0,38,37,55,29
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,19,Aarón Carnero,Central Midfield,22/04/1999 (27),-,1999,69.0,46,45,38,40
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,10,Víctor Cedrón,Attacking Midfield,06/10/1993 (32),€275k,1993,275.0,55,40,52,34
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,7,Joao Rojas,Attacking Midfield,14/06/1989 (37),€100k,1989,100.0,49,41,55,42
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,27,Alexander Hidalgo,Attacking Midfield,16/05/2003 (23),€75k,2003,75.0,46,40,33,38
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,25,Sinclair García,Attacking Midfield,16/08/1993 (33),€50k,1993,50.0,45,40,38,30
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,18,Aylton Mazzo,Left Winger,04/08/2003 (23),€100k,2003,100.0,48,61,51,34
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,80,Jeremy Canela,Right Winger,06/03/1998 (28),€325k,1998,325.0,56,64,48,41
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,77,Juan Lucumí,Right Winger,01/06/1999 (27),€225k,1999,225.0,53,46,50,52
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,26,Jhojan Garcilazo,Right Winger,14/01/2005 (21),€100k,2005,100.0,47,50,49,36
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,22,Aldair Rodríguez,Centre-Forward,06/08/1994 (32),€200k,1994,200.0,53,45,45,58
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,24,Said Peralta,Centre-Forward,07/11/2003 (22),€125k,2003,125.0,49,38,43,53
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,32,Jonatan Bauman,Centre-Forward,30/03/1991 (35),€75k,1991,75.0,47,37,38,54
+Peru,Liga 1 Apertura,Asociación Deportiva Tarma,9,Hernán Rengifo,Centre-Forward,18/04/1983 (43),€10k,1983,10.0,36,40,28,40

@@ -1,0 +1,32 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+United States,Major League Soccer,Toronto FC,1,Luka Gavran,Goalkeeper,09/05/2000 (26),€800k,2000,800.0,61,46,52,57
+United States,Major League Soccer,Toronto FC,23,William Yarbrough,Goalkeeper,20/03/1989 (37),€75k,1989,75.0,47,32,37,49
+United States,Major League Soccer,Toronto FC,77,Adisa De Rosario,Goalkeeper,27/10/2004 (21),-,2004,94.0,47,32,43,43
+United States,Major League Soccer,Toronto FC,13,Benjamín Kuscevic,Centre-Back,02/05/1996 (30),€1.80m,1996,1800.0,67,55,56,73
+United States,Major League Soccer,Toronto FC,25,Walker Zimmerman,Centre-Back,19/05/1993 (33),€1.50m,1993,1500.0,66,52,43,69
+United States,Major League Soccer,Toronto FC,12,Zane Monlouis,Centre-Back,16/10/2003 (22),€600k,2003,600.0,59,48,40,48
+United States,Major League Soccer,Toronto FC,15,Nicksoen Gomis,Centre-Back,15/03/2002 (24),€500k,2002,500.0,58,51,48,60
+United States,Major League Soccer,Toronto FC,76,Lazar Stefanović,Centre-Back,10/08/2006 (20),€300k,2006,300.0,53,40,47,58
+United States,Major League Soccer,Toronto FC,96,Richard Chukwu,Centre-Back,25/02/2008 (18),€150k,2008,150.0,48,40,45,52
+United States,Major League Soccer,Toronto FC,38,Jackson Gilman,Centre-Back,29/04/2004 (22),€75k,2004,75.0,46,35,35,52
+United States,Major League Soccer,Toronto FC,98,Stefan Kapor,Centre-Back,04/04/2009 (17),-,2009,113.0,46,43,40,39
+United States,Major League Soccer,Toronto FC,3,Matheus Pereira,Left-Back,21/12/2000 (25),€1.50m,2000,1500.0,65,63,54,51
+United States,Major League Soccer,Toronto FC,44,Raheem Edwards,Left-Back,17/07/1995 (31),€800k,1995,800.0,62,57,46,59
+United States,Major League Soccer,Toronto FC,22,Richie Laryea,Right-Back,07/01/1995 (31),€1.00m,1995,1000.0,63,53,54,55
+United States,Major League Soccer,Toronto FC,19,Kobe Franklin,Right-Back,10/05/2003 (23),€800k,2003,800.0,61,60,51,49
+United States,Major League Soccer,Toronto FC,2,Henry Wingo,Right-Back,04/10/1995 (30),€300k,1995,300.0,55,49,47,53
+United States,Major League Soccer,Toronto FC,6,Niklas Dorsch,Defensive Midfield,15/01/1998 (28),€3.50m,1998,3500.0,71,64,58,56
+United States,Major League Soccer,Toronto FC,-,Nelson Palacio,Central Midfield,16/06/2001 (25),€1.20m,2001,1200.0,64,56,63,54
+United States,Major League Soccer,Toronto FC,14,Alonso Coello,Central Midfield,12/10/1999 (26),€1.00m,1999,1000.0,63,53,59,51
+United States,Major League Soccer,Toronto FC,21,Jonathan Osorio,Central Midfield,12/06/1992 (34),€1.00m,1992,1000.0,64,54,63,56
+United States,Major League Soccer,Toronto FC,71,Markus Cimermancic,Central Midfield,01/10/2004 (21),€250k,2004,250.0,53,39,55,40
+United States,Major League Soccer,Toronto FC,78,Malik Henry,Right Midfield,23/07/2002 (24),€500k,2002,500.0,58,56,45,51
+United States,Major League Soccer,Toronto FC,10,Djordje Mihailovic,Attacking Midfield,10/11/1998 (27),€5.50m,1998,5500.0,74,64,79,61
+United States,Major League Soccer,Toronto FC,20,Dániel Sallói,Left Winger,19/07/1996 (30),€2.50m,1996,2500.0,69,67,66,48
+United States,Major League Soccer,Toronto FC,90,Lewis Morgan,Left Winger,30/09/1996 (29),€1.00m,1996,1000.0,63,63,58,45
+United States,Major League Soccer,Toronto FC,-,Alejandro Piedrahita,Left Winger,03/09/2002 (24),€900k,2002,900.0,62,62,57,48
+United States,Major League Soccer,Toronto FC,11,Derrick Etienne Jr.,Left Winger,25/11/1996 (29),€800k,1996,800.0,62,56,63,54
+United States,Major League Soccer,Toronto FC,7,Theo Corbeanu,Right Winger,17/05/2002 (24),€1.50m,2002,1500.0,65,67,56,47
+United States,Major League Soccer,Toronto FC,9,Josh Sargent,Centre-Forward,20/02/2000 (26),€16.00m,2000,16000.0,82,62,71,88
+United States,Major League Soccer,Toronto FC,17,Emilio Aristizábal,Centre-Forward,05/08/2005 (21),€1.20m,2005,1200.0,63,47,65,80
+United States,Major League Soccer,Toronto FC,99,Jules-Anthony Vilsaint,Centre-Forward,06/01/2003 (23),€400k,2003,400.0,56,47,40,46

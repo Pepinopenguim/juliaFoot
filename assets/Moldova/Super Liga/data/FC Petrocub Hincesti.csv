@@ -1,0 +1,23 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+Moldova,Super Liga,FC Petrocub Hincesti,1,Silviu Șmalenea,Goalkeeper,09/12/2002 (23),€250k,2002,250.0,54,38,49,61
+Moldova,Super Liga,FC Petrocub Hincesti,31,Victor Dodon,Goalkeeper,01/03/2004 (22),€175k,2004,175.0,51,39,49,61
+Moldova,Super Liga,FC Petrocub Hincesti,3,Catalin Cucos,Centre-Back,29/09/2003 (22),€275k,2003,275.0,54,52,44,46
+Moldova,Super Liga,FC Petrocub Hincesti,4,Victor Mudrac,Centre-Back,03/03/1994 (32),€150k,1994,150.0,51,45,38,47
+Moldova,Super Liga,FC Petrocub Hincesti,2,Vlad Pascari,Left-Back,14/09/2006 (20),€100k,2006,100.0,47,40,46,32
+Moldova,Super Liga,FC Petrocub Hincesti,66,Ion Bors,Right-Back,25/07/2002 (24),€350k,2002,350.0,56,49,42,50
+Moldova,Super Liga,FC Petrocub Hincesti,21,Ioan-Calin Revenco,Right-Back,26/06/2000 (26),€175k,2000,175.0,52,51,44,43
+Moldova,Super Liga,FC Petrocub Hincesti,90,Ion Jardan,Right-Back,10/01/1990 (36),€100k,1990,100.0,49,53,41,49
+Moldova,Super Liga,FC Petrocub Hincesti,24,Ovidiu David,Defensive Midfield,24/10/2006 (19),€225k,2006,225.0,52,42,50,64
+Moldova,Super Liga,FC Petrocub Hincesti,79,Victor Bogaciuc,Central Midfield,17/10/1999 (26),€350k,1999,350.0,56,42,55,60
+Moldova,Super Liga,FC Petrocub Hincesti,10,Bogdan Musteata,Central Midfield,14/12/2007 (18),€150k,2007,150.0,49,46,57,38
+Moldova,Super Liga,FC Petrocub Hincesti,92,Pavel Nazari,Central Midfield,12/06/2005 (21),€100k,2005,100.0,47,52,50,42
+Moldova,Super Liga,FC Petrocub Hincesti,77,Serafim Cojocari,Left Midfield,07/01/2001 (25),€200k,2001,200.0,52,47,54,44
+Moldova,Super Liga,FC Petrocub Hincesti,20,Stanislav Svet,Left Midfield,21/03/2010 (16),-,2010,115.0,46,42,41,38
+Moldova,Super Liga,FC Petrocub Hincesti,23,Mihai Lupan,Attacking Midfield,08/09/2004 (22),€450k,2004,450.0,57,40,59,48
+Moldova,Super Liga,FC Petrocub Hincesti,37,Dan Puscas,Left Winger,01/06/2001 (25),€325k,2001,325.0,55,48,46,47
+Moldova,Super Liga,FC Petrocub Hincesti,7,Marius Iosipoi,Left Winger,28/04/2000 (26),€200k,2000,200.0,52,47,60,38
+Moldova,Super Liga,FC Petrocub Hincesti,13,Maxim Cojocaru,Right Winger,13/01/1998 (28),€225k,1998,225.0,53,61,49,46
+Moldova,Super Liga,FC Petrocub Hincesti,25,Ilie Botnari,Right Winger,25/07/2003 (23),€175k,2003,175.0,51,54,59,48
+Moldova,Super Liga,FC Petrocub Hincesti,50,Daniel Tugulea,Right Winger,23/05/2006 (20),-,2006,100.0,47,42,46,42
+Moldova,Super Liga,FC Petrocub Hincesti,15,Petru Popescu,Centre-Forward,01/03/2002 (24),€350k,2002,350.0,56,61,56,59
+Moldova,Super Liga,FC Petrocub Hincesti,27,Mihail Sava,Centre-Forward,01/09/2007 (19),€125k,2007,125.0,47,37,42,54

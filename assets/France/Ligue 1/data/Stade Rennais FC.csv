@@ -1,0 +1,27 @@
+country,league,clubname,num,name,pos,birthday,value,birthyear,value_1k,base_stat,speed,ability,strength
+France,Ligue 1,Stade Rennais FC,30,Brice Samba,Goalkeeper,25/04/1994 (32),€7.00m,1994,7000.0,77,54,67,82
+France,Ligue 1,Stade Rennais FC,16,Nicolas Lemaître,Goalkeeper,12/01/1997 (29),€500k,1997,500.0,59,51,42,61
+France,Ligue 1,Stade Rennais FC,60,Kilian Belazzoug,Goalkeeper,18/07/2006 (20),-,2006,96.0,46,21,46,47
+France,Ligue 1,Stade Rennais FC,4,Charlie Cresswell,Centre-Back,17/08/2002 (24),€25.00m,2002,25000.0,85,69,69,87
+France,Ligue 1,Stade Rennais FC,24,Anthony Rouault,Centre-Back,29/05/2001 (25),€12.00m,2001,12000.0,80,63,60,81
+France,Ligue 1,Stade Rennais FC,48,Abdelhamid Ait Boudlal,Centre-Back,16/04/2006 (20),€12.00m,2006,12000.0,78,50,61,81
+France,Ligue 1,Stade Rennais FC,5,Gonçalo Oliveira,Centre-Back,04/07/2006 (20),€3.00m,2006,3000.0,68,55,58,74
+France,Ligue 1,Stade Rennais FC,26,Quentin Merlin,Left-Back,16/05/2002 (24),€15.00m,2002,15000.0,81,80,78,66
+France,Ligue 1,Stade Rennais FC,18,Mahamadou Nagida,Left-Back,28/06/2005 (21),€7.00m,2005,7000.0,75,70,80,65
+France,Ligue 1,Stade Rennais FC,95,Przemyslaw Frankowski,Right-Back,12/04/1995 (31),€6.00m,1995,6000.0,75,77,70,53
+France,Ligue 1,Stade Rennais FC,14,Bryan Reynolds,Right-Back,28/06/2001 (25),€3.50m,2001,3500.0,71,68,66,61
+France,Ligue 1,Stade Rennais FC,45,Mahdi Camara,Central Midfield,30/06/1998 (28),€12.00m,1998,12000.0,80,73,78,68
+France,Ligue 1,Stade Rennais FC,6,Djaoui Cissé,Central Midfield,31/01/2004 (22),€10.00m,2004,10000.0,78,69,80,71
+France,Ligue 1,Stade Rennais FC,21,Valentin Rongier,Central Midfield,07/12/1994 (31),€8.00m,1994,8000.0,77,68,85,54
+France,Ligue 1,Stade Rennais FC,28,Adrien Thomasson,Central Midfield,10/12/1993 (32),€4.00m,1993,4000.0,73,68,79,61
+France,Ligue 1,Stade Rennais FC,10,Ludovic Blas,Right Midfield,31/12/1997 (28),€10.00m,1997,10000.0,79,69,72,70
+France,Ligue 1,Stade Rennais FC,17,Sebastian Szymański,Attacking Midfield,10/05/1999 (27),€12.00m,1999,12000.0,80,67,87,66
+France,Ligue 1,Stade Rennais FC,-,Ayanda Sishuba,Attacking Midfield,02/02/2005 (21),€800k,2005,800.0,60,54,60,38
+France,Ligue 1,Stade Rennais FC,65,Henrick Do Marcolino,Attacking Midfield,21/03/2006 (20),€300k,2006,300.0,53,40,45,34
+France,Ligue 1,Stade Rennais FC,90,Issa Soumaré,Left Winger,10/10/2000 (25),€8.00m,2000,8000.0,77,74,70,57
+France,Ligue 1,Stade Rennais FC,11,Mousa Al-Tamari,Right Winger,10/06/1997 (29),€10.00m,1997,10000.0,79,90,76,64
+France,Ligue 1,Stade Rennais FC,70,Arnaud Nordin,Right Winger,17/06/1998 (28),€4.00m,1998,4000.0,72,76,85,52
+France,Ligue 1,Stade Rennais FC,35,Elías Legendre Quiñónez,Right Winger,22/04/2008 (18),€1.50m,2008,1500.0,63,65,63,45
+France,Ligue 1,Stade Rennais FC,9,Estéban Lepaul,Centre-Forward,18/04/2000 (26),€35.00m,2000,35000.0,87,77,67,92
+France,Ligue 1,Stade Rennais FC,12,Eliezer Mayenda,Centre-Forward,08/05/2005 (21),€16.00m,2005,16000.0,80,72,83,84
+France,Ligue 1,Stade Rennais FC,22,Boulaye Dia,Centre-Forward,16/11/1996 (29),€5.00m,1996,5000.0,74,64,64,73
