@@ -60,12 +60,11 @@ function Starting_XI(club::Club, formation::Vector{PositionSlot})
     squad = copy(club.squad)
     validate_formation(formation)
 
-    starting_xi = []
+    xi = Pair{Player, PositionSlot}[]
 
     for slot in formation
-        push!(starting_xi, select_best!(squad, slot.position, slot.side))
+        push!(xi, select_best!(squad, slot.position, slot.side) => slot)
     end
 
-    return starting_xi
-
+    xi
 end

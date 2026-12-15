@@ -17,6 +17,17 @@ const PITCHSIZE_Y = 35
 @enum MatchSide home away
 @enum PitchThird defensive middle attacking
 
+function pos_third(::Type{Pos}) where {Pos<:AbstractPosition}
+    Pos === Attacker ? attacking :
+    Pos === Defender ? defensive :
+                                 middle
+end
+
+pos_third(third::PitchThird) =
+    third === attacking ? Attacker :
+    third === defensive ? Defender :
+                          Midfielder
+
 struct Sector
     third::PitchThird
     side::PlaySide
@@ -40,8 +51,8 @@ mutable struct Ball
     end
 end
 
-function sector(ball::Ball, possession::MatchSide)
-    dir = possession === home ? 1 : -1
+function sector(ball::Ball, match_side::MatchSide)
+    dir = match_side === home ? 1 : -1
     sx  = ball.x * dir          # signed in attacking direction
     sy  = ball.y * dir          # mirrors left/right too
 
@@ -49,7 +60,7 @@ function sector(ball::Ball, possession::MatchSide)
             sx >  PITCHSIZE_X/3 ? attacking : middle
 
     side  = sy < -PITCHSIZE_Y/3 ? left :
-            sy >  PITCHSIZE_Y/3 ? right : centered # 'both' as in 'center'
+            sy >  PITCHSIZE_Y/3 ? right : centered 
 
     Sector(third, side)
 end
@@ -77,12 +88,20 @@ Defines the match itself
 mutable struct Match
     home_club::Club
     away_club::Club
+    home_xi::Vector{Pair{Player, PositionSlot}}
+    away_xi::Vector{Pair{Player, PositionSlot}}
     home_advantage::Bool
     state::MatchState
 
-    function Match(home_club::Club, away_club::Club, home_advantage::Bool)
+    function Match(
+        home_club::Club,
+        away_club::Club,
+        home_xi::Vector{Pair{Player, PositionSlot}},
+        away_xi::Vector{Pair{Player, PositionSlot}},
+        home_advantage::Bool=false
+        )
         state = MatchState()
-        new(home_club, away_club, home_advantage, state)
+        new(home_club, away_club, home_xi, away_xi, home_advantage, state)
     end
 end
 Match(home_club::Club, away_club::Club) = Match(home_club, away_club, true)
@@ -94,9 +113,9 @@ function report(m::Match)
     println(
         rpad("$(m.state.minute)'", 3),
         rpad(name(m.home_club), 15),
-        rpad(score(m)[1], 3),
+        rpad(string(score(m)[1]), 3),
         " X ",
-        lpad(score(m)[2], 3),
+        lpad(string(score(m)[2]), 3),
         lpad(name(m.away_club), 15)
     )
 
@@ -121,12 +140,44 @@ function update!(match::Match)
     match
 end
 
+function weighted_pick(items, weights)
+    total = sum(weights)
+    r = rand() * total
+    for (i, w) in zip(items, weights)
+        r -= w
+        r <= 0 && return i
+    end
+    return last(items)
+end
 "
 Algorithm to determine which player gets a hold of the ball first
 "
-function pick_carrier!(match::Match)
-    ball = match.state.ball
+function pick_carrier!(m::Match)
+    ball = m.state.ball
+    ball.Owner === nothing || return
 
-    
+    possession = m.state.possession
+    ball_sector = sector(ball, possession)
+    xi = possession === home ? m.home_xi : m.away_xi
+
+    candidates = Player[]
+    weights = Float64[]
+
+    for (player, slot) in xi
+        # is it close
+        slot.position === Keeper && continue
+        
+        # how good is the player at his current slot
+        performance = rating(player) * weight(player, slot.position, slot.side)
+
+        # how close his supposed position is to the ball
+        close_to_ball = weight(slot.position, pos_third(ball_sector.third)) * weight(slot.side, ball_sector.side)
+        
+        push!(candidates, player)
+        push!(weights, close_to_ball * performance)
+    end
+
+    isempty(candidates) && return
+    ball.Owner = weighted_pick(candidates, weights)
 
 end

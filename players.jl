@@ -39,6 +39,7 @@ rating(p::Player{Attacker}) =
     0.4 * p.speed +
     0.2 * p.strength 
 
+
 const ENUMERATE_POSITION = Dict(
     Keeper => 10,
     Defender => -1,
@@ -46,6 +47,18 @@ const ENUMERATE_POSITION = Dict(
     Attacker => 1,
 )
 
+"
+Returns a floting number n (0 <= n <= 1) which represents how close
+the *Pos* is to the *Target* position
+
+uses ENUMERATE_POSITION to convert <:AbstractPosition into numeric values, for 
+simple calculations
+
+Defensive players playing on attacking roles have a less severe reduction in effectiveness
+
+weight(::Type{Pos}, ::Type{Target}) where
+        {Pos <: AbstractPosition, Target <: AbstractPosition}
+"
 function weight(::Type{Pos}, ::Type{Target}) where
         {Pos <: AbstractPosition, Target <: AbstractPosition}
     Pos == Target && return 1.0
@@ -61,31 +74,23 @@ function weight(::Type{Pos}, ::Type{Target}) where
 end
 
 
-const SIDE_COMPATIBILITY = Dict(
-    # fallback = 1.0, affects centered
-    (left, left)   => 1.0,
-    (left, right)  => 0.85,
+"
+Returns a floting number n (0 <= n <= 1) which represents how effective
+a player with *side* is when playing on *target_side* position
 
-    (right, left)  => 0.85,
-    (right, right) => 1.0,
-)
+*side*::Playside
 
+*target_side*::Playside
+"
 function weight(side::PlaySide, target_side::PlaySide)
     side == target_side && return 1.0
     (side == centered || target_side == centered) && return 1.0
     return 0.85
 end
 
-function performance(
-    p::Player{Pos},
-    ::Type{Target},
-    target_side::PlaySide
-) where {Pos <: AbstractPosition, Target <: AbstractPosition}
-
-    position_score = weight(Pos, Target)
-    side_score = get(SIDE_COMPATIBILITY, (p.side, target_side), 1.0)
-
-    position_score * side_score
+function weight(p::Player{Pos}, ::Type{posTarget}, target_side::PlaySide) where
+        {Pos <: AbstractPosition, posTarget <: AbstractPosition}
+    weight(Pos, posTarget) * weight(p.side, target_side)
 end
 
 function evaluate(
@@ -94,5 +99,5 @@ function evaluate(
     preferred_side::PlaySide
 ) where {Pos <: AbstractPosition, Target <: AbstractPosition}
 
-    rating(p) * performance(p, Target, preferred_side)
+    rating(p) * weight(p, Target, preferred_side)
 end
