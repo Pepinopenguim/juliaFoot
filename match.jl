@@ -15,6 +15,9 @@ const PITCHSIZE_X = 52
 const PITCHSIZE_Y = 35
 
 @enum MatchSide home away
+
+direction(side::MatchSide) = side === home ? 1 : -1
+
 @enum PitchThird defensive middle attacking
 
 pos_third(::Type{Attacker}) = attacking
@@ -42,8 +45,8 @@ Defines current context of the ball in players
         (0,0) represents the center of the field
 "
 mutable struct Ball
-    x::Int8
-    y::Int8
+    x::Float64
+    y::Float64
     Owner::Union{Nothing, Player}
 
     function Ball()
@@ -52,7 +55,7 @@ mutable struct Ball
 end
 
 function sector(ball::Ball, match_side::MatchSide)
-    dir = match_side === home ? 1 : -1
+    dir = direction(match_side)
     sx  = ball.x * dir          # signed in attacking direction
     sy  = ball.y * dir          # mirrors left/right too
 
@@ -64,6 +67,10 @@ function sector(ball::Ball, match_side::MatchSide)
 
     Sector(third, side)
 end
+
+goal_distance(ball::Ball, attack_side::MatchSide) = √((direction(attack_side) * PITCHSIZE_X - ball.x)^2 + ball.y^2)
+
+
 "
 Umutable information on the match
 "

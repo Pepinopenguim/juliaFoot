@@ -1,7 +1,7 @@
 include("match.jl");
 include("outcomes.jl");
 
-const TICKS_PER_MINUTE = 3
+const TICKS_PER_MINUTE = 10
 
 function report(m::Match)
     # Print score ------------------------
@@ -22,16 +22,38 @@ function report(m::Match)
     )
 end
 
-kick!(ms::MatchState) = nothing
-pass!(ms::MatchState) = nothing
-run!(ms::MatchState)  = nothing
+kick!(ms::MatchState) = NothingToDo()
+pass!(ms::MatchState) = NothingToDo()
+
+const MAX_RUN_PER_TICK = 5.0   # calibration constant, ~m/tick at speed 100, TICKS_PER_MINUTE=10
+
+function run!(ms::MatchState)::Outcome
+    ball = ms.ball
+    p    = ball.Owner
+    p === nothing && return NothingToDo()
+
+    # speed drives distance; 
+    # ability assumes better players do smarter lines
+    speed_factor = 0.7 * (p.speed / 100) + 0.3 * (p.ability / 100)
+    dist = round(Int, MAX_RUN_PER_TICK * speed_factor * rand(0.7:0.1:1.3))
+
+    dir = direction(ms.possession)
+    ball.x = clamp(ball.x + dir * max(1, dist), -PITCHSIZE_X, PITCHSIZE_X)
+    ball.y = clamp(ball.y + rand(-2:2), -PITCHSIZE_Y, PITCHSIZE_Y)
+
+    p_state = xi_state(m, p)
+    p_state.stamina -= Int8(round(Int, dist / 2))   # running drains stamina
+
+    # challenge chance — ability reduces it, opposing defenders' rating raises it
+    return maybe_challenged!(m, p, dist)
+end
 
 "
 Algorithm to determine which player gets a hold of the ball first
 "
-function pick_carrier!(ms::MatchState)
+function pick_carrier!(ms::MatchState)::Outcome
     ball = ms.ball
-    ball.Owner === nothing || return
+    ball.Owner === nothing || return NothingToDo()
 
     possession = ms.possession
     ball_sector = sector(ball, possession)
@@ -58,31 +80,39 @@ function pick_carrier!(ms::MatchState)
     isempty(candidates) && return
     ball.Owner = weighted_pick(candidates, weights)
 
+    return Ok()
 end
 
 function decide_action!(ms::MatchState)
     ball = ms.ball
     ball.Owner === nothing                                                 && return pick_carrier!
-    sector(ball, m.state.possession).third === attacking && rand() < 0.25  && return kick!
+    sector(ball, ms.possession).third === attacking && rand() < 0.25  && return kick!
     rand() < 0.4                                                           && return pass!
     return run!
 end
 
-
-
 function simulate!(ms::MatchState)
+    # update tick of match
+    ms.tick += 1
+    ms.tick >= TICKS_PER_MINUTE && begin
+        ms.tick = 0
+        ms.minute += 1
+
+        if ms.minute >= 90 && (ms.minute - 90 > rand(1:10))
+            # simple stoppage time rule
+            ms.on = false
+        end
+    end 
+
+
     action = decide_action!(ms)
     outcome = action(ms)
     handle!(outcome)
 
-    if match.state.minute >= 90 && (match.state.minute - 90 > rand(1:10))
-        # simple stoppage time rule
-        match.state.on = false
-    end
+    
 end
 
 function update!(match::Match)
-
     report(match)
     match
 end

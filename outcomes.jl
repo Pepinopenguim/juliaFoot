@@ -1,5 +1,7 @@
 abstract type Outcome end
 
+struct NothingToDo <: Outcome end
+
 struct Ok <: Outcome end
 
 struct GoalKick <: Outcome
@@ -34,6 +36,7 @@ end
 
 struct Foul <: Outcome
     offender::Player
+    victim::Player
     severity::Symbol      # :minor, :yellow, :red
 end
 
