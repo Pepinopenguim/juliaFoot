@@ -1,6 +1,6 @@
 abstract type AbstractPosition end
 
-@enum PlaySide left right both
+@enum PlaySide left right centered
 
 struct Keeper <: AbstractPosition end
 struct Defender <: AbstractPosition end
@@ -39,40 +39,30 @@ rating(p::Player{Attacker}) =
     0.4 * p.speed +
     0.2 * p.strength 
 
-const POSITION_COMPATIBILITY = Dict(
-    (Keeper, Keeper) => 1.0,
-
-    (Defender, Defender) => 1.0,
-    (Defender, Midfielder) => 0.8,
-    (Defender, Attacker) => 0.5,
-
-    (Midfielder, Defender) => 0.8,
-    (Midfielder, Midfielder) => 1.0,
-    (Midfielder, Attacker) => 0.85,
-
-    (Attacker, Defender) => 0.4,
-    (Attacker, Midfielder) => 0.8,
-    (Attacker, Attacker) => 1.0
+const ENUMERATE_POSITION = Dict(
+    Keeper => 10,
+    Defender => -1,
+    Midfielder => 0,
+    Attacker => 1,
 )
 
-const POSITION_COMPATIBILITY = Dict(
-    (Keeper, Keeper) => 1.0,
+function weight(::Type{Pos}, ::Type{Target}) where
+        {Pos <: AbstractPosition, Target <: AbstractPosition}
+    Pos == Target && return 1.0
 
-    (Defender, Defender) => 1.0,
-    (Defender, Midfielder) => 0.8,
-    (Defender, Attacker) => 0.5,
+    pos_num = ENUMERATE_POSITION[Pos]
+    tar_num = ENUMERATE_POSITION[Target]
+    delta   = tar_num - pos_num        # signed: + = forward, − = back
 
-    (Midfielder, Defender) => 0.8,
-    (Midfielder, Midfielder) => 1.0,
-    (Midfielder, Attacker) => 0.85,
+    abs(delta) >  2 && return 0.1      # keeper cross-assignments
+    abs(delta) == 2 && return delta > 0 ? 0.5 : 0.4
+    abs(delta) == 1 && return delta > 0 ? 0.9 : 0.85   # playing forward is easier
+    abs(delta) == 0 && return 1.0      # extra fallback for future proofing, should not be called
+end
 
-    (Attacker, Defender) => 0.4,
-    (Attacker, Midfielder) => 0.8,
-    (Attacker, Attacker) => 1.0
-)
 
 const SIDE_COMPATIBILITY = Dict(
-    # If both, goes to fallback on get(), which is 1.0
+    # fallback = 1.0, affects centered
     (left, left)   => 1.0,
     (left, right)  => 0.85,
 
@@ -80,14 +70,20 @@ const SIDE_COMPATIBILITY = Dict(
     (right, right) => 1.0,
 )
 
+function weight(side::PlaySide, target_side::PlaySide)
+    side == target_side && return 1.0
+    (side == centered || target_side == centered) && return 1.0
+    return 0.85
+end
+
 function performance(
     p::Player{Pos},
     ::Type{Target},
-    targetSide::PlaySide
+    target_side::PlaySide
 ) where {Pos <: AbstractPosition, Target <: AbstractPosition}
 
-    position_score = get(POSITION_COMPATIBILITY, (Pos, Target), 0.1)
-    side_score = get(SIDE_COMPATIBILITY, (p.side, targetSide), 1.0)
+    position_score = weight(Pos, Target)
+    side_score = get(SIDE_COMPATIBILITY, (p.side, target_side), 1.0)
 
     position_score * side_score
 end

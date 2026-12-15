@@ -21,7 +21,7 @@ stadium = Stadium(
 squad = Player[
     # Goalkeeper
     Player{Keeper}(
-        "Alisson", 1, 85, both, 95, 90, 32
+        "Alisson", 1, 85, centered, 95, 90, 32
     ),
 
     # Defenders
@@ -35,7 +35,7 @@ squad = Player[
         "Dias", 3, 78, right, 85, 92, 27
     ),
     Player{Defender}(
-        "Araujo", 2, 88, both, 82, 90, 25
+        "Araujo", 2, 88, centered, 82, 90, 25
     ),
 
     # Midfielders
@@ -46,7 +46,7 @@ squad = Player[
         "Rodri", 16, 75, right, 95, 90, 28
     ),
     Player{Midfielder}(
-        "Bellingham", 5, 90, both, 92, 85, 21
+        "Bellingham", 5, 90, centered, 92, 85, 21
     ),
     Player{Midfielder}(
         "Pedri", 8, 82, left, 90, 70, 22
@@ -60,7 +60,7 @@ squad = Player[
         "Haaland", 9, 98, left, 95, 90, 24
     ),
     Player{Attacker}(
-        "Mbappe", 7, 99, both, 97, 80, 26
+        "Mbappe", 7, 99, centered, 97, 80, 26
     ),
     Player{Attacker}(
         "Saka", 10, 92, left, 90, 75, 23
@@ -81,7 +81,7 @@ club = Club(
 )
 
 Starting_XI(club, PositionSlot[
-    PositionSlot(Keeper, both),
+    PositionSlot(Keeper, centered),
 
     PositionSlot(Defender, left),
     PositionSlot(Defender, left),
@@ -89,10 +89,10 @@ Starting_XI(club, PositionSlot[
     PositionSlot(Defender, right),
     
     PositionSlot(Defender, left),
-    PositionSlot(Defender, both),
+    PositionSlot(Defender, centered),
     PositionSlot(Defender, right),
 
     PositionSlot(Defender, left),
-    PositionSlot(Defender, both),
+    PositionSlot(Defender, centered),
     PositionSlot(Attacker, right),
 ])
