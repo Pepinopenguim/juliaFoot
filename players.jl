@@ -7,6 +7,7 @@ struct Defender <: AbstractPosition end
 struct Midfielder <: AbstractPosition end
 struct Attacker <: AbstractPosition end
 
+"General information, changes accross time but constant along a game"
 mutable struct Player{T <: AbstractPosition} 
     name::String
     number::Int8
@@ -16,6 +17,14 @@ mutable struct Player{T <: AbstractPosition}
     strength::Int8
     age::Int8
 end
+
+"in-game information."
+mutable struct PlayerState
+    slot::PositionSlot
+    stamina::Int8
+    confidence::Int8
+end
+
 
 name(p::Player) = p.name
 

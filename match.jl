@@ -17,16 +17,16 @@ const PITCHSIZE_Y = 35
 @enum MatchSide home away
 @enum PitchThird defensive middle attacking
 
-function pos_third(::Type{Pos}) where {Pos<:AbstractPosition}
-    Pos === Attacker ? attacking :
-    Pos === Defender ? defensive :
-                                 middle
-end
+pos_third(::Type{Attacker}) = attacking
+pos_third(::Type{Midfielder}) = middle
+pos_third(::Type{Defender}) = defensive
 
-pos_third(third::PitchThird) =
-    third === attacking ? Attacker :
-    third === defensive ? Defender :
-                          Midfielder
+function pos_third(pt::PitchThird)
+    pt === attacking && return Attacker
+    pt === middle    && return Midfielder
+    pt === defensive && return Defender
+    throw(ArgumentError("Invalid third selected: $pt of type $(Type(pt))"))
+end
 
 struct Sector
     third::PitchThird
@@ -64,81 +64,71 @@ function sector(ball::Ball, match_side::MatchSide)
 
     Sector(third, side)
 end
-
-
 "
-Current state of the match, variable parameters on time
+Umutable information on the match
 "
+struct MatchFixture
+    home_club::Club
+    away_club::Club
+    home_advantage::Bool
+    max_subs::Int8
+end
+
+mutable struct TeamState
+    xi::Vector{Pair{Player, PlayerState}}
+    bench::Vector{Player}
+    subbed_off::Vector{Player}
+    score::Int8
+    subs_used::Int8
+end
+
+function TeamState(c::Club, formation::Formation)
+    xi = starting_XI(c, formation)
+    bench = [p for p in c.squad if p ∉ Set(first.(xi))]
+    TeamState(xi, bench, Player[], Int8(0), Int8(0))
+end
+
 mutable struct MatchState
-    home_score::Int8
-    away_score::Int8
+    home::TeamState
+    away::TeamState
     minute::Int8
+    ticks::Int8
     possession::MatchSide
     ball::Ball
     on::Bool
-
-    function MatchState()
-        new(0, 0, 0, home, Ball(), true)
-    end
 end
 
-"
-Defines the match itself
-"
+MatchState(home::TeamState, away::TeamState) = begin
+    MatchState(
+        home, 
+        away,
+        0,
+        0,
+        home,
+        Ball(),
+        true
+    )
+end
+
 mutable struct Match
-    home_club::Club
-    away_club::Club
-    home_xi::Vector{Pair{Player, PositionSlot}}
-    away_xi::Vector{Pair{Player, PositionSlot}}
-    home_advantage::Bool
+    fixture::MatchFixture
     state::MatchState
-
-    function Match(
-        home_club::Club,
-        away_club::Club,
-        home_xi::Vector{Pair{Player, PositionSlot}},
-        away_xi::Vector{Pair{Player, PositionSlot}},
-        home_advantage::Bool=false
-        )
-        state = MatchState()
-        new(home_club, away_club, home_xi, away_xi, home_advantage, state)
-    end
 end
-Match(home_club::Club, away_club::Club) = Match(home_club, away_club, true)
 
-score(m::Match) = (m.state.home_score, m.state.away_score)
 
-function report(m::Match)
-    # Print score ------------------------
-    println(
-        rpad("$(m.state.minute)'", 3),
-        rpad(name(m.home_club), 15),
-        rpad(string(score(m)[1]), 3),
-        " X ",
-        lpad(string(score(m)[2]), 3),
-        lpad(name(m.away_club), 15)
+Match(
+    home::Pair{Club, Formation},
+    away::Pair{Club, Formation},
+) = Match(
+    MatchFixture(home[1], away[1], false, Int8(0)),
+    MatchState(
+        TeamState(home[1], home[2]),
+        TeamState(away[1], away[2]),
     )
+)
 
-    # Ball info ------------------------
-    ball = m.state.ball
-    println(
-        "Ball is at ($(ball.x), $(ball.y))\n",
-        rpad(ball.Owner === nothing ? "No one has the ball" : "$(name(ball.Owner)) has the Ball!", 20),
-    )
-end
+score(m::Match) = (m.state.home.score, m.state.away.score)
 
-function update!(match::Match)
-
-    match.state.minute += 1
-
-    if match.state.minute >= 90 && (match.state.minute - 90 > rand(1:10))
-        # simple stoppage time rule
-        match.state.on = false
-    end
-
-    report(match)
-    match
-end
 
 function weighted_pick(items, weights)
     total = sum(weights)
@@ -148,36 +138,4 @@ function weighted_pick(items, weights)
         r <= 0 && return i
     end
     return last(items)
-end
-"
-Algorithm to determine which player gets a hold of the ball first
-"
-function pick_carrier!(m::Match)
-    ball = m.state.ball
-    ball.Owner === nothing || return
-
-    possession = m.state.possession
-    ball_sector = sector(ball, possession)
-    xi = possession === home ? m.home_xi : m.away_xi
-
-    candidates = Player[]
-    weights = Float64[]
-
-    for (player, slot) in xi
-        # is it close
-        slot.position === Keeper && continue
-        
-        # how good is the player at his current slot
-        performance = rating(player) * weight(player, slot.position, slot.side)
-
-        # how close his supposed position is to the ball
-        close_to_ball = weight(slot.position, pos_third(ball_sector.third)) * weight(slot.side, ball_sector.side)
-        
-        push!(candidates, player)
-        push!(weights, close_to_ball * performance)
-    end
-
-    isempty(candidates) && return
-    ball.Owner = weighted_pick(candidates, weights)
-
 end

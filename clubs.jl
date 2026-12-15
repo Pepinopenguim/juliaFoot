@@ -29,6 +29,8 @@ struct PositionSlot
     side::PlaySide
 end
 
+const Formation = Vector{PositionSlot}
+
 name(c::Club) = c.name
 
 function club_of(player::Player, clubs::Vector{Club})
@@ -38,7 +40,7 @@ function club_of(player::Player, clubs::Vector{Club})
     return nothing
 end
 
-function validate_formation(formation::Vector{PositionSlot})
+function validate_formation(formation::Formation)
     length(formation) == 11 || throw(ArgumentError("Formation must contain 11 players"))
     formation[1].position == Keeper || throw(ArgumentError("A formation must have exactly one goalkeeper"))
 end
@@ -56,15 +58,15 @@ function select_best!(squad::Vector{Player}, position::Type{<:AbstractPosition},
 end
 
 
-function Starting_XI(club::Club, formation::Vector{PositionSlot})
-    squad = copy(club.squad)
+function starting_XI(c::Club, formation::Formation)
+    squad = copy(c.squad)
     validate_formation(formation)
 
-    xi = Pair{Player, PositionSlot}[]
-
+    xi = Pair{Player, PlayerState}[]
     for slot in formation
-        push!(xi, select_best!(squad, slot.position, slot.side) => slot)
+        p = select_best!(squad, slot.position, slot.side)
+        state = PlayerState(slot, Int8(100), Int8(50)) 
+        push!(xi, p => state)
     end
-
-    xi
+    return xi
 end
