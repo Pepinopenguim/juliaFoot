@@ -15,7 +15,7 @@ function report(m::Match)
     ball = m.state.ball
     println(
         "Ball is at ($(ball.x), $(ball.y))\n",
-        rpad(ball.Owner === nothing ? "No one has the ball" : "$(name(ball.Owner)) has the Ball!", 20),
+        rpad(owner(ball) === nothing ? "No one has the ball" : "$(name(owner(ball))) has the Ball!", 20),
     )
 end
 
@@ -24,79 +24,146 @@ pass!(ms::MatchState) = NothingToDo()
 
 const MAX_RUN_PER_TICK = 5.0   # calibration constant, ~m/tick at speed 100, TICKS_PER_MINUTE=10
 
-function run!(ms::MatchState)::Outcome
-    ball = ms.ball
-    p    = ball.Owner
-    p === nothing && return NothingToDo()
+"
+Simple Algorithm to determine where the player is running
+"
+function run_direction(ms::MatchState, p::Player)
+    dir = direction(possession(ms))
+    lateral = p.side === left  ? -dir :
+              p.side === right ?  dir : 0
 
-    # speed drives distance; 
-    # ability assumes better players do smarter lines
-    speed_factor = 0.7 * (p.speed / 100) + 0.3 * (p.ability / 100)
-    dist = round(Int, MAX_RUN_PER_TICK * speed_factor * rand(0.7:0.1:1.3))
-
-    dir = direction(ms.possession)
-    ball.x = clamp(ball.x + dir * max(1, dist), -PITCHSIZE_X, PITCHSIZE_X)
-    ball.y = clamp(ball.y + rand(-2:2), -PITCHSIZE_Y, PITCHSIZE_Y)
-
-    p_state = xi_state(m, p)
-    p_state.stamina -= Int8(round(Int, dist / 2))   # running drains stamina
-
-    # challenge chance — ability reduces it, opposing defenders' rating raises it
-    return maybe_challenged!(m, p, dist)
+    # forward 3x stronger than lateral
+    forward = dir * rand(2.5:0.1:3.5)
+    side    = lateral * rand(0.3:0.1:1)
+    unit((Float64(forward), Float64(side)))
 end
 
-"
-Algorithm to determine which player gets a hold of the ball first
-"
-function pick_carrier!(ms::MatchState)::Outcome
+function run!(ms::MatchState)::Outcome
     ball = ms.ball
-    ball.Owner === nothing || return NothingToDo()
+    p    = owner(ball)
+    p === nothing && return NothingToDo()
 
-    possession = ms.possession
-    ball_sector = sector(ball, possession)
-    xi = possession === home ? ms.home.xi : ms.away.xi
+    speed_factor = 0.7 * (p.speed / 100) + 0.3 * (p.ability / 100)
+    max_dist = MAX_RUN_PER_TICK * speed_factor * rand(0.7:0.1:1.3)
+
+    v = run_direction(ms, p)
+    ball.x = clamp(ball.x + v[1] * max_dist, -PITCHSIZE_X, PITCHSIZE_X)
+    ball.y = clamp(ball.y + v[2] * max_dist, -PITCHSIZE_Y, PITCHSIZE_Y)
+
+    p_state = xi_state(ms, p)        
+    p_state.stamina = max(Int8(0), p_state.stamina - Int8(round(Int, max_dist / 2)))
+
+    return challenge!(ms, p, max_dist)   # ms, not m
+end
+
+function challenge!(ms::MatchState, p::Player, max_dist::T)::Outcome where {T<:Real}
+    ball = ms.ball
+    ball_sector = sector(ball, possession(ms))
+
+end
+
+"""
+    pick_player(ms::MatchState, side::MatchSide)::Union{Player,Nothing}
+
+Weighted pick of the player most likely to be near the ball,
+from `side`'s XI. Returns `nothing` if no eligible player exists.
+
+# Arguments
+- `ms`: current match state
+- `side`: which team's XI to choose from (`home` or `away`)
+
+# Returns
+Player most likely closest to the ball, or `nothing` if none are eligible.
+"""
+function pick_player(ms::MatchState, side::MatchSide)::Union{Player,Nothing}
+    ball = ms.ball
+    ball_sector = sector(ball, side)
+    xi = side === home ? ms.home.xi : ms.away.xi
 
     candidates = Player[]
-    weights = Float64[]
+    weights    = Float64[]
 
     for (player, state) in xi
         slot = state.slot
-        # is it close
         slot.position === Keeper && continue
-        
-        # how good is the player at his current slot
-        performance = rating(player) * weight(player, slot.position, slot.side)
 
-        # how close his supposed position is to the ball
-        close_to_ball = weight(slot.position, pos_third(ball_sector.third)) * weight(slot.side, ball_sector.side)
-        
+        performance   = rating(player) * weight(player, slot.position, slot.side)
+        close_to_ball = weight(slot.position, pos_third(ball_sector.third)) *
+                        weight(slot.side,     ball_sector.side)
+
         push!(candidates, player)
         push!(weights, close_to_ball * performance)
     end
 
-    isempty(candidates) && return
-    ball.Owner = weighted_pick(candidates, weights)
+    isempty(candidates) && return nothing
+    return weighted_pick(candidates, weights)
+end
 
+"""
+    pick_carrier!(ms::MatchState, new_possession::MatchSide)::Outcome
+
+Outcome rule
+
+uses pick_player to select new owner of ball
+
+# Arguments
+- `ms`: current match state
+- `new_possession`: Which side gets the ball. Should already be defined before calling this function, by a rule of its own, when ball is loose
+
+# updates
+ball.owner
+
+# Returns
+Outcome, either {Ok, NothingToDo}()
+"""
+function pick_carrier!(ms::MatchState, new_possession::MatchSide)::Outcome
+    ball = ms.ball
+    owner(ball) === nothing || return NothingToDo()
+
+    carrier = pick_player(ms, new_possession)
+    carrier === nothing && return NothingToDo()
+
+    ball.Owner = carrier
+    return Ok()
+end
+
+function pick_carrier!(ms::MatchState)::Outcome
+    ball = ms.ball
+    owner(ball) === nothing || return NothingToDo()
+
+    candidate1 = pick_player(ms, home)
+    candidate2 = pick_player(ms, away)
+
+    @assert candidate1 != nothing
+    @assert candidate2 != nothing
+
+    ball.Owner = weighted_pick([candidate1, candidate2], [rating(candidate1), rating(candidate2)])
     return Ok()
 end
 
 function decide_action!(ms::MatchState)
     ball = ms.ball
-    ball.Owner === nothing                                                 && return pick_carrier!
-    sector(ball, ms.possession).third === attacking && rand() < 0.25  && return kick!
-    rand() < 0.4                                                           && return pass!
+
+    # If no one has the ball, pick someone ====
+    (owner(ball) === nothing && rand() < .8) && return pick_carrier!
+    
+    # Exponential decay rule for odds of shooting, TODO - Review ====
+    rand() < 0.55 * exp(-0.06 * max(0.0, goal_distance(ball, attack_side) - 12)) && return kick!
+    
+    # TODO - pressure rule
+    rand() < 0.4                                                     && return pass!
     return run!
 end
 
-function simulate!(ms::MatchState)
+function update!(ms::MatchState)
     # update tick of match
     ms.tick += 1
     ms.tick >= TICKS_PER_MINUTE && begin
         ms.tick = 0
         ms.minute += 1
 
+        # stoppage time rule
         if ms.minute >= 90 && (ms.minute - 90 > rand(1:10))
-            # simple stoppage time rule
             ms.on = false
         end
     end 
@@ -109,7 +176,3 @@ function simulate!(ms::MatchState)
     
 end
 
-function update!(match::Match)
-    report(match)
-    match
-end

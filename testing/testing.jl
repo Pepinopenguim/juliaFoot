@@ -36,6 +36,3 @@ derby = Match(
     lisbon => formation_4_3_3,
 )
 
-while derby.state.on
-    update!(derby)
-end

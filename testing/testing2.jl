@@ -1,4 +1,4 @@
-include("match.jl")
+include("../main.jl");
 
 # City and stadium
 
@@ -80,19 +80,7 @@ club = Club(
     5_000_000
 )
 
-Starting_XI(club, PositionSlot[
-    PositionSlot(Keeper, centered),
-
-    PositionSlot(Defender, left),
-    PositionSlot(Defender, left),
-    PositionSlot(Defender, right),
-    PositionSlot(Defender, right),
-    
-    PositionSlot(Defender, left),
-    PositionSlot(Defender, centered),
-    PositionSlot(Defender, right),
-
-    PositionSlot(Defender, left),
-    PositionSlot(Defender, centered),
-    PositionSlot(Attacker, right),
-])
+Match(
+    club => formation_4_3_3,
+    club => formation_4_3_3,
+)

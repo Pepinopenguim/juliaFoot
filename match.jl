@@ -1,3 +1,4 @@
+
 "
 PitchSize represents half the dimensions of the Pitch.
 
@@ -9,11 +10,19 @@ ball can walk along each axis until its offide.
 const PITCHSIZE_X = 52
 const PITCHSIZE_Y = 35
 
-@enum MatchSide home away
+@enum MatchSide begin
+    home
+    away
+end 
 
 direction(side::MatchSide) = side === home ? 1 : -1
+flip(side::MatchSide)      = side === home ? away : home
 
-@enum PitchThird defensive middle attacking
+@enum PitchThird begin
+    defensive
+    middle
+    attacking
+end
 
 pos_third(::Type{Attacker}) = attacking
 pos_third(::Type{Midfielder}) = middle
@@ -29,6 +38,23 @@ end
 struct Sector
     third::PitchThird
     side::PlaySide
+end
+
+locate(s::Sector, ms::MatchSide) = begin
+    # center position of sector
+    third = s.third
+    side = s.side
+
+    x_coord = third === middle    ? 0                               :
+              third === attacking ? 2/3*PITCHSIZE_X * direction(ms) :
+                                   -2/3*PITCHSIZE_X * direction(ms)
+
+    # Note: negative y is upwards
+    y_coord = side === centered ? 0                               :
+              side === left     ? -2/3*PITCHSIZE_Y * direction(ms) :
+                                   2/3*PITCHSIZE_Y * direction(ms)
+
+    return (x_coord, y_coord)
 end
 
 "
@@ -49,6 +75,12 @@ mutable struct Ball
     end
 end
 
+owner(ball::Ball) = ball.Owner
+Base.first(ball::Ball) = ball.x
+Base.last(ball::Ball) = ball.y
+
+locate(ball::Ball) = (ball.x, ball.y)
+
 function sector(ball::Ball, match_side::MatchSide)
     dir = direction(match_side)
     sx  = ball.x * dir          # signed in attacking direction
@@ -63,7 +95,25 @@ function sector(ball::Ball, match_side::MatchSide)
     Sector(third, side)
 end
 
-distance(ball::Ball, point::NTuple{2, Float64}) = √( (point[1] - ball.x)^2 + (point[2] - ball.y)^2 )
+
+distance(ball::Ball, point::NTuple{2, <:Real}) = begin
+    √(
+        (first(ball) - first(point))^2 + 
+        ( last(ball) -  last(point))^2
+    )
+end
+
+distance(point_a::NTuple{2, <:Real}, point_b::NTuple{2, <:Real}) = begin
+    √(
+        (first(point_a) - first(point_b))^2 + 
+        ( last(point_a) -  last(point_b))^2
+    )
+end
+
+unit(point::NTuple{2, Float64}) = begin
+    mag = distance((0, 0), point)
+    return (first(point) / mag, last(point) / mag)
+end
 
 goal_distance(ball::Ball, attack_side::MatchSide) = distance(ball, (direction(attack_side) * PITCHSIZE_X, 0))
 
@@ -97,15 +147,16 @@ mutable struct MatchState
     away::TeamState
     minute::Int8
     ticks::Int8
-    possession::MatchSide
     ball::Ball
     on::Bool
 end
 
-MatchState(home::TeamState, away::TeamState) = begin
+possession(ms::MatchState)::PlaySide = side(owner(ms.ball))
+
+MatchState(home_state::TeamState, away_state::TeamState) = begin
     MatchState(
-        home, 
-        away,
+        home_state, 
+        away_state,
         0,
         0,
         home,
@@ -146,5 +197,6 @@ function weighted_pick(items, weights)
         r -= w
         r <= 0 && return i
     end
+    # very rarely called
     return last(items)
 end

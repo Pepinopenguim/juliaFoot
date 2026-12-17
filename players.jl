@@ -18,6 +18,18 @@ mutable struct Player{T <: AbstractPosition}
     age::Int8
 end
 
+struct PositionSlot
+    position::Type{<:AbstractPosition}
+    side::PlaySide
+end
+
+const Formation = Vector{PositionSlot}
+
+Formation(fors::AbstractVector{<:Pair}) = [
+    PositionSlot(first(p), last(p))
+    for p in fors
+]
+
 "in-game information."
 mutable struct PlayerState
     slot::PositionSlot

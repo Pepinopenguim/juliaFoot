@@ -25,9 +25,17 @@ end
 
 name(c::Club) = c.name
 
-function club_of(player::Player, clubs::Vector{Club})
+function club(player::Player, clubs::Vector{Club})::Union{Club, Nothing}
     for club in clubs
         player in club.squad && return club
+    end
+    return nothing
+end
+
+function side(player::Player, ms::MatchState)::Union{PlaySide, Nothing}
+    for side in (home, away)
+        team = side === home ? ms.home : ms.away
+        player in first.(team.xi) && return side
     end
     return nothing
 end
