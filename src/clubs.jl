@@ -32,14 +32,6 @@ function club(player::Player, clubs::Vector{Club})::Union{Club, Nothing}
     return nothing
 end
 
-function side(player::Player, ms::MatchState)::Union{PlaySide, Nothing}
-    for side in (home, away)
-        team = side === home ? ms.home : ms.away
-        player in first.(team.xi) && return side
-    end
-    return nothing
-end
-
 function validate_formation(formation::Formation)
     length(formation) == 11 || throw(ArgumentError("Formation must contain 11 players"))
     formation[1].position == Keeper || throw(ArgumentError("A formation must have exactly one goalkeeper"))

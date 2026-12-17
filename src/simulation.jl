@@ -50,15 +50,29 @@ function run!(ms::MatchState)::Outcome
     ball.x = clamp(ball.x + v[1] * max_dist, -PITCHSIZE_X, PITCHSIZE_X)
     ball.y = clamp(ball.y + v[2] * max_dist, -PITCHSIZE_Y, PITCHSIZE_Y)
 
-    p_state = xi_state(ms, p)        
+    p_state = xi_state(ms, p) # TODO   
     p_state.stamina = max(Int8(0), p_state.stamina - Int8(round(Int, max_dist / 2)))
 
-    return challenge!(ms, p, max_dist)   # ms, not m
+    return tackle_attempt!(ms)   # ms, not m
 end
 
-function challenge!(ms::MatchState, p::Player, max_dist::T)::Outcome where {T<:Real}
+function tackle_attempt!(ms::MatchState)::Outcome
     ball = ms.ball
     ball_sector = sector(ball, possession(ms))
+    attacker = owner(ball)
+    challenger = pick_player(ms, flip(side(attacker, ms)))
+
+    severity_if_foul = weighted_pick([
+        :minor  => 8,
+        :yellow => 2,
+        :red    => 1,
+    ])
+
+    outcome = weighted_pick([
+        Tackled(challenger, attacker) => 0.8 * challenger.strength + 0.2 * challenger.ability, 
+        Dribble(attacker, challenger) => 0.8 * attacker.speed + 0.2 * attacker.ability, 
+        Foul(challenger, attacker, severity_if_foul) => 0.05 * challenger.strength,
+    ])
 
 end
 

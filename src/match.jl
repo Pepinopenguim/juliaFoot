@@ -153,13 +153,20 @@ end
 
 possession(ms::MatchState)::PlaySide = side(owner(ms.ball))
 
+function side(player::Player, ms::MatchState)::Union{PlaySide, Nothing}
+    for side in (home, away)
+        team = side === home ? ms.home : ms.away
+        player in first.(team.xi) && return side
+    end
+    return nothing
+end
+
 MatchState(home_state::TeamState, away_state::TeamState) = begin
     MatchState(
         home_state, 
         away_state,
         0,
         0,
-        home,
         Ball(),
         true
     )
@@ -189,14 +196,3 @@ Match(
 
 score(m::Match) = (m.state.home.score, m.state.away.score)
 
-
-function weighted_pick(items, weights)
-    total = sum(weights)
-    r = rand() * total
-    for (i, w) in zip(items, weights)
-        r -= w
-        r <= 0 && return i
-    end
-    # very rarely called
-    return last(items)
-end

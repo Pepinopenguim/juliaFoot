@@ -1,4 +1,4 @@
-include("../main.jl");
+include("../src/main.jl");
 
 # City and stadium
 
@@ -68,7 +68,7 @@ squad = Player[
 ]
 
 
-club = Club(
+club2 = Club(
     "Manchester Test FC",
     squad,
     85,
@@ -82,5 +82,5 @@ club = Club(
 
 Match(
     club => formation_4_3_3,
-    club => formation_4_3_3,
+    club2 => formation_4_3_3,
 )

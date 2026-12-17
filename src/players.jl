@@ -1,6 +1,10 @@
 abstract type AbstractPosition end
 
-@enum PlaySide left right centered
+@enum PlaySide begin
+    left
+    right
+    centered
+end
 
 struct Keeper <: AbstractPosition end
 struct Defender <: AbstractPosition end

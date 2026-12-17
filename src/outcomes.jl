@@ -22,6 +22,11 @@ struct Tackled <: Outcome
     on::Player
 end
 
+struct Dribble <: Outcome
+    by::Player
+    on::Player
+end
+
 struct ShotSaved <: Outcome
     by::Player
 end
