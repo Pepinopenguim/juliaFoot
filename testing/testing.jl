@@ -1,4 +1,4 @@
-include("../simulation.jl")
+include("../main.jl");
 
 
 porto_city = City("Porto", "Portugal", 41.1579, -8.6291)
@@ -31,7 +31,10 @@ lisbon = Club(
     1_500_000
 )
 
-derby = Match(porto, lisbon)
+derby = Match(
+    porto =>  formation_4_3_3,
+    lisbon => formation_4_3_3,
+)
 
 while derby.state.on
     update!(derby)

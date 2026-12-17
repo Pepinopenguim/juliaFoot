@@ -1,6 +1,3 @@
-include("match.jl");
-include("outcomes.jl");
-
 const TICKS_PER_MINUTE = 10
 
 function report(m::Match)

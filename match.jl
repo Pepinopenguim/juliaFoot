@@ -1,8 +1,3 @@
-import Random: rand
-
-include("players.jl")
-include("clubs.jl")
-
 "
 PitchSize represents half the dimensions of the Pitch.
 
@@ -68,7 +63,9 @@ function sector(ball::Ball, match_side::MatchSide)
     Sector(third, side)
 end
 
-goal_distance(ball::Ball, attack_side::MatchSide) = √((direction(attack_side) * PITCHSIZE_X - ball.x)^2 + ball.y^2)
+distance(ball::Ball, point::NTuple{2, Float64}) = √( (point[1] - ball.x)^2 + (point[2] - ball.y)^2 )
+
+goal_distance(ball::Ball, attack_side::MatchSide) = distance(ball, (direction(attack_side) * PITCHSIZE_X, 0))
 
 
 "
@@ -122,7 +119,12 @@ mutable struct Match
     state::MatchState
 end
 
-
+"
+Match(
+    home::Pair{Club, Formation},
+    away::Pair{Club, Formation}
+)
+"
 Match(
     home::Pair{Club, Formation},
     away::Pair{Club, Formation},

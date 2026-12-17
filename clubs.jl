@@ -1,4 +1,3 @@
-
 struct City
     name::String
     country::String
@@ -23,13 +22,6 @@ mutable struct Club
     finances::Int32
     followers::Int32
 end
-
-struct PositionSlot
-    position::Type{<:AbstractPosition}
-    side::PlaySide
-end
-
-const Formation = Vector{PositionSlot}
 
 name(c::Club) = c.name
 
