@@ -132,15 +132,18 @@ mutable struct TeamState
     xi::Vector{Pair{Player, PlayerState}}
     bench::Vector{Player}
     subbed_off::Vector{Player}
+    side::MatchSide
     score::Int8
     subs_used::Int8
+
+    function TeamState(c::Club, formation::Formation, side::MatchSide)
+        xi = starting_XI(c, formation)
+        bench = [p for p in c.squad if p ∉ Set(first.(xi))]
+        new(xi, bench, Player[], side, Int8(0), Int8(0))
+    end
 end
 
-function TeamState(c::Club, formation::Formation)
-    xi = starting_XI(c, formation)
-    bench = [p for p in c.squad if p ∉ Set(first.(xi))]
-    TeamState(xi, bench, Player[], Int8(0), Int8(0))
-end
+
 
 mutable struct MatchState
     home::TeamState
@@ -151,15 +154,16 @@ mutable struct MatchState
     on::Bool
 end
 
-possession(ms::MatchState)::PlaySide = side(owner(ms.ball))
-
-function side(player::Player, ms::MatchState)::Union{PlaySide, Nothing}
+function side(player::Player, ms::MatchState)::Union{MatchSide, Nothing}
     for side in (home, away)
         team = side === home ? ms.home : ms.away
         player in first.(team.xi) && return side
     end
     return nothing
 end
+
+possession(ms::MatchState)::MatchSide = side(owner(ms.ball))
+
 
 MatchState(home_state::TeamState, away_state::TeamState) = begin
     MatchState(
@@ -184,15 +188,18 @@ Match(
 )
 "
 Match(
-    home::Pair{Club, Formation},
-    away::Pair{Club, Formation},
+    home_pair::Pair{Club, Formation},
+    away_pair::Pair{Club, Formation},
 ) = Match(
-    MatchFixture(home[1], away[1], false, Int8(0)),
+    MatchFixture(home_pair[1], away_pair[1], false, Int8(0)),
     MatchState(
-        TeamState(home[1], home[2]),
-        TeamState(away[1], away[2]),
+        TeamState(home_pair[1], home_pair[2], home),
+        TeamState(away_pair[1], away_pair[2], away),
     )
 )
 
 score(m::Match) = (m.state.home.score, m.state.away.score)
 
+function player_state(ms::MatchState, p::Player)::PlayerState
+
+end

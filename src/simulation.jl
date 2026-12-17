@@ -58,7 +58,6 @@ end
 
 function tackle_attempt!(ms::MatchState)::Outcome
     ball = ms.ball
-    ball_sector = sector(ball, possession(ms))
     attacker = owner(ball)
     challenger = pick_player(ms, flip(side(attacker, ms)))
 
@@ -73,6 +72,8 @@ function tackle_attempt!(ms::MatchState)::Outcome
         Dribble(attacker, challenger) => 0.8 * attacker.speed + 0.2 * attacker.ability, 
         Foul(challenger, attacker, severity_if_foul) => 0.05 * challenger.strength,
     ])
+
+    return outcome
 
 end
 
@@ -148,8 +149,8 @@ function pick_carrier!(ms::MatchState)::Outcome
     candidate1 = pick_player(ms, home)
     candidate2 = pick_player(ms, away)
 
-    @assert candidate1 != nothing
-    @assert candidate2 != nothing
+    @assert candidate1 !== nothing
+    @assert candidate2 !== nothing
 
     ball.Owner = weighted_pick([candidate1, candidate2], [rating(candidate1), rating(candidate2)])
     return Ok()
