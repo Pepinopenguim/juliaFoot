@@ -160,7 +160,7 @@ function state_of(p::Player, ms::MatchState)::Union{PlayerState, Nothing}
     return nothing
 end
 
-function side(player::Player, ms::MatchState)::Union{MatchSide, Nothing}
+function side_of(player::Player, ms::MatchState)::Union{MatchSide, Nothing}
     for side in (home, away)
         team = side === home ? ms.home : ms.away
         player in first.(team.xi) && return side
@@ -168,7 +168,7 @@ function side(player::Player, ms::MatchState)::Union{MatchSide, Nothing}
     return nothing
 end
 
-possession(ms::MatchState)::MatchSide = side(owner(ms.ball))
+possession(ms::MatchState)::MatchSide = side_of(owner(ms.ball))
 
 
 MatchState(home_state::TeamState, away_state::TeamState) = begin

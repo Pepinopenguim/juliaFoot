@@ -1,11 +1,12 @@
 module juliaFoot
 
-include("others.jl")
-include("players.jl")
-include("formations.jl")
-include("clubs.jl")
-include("match.jl")
-include("outcomes.jl")
-include("simulation.jl")
+include("defs/others.jl")
+include("defs/players.jl")
+include("defs/formations.jl")
+include("defs/clubs.jl")
+include("defs/match.jl")
+include("simulation/outcomes.jl")
+include("simulation/actions.jl")
+include("simulation/update.jl")
 
 end
