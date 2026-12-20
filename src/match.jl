@@ -96,17 +96,16 @@ function sector(ball::Ball, match_side::MatchSide)
 end
 
 
-distance(ball::Ball, point::NTuple{2, <:Real}) = begin
-    √(
-        (first(ball) - first(point))^2 + 
-        ( last(ball) -  last(point))^2
+distance(ball::Ball, point::NTuple{2, <:Real}) =
+    hypot(
+        first(ball) - first(point),
+        last(ball) - last(point)
     )
-end
 
 distance(point_a::NTuple{2, <:Real}, point_b::NTuple{2, <:Real}) = begin
-    √(
-        (first(point_a) - first(point_b))^2 + 
-        ( last(point_a) -  last(point_b))^2
+    hypot(
+        first(point_a) - first(point_b),
+        last(point_a) -  last(point_b),
     )
 end
 
@@ -143,8 +142,6 @@ mutable struct TeamState
     end
 end
 
-
-
 mutable struct MatchState
     home::TeamState
     away::TeamState
@@ -152,6 +149,15 @@ mutable struct MatchState
     ticks::Int8
     ball::Ball
     on::Bool
+end
+
+function state_of(p::Player, ms::MatchState)::Union{PlayerState, Nothing}
+    for team in (ms.home, ms.away)
+        for (player, state) in team.xi
+            player === p && return state
+        end
+    end
+    return nothing
 end
 
 function side(player::Player, ms::MatchState)::Union{MatchSide, Nothing}
@@ -198,8 +204,8 @@ Match(
     )
 )
 
+state_of(m::Match)::MatchState = m.state
+
+
 score(m::Match) = (m.state.home.score, m.state.away.score)
 
-function player_state(ms::MatchState, p::Player)::PlayerState
-
-end

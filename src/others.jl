@@ -26,7 +26,7 @@ function weighted_pick(items::AbstractVector, weights::AbstractVector{<:Real})
 end
 
 """
-    function weighted_pick(options::AbstractVector{Pair{Candidate, Weight}}) where {Candidate<:Any, Weight<:Real}
+    function weighted_pick(options::AbstractVector{Pair{<:Real}})
     
 
 Weighted pick of candidates based on the absolute values of weights. 
@@ -37,7 +37,7 @@ Weighted pick of candidates based on the absolute values of weights.
 # Returns
 item[n], n ∈ [1:length(items)]
 """
-function weighted_pick(options::AbstractVector{Pair{Candidate, Weight}}) where {Candidate<:Any, Weight<:Real}
+function weighted_pick(options::AbstractVector{Pair{<:Real}})
     # uses absolute values, so negative weights are ok
     total = sum(abs, last.(options))
     r = rand() * total

@@ -41,7 +41,6 @@ mutable struct PlayerState
     confidence::Int8
 end
 
-
 name(p::Player) = p.name
 
 rating(p::Player{Keeper}) =
@@ -73,16 +72,16 @@ const ENUMERATE_POSITION = Dict(
 )
 
 "
-Returns a floting number n (0 <= n <= 1) which represents how close
-the *Pos* is to the *Target* position
-
-uses ENUMERATE_POSITION to convert <:AbstractPosition into numeric values, for 
-simple calculations
-
-Defensive players playing on attacking roles have a less severe reduction in effectiveness
-
-weight(::Type{Pos}, ::Type{Target}) where
+    weight(::Type{Pos}, ::Type{Target}) where
         {Pos <: AbstractPosition, Target <: AbstractPosition}
+
+Returns a floting number n (0 <= n <= 1) which represents how effective a player, 
+who normally plays on position `Pos`, is when playing on `Target`
+
+# Arguments
+- `Type{Pos}` where Pos <: AbstractPosition
+- `Type{Target}` where Target <: AbstractPosition
+
 "
 function weight(::Type{Pos}, ::Type{Target}) where
         {Pos <: AbstractPosition, Target <: AbstractPosition}
@@ -100,12 +99,15 @@ end
 
 
 "
+    function weight(side::PlaySide, target_side::PlaySide)
+
 Returns a floting number n (0 <= n <= 1) which represents how effective
 a player with *side* is when playing on *target_side* position
 
-*side*::Playside
+# Arguments
+- `side`::Playside
+- `target_side`::Playside
 
-*target_side*::Playside
 "
 function weight(side::PlaySide, target_side::PlaySide)
     side == target_side && return 1.0
@@ -113,11 +115,35 @@ function weight(side::PlaySide, target_side::PlaySide)
     return 0.85
 end
 
+
+"""
+    weight(p::Player{Pos}, ::Type{posTarget}, target_side::PlaySide) where
+            {Pos <: AbstractPosition, posTarget <: AbstractPosition}
+
+Union of weight functions that considers both position and playing side
+
+# Arguments
+- `p` - A player, who has a position Pos
+- `Type{posTarget}` - Position p will play as
+- `target_side` - Side he will play as
+
+# Returns
+A number n ∈ (0, 1], how effective he is at above conditions
+"""
 function weight(p::Player{Pos}, ::Type{posTarget}, target_side::PlaySide) where
         {Pos <: AbstractPosition, posTarget <: AbstractPosition}
     weight(Pos, posTarget) * weight(p.side, target_side)
 end
 
+"""
+    function evaluate(
+        p::Player{Pos},
+        ::Type{Target},
+        preferred_side::PlaySide
+    ) where {Pos <: AbstractPosition, Target <: AbstractPosition}
+
+Union of rating and weight, considers a player's quality and how compatible he is at a given position
+"""
 function evaluate(
     p::Player{Pos},
     ::Type{Target},

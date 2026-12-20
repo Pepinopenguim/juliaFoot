@@ -19,63 +19,8 @@ function report(m::Match)
     )
 end
 
-kick!(ms::MatchState) = NothingToDo()
-pass!(ms::MatchState) = NothingToDo()
-
 const MAX_RUN_PER_TICK = 5.0   # calibration constant, ~m/tick at speed 100, TICKS_PER_MINUTE=10
 
-"
-Simple Algorithm to determine where the player is running
-"
-function run_direction(ms::MatchState, p::Player)
-    dir = direction(possession(ms))
-    lateral = p.side === left  ? -dir :
-              p.side === right ?  dir : 0
-
-    # forward 3x stronger than lateral
-    forward = dir * rand(2.5:0.1:3.5)
-    side    = lateral * rand(0.3:0.1:1)
-    unit((Float64(forward), Float64(side)))
-end
-
-function run!(ms::MatchState)::Outcome
-    ball = ms.ball
-    p    = owner(ball)
-    p === nothing && return NothingToDo()
-
-    speed_factor = 0.7 * (p.speed / 100) + 0.3 * (p.ability / 100)
-    max_dist = MAX_RUN_PER_TICK * speed_factor * rand(0.7:0.1:1.3)
-
-    v = run_direction(ms, p)
-    ball.x = clamp(ball.x + v[1] * max_dist, -PITCHSIZE_X, PITCHSIZE_X)
-    ball.y = clamp(ball.y + v[2] * max_dist, -PITCHSIZE_Y, PITCHSIZE_Y)
-
-    p_state = xi_state(ms, p) # TODO   
-    p_state.stamina = max(Int8(0), p_state.stamina - Int8(round(Int, max_dist / 2)))
-
-    return tackle_attempt!(ms)   # ms, not m
-end
-
-function tackle_attempt!(ms::MatchState)::Outcome
-    ball = ms.ball
-    attacker = owner(ball)
-    challenger = pick_player(ms, flip(side(attacker, ms)))
-
-    severity_if_foul = weighted_pick([
-        :minor  => 8,
-        :yellow => 2,
-        :red    => 1,
-    ])
-
-    outcome = weighted_pick([
-        Tackled(challenger, attacker) => 0.8 * challenger.strength + 0.2 * challenger.ability, 
-        Dribble(attacker, challenger) => 0.8 * attacker.speed + 0.2 * attacker.ability, 
-        Foul(challenger, attacker, severity_if_foul) => 0.05 * challenger.strength,
-    ])
-
-    return outcome
-
-end
 
 """
     pick_player(ms::MatchState, side::MatchSide)::Union{Player,Nothing}
@@ -152,21 +97,29 @@ function pick_carrier!(ms::MatchState)::Outcome
     @assert candidate1 !== nothing
     @assert candidate2 !== nothing
 
-    ball.Owner = weighted_pick([candidate1, candidate2], [rating(candidate1), rating(candidate2)])
+    ball.Owner = weighted_pick([
+        candidate1 => rating(candidate1),
+        candidate2 => rating(candidate2),
+    ])
+    
     return Ok()
 end
+
+# Exponential decay rule for odds of shooting, TODO - Review ====
+shoot_rule()::Bool = rand() < 0.55 * exp(-0.06 * max(0.0, goal_distance(ball, attack_side) - 12))
+
+pressure_rule()::Bool = rand() < 0.4 # TODO
 
 function decide_action!(ms::MatchState)
     ball = ms.ball
 
-    # If no one has the ball, pick someone ====
+    # If no one has the ball, pick someone, sometimes ====
     (owner(ball) === nothing && rand() < .8) && return pick_carrier!
     
-    # Exponential decay rule for odds of shooting, TODO - Review ====
-    rand() < 0.55 * exp(-0.06 * max(0.0, goal_distance(ball, attack_side) - 12)) && return kick!
+    shoot_rule() && return kick!
+    pressure_rule() && return pass!
     
-    # TODO - pressure rule
-    rand() < 0.4                                                     && return pass!
+    
     return run!
 end
 
