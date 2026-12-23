@@ -47,3 +47,14 @@ function weighted_pick(options::AbstractVector{Pair{<:Real}})
     end
     return last(first.(options))
 end
+
+goal_proximity_score(
+    decay_rate=0.02,
+    baseline=0.2,
+    min_score=0.0,
+    max_score=0.8
+) = clamp(
+    exp(-decay_rate * goal_distance(ball, side_of(p, ms))) - baseline,
+    min_score,
+    max_score
+)

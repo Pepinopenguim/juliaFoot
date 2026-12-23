@@ -49,14 +49,14 @@ function run!(ms::MatchState)::Outcome
     p_state = state_of(p, ms) 
     p_state.stamina = max(Int8(0), p_state.stamina - Int8(round(Int, max_dist / 2)))
 
-    rand() < clamp(exp(−0.02*goal_distance(ball, side_of(p, ms))) - 0.2, 0.0, 0.8) && return tackle_attempt!(ms)
+    rand() < clamp(exp(−0.02*goal_distance(ball, side_of(p, ms))) - 0.2, 0.0, 0.8) && return tackle_attempt(ms)
 
     return Ok()
 end
 
 """
 ACTION 
-    tackle_attempt!(ms::MatchState)::Outcome
+    tackle_attempt(ms::MatchState)::Outcome
 
 Simulates an attempt of a defender (challenger) trying to take the ball from the owner.
 
@@ -77,7 +77,7 @@ Does not call any other action
 # Called by
 - ACTION run!
 """
-function tackle_attempt!(ms::MatchState)::Outcome
+function tackle_attempt(ms::MatchState)::Outcome
     ball = ms.ball
     attacker = owner(ball)
     challenger = pick_player(ms, flip(side_of(attacker, ms)))
@@ -103,18 +103,14 @@ end
 ACTION 
     kick!(ms::MatchState)::Outcome
 
-Simulates an attempt of a defender (challenger) trying to take the ball from the owner.
-
-A weighted_pick is used to get the defender probably closest to the ball
+Simulates an attempt of goal. Pressure, quality of shooter and goalkeeper, as well as distance, affect the calculations
 
 # Arguments
 - `ms`: Current MatchState, sole argument of all ACTION functions
 
 # Returns
 May return 
-- Tackled
-- Dribble
-- Foul
+- TODO
 
 # Calls
 Does not call any other action
@@ -132,7 +128,7 @@ function kick!(ms::MatchState)::Outcome
     # Pressure - pressure of a defender may lower the odds of a goal
     defender = pick_player(ms, flip(side_of(shooter)))
 
-    defender_performance = rating(defender) / 100
+    defender_quality = rating(defender) / 100 # n ∈ (0, 1]
 
 
 
